@@ -44,7 +44,7 @@ const uuid = (): string => crypto.randomUUID();
 
 /**
  * The placeholder SLOT for a new book: the first one no unnamed book on the
- * shelf is already showing. 1-based, and rendered as "Book 001" by the string
+ * shelf is already showing. 1-based, and rendered as "Book 1" by the string
  * table, never here (#169).
  *
  * Pure, and the single definition of the slot — both callers go through it, so
@@ -781,8 +781,7 @@ export async function abortQuietly(
  * its own write transaction, and the Books screen calls it over the chapters it
  * has already loaded to pre-fill the Add-chapter prompt (#609). One function,
  * so the "Chapter N" the field offers and the `number` the write derives cannot
- * drift, the way {@link nextBookNumber} already ties the New Book field to
- * {@link createBook}.
+ * drift.
  *
  * **`max + 1`, deliberately NOT {@link nextBookNumber}'s first-unused rule.** A
  * book's placeholder is a label and reusing a freed one is the point (#360); a

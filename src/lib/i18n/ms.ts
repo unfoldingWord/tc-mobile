@@ -64,7 +64,7 @@ export const table: Partial<Strings> & ThisType<Strings> = {
   addChapter: (bookName: string): string => `Tambah bab pada ${bookName}`,
   openChapter: (heading: string): string => `Buka ${heading}`,
   bookHeading: (name: string | null, number: number | null): string =>
-    name ?? (number === null ? "" : `Buku ${String(number).padStart(3, "0")}`),
+    name ?? (number === null ? "" : `Buku ${number}`),
   chapterName: (n: number): string => `Bab ${n}`,
   chapterHeading(name: string | null, n: number): string {
     return name ?? this.chapterName(n);
@@ -84,6 +84,7 @@ export const table: Partial<Strings> & ThisType<Strings> = {
   segmentNameField: "Nama bahagian",
   saveName: "Simpan nama",
   newBookTitle: "Namakan buku baharu anda",
+  newBookHint: "Buku",
   newBookClose: "Tutup tanpa membuat buku",
   createBook: "Buat buku",
   newChapterTitle: "Namakan bab baharu anda",

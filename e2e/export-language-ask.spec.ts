@@ -76,7 +76,7 @@ async function sharedZip(page: Page): Promise<string> {
 async function openBookMenu(page: Page): Promise<void> {
   await page.goto("/");
   await expect(page.locator("#launch-intro")).toBeHidden({ timeout: 10_000 });
-  await page.getByRole("button", { name: "More actions for Book 001" }).click();
+  await page.getByRole("button", { name: "More actions for Book 1" }).click();
 }
 
 test("the first Export project asks the language once and the bundle carries it (#1492)", async ({
@@ -175,9 +175,7 @@ test("the language ask at 360 px, dark and light (#1492)", async ({
       await expect(page.locator("html")).toHaveAttribute("data-theme", "light");
       await page.keyboard.press("Escape");
     }
-    await page
-      .getByRole("button", { name: "More actions for Book 001" })
-      .click();
+    await page.getByRole("button", { name: "More actions for Book 1" }).click();
     await page.getByRole("button", { name: "Export project" }).click();
     const dialog = page.getByRole("dialog", { name: "Book" });
     await expect(

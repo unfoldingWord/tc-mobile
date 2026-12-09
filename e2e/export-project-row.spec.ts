@@ -150,9 +150,7 @@ test("Export project sits right after Share book and shares the project zip from
       await expect(page.locator("html")).toHaveAttribute("data-theme", "light");
       await page.keyboard.press("Escape");
     }
-    await page
-      .getByRole("button", { name: "More actions for Book 001" })
-      .click();
+    await page.getByRole("button", { name: "More actions for Book 1" }).click();
     await expect(tiles.nth(0)).toHaveAccessibleName("Share book");
     await expect(tiles.nth(1)).toHaveAccessibleName("Export project");
     const widest = await tiles.evaluateAll((els) =>
@@ -168,7 +166,7 @@ test("Export project sits right after Share book and shares the project zip from
   // it done and wait for the app's own transcode (the real worker encoder)
   // to land before exporting.
   await page.goto("/");
-  await page.getByRole("button", { name: "Book 001, 1 chapter" }).click();
+  await page.getByRole("button", { name: "Book 1, 1 chapter" }).click();
   await page.getByRole("button", { name: "Open Chapter 1" }).click();
   await page
     .getByRole("button", { name: "More actions for segment 1" })
@@ -208,7 +206,7 @@ test("Export project sits right after Share book and shares the project zip from
 
   await page.goto("/");
   await expect(page.locator("#launch-intro")).toBeHidden({ timeout: 10_000 });
-  await page.getByRole("button", { name: "More actions for Book 001" }).click();
+  await page.getByRole("button", { name: "More actions for Book 1" }).click();
   await page.getByRole("button", { name: "Export project" }).click();
   await pickLanguage(page);
   // The installed app's route is one tap: stage the zip, then Share. The
@@ -247,7 +245,7 @@ test("Export project on a book with no audio says there is nothing to share, in 
   await page.setViewportSize({ width: 360, height: 740 });
   await page.goto("/");
   await newBook(page);
-  await page.getByRole("button", { name: "More actions for Book 001" }).click();
+  await page.getByRole("button", { name: "More actions for Book 1" }).click();
   await page.getByRole("button", { name: "Export project" }).click();
   await pickLanguage(page);
   await expect(
@@ -263,7 +261,7 @@ test("Export project in the browser build points to the installed app and asks n
   await page.setViewportSize({ width: 360, height: 740 });
   await page.goto("/");
   await newBook(page);
-  await page.getByRole("button", { name: "More actions for Book 001" }).click();
+  await page.getByRole("button", { name: "More actions for Book 1" }).click();
   await page.getByRole("button", { name: "Export project" }).click();
   await expect(
     page.getByText(

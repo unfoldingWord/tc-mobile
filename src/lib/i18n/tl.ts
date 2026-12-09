@@ -92,7 +92,7 @@ export const table: Partial<Strings> & ThisType<Strings> = {
     `Magdagdag ng kabanata sa ${bookName}`,
   openChapter: (heading: string): string => `Buksan ang ${heading}`,
   bookHeading: (name: string | null, number: number | null): string =>
-    name ?? (number === null ? "" : `Aklat ${String(number).padStart(3, "0")}`),
+    name ?? (number === null ? "" : `Aklat ${number}`),
   chapterName: (n: number): string => `Kabanata ${n}`,
   chapterHeading(name: string | null, n: number): string {
     return name ?? this.chapterName(n);
@@ -112,6 +112,7 @@ export const table: Partial<Strings> & ThisType<Strings> = {
   segmentNameField: "Pangalan ng bahagi",
   saveName: "I-save ang pangalan",
   newBookTitle: "Pangalanan ang bago mong aklat",
+  newBookHint: "Aklat",
   newBookClose: "Isara nang hindi gumagawa ng aklat",
   createBook: "Gumawa ng aklat",
   newChapterTitle: "Pangalanan ang bago mong kabanata",

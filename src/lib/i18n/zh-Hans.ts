@@ -64,7 +64,7 @@ export const table: Partial<Strings> & ThisType<Strings> = {
   addChapter: (bookName: string): string => `向“${bookName}”添加章`,
   openChapter: (heading: string): string => `打开：${heading}`,
   bookHeading: (name: string | null, number: number | null): string =>
-    name ?? (number === null ? "" : `书 ${String(number).padStart(3, "0")}`),
+    name ?? (number === null ? "" : `书 ${number}`),
   chapterName: (n: number): string => `第 ${n} 章`,
   chapterHeading(name: string | null, n: number): string {
     return name ?? this.chapterName(n);
@@ -84,6 +84,7 @@ export const table: Partial<Strings> & ThisType<Strings> = {
   segmentNameField: "段落的名称",
   saveName: "保存名称",
   newBookTitle: "给新书起个名称",
+  newBookHint: "书",
   newBookClose: "关闭，不创建书",
   createBook: "创建书",
   newChapterTitle: "给新章起个名称",

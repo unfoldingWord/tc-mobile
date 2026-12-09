@@ -1597,12 +1597,12 @@ describe("a whole shelf survives the upgrade to the current version (#1421)", ()
       ])
     );
     expect(headings).toEqual({
-      b1: "Book 001",
+      b1: "Book 1",
       b2: "Mark",
       b3: "Book 2",
       b4: "Book 1000",
       b5: "Luke",
-      b6: "Book 003",
+      b6: "Book 3",
     });
     // The rendered placeholder is taken back off the row and becomes a slot;
     // a typed name (including the look-alike "Book 2") is kept, with a free

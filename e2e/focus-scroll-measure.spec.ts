@@ -16,7 +16,7 @@ import { expect, test, type Page } from "./support/test";
  * `listBooks` sorts by `createdAt` descending (`src/lib/storage/books.ts`),
  * so the most recently created book renders at the TOP of the shelf, not the
  * bottom — the helper below names the top row from the create
- * count rather than assuming "Book 001" is first, which it is not once a
+ * count rather than assuming "Book 1" is first, which it is not once a
  * second book exists.
  *
  * Every case here PINS what Chromium observably does today against the
@@ -42,12 +42,12 @@ function focusedName(page: Page): Promise<string> {
   });
 }
 
-/** `nextBookName`'s own zero-padded scheme (`src/lib/storage/books.ts`). */
+/** What an unnamed book in slot `n` reads as (`strings.bookHeading`). */
 function bookName(n: number): string {
-  return `Book ${String(n).padStart(3, "0")}`;
+  return `Book ${n}`;
 }
 
-/** Creates `count` books ("Book 001".."Book 0NN"). The Nth create is the one
+/** Creates `count` books ("Book 1".."Book N"). The Nth create is the one
  *  that ends up on top, since the shelf sorts newest-first. */
 async function createBooks(page: Page, count: number) {
   for (let i = 0; i < count; i++) {
@@ -61,12 +61,17 @@ async function createBooks(page: Page, count: number) {
 
 /** The delete ask for `name`, inside its book sheet (#980). */
 function deleteAsk(page: Page, name: string) {
-  return page.getByRole("group", { name: new RegExp(`^Delete ${name}`) });
+  // `(?![0-9])`: unpadded, "Book 1" is a prefix of "Book 10".."Book 19".
+  return page.getByRole("group", {
+    name: new RegExp(`^Delete ${name}(?![0-9])`),
+  });
 }
 
 /** Arms the Books delete ask for `name`: the book sheet, then its Delete. */
 async function armDeleteFor(page: Page, name: string) {
-  await page.getByRole("button", { name: `More actions for ${name}` }).click();
+  await page
+    .getByRole("button", { name: `More actions for ${name}`, exact: true })
+    .click();
   await expect(page.getByRole("dialog", { name: "Book" })).toBeVisible();
   await page.getByRole("button", { name: "Delete book" }).click();
   await expect(deleteAsk(page, name)).toBeVisible();

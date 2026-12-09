@@ -104,7 +104,7 @@ test("Share book hands the sheet a zip read from an OPFS spool, and removes the 
 
   // Back on the shelf (a reload: the book is in IndexedDB).
   await page.goto("/");
-  await page.getByRole("button", { name: "More actions for Book 001" }).click();
+  await page.getByRole("button", { name: "More actions for Book 1" }).click();
   await page.getByRole("button", { name: "Share book" }).click();
   // A new book has no licence, so Share book asks first (#1455); the
   // pre-selected CC BY-SA 4.0 is confirmed and the share goes on.

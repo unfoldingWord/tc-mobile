@@ -58,7 +58,7 @@ async function addSegments(page: Page, from: number, to: number) {
 /** Back to the shelf, with the one book opened so its chapter row shows. */
 async function openShelfRow(page: Page) {
   await page.getByRole("button", { name: "Back to books" }).click();
-  await page.getByRole("button", { name: /^Book 001, 1 chapter/ }).click();
+  await page.getByRole("button", { name: /^Book 1, 1 chapter/ }).click();
   const row = page.getByRole("button", { name: "Open Chapter 1" });
   await expect(row).toBeVisible();
   return row;

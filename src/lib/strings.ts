@@ -175,15 +175,16 @@ export const stringsEn = {
    * the placeholder is copy, so it is rendered here and never persisted, which
    * is what lets a second UI language rename the books already on a phone.
    *
-   * Three digits, zero-padded, so a shelf of practice books sorts and scans as
-   * a column rather than ragged text. Above 999 the number simply grows.
+   * The bare number, no zero padding (#2000): field use read the padded
+   * "Book 001" the New Book field used to offer as a place to type a chapter
+   * number. The number stays so two unnamed books can be told apart.
    *
    * `number` is nullable for the callers that may have no book at all: a
    * breadcrumb or share filename whose book was deleted under it says nothing
-   * rather than naming a phantom "Book 000".
+   * rather than naming a phantom "Book 0".
    */
   bookHeading: (name: string | null, number: number | null): string =>
-    name ?? (number === null ? "" : `Book ${String(number).padStart(3, "0")}`),
+    name ?? (number === null ? "" : `Book ${number}`),
   chapterName: (n: number): string => `Chapter ${n}`,
   /**
    * The chapter's display heading: the facilitator's passage label when set
@@ -244,10 +245,13 @@ export const stringsEn = {
   // The check control that commits the typed name on a RENAME.
   saveName: "Save name",
   // The New Book dialog's heading, and so its accessible name (#314). It says
-  // what the field is for, because the field arrives pre-filled and the one
-  // thing a non-reader has to understand is that the filled-in text is already
-  // a usable answer.
+  // what the field is for.
   newBookTitle: "Name your new book",
+  // The New Book field's hint (#2000): the field starts empty and shows this
+  // word as its placeholder. The same word `bookHeading` starts an unnamed
+  // book's label with. Only a hint: confirming the empty field stores the book
+  // unnamed, never this word as its name.
+  newBookHint: "Book",
   // The New Book dialog's dismiss control. NOT `menuClose` ("Close menu"): this
   // panel is a naming dialog, and the one thing its exit has to say is that
   // leaving here creates nothing.

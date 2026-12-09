@@ -47,7 +47,7 @@ test("the book ≡ menu returns focus to its opener on Close and on Escape", asy
   await page.getByRole("button", { name: "New book" }).click();
   await page.getByRole("button", { name: "Create book" }).click();
   const opener = page.getByRole("button", {
-    name: "More actions for Book 001",
+    name: "More actions for Book 1",
   });
   await expect(opener).toBeVisible();
 
@@ -55,13 +55,13 @@ test("the book ≡ menu returns focus to its opener on Close and on Escape", asy
   await expect(page.getByRole("dialog", { name: "Book" })).toBeVisible();
   await page.keyboard.press("Escape");
   await expect(page.getByRole("dialog", { name: "Book" })).toHaveCount(0);
-  await expect.poll(() => focusedName(page)).toBe("More actions for Book 001");
+  await expect.poll(() => focusedName(page)).toBe("More actions for Book 1");
 
   await opener.click();
   await expect(page.getByRole("dialog", { name: "Book" })).toBeVisible();
   await page.getByRole("button", { name: "Close menu" }).click();
   await expect(page.getByRole("dialog", { name: "Book" })).toHaveCount(0);
-  await expect.poll(() => focusedName(page)).toBe("More actions for Book 001");
+  await expect.poll(() => focusedName(page)).toBe("More actions for Book 1");
 });
 
 test("the chapter ≡ menu returns focus to its opener on Close and on Escape", async ({
@@ -227,7 +227,7 @@ test("running share progress, then closing the book ≡ menu, restores focus in 
   await page.getByRole("button", { name: "New book" }).click();
   await page.getByRole("button", { name: "Create book" }).click();
   const opener = page.getByRole("button", {
-    name: "More actions for Book 001",
+    name: "More actions for Book 1",
   });
   await expect(opener).toBeVisible();
 
@@ -267,5 +267,5 @@ test("running share progress, then closing the book ≡ menu, restores focus in 
   // the ⋮ that opened it.
   await page.keyboard.press("Escape");
   await expect(page.getByRole("dialog", { name: "Book" })).toHaveCount(0);
-  await expect.poll(() => focusedName(page)).toBe("More actions for Book 001");
+  await expect.poll(() => focusedName(page)).toBe("More actions for Book 1");
 });
