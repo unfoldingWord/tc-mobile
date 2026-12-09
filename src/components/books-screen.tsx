@@ -175,7 +175,6 @@ export function BooksScreen({
 }: BooksScreenProps) {
   const {
     books,
-    newBookNumber,
     loading,
     loaded,
     error,
@@ -298,18 +297,15 @@ export function BooksScreen({
     setFailureRetryToken((t) => t + 1);
     reload();
   }, [reload]);
-  // The New Book dialog (#314). `null` is closed; a string is open, and IS the
-  // value the name field is seeded with — the placeholder rendered from the
-  // slot the hook derives off the loaded shelf. Held as the seed rather than a
-  // boolean so the
-  // field's starting text and the dialog's open state cannot disagree, so each
-  // open remounts `NameEdit` with a fresh seed (Menu unmounts its children when
-  // closed, which is what resets a half-typed name), and so Confirm can tell an
-  // untouched field from a typed one.
-  const [newBookSeed, setNewBookSeed] = useState<string | null>(null);
+  // The New Book dialog (#314). Its name field starts EMPTY, hinted with the
+  // word "Book" (#2000), so there is no seed to hold: field use read the
+  // "Book 001" it used to be pre-filled with as a place to type a chapter
+  // number. Each open remounts `NameEdit` (Menu unmounts its children when
+  // closed, which is what resets a half-typed name).
+  const [newBookOpen, setNewBookOpen] = useState(false);
   // The cover colour tapped in the New Book sheet (#1190); `null` is the
   // default, an id-derived colour, exactly what a create without a pick has
-  // always written. Reset on every open and every dismissal, with the seed.
+  // always written. Reset on every open and every dismissal, with the dialog.
   const [newBookColour, setNewBookColour] = useState<CoverColourKey | null>(
     null
   );
@@ -350,10 +346,9 @@ export function BooksScreen({
   const newBookReturnFocus = useRef<HTMLElement | null>(null);
   // The Add-chapter prompt (#609). `null` is closed; an open prompt carries
   // BOTH the book it will add to and the "Chapter N" the field is seeded with,
-  // in one value, for the same reason `newBookSeed` holds the seed rather than
-  // a boolean: the field's starting text and the dialog's open state cannot
-  // disagree, each open remounts `NameEdit` with a fresh seed, and Confirm can
-  // tell an untouched field from a typed one.
+  // in one value, so the field's starting text and the dialog's open state
+  // cannot disagree, each open remounts `NameEdit` with a fresh seed, and
+  // Confirm can tell an untouched field from a typed one.
   const [newChapter, setNewChapter] = useState<{
     readonly bookId: BookId;
     readonly seed: string;
@@ -560,7 +555,7 @@ export function BooksScreen({
    */
   const cancelNewBookState = useCallback(() => {
     if (creatingBook.current) return false;
-    setNewBookSeed(null);
+    setNewBookOpen(false);
     setNewBookColour(null);
     setNewBookError(null);
     return true;
@@ -986,7 +981,7 @@ export function BooksScreen({
     rowReveal.reveal(deleteTargetId !== null);
     // Keyed on ALL THREE: `books` covers create/add-chapter and a successful
     // delete, `deleteTargetId` covers the render on which the delete confirm
-    // comes down, and `newBookSeed` covers the render on which the New Book
+    // comes down, and `newBookOpen` covers the render on which the New Book
     // dialog closes. A create now inserts the row into `books` (in the hook)
     // and closes the dialog (here) as two setStates in one async continuation;
     // React batches those into a single commit, but this hand-off must not
@@ -994,13 +989,13 @@ export function BooksScreen({
     // effect before the hand-off below was armed and the focus would be lost
     // for good. Re-running on either close edge makes the order irrelevant; a
     // run with nothing armed is a no-op.
-    // `newChapter` is in the list for the same reason `newBookSeed` is: the
+    // `newChapter` is in the list for the same reason `newBookOpen` is: the
     // Add-chapter prompt arms the scroll and closes itself in one async
     // continuation alongside the hook's own `setBooks`, and this hand-off must
     // not depend on React batching those into one commit.
     // `rowReveal` is a fifth dependency but never a trigger: it is memoised
     // (`use-scroll-to-new.ts`), so it is there for exhaustiveness.
-  }, [books, deleteTargetId, newBookSeed, newChapter, rowReveal]);
+  }, [books, deleteTargetId, newBookOpen, newChapter, rowReveal]);
 
   // Whether `chapterPlay` is about a chapter of this book (#1469). A row a
   // collapse hides, or a book a delete removes, must not keep playing under
@@ -1029,14 +1024,14 @@ export function BooksScreen({
   );
 
   // `+` (and the empty state's CTA) no longer create anything: they open the
-  // naming dialog first (#314). The field is pre-filled with the placeholder the
-  // book would otherwise have been given silently, so the one-tap create the
-  // corner + used to be is still one tap — Confirm — and nobody has to hunt for
-  // Rename afterwards to give the book its real name.
-  // Synchronous, deliberately: the placeholder is already in hand from the shelf
-  // read, so the dialog opens in the SAME commit as the tap. An `await` here
+  // naming dialog first (#314). The field starts empty under the hint "Book"
+  // (#2000), and Confirm on it still creates an unnamed book, so the one-tap
+  // create the corner + used to be is still one tap — Confirm — and nobody has
+  // to hunt for Rename afterwards to give the book its real name.
+  // Synchronous, deliberately: nothing needs reading first, so the dialog
+  // opens in the SAME commit as the tap. An `await` here
   // would leave the shelf live and un-`inert` for that window — `inert` keys on
-  // `newBookSeed`, which cannot be set until the await resolves — and the
+  // `newBookOpen`, which cannot be set until the await resolves — and the
   // hamburger or a row's ⋮ sits one tap away, which is how two `aria-modal`
   // panels end up stacked on `document.body` (George R1 P2-1).
   const onNewBook = useCallback(() => {
@@ -1050,17 +1045,14 @@ export function BooksScreen({
     creatingBook.current = false;
     setCreatingBookBusy(false);
     setNewBookError(null); // a fresh dialog starts with nothing to report
-    // The words, rendered here and only here: the hook hands over the slot
-    // (#169), and the seed is what the field shows AND what Confirm compares a
-    // typed name against, so both halves read the same rendering.
-    setNewBookSeed(strings.bookHeading(null, newBookNumber));
+    setNewBookOpen(true);
     setNewBookColour(null);
     // Registered in the SAME handler that opens it (invariant 6), and after
     // the state above for the same reason that ordering is documented as
     // unobservable in `use-nav-stack.ts`'s `openChapter`: the layer is on the
     // stack before this gesture returns either way.
     layers.open("books:new-book");
-  }, [layers, newBookNumber]);
+  }, [layers]);
 
   // Cancel, Escape, the panel's Close, a scrim tap: all the same outcome —
   // nothing is created, and focus goes back where it came from. See
@@ -1082,11 +1074,11 @@ export function BooksScreen({
   // earlier round targeted before George R4 P2-1 moved the landing to the
   // toggle; see `rowReveal`'s declaration above for why).
   useEffect(() => {
-    if (newBookSeed !== null) return;
+    if (newBookOpen) return;
     const el = newBookReturnFocus.current;
     newBookReturnFocus.current = null;
     if (el?.isConnected) el.focus();
-  }, [newBookSeed]);
+  }, [newBookOpen]);
 
   const onConfirmNewBook = useCallback(
     async (typed: string) => {
@@ -1094,23 +1086,16 @@ export function BooksScreen({
       creatingBook.current = true;
       setCreatingBookBusy(true);
       setNewBookError(null);
-      // An untouched field means "the placeholder is fine", so send "" and let
-      // the store write the book UNNAMED, with the slot derived inside its own
+      // The field starts empty (#2000), so an untouched one sends "" and the
+      // store writes the book UNNAMED, with the slot derived inside its own
       // write transaction — the one-tap create the corner + used to be,
-      // race-safety and all. Sending the rendered string instead would take the
-      // supplied-name path, which is deliberately never made unique: two
-      // documents open on the same shelf both render the same placeholder and
-      // would both write it as a name (George R1 P2-3) — and it would freeze
-      // this locale's words onto the row, which is what #169 removed.
-      //
-      // Compared TRIMMED, because the caret lands in the pre-filled text and a
-      // stray trailing space would otherwise slip "Book 001 " down the supplied
-      // path — trimmed to the same duplicate this mapping exists to prevent
-      // (George R2 P3-5). A genuinely typed name goes through as typed; a blank
-      // or whitespace-only one is not an error either and lands on the same
-      // fallback, in the store.
-      const name = typed.trim() === newBookSeed ? "" : typed;
-      const outcome = await createBook(name, newBookColour);
+      // race-safety and all. The hint is a placeholder, never the value, so
+      // the word "Book" is not sent as a name: two books named it would
+      // collide (`BookNameTakenError`), and it would freeze this locale's word
+      // onto the row, which is what #169 removed. A genuinely typed name goes
+      // through as typed; a blank or whitespace-only one is not an error
+      // either and lands on the same unnamed fallback, in the store.
+      const outcome = await createBook(typed, newBookColour);
       if (!outcome.ok) {
         // A failed create keeps the dialog OPEN with the reason in its own
         // Notice — the screen's Notice sits behind the scrim — and the typed
@@ -1123,7 +1108,7 @@ export function BooksScreen({
       }
       const { book } = outcome;
       newBookReturnFocus.current = null;
-      setNewBookSeed(null);
+      setNewBookOpen(false);
       setNewBookColour(null);
       // The dialog comes down on the success path too, so its layer must —
       // NOT through `onCancelNewBook`, whose own guard would refuse here
@@ -1142,7 +1127,7 @@ export function BooksScreen({
       // See its declaration — releasing it here reopens the double-create window
       // between the write resolving and the panel actually unmounting.
     },
-    [createBook, layers, newBookColour, newBookSeed, rowReveal]
+    [createBook, layers, newBookColour, rowReveal]
   );
 
   // A book row's `+` no longer creates anything either: it opens the naming
@@ -1465,8 +1450,9 @@ export function BooksScreen({
       // declaration above) — reusing it costs no new state.
       if (savingBookNameRef.current) return;
       // An untouched field means "leave the label as it is", so send "" and let
-      // the store keep what it holds — `onConfirmNewBook`'s mapping, compared
-      // trimmed for the same reason (the caret lands in the pre-filled text).
+      // the store keep what it holds, compared trimmed because the caret lands
+      // in the pre-filled text and a stray trailing space would otherwise slip
+      // through as a "new" name.
       //
       // It carries more weight here. An unnamed book's field is pre-filled with
       // the RENDERED placeholder, so passing that straight through would write
@@ -2055,7 +2041,7 @@ export function BooksScreen({
   const guide = guidedStep({
     screen: "books",
     loaded,
-    naming: newBookSeed !== null,
+    naming: newBookOpen,
     namingChapter: newChapter !== null,
     books,
     expandedBooks: expanded,
@@ -2087,7 +2073,7 @@ export function BooksScreen({
     shareMenuBook !== null ||
     chapterMenuId !== null ||
     deleteTargetId !== null ||
-    newBookSeed !== null ||
+    newBookOpen ||
     newChapter !== null ||
     // The share overlay joins the shelf's inert conditions (George r1 P2
     // #1/#2, #491): AT gesture navigation does not dispatch the `Tab`
@@ -2655,18 +2641,20 @@ export function BooksScreen({
       {/* New Book asks for the name before it creates anything (#314). The same
           panel surface the rename uses — so the focus trap, Escape, the scrim
           tap and the announced heading are the reviewed ones, not a second
-          dialog mechanism — holding the same NameEdit field. The field arrives
-          pre-filled with the placeholder, so Confirm alone is the old one-tap
-          create; Cancel, Escape, Close and the scrim all create nothing. */}
+          dialog mechanism — holding the same NameEdit field. The field starts
+          empty under the localized hint "Book" (#2000), and Confirm alone is
+          the old one-tap create of an unnamed book; Cancel, Escape, Close and
+          the scrim all create nothing. */}
       <Menu
-        open={newBookSeed !== null}
+        open={newBookOpen}
         onClose={onCancelNewBook}
         title={strings.newBookTitle}
         closeLabel={strings.newBookClose}
       >
         <NameEdit
-          initialValue={newBookSeed ?? ""}
+          initialValue=""
           fieldLabel={strings.bookNameField}
+          placeholder={strings.newBookHint}
           saveLabel={strings.createBook}
           onSave={(name) => void onConfirmNewBook(name)}
           onCancel={onCancelNewBook}

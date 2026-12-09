@@ -112,6 +112,7 @@ export const table: Partial<Strings> & ThisType<Strings> = {
   segmentNameField: "Pangalan ng bahagi",
   saveName: "I-save ang pangalan",
   newBookTitle: "Pangalanan ang bago mong aklat",
+  newBookHint: "Aklat",
   newBookClose: "Isara nang hindi gumagawa ng aklat",
   createBook: "Gumawa ng aklat",
   newChapterTitle: "Pangalanan ang bago mong kabanata",

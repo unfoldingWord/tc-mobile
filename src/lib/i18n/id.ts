@@ -73,6 +73,7 @@ export const table: Partial<Strings> & ThisType<Strings> = {
   segmentNameField: "Nama segmen",
   saveName: "Simpan nama",
   newBookTitle: "Beri nama buku barumu",
+  newBookHint: "Buku",
   newBookClose: "Tutup tanpa membuat buku",
   createBook: "Buat buku",
   newChapterTitle: "Beri nama pasal barumu",

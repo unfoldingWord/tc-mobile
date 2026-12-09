@@ -90,6 +90,7 @@ export const table: Partial<Strings> & ThisType<Strings> = {
   segmentNameField: "खंड का नाम",
   saveName: "नाम सहेजें",
   newBookTitle: "अपनी नई पुस्तक का नाम रखें",
+  newBookHint: "पुस्तक",
   newBookClose: "पुस्तक बनाए बिना बंद करें",
   createBook: "पुस्तक बनाएँ",
   newChapterTitle: "अपने नए अध्याय का नाम रखें",
