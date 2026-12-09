@@ -129,9 +129,9 @@ morning.
 | `@capacitor/cli`                | the `cap` CLI (`devDependencies`)        | package.json    |
 
 **Capacitor version:** pinned exactly in `package.json`. **appId:** `org.unfoldingword.tcmobile`.
-**appName / ordinary home-screen label:** `tC Mobile` (matches the PWA `short_name`).
+**appName / ordinary home-screen label:** `translationCore Mobile` (matches the PWA `short_name`, #1998).
 Android [diagnostic builds](#5a-android--apk-via-ci-automated-no-mac-step)
-use the label `tC Mobile Diagnostic`.
+use the label `translationCore Mobile Diagnostic`.
 
 The native projects **are committed** — the mainstream Capacitor practice —
 so that signing config, `Info.plist`, entitlements, icons, and any native
@@ -152,7 +152,7 @@ Generated project facts (evidence, from the scaffolded projects):
   `version` at build time (`0.2.3` as of this writing — was the Capacitor
   template default `"1.0"` until #410).
 - **iOS:** deployment target `15.4`, bundle id `org.unfoldingword.tcmobile`,
-  `MARKETING_VERSION 1.3.0`, `CURRENT_PROJECT_VERSION 1`, display name `tC Mobile`.
+  `MARKETING_VERSION 1.3.1`, `CURRENT_PROJECT_VERSION 1`, display name `translationCore Mobile`.
 
 ---
 
@@ -318,8 +318,8 @@ strictly increasing with no round-trip to App Store Connect. (Reading the latest
 build and adding one would race the no-wait upload: a rerun fired before Apple
 indexes the previous build reads a stale latest and uploads a duplicate.) The
 user-facing **marketing version** stays `MARKETING_VERSION` from the project —
-**`1.3.0`** today, the native-shell version, deliberately independent of the PWA's
-`package.json` version ([§6](#6-versioning)); TestFlight therefore shows `1.3.0`, not
+**`1.3.1`** today, the native-shell version, deliberately independent of the PWA's
+`package.json` version ([§6](#6-versioning)); TestFlight therefore shows `1.3.1`, not
 the web version. Bump it in `ios/App/App.xcodeproj/project.pbxproj` for a user-facing
 change.
 
@@ -630,8 +630,8 @@ with the release keystore decoded from `ANDROID_KEYSTORE_BASE64`.
 the `diagnostic` input exists only there, and a promotion build is an ordinary
 build. Leave the input off for training builds. Turn it on only for a USB inspection session: it enables
 WebView inspection in `chrome://inspect`, appends `-diagnostic` to Android's
-version name, labels the launcher/activity **tC Mobile Diagnostic**, and names
-the artifact `android-apk-diagnostic-<sha>`. The web footer still shows the
+version name, labels the launcher/activity **translationCore Mobile Diagnostic**, and names
+the artifact `android-apk-diagnostic-<sha>`. The build stamp (Menu (≡) → About on 1.3.1 and later, at the bottom of the Books screen on 1.3.0 and earlier) still shows the
 package version and build SHA. It remains an `assembleRelease` APK with the
 same application ID, release signer, signing approval and timestamp version
 code, so it can update the installed tester app without uninstalling. It is
@@ -656,7 +656,7 @@ over the tester's existing app the §5 step 4 way. **Do not uninstall first.**
 2. **Connect the phone by USB.** Accept the phone's _Allow USB debugging?_
    prompt for this computer.
 3. **Attach.** On the computer, open `chrome://inspect#devices` in Chrome and
-   leave **Discover USB devices** ticked. Open **tC Mobile Diagnostic** on the
+   leave **Discover USB devices** ticked. Open **translationCore Mobile Diagnostic** on the
    phone. Its WebView shows under the phone's name with the package
    `org.unfoldingword.tcmobile`. Click **inspect**. If the phone appears
    with no WebView under it, bring the app to the front first. If it still
@@ -786,7 +786,7 @@ necessary, share any recordings you need to keep first: uninstall deletes them.
 
 **iPhone — install/update:** Open TestFlight using your invitation and select
 <version/build>. <Availability or invitation instructions>. Check that the
-build stamp at the bottom of the Books screen reads <VERSION> before testing;
+build stamp reads <VERSION> before testing (Menu (≡) → About for 1.3.1 and later; the bottom of the Books screen for 1.3.0 and earlier);
 if it doesn't, stop and tell us.
 
 **Browser — open:** <staging URL>. Check the app's displayed build before testing.
@@ -888,7 +888,7 @@ stays native/CI-owned either way — a unix timestamp stamped at build or upload
 time, never read from `package.json`.
 
 - **iOS:** `MARKETING_VERSION` (user-facing) is **independent** of
-  `package.json` by design — currently `1.3.0` (it was raised from `1.0` to `1.1` for the v1.1.0 release, to `1.1.1` for the v1.1.1 patch, to `1.2` for the v1.2.0 release, to `1.2.1` for the v1.2.1 patch, to `1.2.2` for the v1.2.2 patch, and to `1.3.0` for the v1.3.0 release; this is the one place that history is kept). Debug and Release must carry the same value, which `tests/ios-marketing-version.test.ts` pins — + `CURRENT_PROJECT_VERSION`
+  `package.json` by design — currently `1.3.1` (it was raised from `1.0` to `1.1` for the v1.1.0 release, to `1.1.1` for the v1.1.1 patch, to `1.2` for the v1.2.0 release, to `1.2.1` for the v1.2.1 patch, to `1.2.2` for the v1.2.2 patch, to `1.3.0` for the v1.3.0 release, and to `1.3.1` for the v1.3.1 patch; this is the one place that history is kept). Debug and Release must carry the same value, which `tests/ios-marketing-version.test.ts` pins — + `CURRENT_PROJECT_VERSION`
   (build, must increase every upload — and the CI lane uploads unix-timestamp
   builds, so a later manual build must exceed the last `CFBundleVersion` on
   TestFlight, not the committed `1`; §4a).
@@ -903,7 +903,7 @@ time, never read from `package.json`.
   Android refuses (§5 step 3).
 
   On ordinary builds, Settings → Apps shows the same version number as the `v…`
-  half of the in-app build stamp (`src/components/build-stamp.tsx`), instead
+  half of the in-app build stamp (`src/components/build-stamp.tsx`; Menu (≡) → About on 1.3.1 and later, at the bottom of the Books screen on 1.3.0 and earlier), instead
   of a permanent `"1.0"`. That is **not** the same thing the facilitator
   runbook asks testers to report: `docs/training/facilitator-runbook.md` §5
   asks for the full build stamp — version **and** build SHA — because
@@ -912,7 +912,7 @@ time, never read from `package.json`.
   same `staging` ref). Point testers at the stamp; Settings
   is a fallback only when the app will not open at all. Android
   [diagnostic builds](#5a-android--apk-via-ci-automated-no-mac-step) append
-  `-diagnostic` to the Settings version; the web footer retains the package version.
+  `-diagnostic` to the Settings version; the build stamp retains the package version.
 
 ---
 

@@ -54,7 +54,6 @@ vi.mock("@/hooks/use-books", async () => {
       const [books, setBooks] = useState(state.books);
       return {
         books,
-        newBookNumber: 1,
         loading: false,
         loaded: true,
         error: null,

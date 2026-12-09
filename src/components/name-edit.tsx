@@ -5,13 +5,19 @@ import { confirmControlAffordance } from "./control-affordance";
 import { strings } from "@/lib/strings";
 
 interface NameEditProps {
-  /** The name to seed the field with — the current name, the default a new book
-   *  (#314) or chapter (#609) would get, or "" to type a fresh one. */
+  /** The name to seed the field with — the current name, the default a new
+   *  chapter (#609) would get, or "" to type a fresh one (New Book, #2000). */
   initialValue: string;
   /** Select the offered default once, so initial typing replaces it. */
   selectInitialValue?: boolean;
-  /** The field's accessible name AND placeholder — the whole text layer of the input. */
+  /** The field's accessible name, and its placeholder unless `placeholder` is given. */
   fieldLabel: string;
+  /**
+   * The hint an empty field shows, when it should differ from `fieldLabel`.
+   * Only New Book passes it (#2000): its field starts empty and hints the
+   * localized word "Book", while the accessible name stays the field label.
+   */
+  placeholder?: string;
   /**
    * Accessible name of the commit control. Defaults to the rename wording; the
    * two creation prompts pass their own, because "Save name" would not tell a
@@ -53,9 +59,9 @@ interface NameEditProps {
   busyLabel?: string;
   /**
    * The commit control is the next required action in the guided chain (#604).
-   * Only New Book passes it: the field arrives pre-filled with the placeholder
-   * (#314), so Confirm alone completes the create and the typing is the
-   * optional part. The rename call sites are not steps in the chain.
+   * Only New Book passes it: Confirm on the empty field creates an unnamed
+   * book (#314, #2000), so the typing is the optional part. The rename call
+   * sites are not steps in the chain.
    */
   guided?: boolean;
   /**
@@ -93,6 +99,7 @@ export function NameEdit({
   initialValue,
   selectInitialValue = false,
   fieldLabel,
+  placeholder = fieldLabel,
   saveLabel = strings.saveName,
   onSave,
   onCancel,
@@ -135,21 +142,22 @@ export function NameEdit({
         className="name-input"
         type="text"
         // The field holds a name the facilitator types, so its direction comes
-        // from what is typed (#1267). The placeholder is the field's label, a
-        // UI string; it follows the same direction while the field is empty.
+        // from what is typed (#1267). The placeholder is a UI string (the
+        // field's label, or New Book's hint); it follows the same direction
+        // while the field is empty.
         dir="auto"
         value={value}
         aria-label={fieldLabel}
-        placeholder={fieldLabel}
+        placeholder={placeholder}
         // A label, not a document: bounded so a runaway paste cannot become the
         // stored name. Display already truncates; this keeps the data sane too.
         maxLength={80}
         autoComplete="off"
         // Revealed by an explicit tap — "Rename", or either `+` — so taking
         // focus (and the keyboard) is the intent, the one place autoFocus is
-        // right outside the recovery overlay. On both creation prompts the field
-        // arrives pre-filled, so the caret lands on text the translator can
-        // accept as it stands.
+        // right outside the recovery overlay. On Add chapter the field arrives
+        // pre-filled, so the caret lands on text the translator can accept as
+        // it stands; New Book's starts empty under its hint (#2000).
         autoFocus
         onFocus={(event) => {
           if (selectInitialValue && !selectedInitialValue.current) {

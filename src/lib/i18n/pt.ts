@@ -81,6 +81,7 @@ export const table: Partial<Strings> & ThisType<Strings> = {
   segmentNameField: "Nome do segmento",
   saveName: "Salvar nome",
   newBookTitle: "Dê um nome ao seu novo livro",
+  newBookHint: "Livro",
   newBookClose: "Fechar sem criar um livro",
   createBook: "Criar livro",
   newChapterTitle: "Dê um nome ao seu novo capítulo",

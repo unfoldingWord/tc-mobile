@@ -176,7 +176,7 @@
     -webkit-touch-callout: default;
   }
 
-  /* Build identity, pinned to the bottom of the shell (flex `margin-top:auto`)
+  /* Build identity, at the foot of the About panel (flex `margin-top:auto`)
      and muted — tester metadata, never competing with the screen. */
   .build-stamp {
     margin-top: auto;

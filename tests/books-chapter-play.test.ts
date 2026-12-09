@@ -32,7 +32,6 @@ const mocks = vi.hoisted(() => ({
 vi.mock("@/hooks/use-books", () => ({
   useBooks: () => ({
     books: mocks.shelf,
-    newBookNumber: 1,
     loading: false,
     loaded: true,
     error: null,

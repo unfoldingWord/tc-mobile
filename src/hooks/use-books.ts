@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { useCallback, useEffect, useRef, useState } from "react";
 
 import {
   addChapter as addChapterToBook,
@@ -13,7 +13,6 @@ import {
   moveBook as moveBookInStore,
   moveChapter as moveChapterInStore,
   moveToIndex,
-  nextBookNumber,
   renameBook as renameBookInStore,
 } from "@/lib/storage/books";
 import { reportFailure } from "./report-failure";
@@ -416,8 +415,6 @@ type CreateBookOutcome =
  * nullable book, because a failed create has to speak INSIDE the New Book dialog
  * (the screen's Notice sits behind its scrim) and must not be confused with
  * whatever last wrote the shared channel (#314; Frank R1 P3, George R1 P2-2).
- * `newBookNumber` is the placeholder slot that dialog pre-fills its field
- * with, rendered into words by the screen.
  */
 export function useBooks() {
   const [books, setBooks] = useState<BookCard[]>([]);
@@ -569,19 +566,6 @@ export function useBooks() {
     loadGen.current += 1;
     setReloadToken((t) => t + 1);
   }, []);
-
-  /**
-   * The placeholder SLOT a blank New Book confirm would be given, for the
-   * dialog to pre-fill its field with (#314). The screen renders the words
-   * (`strings.bookHeading`); this layer never holds copy (#169).
-   *
-   * Derived from `books` rather than held as its own state, so it cannot lag the
-   * shelf by a render: the optimistic insert below moves both in one commit, and
-   * a second `+` immediately after a create offers the NEXT slot rather than the
-   * one just taken (George R2 P2-1). Same pure function the store's own fallback
-   * uses, over the same shelf, so the field shows what a blank confirm writes.
-   */
-  const newBookNumber = useMemo(() => nextBookNumber(books), [books]);
 
   const createBook = useCallback(
     async (
@@ -993,7 +977,6 @@ export function useBooks() {
 
   return {
     books,
-    newBookNumber,
     loading,
     loaded,
     // Derived from the one failure slot, so the key and its delete label

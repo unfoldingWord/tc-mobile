@@ -32,7 +32,6 @@ let books: BookCard[] = shelf();
 vi.mock("@/hooks/use-books", () => ({
   useBooks: () => ({
     books,
-    newBookNumber: 4,
     loading: false,
     loaded: true,
     error: null,

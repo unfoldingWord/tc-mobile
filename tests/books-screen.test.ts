@@ -48,7 +48,6 @@ const shelfState = vi.hoisted(() => ({ books: [] as BookCard[] }));
 vi.mock("@/hooks/use-books", () => ({
   useBooks: () => ({
     books: shelfState.books,
-    newBookNumber: 1,
     loading: false,
     loaded: true,
     error: null,

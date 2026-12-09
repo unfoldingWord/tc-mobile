@@ -84,6 +84,7 @@ export const table: Partial<Strings> & ThisType<Strings> = {
   segmentNameField: "段落的名称",
   saveName: "保存名称",
   newBookTitle: "给新书起个名称",
+  newBookHint: "书",
   newBookClose: "关闭，不创建书",
   createBook: "创建书",
   newChapterTitle: "给新章起个名称",

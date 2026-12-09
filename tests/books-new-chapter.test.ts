@@ -96,7 +96,6 @@ function landChapter() {
 vi.mock("@/hooks/use-books", () => ({
   useBooks: () => ({
     books,
-    newBookNumber: 1,
     loading: false,
     loaded: true,
     error: null,

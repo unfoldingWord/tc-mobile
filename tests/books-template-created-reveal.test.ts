@@ -45,7 +45,6 @@ vi.mock("@/hooks/use-books", async () => {
       }, []);
       return {
         books,
-        newBookNumber: 3,
         loading: false,
         loaded: true,
         error: null,
