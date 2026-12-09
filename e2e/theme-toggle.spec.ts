@@ -1,7 +1,13 @@
 import { expect, test } from "./support/test";
 
 import { seedToRecorder, seedToSegments } from "./support/seed";
-import { DARK_FLOOR, LIGHT_FLOOR, floorOf, resolved } from "./support/theme";
+import {
+  DARK_FLOOR,
+  LIGHT_FLOOR,
+  floorOf,
+  resolved,
+  seedStoredTheme,
+} from "./support/theme";
 
 /**
  * The light theme, actually reached — in a real browser (#171).
@@ -79,12 +85,15 @@ test.describe("the light theme is reachable and sticks (#171)", () => {
   test("a tap flips the theme, repaints the chrome, and survives a reload", async ({
     page,
   }) => {
+    // An install that has dark stored (#1999: a fresh context would decide
+    // light on its own, which is the next describe's subject).
+    await seedStoredTheme(page, "dark");
     await page.goto("/");
 
-    // --- 1. dark by default ------------------------------------------------
-    // `2-semantic.css`'s header: the app ships dark. Asserted as the starting
-    // point, so a later default flip fails here rather than making the toggle
-    // assertions below pass vacuously in the wrong direction.
+    // --- 1. dark to start --------------------------------------------------
+    // Asserted as the starting point, so a seed that did not take fails here
+    // rather than making the toggle assertions below pass vacuously in the
+    // wrong direction.
     await expect(page.locator("html")).toHaveAttribute("data-theme", "dark");
     expect(await resolved(page, await floorOf(page))).toBe(DARK_FLOOR);
 
@@ -169,6 +178,7 @@ test.describe("the light theme is reachable and sticks (#171)", () => {
     // not override keeps its dark value, and the result is dark-on-white. So
     // this reads INK as well as the floor, in the shipped cascade, rather than
     // trusting that one attribute selected the whole block.
+    await seedStoredTheme(page, "dark");
     await page.goto("/");
     await page.getByRole("button", { name: /^Open menu/ }).click();
     await page.getByRole("button", { name: "Settings", exact: true }).click();
@@ -196,6 +206,52 @@ test.describe("the light theme is reachable and sticks (#171)", () => {
   });
 });
 
+test.describe("the first-launch theme (#1999)", () => {
+  test("a fresh install opens light and stores it; an existing install with nothing stored stays dark", async ({
+    page,
+  }) => {
+    // Every value `data-theme` takes, from before the app's own scripts run,
+    // so "never shown light" is read from the page and not inferred.
+    await page.addInitScript(() => {
+      const seen: Array<string | null> = [];
+      (window as unknown as { __seenThemes: typeof seen }).__seenThemes = seen;
+      new MutationObserver(() =>
+        seen.push(document.documentElement.getAttribute("data-theme"))
+      ).observe(document.documentElement, {
+        attributes: true,
+        attributeFilter: ["data-theme"],
+      });
+    });
+    const storedTheme = () =>
+      page.evaluate(() => window.localStorage.getItem("tc-mobile.theme"));
+    const seenThemes = () =>
+      page.evaluate(
+        () =>
+          (window as unknown as { __seenThemes: Array<string | null> })
+            .__seenThemes
+      );
+
+    // A fresh context is a fresh install: no database, nothing stored.
+    await page.goto("/");
+    await expect(page.locator("html")).toHaveAttribute("data-theme", "light");
+    await expect.poll(storedTheme).toBe("light");
+    expect(await resolved(page, await floorOf(page))).toBe(LIGHT_FLOOR);
+
+    // The same origin with its database now present and the stored theme
+    // gone: an install from before #1999 that never tapped the toggle.
+    await page.evaluate(() =>
+      window.localStorage.removeItem("tc-mobile.theme")
+    );
+    await page.reload();
+    await expect.poll(storedTheme).toBe("dark");
+    await expect(page.locator("html")).toHaveAttribute("data-theme", "dark");
+    expect(await resolved(page, await floorOf(page))).toBe(DARK_FLOOR);
+    const seen = await seenThemes();
+    expect(seen.length).toBeGreaterThan(0);
+    expect(seen).not.toContain("light");
+  });
+});
+
 test.describe("the theme survives navigation when persistence fails (#457 QA P2)", () => {
   test("a failed write still keeps the theme across Books → chapter → Books", async ({
     page,
@@ -209,6 +265,9 @@ test.describe("the theme survives navigation when persistence fails (#457 QA P2)
     // re-derived from storage on remount came back as the default.
     //
     // Scoped to this app's own key so nothing else in the page is perturbed.
+    // Dark is seeded first, through the real `setItem`, so the fresh-install
+    // decision (#1999) does not run and the tap below starts from dark.
+    await seedStoredTheme(page, "dark");
     await page.addInitScript(() => {
       const setItem = Storage.prototype.setItem;
       Storage.prototype.setItem = function (key: string, value: string) {

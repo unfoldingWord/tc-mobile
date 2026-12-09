@@ -5,6 +5,7 @@ import { describe, expect, it } from "vitest";
 
 import {
   THEME_STORAGE_KEY,
+  firstLaunchTheme,
   nextTheme,
   readStoredTheme,
   type Theme,
@@ -45,9 +46,9 @@ describe("readStoredTheme (#171)", () => {
   });
 
   it("defaults to dark when nothing has been chosen", () => {
-    // `2-semantic.css`'s own header: "The app ships dark by default: it is
-    // used in low light, on battery, and a theme switch is a decision nobody
-    // in a workshop should have to make."
+    // What is painted before anything is stored, and so what every install
+    // from before #1999 has always been shown. `index.html`'s pre-paint
+    // script mirrors it; an existing user must never see light (#1999).
     expect(readStoredTheme(null)).toBe("dark");
   });
 
@@ -69,6 +70,25 @@ describe("readStoredTheme (#171)", () => {
     // signature is the enforcement: this takes a stored string and nothing
     // else, so an OS read cannot be smuggled in without changing it.
     expect(readStoredTheme.length).toBe(1);
+  });
+});
+
+describe("firstLaunchTheme (#1999)", () => {
+  it("opens a fresh install light", () => {
+    // Requirements owner on #1999: "Light mode for new installs only."
+    expect(firstLaunchTheme(false)).toBe("light");
+  });
+
+  it("keeps an existing install dark, which is what it has been shown", () => {
+    // An install from before #1999 that never tapped the toggle has nothing
+    // stored and has only ever been painted dark; it must stay dark.
+    expect(firstLaunchTheme(true)).toBe("dark");
+  });
+
+  it("decides an existing install the same as the unstored default", () => {
+    // What an existing install is shown before the decision lands is
+    // `readStoredTheme(null)`; deciding anything else would flip it on update.
+    expect(firstLaunchTheme(true)).toBe(readStoredTheme(null));
   });
 });
 

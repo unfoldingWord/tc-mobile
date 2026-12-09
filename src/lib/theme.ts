@@ -31,7 +31,11 @@ export type Theme = "dark" | "light";
  */
 export const THEME_STORAGE_KEY = "tc-mobile.theme";
 
-/** The app ships dark — see `2-semantic.css`'s header for why. */
+/**
+ * What is painted while nothing is stored — see `2-semantic.css`'s header for
+ * why dark. Since #1999 nothing-stored is a launch-time state rather than a
+ * lasting one: the first launch stores {@link firstLaunchTheme}'s answer.
+ */
 const DEFAULT_THEME: Theme = "dark";
 
 /**
@@ -46,6 +50,22 @@ const DEFAULT_THEME: Theme = "dark";
  */
 export function readStoredTheme(raw: string | null): Theme {
   return raw === "dark" || raw === "light" ? raw : DEFAULT_THEME;
+}
+
+/**
+ * The theme to store when a launch finds nothing stored (#1999).
+ *
+ * Requirements owner, verbatim: "Light mode for new installs only." A fresh
+ * install — the database did not exist before this launch opened it — gets
+ * light. An install that already had the database has been painted
+ * {@link DEFAULT_THEME} on every launch so far, because nothing was ever
+ * stored, so it keeps that.
+ *
+ * Stored once, by `hooks/use-theme.ts`, so a later release can change what a
+ * new install opens in without touching anyone who already has a value.
+ */
+export function firstLaunchTheme(databaseExisted: boolean): Theme {
+  return databaseExisted ? DEFAULT_THEME : "light";
 }
 
 /**

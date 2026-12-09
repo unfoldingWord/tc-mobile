@@ -31,3 +31,17 @@ export const resolved = (page: Page, value: string) =>
     probe.remove();
     return out;
   }, value);
+
+/**
+ * Start the page as an install that already holds a stored theme (#1999).
+ *
+ * A fresh browser context is a fresh install, which now decides light once its
+ * database opens. A spec that needs a known starting theme for a reason other
+ * than that decision seeds one here. Written only when nothing is stored, so a
+ * toggle the spec makes later still survives its own reloads.
+ */
+export const seedStoredTheme = (page: Page, theme: "dark" | "light") =>
+  page.addInitScript((value) => {
+    if (window.localStorage.getItem("tc-mobile.theme") === null)
+      window.localStorage.setItem("tc-mobile.theme", value);
+  }, theme);
