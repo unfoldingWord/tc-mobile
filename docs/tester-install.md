@@ -3,7 +3,7 @@
 Thank you for helping test tC Mobile. This guide walks you through installing
 the app on your phone. You do not need to be a developer — just follow the
 steps for the kind of phone you have. The current tester build is **1.2.2**; after
-installing, the small build stamp in Menu (≡) → About
+installing, the small build stamp at the bottom of the Books screen
 should start `v1.2.2 ·`. <!-- source: gh release view tester-build-v1.2.2 (Pre-release, published 2026-10-30); src/components/build-stamp.tsx -->
 
 If anything is unclear or does not work, that is useful to know. See
@@ -31,7 +31,7 @@ tried on an iPad. <!-- source: ios/App/App.xcodeproj/project.pbxproj TARGETED_DE
 4. **Open tC Mobile from your home screen** — tap the tC Mobile icon, not the
    TestFlight app. TestFlight is only there to deliver the app; you use tC
    Mobile itself from the home screen like any other app.
-5. **Check the build stamp** in Menu (≡) → About. It should
+5. **Check the build stamp** at the bottom of the Books screen. It should
    start `v1.2.2 ·`. If it shows an older name (for example `v1.0.1`),
    open TestFlight and tap **Update** on tC Mobile; if TestFlight offers no
    newer build, tell us rather than deleting the app — **deleting the app
@@ -128,7 +128,7 @@ documented here; do not guess which settings to change.
 **Updating later:** install the newer `app-release.apk` over the app that is
 already there. **Never uninstall first** — uninstalling deletes every
 recording on the phone. After updating, close the app fully and open it again
-**twice**, then check that the build stamp in Menu (≡) → About has
+**twice**, then check that the build stamp (Menu (≡) → About on 1.3.1 and later, at the bottom of the Books screen on 1.3.0 and earlier) has
 changed. If it still shows the old version, or recordings are missing, stop —
 **do not uninstall** — and tell us the stamp and what you saw.
 <!-- source: GitHub release v1.0.1 body ("Do not uninstall to update"); gh issue #923 (observed on Android 2026-09-25: uninstall then install lost all data), closed 2026-09-28 with the in-place-update phone check moved to #974; docs/training/facilitator-runbook.md §2 -->
@@ -187,7 +187,7 @@ what to write down.)
 
 - **Which phone** you are using, and roughly which model (for example, "iPhone
   13" or "a Samsung Galaxy, a couple of years old").
-- **Which build** — the small build stamp in Menu (≡) → About
+- **Which build** — the small build stamp (Menu (≡) → About on 1.3.1 and later, at the bottom of the Books screen on 1.3.0 and earlier)
   (for example `v1.0.1 · ` followed by a short code).
 - **What you were doing** when it happened (for example, "I tapped record for
   the first time").

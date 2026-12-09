@@ -31,7 +31,7 @@ entries in [the progress tracker](../progress_tracker.md). The sheet describes w
 - Row 1.8 can lose recordings. Run it after 1.1 to 1.7, in a browser profile whose recordings you
   can lose. A lost recording there is the result to report.
 - Report one comment per phone on the tracking issue: platform, device, OS version, the build
-  version shown in Menu (≡) → About, and who you are by role. Write a result code (below) against
+  version shown in the build stamp (Menu (≡) → About on the candidate; the bottom of the Books screen on v1.0.1 and other older builds), and who you are by role. Write a result code (below) against
   each row. A failed row also gets an evidence comment on its source issue or PR.
 - The dated run record belongs in `docs/progress_tracker.md`, never in a docblock or a test name.
 - Whatever comes back, quote it as seen. Do not round a "could not reach" up to a pass.
@@ -285,7 +285,7 @@ free"). Plant test recordings only, never real work.
      the end: a new tunnel is a new URL, so a new origin with empty storage. If the tunnel drops,
      the Safari run is N; the blocking table above says what that means.
   3. Open `http://localhost:<P>` in a fresh desktop Chromium profile (and the tunnel URL in iOS
-     Safari), with the browser's language set to English. Check that the build stamp in Menu (≡) → About reads v1.0.1, and
+     Safari), with the browser's language set to English. Check that the build stamp at the bottom of the Books screen (v1.0.1 predates the move into About) reads v1.0.1, and
      plant the shelf below.
   4. Stop that server. In a checkout of the candidate (its tag, or the head of its `release/v1.2.x`
      branch), run `npm ci` and `npm run build`, and serve it on the **same port** the same way. The
@@ -299,7 +299,7 @@ free"). Plant test recordings only, never real work.
   served since v1.0.1 shipped, no Workers static-asset layer, no custom domain. Row 12.10 is the
   live check, after the promotion.
 
-- Check that the build stamp in Menu (≡) → About reads v1.0.1 before you plant anything. Set the phone's language to
+- Check that the build stamp at the bottom of the Books screen (v1.0.1 predates the move into About) reads v1.0.1 before you plant anything. Set the phone's language to
   English for the whole section.
 - On the web stand-in, "install the candidate" below means steps 4 and 5 above, and "close the
   app" means close the tab.
