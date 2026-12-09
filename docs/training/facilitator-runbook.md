@@ -236,7 +236,7 @@ default, the text there says to keep using it.
    as docs/tester-install.md step 5; gh issue #248, comment 2026-09-24 and
    the 2026-10-12 follow-up -->
 3. **If the app never asks, or recording fails after allowing it:** open the
-   phone's own settings — **Settings → Apps → tC Mobile → Permissions →
+   phone's own settings — **Settings → Apps → translationCore Mobile → Permissions →
    Microphone** — and turn it on. (Standard Android path; wording varies by
    phone.) <!-- source: standard Android Settings path for a per-app permission; not app-specific code, phrasing varies by device --> On the Chrome web version, the same setting is under the
    padlock/"i" icon by the address bar → site settings → Microphone.

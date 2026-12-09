@@ -12,6 +12,7 @@ its body and empties it.
 - A new install now opens in the light theme, after a dark first moment on
   its very first launch. Phones that already have the app keep the theme
   they have, dark unless someone switched it (#1999).
+- The installed app is now named translationCore Mobile under its icon on Android and iPhone, so searching the phone for "translation" finds it (#1998).
 
 ## Fixed
 
