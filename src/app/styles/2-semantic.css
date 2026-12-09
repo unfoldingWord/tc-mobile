@@ -6,11 +6,12 @@
  * structural primitives (spacing, radius, type, motion) are read directly by
  * component and app-level rules too (#146).
  *
- * The app ships dark by default: it is used in low light, on battery, and a
- * theme switch is a decision nobody in a workshop should have to make. A light
- * theme exists because direct equatorial sun is a real condition and a dark
- * screen is unreadable in it — `data-theme="light"` on the root element, set
- * once by whoever hands out the devices.
+ * Dark is what is painted while no theme is stored, which is why `:root`
+ * carries it. A light theme exists because direct equatorial sun is a real
+ * condition and a dark screen is unreadable in it — `data-theme="light"` on
+ * the root element. Since #1999 a fresh install stores light on its first
+ * launch and an install that already had data stores dark
+ * (`firstLaunchTheme` in `src/lib/theme.ts`); the Settings toggle changes it.
  */
 
 @layer semantic {

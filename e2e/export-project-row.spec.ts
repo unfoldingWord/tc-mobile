@@ -8,6 +8,7 @@ import {
   readStagedFiles,
   spyNativeShare,
 } from "./support/installed-app";
+import { seedStoredTheme } from "./support/theme";
 import { unzipSync } from "fflate";
 
 import { validateBundleMetadata } from "../tests/support/scripture-bundle-schema";
@@ -121,6 +122,9 @@ test("Export project sits right after Share book and shares the project zip from
 }, testInfo) => {
   await asInstalledApp(page);
   await spyNativeShare(page);
+  // Dark first, then the toggle to light; a fresh context alone would decide
+  // light (#1999).
+  await seedStoredTheme(page, "dark");
   await page.setViewportSize({ width: 360, height: 740 });
   await page.goto("/");
   await newBook(page);
