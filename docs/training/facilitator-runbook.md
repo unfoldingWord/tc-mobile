@@ -52,19 +52,19 @@ default, the text there says to keep using it.
    into a given phone is not checked here, so try it on one phone before the
    session. <!-- source: gh issue #248, DRI decision 2026-10-27 (https://github.com/unfoldingWord/tc-mobile/issues/248#issuecomment-6441801461: "The team has tested one and we wil be recommending it for all training events going forward.  $35 mic which is relatively inexpensive."); the rationale is the facilitators' report in gh issue #248, comment 2026-10-14 (its "not tested by the development team" is superseded by the decision above) -->
 
-5. **Know which build you are on.** The current tester build is **1.2.2**. The
-   same name appears in the small build stamp at the bottom of the Books screen
-   (`v1.2.2 · <short code>`; the short code after the `·` changes with every
-   build). Check it on each phone before the session. The plan is to promote the
-   1.2 line to production on 2026-11-15, the end of Sprint 6, as a go or no-go
-   decision for the DRI. If it goes, 1.2.2 is what production serves; a no-go
-   holds it, and the held version is promoted later as the next patch number,
-   so ask the maintainer which build the session names. On an iPhone, TestFlight may not yet offer the new build to every
+5. **Know which build you are on.** The current tester build is **1.3.1**. The
+   same name appears in the small build stamp in Menu (≡) → About
+   (`v1.3.1 · <short code>`; the short code after the `·` changes with every
+   build). Check it on each phone before the session. The plan is to promote
+   1.3.1 to production after testers have it and the upgrade from the store
+   build has been checked on a phone, as a go or no-go decision for the DRI.
+   Until then production serves 1.0.1, so ask the maintainer which build the
+   session names. On an iPhone, TestFlight may not yet offer the new build to every
    tester group; if it offers nothing newer and the stamp is not the one named
    for the session (§2 says how to read it), note the phone and tell the
    maintainer rather than reinstalling. A phone whose stamp shows an older
    version is on an old build: update it the way §2 says, over the top, never by
-   uninstalling. <!-- source: gh release view tester-build-v1.2.2 (published 2026-10-30); src/components/build-stamp.tsx (`v{__APP_VERSION__} · {__BUILD_SHA__}`); AGENTS.md "Versions and milestones" (1.2 promoted staging -> main at Sprint 6's end, 2026-11-15, a DRI go/no-go; a no-go is promoted later as the next patch on a new release branch); origin/staging is at 1.2.2 (package.json, merge 24b144d7), the same tree as origin/release/v1.2.2; docs/native/README.md §4a (a tester whose group is not assigned the new build stays on the previous one; happened on 1.0.0-rc.1) -->
+   uninstalling. <!-- source: package.json 1.3.1 on release/v1.3.1 (PR #2008); src/components/build-stamp.tsx (`v{__APP_VERSION__} · {__BUILD_SHA__}`), shown in About since #2004 (#2001); the requirements owner's decision on Zulip 2026-12-09, "Decision: A. Put all the fixes in, one update for phones with the app already installed."; production 1.0.1 per the 2026-11-13 no-go in the Sprint 6 milestone; the phone gate is the DRI's pick on PR #2008, "Testers first, then gate prod (Recommended)"; docs/native/README.md §4a (a tester whose group is not assigned the new build stays on the previous one; happened on 1.0.0-rc.1) -->
 
    **Every phone has the same look.** Open any menu: its top corner shows a
    **✕**. Menus also close by dragging them down, and the screen headers carry
@@ -208,7 +208,7 @@ default, the text there says to keep using it.
 
    After installing over an old build, close and reopen the app twice,
    then check the build stamp — the small text in
-   Menu (≡) → About on 1.3.1 and later, at the bottom of the Books screen on 1.3.0 and earlier, a version and a short code in the shape `v1.2.2 · <short code>`
+   Menu (≡) → About on 1.3.1 and later, at the bottom of the Books screen on 1.3.0 and earlier, a version and a short code in the shape `v1.3.1 · <short code>`
    (the short code changes with every build; more in
    [section 5](#5-reporting-a-problem)). If it still shows the old version,
    or recordings are missing, stop: do not uninstall — write down the stamp
@@ -957,7 +957,7 @@ goes wrong, still write down:
 2. **Android or iOS version**, if you can find it (Android: Settings → About
    phone; iPhone: Settings → General → About).
 3. **The build stamp** — a small line of text in Menu (≡) → About on 1.3.1 and later, at the bottom of the Books screen on 1.3.0 and earlier
-   reading something like `v1.2.2 · <short code>`. This tells us exactly which
+   reading something like `v1.3.1 · <short code>`. This tells us exactly which
    build was running. <!-- source: src/components/build-stamp.tsx; rendered at the foot of About via src/components/about-panel.tsx -->
 4. **What was tapped**, in order, right before the problem.
 5. **What happened** — the exact wording of any message on screen. A photo of

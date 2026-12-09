@@ -656,7 +656,7 @@ over the tester's existing app the §5 step 4 way. **Do not uninstall first.**
 2. **Connect the phone by USB.** Accept the phone's _Allow USB debugging?_
    prompt for this computer.
 3. **Attach.** On the computer, open `chrome://inspect#devices` in Chrome and
-   leave **Discover USB devices** ticked. Open **tC Mobile Diagnostic** on the
+   leave **Discover USB devices** ticked. Open **translationCore Mobile Diagnostic** on the
    phone. Its WebView shows under the phone's name with the package
    `org.unfoldingword.tcmobile`. Click **inspect**. If the phone appears
    with no WebView under it, bring the app to the front first. If it still
