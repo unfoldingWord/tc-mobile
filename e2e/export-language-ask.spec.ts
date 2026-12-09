@@ -69,7 +69,7 @@ async function sharedZip(page: Page): Promise<string> {
   const staged = await readStagedFiles(page);
   expect(staged.length).toBeGreaterThan(0);
   const newest = staged[staged.length - 1]!;
-  expect(newest.path).toMatch(/\/Book_001_-_project\.zip$/);
+  expect(newest.path).toMatch(/\/Book_1_-_project\.zip$/);
   return Buffer.from(newest.base64, "base64").toString("latin1");
 }
 

@@ -214,7 +214,7 @@ test("Export project sits right after Share book and shares the project zip from
   await expect.poll(() => nativeShareCount(page)).toBe(1);
   const staged = await readStagedFiles(page);
   expect(staged).toHaveLength(1);
-  expect(staged[0]!.path).toMatch(/\/Book_001_-_project\.zip$/);
+  expect(staged[0]!.path).toMatch(/\/Book_1_-_project\.zip$/);
   const bytes = Buffer.from(staged[0]!.base64, "base64");
   expect([...bytes.subarray(0, 4)]).toEqual([0x50, 0x4b, 0x03, 0x04]);
   expectBundleContent(bytes);
