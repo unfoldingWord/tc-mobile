@@ -175,16 +175,15 @@ export const stringsEn = {
    * the placeholder is copy, so it is rendered here and never persisted, which
    * is what lets a second UI language rename the books already on a phone.
    *
-   * The bare number, no zero padding (#2000): field use read the padded
-   * "Book 001" the New Book field used to offer as a place to type a chapter
-   * number. The number stays so two unnamed books can be told apart.
+   * Three digits, zero-padded, so a shelf of practice books sorts and scans as
+   * a column rather than ragged text. Above 999 the number simply grows.
    *
    * `number` is nullable for the callers that may have no book at all: a
    * breadcrumb or share filename whose book was deleted under it says nothing
-   * rather than naming a phantom "Book 0".
+   * rather than naming a phantom "Book 000".
    */
   bookHeading: (name: string | null, number: number | null): string =>
-    name ?? (number === null ? "" : `Book ${number}`),
+    name ?? (number === null ? "" : `Book ${String(number).padStart(3, "0")}`),
   chapterName: (n: number): string => `Chapter ${n}`,
   /**
    * The chapter's display heading: the facilitator's passage label when set

@@ -138,7 +138,7 @@ test("(c) after a reload at depth, the adapter adopts the resumed index into BOT
   // goes red. A reload collapses the shelf's per-session expand state, so
   // re-expand the book before its chapter is reachable.
   await page
-    .getByRole("button", { name: "Book 1, 1 chapter, collapsed" })
+    .getByRole("button", { name: "Book 001, 1 chapter, collapsed" })
     .click();
   await page.getByRole("button", { name: "Open Chapter 1" }).click();
   await expect(

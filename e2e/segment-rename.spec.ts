@@ -70,7 +70,7 @@ test("a segment's label shows as the row's title and in its name, clears back to
   // The header's crumbs: book, chapter, and this segment's ordinal as the
   // current place. The label is not one of them.
   const crumbs = sheet.locator("header .crumbs .crumb");
-  await expect(crumbs).toHaveText(["Book 1", "Chapter 1", "1"]);
+  await expect(crumbs).toHaveText(["Book 001", "Chapter 1", "1"]);
   await expect(crumbs.nth(2)).toHaveAttribute("aria-current", "page");
   await page.getByRole("button", { name: "Close recorder" }).click();
   await expect(sheet).toHaveCount(0);
@@ -78,7 +78,7 @@ test("a segment's label shows as the row's title and in its name, clears back to
   // Stored, not just painted: a reload rebuilds the row from IndexedDB.
   await page.reload();
   await page
-    .getByRole("button", { name: "Book 1, 1 chapter, collapsed" })
+    .getByRole("button", { name: "Book 001, 1 chapter, collapsed" })
     .click();
   await page.getByRole("button", { name: "Open Chapter 1" }).click();
   await expect(rowTitle(page)).toHaveText("verses 3–4");

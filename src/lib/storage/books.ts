@@ -44,7 +44,7 @@ const uuid = (): string => crypto.randomUUID();
 
 /**
  * The placeholder SLOT for a new book: the first one no unnamed book on the
- * shelf is already showing. 1-based, and rendered as "Book 1" by the string
+ * shelf is already showing. 1-based, and rendered as "Book 001" by the string
  * table, never here (#169).
  *
  * Pure, and the single definition of the slot — both callers go through it, so

@@ -14,7 +14,7 @@ import type { BookCard } from "@/types/view";
  * A book nobody has named shows a placeholder the SCREEN renders (#169).
  *
  * The store no longer holds the words: it keeps the slot, and the Books screen
- * turns it into "Book 3" — which is what lets a second UI language rename
+ * turns it into "Book 003" — which is what lets a second UI language rename
  * every book already on a phone. Two things have to hold for that to be true in
  * practice rather than only in the schema, and neither is visible from
  * `tests/storage.test.ts`:
@@ -39,7 +39,7 @@ import type { BookCard } from "@/types/view";
 const unnamedId = "book-0000-4000-8000-000000000001" as BookId;
 const namedId = "book-0000-4000-8000-000000000002" as BookId;
 /** What the screen should render for the unnamed book's slot. */
-const PLACEHOLDER = "Book 3";
+const PLACEHOLDER = "Book 003";
 
 const mocks = vi.hoisted(() => ({ renameBook: vi.fn(), createBook: vi.fn() }));
 const shelf = (): BookCard[] => [

@@ -69,7 +69,8 @@ export const table: Partial<Strings> & ThisType<Strings> = {
   addChapter: (bookName: string): string => `${bookName} में अध्याय जोड़ें`,
   openChapter: (heading: string): string => `${heading} खोलें`,
   bookHeading: (name: string | null, number: number | null): string =>
-    name ?? (number === null ? "" : `पुस्तक ${number}`),
+    name ??
+    (number === null ? "" : `पुस्तक ${String(number).padStart(3, "0")}`),
   chapterName: (n: number): string => `अध्याय ${n}`,
   chapterHeading(name: string | null, n: number): string {
     return name ?? this.chapterName(n);

@@ -1457,7 +1457,7 @@ export function BooksScreen({
       // It carries more weight here. An unnamed book's field is pre-filled with
       // the RENDERED placeholder, so passing that straight through would write
       // this locale's words back onto the row #169 just took them off — and the
-      // book would be named "Book 1" in English forever, by a Confirm the
+      // book would be named "Book 001" in English forever, by a Confirm the
       // translator meant as "no change".
       const typed = name.trim() === shareMenuBookName ? "" : name;
       // Capture the session this rename belongs to. IDB can settle after the

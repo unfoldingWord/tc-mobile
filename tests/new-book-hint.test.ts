@@ -13,7 +13,7 @@ import { one, render } from "./render";
  * place to type a chapter number. The requirements owner, verbatim:
  * `Yes, "Book" in their phone's OS language, if possible`.
  *
- * Three halves, none of which says anything about how the field looks or reads
+ * Three parts, none of which says anything about how the field looks or reads
  * on a phone:
  *
  *   - `NameEdit` renders the hint it is given as the input's placeholder, with
@@ -22,7 +22,8 @@ import { one, render } from "./render";
  *     mounted screen in `tests/book-placeholder-name.test.ts`.
  *   - Every language table carries its own hint, and it is the same word that
  *     language's unnamed-book label starts with.
- *   - An unnamed book's label keeps its number but drops the zero padding.
+ *   - An unnamed book's label is unchanged: still zero-padded ("Book 002").
+ *     The DRI kept the zeros on PR #2005, verbatim: "we are keeping the zeros".
  */
 
 const LOCALE_TAGS = Object.keys(LOCALE_OVERRIDES);
@@ -93,21 +94,15 @@ describe("the New Book hint in every language", () => {
     "%s's hint is the word its unnamed-book label starts with",
     (tag) => {
       const table = buildTable(tag);
-      expect(table.bookHeading(null, 7)).toBe(`${table.newBookHint} 7`);
+      expect(table.bookHeading(null, 7)).toBe(`${table.newBookHint} 007`);
     }
   );
 });
 
 describe("an unnamed book's label", () => {
-  it("keeps its number with no zero padding", () => {
-    expect(stringsEn.bookHeading(null, 2)).toBe("Book 2");
+  it("keeps its zero padding (DRI on PR #2005: keep the zeros)", () => {
+    expect(stringsEn.bookHeading(null, 2)).toBe("Book 002");
     expect(stringsEn.bookHeading(null, 1000)).toBe("Book 1000");
-  });
-
-  it.each(LOCALE_TAGS)("%s carries no zero padding either", (tag) => {
-    const table = buildTable(tag);
-    expect(table.bookHeading(null, 2)).toMatch(/(^|[^0-9])2$/);
-    expect(table.bookHeading(null, 2)).not.toMatch(/0/);
   });
 
   it("still prefers a name, and says nothing for no book", () => {

@@ -494,7 +494,7 @@ For translators the rules are:
 
 - The extension is not translated: `.mp3` and `.zip` stay exactly.
 - The only drafted words that can land in a file name are the default chapter
-  name ("Chapter N"), the book placeholder ("Book 1"), and "My work". Draft
+  name ("Chapter N"), the book placeholder ("Book 001"), and "My work". Draft
   them in the file-name-safe form: no `/ \ : * ? " < >` and no control
   characters (`filenameSafe`, `src/lib/utils.ts`), and as short as the plain
   word allows, since each label is capped at 120 bytes of UTF-8 and Arabic,

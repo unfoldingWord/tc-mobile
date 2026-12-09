@@ -229,7 +229,7 @@ for (const savedFirst of [false, true]) {
     if (savedFirst) expect(saved!.frameCount).toBeGreaterThan(clipsBefore[0]!);
     // Nothing shown: the shelf, not the recovery screen.
     await expect(
-      second.getByRole("button", { name: /^Book 1, / })
+      second.getByRole("button", { name: /^Book 001, / })
     ).toBeVisible();
     await expect(second.getByRole("alertdialog")).toHaveCount(0);
 

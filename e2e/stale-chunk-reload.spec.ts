@@ -61,7 +61,9 @@ test("a missing lazy chunk reloads once, then fails without reloading (#1421)", 
     await expect(page.locator("#launch-intro")).toBeHidden({
       timeout: 10_000,
     });
-    await page.getByRole("button", { name: "More actions for Book 1" }).click();
+    await page
+      .getByRole("button", { name: "More actions for Book 001" })
+      .click();
     await page.getByRole("button", { name: "Export project" }).click();
   };
 

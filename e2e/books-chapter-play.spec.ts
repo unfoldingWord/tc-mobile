@@ -32,7 +32,7 @@ for (const width of [320, 360]) {
     await page.setViewportSize({ width, height: 800 });
     await seedToSegments(page);
     await page.getByRole("button", { name: "Back to books" }).click();
-    await page.getByRole("button", { name: /^Book 1, 1 chapter/ }).click();
+    await page.getByRole("button", { name: /^Book 001, 1 chapter/ }).click();
 
     // No segment is recorded, so the control is inert and its name says why.
     const play = page.getByRole("button", {

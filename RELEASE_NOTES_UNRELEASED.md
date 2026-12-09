@@ -10,8 +10,8 @@ its body and empties it.
 ## Changed
 
 - New book: the name box starts empty, with the word "Book" in the phone's
-  language as a hint, instead of "Book 001". A book left unnamed shows as
-  "Book 1", "Book 2" and so on, without the zeros (#2000).
+  language as a hint, instead of "Book 001". A book left unnamed still shows
+  as "Book 001", "Book 002" and so on (#2000).
 
 ## Fixed
 
