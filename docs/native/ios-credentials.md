@@ -189,10 +189,10 @@ one. Without this step the archive succeeds and the upload fails.
 | **SKU**          | `tc-mobile`                      | Your own internal identifier. Never shown to users, but effectively permanent                 |
 | User Access      | **Full Access**                  | "Limited Access" restricts which team members see the app — no reason to for an internal test |
 
-**The naming question — settled.** The repo carries two names:
-`capacitor.config.ts` `appName` and `Info.plist` `CFBundleDisplayName` are
-**`tC Mobile`** (the home-screen label); the PWA manifest `name` is
-**`translationCore Mobile`**. App Store Connect's **Name** is a third, separate
+**The naming question — settled.** `capacitor.config.ts` `appName`,
+`Info.plist` `CFBundleDisplayName` and the PWA manifest `name` and `short_name`
+are all **`translationCore Mobile`** (the home-screen label moved off the
+old `tC Mobile` in #1998). App Store Connect's **Name** is a separate
 thing and must be unique across the whole store.
 
 **Tim chose `translationCore Mobile` on 2026-09-12**, confirmed with the rest of

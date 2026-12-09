@@ -176,7 +176,7 @@ describe("iOS microphone prompt, one per complete app language", () => {
       "tC Mobile uses the microphone to record spoken translations."
     );
     expect(plist).toMatch(
-      /<key>CFBundleDisplayName<\/key>\s*<string>tC Mobile<\/string>/
+      /<key>CFBundleDisplayName<\/key>\s*<string>translationCore Mobile<\/string>/
     );
   });
 });
