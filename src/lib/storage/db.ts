@@ -467,6 +467,37 @@ export interface UpgradeCoordinator {
 let coordinator: UpgradeCoordinator | null = null;
 
 /**
+ * Settles the first {@link databaseExistedBeforeOpen} promise. Resolving an
+ * already settled promise is a no-op, so only this page's first successful
+ * open answers.
+ */
+let noteFirstOpen: (existed: boolean) => void = () => undefined;
+const firstOpen = new Promise<boolean>((resolve) => {
+  noteFirstOpen = resolve;
+});
+
+/**
+ * Whether the database already existed when this page first opened it (#1999).
+ *
+ * Resolves at this page's first SUCCESSFUL open, whoever asked for it, and
+ * never triggers one. `false` means that open created the database: the
+ * `upgrade` callback saw `oldVersion` 0, the same fact the v3 recreate below
+ * keys on for a fresh install. `true` means it was already there, at an older
+ * schema (an upgrade from a non-zero version) or at this one (no upgrade).
+ *
+ * A read-only observation: it adds no store, no version and no upgrade step.
+ * An open that fails, or an upgrade that is rolled back, answers nothing, so
+ * the database cannot be reported as existing when this page's own failed
+ * attempt is the only thing that touched it.
+ *
+ * It is for the first-launch theme (`hooks/use-theme.ts`), which cannot ask
+ * `localStorage`: nothing this app writes there is written by every install.
+ */
+export function databaseExistedBeforeOpen(): Promise<boolean> {
+  return firstOpen;
+}
+
+/**
  * A `versionchange` this copy refused because work was held, kept so it can
  * still be honoured once that work is gone.
  *
@@ -1092,6 +1123,13 @@ function openDatabase(): Promise<IDBPDatabase<TcMobileDb>> {
      * step that awaits anything else must bring its own.
      */
     let upgradeSettled: Promise<void> = Promise.resolve();
+    /**
+     * The version the database had before this open, when an upgrade ran:
+     * `0` when this open created it. Null when no upgrade ran, which means it
+     * was already at this build's version. Read by
+     * {@link databaseExistedBeforeOpen} once the open has succeeded.
+     */
+    let priorVersion: number | null = null;
 
     const native = openDB<TcMobileDb>(DB_NAME, DB_VERSION, {
       ...callbacks,
@@ -1105,6 +1143,7 @@ function openDatabase(): Promise<IDBPDatabase<TcMobileDb>> {
       // IndexedDB request already aborts the transaction by itself; this covers
       // the thrown error that does not.
       upgrade(db, oldVersion, newVersion, tx, event) {
+        priorVersion = oldVersion;
         upgradeSettled = Promise.resolve(
           callbacks.upgrade?.(db, oldVersion, newVersion, tx, event)
         ).catch((cause: unknown) => {
@@ -1156,6 +1195,10 @@ function openDatabase(): Promise<IDBPDatabase<TcMobileDb>> {
           reject(upgradeFault);
           return;
         }
+        // The open succeeded, so its view of the prior version is a fact about
+        // the database whichever branch below keeps the connection (#1999).
+        // Null (no upgrade ran) means it was already at this build's version.
+        noteFirstOpen(priorVersion !== 0);
         // This open was told it was blocked and has now come through, so the
         // other copy has closed and the database is reachable again. Said
         // whichever branch below takes the connection: in both of them the

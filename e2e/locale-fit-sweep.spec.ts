@@ -5,6 +5,7 @@ import { asInstalledApp } from "./support/installed-app";
 
 import { editRecordingButton } from "./recorder-fixtures";
 import { seedToRecorder, seedToSegments } from "./support/seed";
+import { seedStoredTheme } from "./support/theme";
 
 /**
  * A locale-fit sweep at a small phone (#1458, the per-language 360 px pass),
@@ -535,6 +536,9 @@ test("the sweep reports tile captions that run into each other (mutation guard)"
 test("the sweep still reports a translated label cut with an ellipsis, and exempts a typed name (mutation guard)", async ({
   page,
 }) => {
+  // The label below is the dark theme's; a fresh context alone would decide
+  // light (#1999).
+  await seedStoredTheme(page, "dark");
   await page.goto("/");
   await page.getByRole("button", { name: /^Open menu/ }).click();
   await page.getByRole("button", { name: "Settings", exact: true }).click();
