@@ -53,7 +53,7 @@ default, the text there says to keep using it.
    session. <!-- source: gh issue #248, DRI decision 2026-10-27 (https://github.com/unfoldingWord/tc-mobile/issues/248#issuecomment-6441801461: "The team has tested one and we wil be recommending it for all training events going forward.  $35 mic which is relatively inexpensive."); the rationale is the facilitators' report in gh issue #248, comment 2026-10-14 (its "not tested by the development team" is superseded by the decision above) -->
 
 5. **Know which build you are on.** The current tester build is **1.2.2**. The
-   same name appears in the small build stamp at the bottom of every screen
+   same name appears in the small build stamp at the bottom of the Books screen
    (`v1.2.2 · <short code>`; the short code after the `·` changes with every
    build). Check it on each phone before the session. The plan is to promote the
    1.2 line to production on 2026-11-15, the end of Sprint 6, as a go or no-go
@@ -207,15 +207,15 @@ default, the text there says to keep using it.
    PR #1306) -->
 
    After installing over an old build, close and reopen the app twice,
-   then check the build stamp — the small text at the bottom of every
-   screen, a version and a short code in the shape `v1.2.2 · <short code>`
+   then check the build stamp — the small text in
+   Menu (≡) → About on 1.3.1 and later, at the bottom of the Books screen on 1.3.0 and earlier, a version and a short code in the shape `v1.2.2 · <short code>`
    (the short code changes with every build; more in
    [section 5](#5-reporting-a-problem)). If it still shows the old version,
    or recordings are missing, stop: do not uninstall — write down the stamp
    and what you saw, as in section 5, "Write down what the app cannot know".
    An empty problem record there does not mean nothing happened. <!-- source:
-   src/components/build-stamp.tsx; rendered on every screen via
-   src/app/App.tsx -->
+   src/components/build-stamp.tsx; rendered at the foot of About via
+   src/components/about-panel.tsx -->
 
 2. **Allow the microphone when asked.** The first time someone taps record,
    the phone will ask for microphone access. Without it, recording will not
@@ -956,9 +956,9 @@ goes wrong, still write down:
    "iPhone 13").
 2. **Android or iOS version**, if you can find it (Android: Settings → About
    phone; iPhone: Settings → General → About).
-3. **The build stamp** — a small line of text at the bottom of the app screen
+3. **The build stamp** — a small line of text in Menu (≡) → About on 1.3.1 and later, at the bottom of the Books screen on 1.3.0 and earlier
    reading something like `v1.2.2 · <short code>`. This tells us exactly which
-   build was running. <!-- source: src/components/build-stamp.tsx; rendered at the bottom of every screen via src/app/App.tsx -->
+   build was running. <!-- source: src/components/build-stamp.tsx; rendered at the foot of About via src/components/about-panel.tsx -->
 4. **What was tapped**, in order, right before the problem.
 5. **What happened** — the exact wording of any message on screen. A photo of
    the screen is very helpful.

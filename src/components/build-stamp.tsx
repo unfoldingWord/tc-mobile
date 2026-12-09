@@ -3,7 +3,8 @@ import { useRef } from "react";
 import { registerTap } from "@/lib/phone-check/reveal";
 
 /**
- * The build identity, shown as a muted footer line.
+ * The build identity, shown as a muted line at the foot of About (Menu → About;
+ * #2001 moved it off the Books screen).
  *
  * Two facts a tester needs and could not get before: the release version (for
  * humans — "0.1.1") and the exact commit (for precision — which build am I
@@ -17,7 +18,7 @@ import { registerTap } from "@/lib/phone-check/reveal";
  * `onReveal` is the tester's way into the phone check (#1009) on a build with
  * no address bar: five taps within three seconds (`lib/phone-check/reveal.ts`).
  * Undiscoverable on purpose, and on this line because it is already the
- * tester's line. `App` passes it only while opening the check is safe.
+ * tester's line. `BooksScreen` passes it only while opening the check is safe.
  */
 export function BuildStamp({ onReveal }: { onReveal?: () => void }) {
   const taps = useRef<readonly number[]>([]);

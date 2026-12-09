@@ -9,7 +9,6 @@ import {
 } from "react";
 
 import { BooksScreen } from "@/components/books-screen";
-import { BuildStamp } from "@/components/build-stamp";
 import { DatabasePanel } from "@/components/database-panel";
 import { Recorder, type RecorderHandle } from "@/components/recorder";
 import { SaveFailed } from "@/components/save-failed";
@@ -113,7 +112,7 @@ export function App() {
   // `holdsUnsavedAudio` for why nothing derived can be right here.
   const [clipboard, setClipboard] = useState<Int16Array | null>(null);
   // The hidden tester screen (#1009). Opened at launch by `?check=phone` on the
-  // PWA, or by five taps on the build stamp — the only way in on an APK, where
+  // PWA, or by five taps on the build stamp in About — the only way in on an APK, where
   // no URL can be typed. Read once, on the first render: the query is a way
   // in, not a mode the app keeps watching.
   const [phoneCheckOpen, setPhoneCheckOpen] = useState(
@@ -434,7 +433,7 @@ export function App() {
     setPhoneCheckOpen(false);
   }, [popLayer]);
 
-  // The stamp's way in (#1014 items 3 and 5), called from the tap itself.
+  // About's stamp's way in (#1014 items 3 and 5), called from the tap itself.
   // Refused while ANY screen overlay is registered: `canRevealPhoneCheck` sees
   // only App's own state, not a Books sheet, dialog or Share Book in progress,
   // and the check replaces Books outright. It registers a system-Back layer so
@@ -541,6 +540,9 @@ export function App() {
             onOpenChapter={openChapter}
             pushLayer={pushLayer}
             popLayer={popLayer}
+            onRevealPhoneCheck={
+              canRevealPhoneCheck ? revealPhoneCheck : undefined
+            }
           />
         ) : (
           <SegmentsScreen
@@ -582,9 +584,6 @@ export function App() {
           onRequestBackToBooks={goBackToBooks}
         />
       )}
-      <BuildStamp
-        onReveal={canRevealPhoneCheck ? revealPhoneCheck : undefined}
-      />
     </main>
   );
 }

@@ -631,7 +631,7 @@ the `diagnostic` input exists only there, and a promotion build is an ordinary
 build. Leave the input off for training builds. Turn it on only for a USB inspection session: it enables
 WebView inspection in `chrome://inspect`, appends `-diagnostic` to Android's
 version name, labels the launcher/activity **translationCore Mobile Diagnostic**, and names
-the artifact `android-apk-diagnostic-<sha>`. The web footer still shows the
+the artifact `android-apk-diagnostic-<sha>`. The build stamp (Menu (≡) → About on 1.3.1 and later, at the bottom of the Books screen on 1.3.0 and earlier) still shows the
 package version and build SHA. It remains an `assembleRelease` APK with the
 same application ID, release signer, signing approval and timestamp version
 code, so it can update the installed tester app without uninstalling. It is
@@ -786,7 +786,7 @@ necessary, share any recordings you need to keep first: uninstall deletes them.
 
 **iPhone — install/update:** Open TestFlight using your invitation and select
 <version/build>. <Availability or invitation instructions>. Check that the
-build stamp at the bottom of the Books screen reads <VERSION> before testing;
+build stamp reads <VERSION> before testing (Menu (≡) → About for 1.3.1 and later; the bottom of the Books screen for 1.3.0 and earlier);
 if it doesn't, stop and tell us.
 
 **Browser — open:** <staging URL>. Check the app's displayed build before testing.
@@ -903,7 +903,7 @@ time, never read from `package.json`.
   Android refuses (§5 step 3).
 
   On ordinary builds, Settings → Apps shows the same version number as the `v…`
-  half of the in-app build stamp (`src/components/build-stamp.tsx`), instead
+  half of the in-app build stamp (`src/components/build-stamp.tsx`; Menu (≡) → About on 1.3.1 and later, at the bottom of the Books screen on 1.3.0 and earlier), instead
   of a permanent `"1.0"`. That is **not** the same thing the facilitator
   runbook asks testers to report: `docs/training/facilitator-runbook.md` §5
   asks for the full build stamp — version **and** build SHA — because
@@ -912,7 +912,7 @@ time, never read from `package.json`.
   same `staging` ref). Point testers at the stamp; Settings
   is a fallback only when the app will not open at all. Android
   [diagnostic builds](#5a-android--apk-via-ci-automated-no-mac-step) append
-  `-diagnostic` to the Settings version; the web footer retains the package version.
+  `-diagnostic` to the Settings version; the build stamp retains the package version.
 
 ---
 
