@@ -69,7 +69,7 @@ Run each check and paste its output into the notes.
    The hash must equal the one above; a mismatch means stop and do not
    install. Only then: `adb install -r /tmp/run-974/app-release.apk`. Never
    `adb install -d`, never uninstall.
-   The footer's build stamp on Books must start `v1.2.2` (**HUMAN** reads it).
+   The build stamp in Menu (≡) → About must start `v1.2.2` (**HUMAN** reads it).
 
 5. **Throwaway data. One rule for the whole sheet.** **HUMAN** confirms which
    books and recordings on the phone were created for this run. If any book or
