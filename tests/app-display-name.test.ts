@@ -3,7 +3,11 @@ import path from "node:path";
 
 import { describe, expect, it } from "vitest";
 
-import { blankGradleSwiftComments, stripComments } from "./support";
+import {
+  blankGradleSwiftComments,
+  stripComments,
+  stripHtmlComments,
+} from "./support";
 
 // #1998: the name the operating system shows under the installed app's icon.
 // Source-reading pins only; nothing here has been seen on a device.
@@ -26,7 +30,7 @@ describe("installed app display name (#1998)", () => {
   });
 
   it("iOS CFBundleDisplayName", () => {
-    expect(read("ios/App/App/Info.plist")).toMatch(
+    expect(stripHtmlComments(read("ios/App/App/Info.plist"))).toMatch(
       new RegExp(`<key>CFBundleDisplayName</key>\\s*<string>${NAME}</string>`)
     );
   });
@@ -40,6 +44,7 @@ describe("installed app display name (#1998)", () => {
   it("PWA manifest short_name and name", () => {
     const vite = stripComments(read("vite.config.ts"));
     expect(vite).toContain(`short_name: "${NAME}"`);
-    expect(vite).toContain(`name: "${NAME}"`);
+    // \b: short_name's own text must not satisfy the name pin.
+    expect(vite).toMatch(new RegExp(`\\bname: "${NAME}"`));
   });
 });
