@@ -53,7 +53,8 @@ default, the text there says to keep using it.
    session. <!-- source: gh issue #248, DRI decision 2026-10-27 (https://github.com/unfoldingWord/tc-mobile/issues/248#issuecomment-6441801461: "The team has tested one and we wil be recommending it for all training events going forward.  $35 mic which is relatively inexpensive."); the rationale is the facilitators' report in gh issue #248, comment 2026-10-14 (its "not tested by the development team" is superseded by the decision above) -->
 
 5. **Know which build you are on.** The current tester build is **1.2.2**. The
-   same name appears in the small build stamp at the bottom of the Books screen
+   same name appears in the small build stamp (Menu (≡) → About on 1.3.1 and
+   later, at the bottom of the Books screen on 1.3.0 and earlier)
    (`v1.2.2 · <short code>`; the short code after the `·` changes with every
    build). Check it on each phone before the session. The plan is to promote the
    1.2 line to production on 2026-11-15, the end of Sprint 6, as a go or no-go
