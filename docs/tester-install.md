@@ -2,10 +2,9 @@
 
 Thank you for helping test tC Mobile. This guide walks you through installing
 the app on your phone. You do not need to be a developer — just follow the
-steps for the kind of phone you have. The current tester build is **1.2.2**; after
-installing, the small build stamp should start `v1.2.2 ·`. The stamp is at
-the bottom of the Books screen on 1.3.0 and earlier, and in Menu (≡) → About
-on 1.3.1 and later. <!-- source: gh release view tester-build-v1.2.2 (Pre-release, published 2026-10-30); src/components/build-stamp.tsx -->
+steps for the kind of phone you have. The current tester build is **1.3.1**; after
+installing, the small build stamp in Menu (≡) → About
+should start `v1.3.1 ·`. <!-- source: package.json 1.3.1 on release/v1.3.1 (PR #2008); the stamp moved into About in #2004 (#2001); src/components/build-stamp.tsx -->
 
 If anything is unclear or does not work, that is useful to know. See
 [If something goes wrong](#if-something-goes-wrong) at the end.
@@ -27,14 +26,14 @@ tried on an iPad. <!-- source: ios/App/App.xcodeproj/project.pbxproj TARGETED_DE
    it. Search for "TestFlight", made by Apple.
 3. **Open the invitation** from your email and tap **Accept**, then **Install**.
    This installs tC Mobile onto your iPhone. TestFlight shows the app's
-   version number with a long build number; that is normal — the app's own
+   version as `1.3.1` with a long build number; that is normal — the app's own
    build stamp (below) is the thing to check. <!-- source: docs/native/README.md §4a (MARKETING_VERSION is 1.3.1, CFBundleVersion is the run's unix timestamp, independent of the web version) -->
 4. **Open translationCore Mobile from your home screen** — tap the translationCore Mobile icon, not the
-   TestFlight app. TestFlight is only there to deliver the app; you use
-   translationCore Mobile itself from the home screen like any other app.
-5. **Check the build stamp** (Menu (≡) → About on 1.3.1 and later, at the
-   bottom of the Books screen on 1.3.0 and earlier). It should start with the
-   current tester build named at the top of this guide (`v1.2.2 ·`). If it shows an older name (for example `v1.0.1`),
+   TestFlight app. TestFlight is only there to deliver the app; you use the app,
+   named **translationCore Mobile** under its icon, from the home screen like
+   any other app.
+5. **Check the build stamp** in Menu (≡) → About. It should
+   start `v1.3.1 ·`. If it shows an older name (for example `v1.0.1`),
    open TestFlight and tap **Update** on tC Mobile; if TestFlight offers no
    newer build, tell us rather than deleting the app — **deleting the app
    deletes every recording on it.** <!-- source: docs/native/README.md §4a (a tester whose group is not assigned the new build stays on the old one; happened on 1.0.0-rc.1); docs/training/facilitator-runbook.md §2 (never uninstall to update) -->
