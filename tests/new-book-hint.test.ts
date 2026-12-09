@@ -27,6 +27,23 @@ import { one, render } from "./render";
 
 const LOCALE_TAGS = Object.keys(LOCALE_OVERRIDES);
 
+/** Each table's machine-drafted hint: the word its book label already used. */
+const HINTS: Readonly<Record<string, string>> = {
+  ar: "كتاب",
+  es: "Libro",
+  fr: "Livre",
+  hi: "पुस्तक",
+  id: "Buku",
+  ms: "Buku",
+  pt: "Livro",
+  ru: "Книга",
+  sw: "Kitabu",
+  tl: "Aklat",
+  tpi: "Buk",
+  vi: "Sách",
+  "zh-Hans": "书",
+};
+
 describe("NameEdit's placeholder hint", () => {
   it("shows the hint in an empty field and keeps the field's accessible name", () => {
     const container = render(
@@ -63,10 +80,13 @@ describe("the New Book hint in every language", () => {
     expect(stringsEn.newBookHint).toBe("Book");
   });
 
-  it.each(LOCALE_TAGS)("%s has its own, non-empty hint", (tag) => {
+  it("covers exactly the registered languages", () => {
+    expect(Object.keys(HINTS).sort()).toEqual([...LOCALE_TAGS].sort());
+  });
+
+  it.each(LOCALE_TAGS)("%s carries its own hint in its own table", (tag) => {
     const own = (LOCALE_OVERRIDES[tag] as Record<string, unknown>).newBookHint;
-    expect(typeof own).toBe("string");
-    expect((own as string).trim()).not.toBe("");
+    expect(own).toBe(HINTS[tag]);
   });
 
   it.each(LOCALE_TAGS)(
