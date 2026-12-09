@@ -7,6 +7,7 @@ import {
   readStagedFiles,
   spyNativeShare,
 } from "./support/installed-app";
+import { seedStoredTheme } from "./support/theme";
 
 import { editRecordingButton } from "./recorder-fixtures";
 
@@ -150,6 +151,9 @@ test("the language ask at 360 px, dark and light (#1492)", async ({
   page,
 }, testInfo) => {
   await asInstalledApp(page);
+  // Dark first, then the toggle to light; a fresh context alone would decide
+  // light (#1999).
+  await seedStoredTheme(page, "dark");
   await page.setViewportSize({ width: 360, height: 740 });
   await page.goto("/");
   await page.getByRole("button", { name: "New book" }).click();

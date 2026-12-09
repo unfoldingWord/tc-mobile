@@ -129,9 +129,9 @@ morning.
 | `@capacitor/cli`                | the `cap` CLI (`devDependencies`)        | package.json    |
 
 **Capacitor version:** pinned exactly in `package.json`. **appId:** `org.unfoldingword.tcmobile`.
-**appName / ordinary home-screen label:** `tC Mobile` (matches the PWA `short_name`).
+**appName / ordinary home-screen label:** `translationCore Mobile` (matches the PWA `short_name`, #1998).
 Android [diagnostic builds](#5a-android--apk-via-ci-automated-no-mac-step)
-use the label `tC Mobile Diagnostic`.
+use the label `translationCore Mobile Diagnostic`.
 
 The native projects **are committed** — the mainstream Capacitor practice —
 so that signing config, `Info.plist`, entitlements, icons, and any native
@@ -630,7 +630,7 @@ with the release keystore decoded from `ANDROID_KEYSTORE_BASE64`.
 the `diagnostic` input exists only there, and a promotion build is an ordinary
 build. Leave the input off for training builds. Turn it on only for a USB inspection session: it enables
 WebView inspection in `chrome://inspect`, appends `-diagnostic` to Android's
-version name, labels the launcher/activity **tC Mobile Diagnostic**, and names
+version name, labels the launcher/activity **translationCore Mobile Diagnostic**, and names
 the artifact `android-apk-diagnostic-<sha>`. The build stamp (Menu (≡) → About on 1.3.1 and later, at the bottom of the Books screen on 1.3.0 and earlier) still shows the
 package version and build SHA. It remains an `assembleRelease` APK with the
 same application ID, release signer, signing approval and timestamp version
