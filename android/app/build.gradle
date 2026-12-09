@@ -37,7 +37,7 @@ android {
         // number; local builds default to 1 (debug/dev only, never shipped).
         versionCode project.hasProperty('versionCode') ? project.versionCode.toInteger() : 1
         versionName appVersionName
-        manifestPlaceholders = [tcAppLabel: diagnosticBuild ? "tC Mobile Diagnostic" : "tC Mobile"]
+        manifestPlaceholders = [tcAppLabel: diagnosticBuild ? "translationCore Mobile Diagnostic" : "translationCore Mobile"]
         testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
         aaptOptions {
              // Files and dirs to omit from the packaged assets dir, modified to accommodate modern web apps.
