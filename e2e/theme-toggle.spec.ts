@@ -215,9 +215,12 @@ test.describe("the first-launch theme (#1999)", () => {
     await page.addInitScript(() => {
       const seen: Array<string | null> = [];
       (window as unknown as { __seenThemes: typeof seen }).__seenThemes = seen;
+      // Observes the document, not `<html>`: an init script can run before
+      // the root element exists.
       new MutationObserver(() =>
         seen.push(document.documentElement.getAttribute("data-theme"))
-      ).observe(document.documentElement, {
+      ).observe(document, {
+        subtree: true,
         attributes: true,
         attributeFilter: ["data-theme"],
       });
@@ -345,17 +348,18 @@ test.describe("the theme survives navigation when persistence fails (#457 QA P2)
     );
     await expect(failureMarker(page)).toHaveCount(1);
 
-    // Separately: the write DID throw. Storage holds nothing for our key, so
-    // the theme above came from the live value and not from a read — without
-    // this, a fault injection that silently stopped injecting would let the
-    // navigation assertions pass for the wrong reason.
+    // Separately: the write DID throw. Storage still holds the seeded dark,
+    // not the light the tap chose, so the theme above came from the live value
+    // and not from a read — without this, a fault injection that silently
+    // stopped injecting would let the navigation assertions pass for the
+    // wrong reason.
     const stored = await page.evaluate(() =>
       window.localStorage.getItem("tc-mobile.theme")
     );
     expect(
       stored,
       "the write did not actually fail, so this proved nothing"
-    ).toBeNull();
+    ).toBe("dark");
   });
 });
 
