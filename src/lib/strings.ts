@@ -244,10 +244,13 @@ export const stringsEn = {
   // The check control that commits the typed name on a RENAME.
   saveName: "Save name",
   // The New Book dialog's heading, and so its accessible name (#314). It says
-  // what the field is for, because the field arrives pre-filled and the one
-  // thing a non-reader has to understand is that the filled-in text is already
-  // a usable answer.
+  // what the field is for.
   newBookTitle: "Name your new book",
+  // The New Book field's hint (#2000): the field starts empty and shows this
+  // word as its placeholder. The same word `bookHeading` starts an unnamed
+  // book's label with. Only a hint: confirming the empty field stores the book
+  // unnamed, never this word as its name.
+  newBookHint: "Book",
   // The New Book dialog's dismiss control. NOT `menuClose` ("Close menu"): this
   // panel is a naming dialog, and the one thing its exit has to say is that
   // leaving here creates nothing.

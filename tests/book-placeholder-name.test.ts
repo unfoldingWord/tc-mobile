@@ -41,7 +41,7 @@ const namedId = "book-0000-4000-8000-000000000002" as BookId;
 /** What the screen should render for the unnamed book's slot. */
 const PLACEHOLDER = "Book 003";
 
-const mocks = vi.hoisted(() => ({ renameBook: vi.fn() }));
+const mocks = vi.hoisted(() => ({ renameBook: vi.fn(), createBook: vi.fn() }));
 const shelf = (): BookCard[] => [
   { bookId: unnamedId, name: null, number: 3, chapters: [] },
   { bookId: namedId, name: "Mark", number: 1, chapters: [] },
@@ -51,13 +51,12 @@ let books: BookCard[] = shelf();
 vi.mock("@/hooks/use-books", () => ({
   useBooks: () => ({
     books,
-    newBookNumber: 4,
     loading: false,
     loaded: true,
     error: null,
     deleteFailed: false,
     reload: vi.fn(),
-    createBook: vi.fn(),
+    createBook: mocks.createBook,
     addChapter: vi.fn(),
     renameBook: mocks.renameBook,
     deleteBook: vi.fn(),
@@ -104,6 +103,9 @@ beforeEach(() => {
   books = shelf();
   mocks.renameBook.mockReset();
   mocks.renameBook.mockResolvedValue(undefined);
+  mocks.createBook.mockReset();
+  // A refused create keeps the dialog open, which is all these tests need of it.
+  mocks.createBook.mockResolvedValue({ ok: false, key: "saveFailed" });
   layers.clear();
   document.body.innerHTML = "<div id='root'></div>";
   vi.stubGlobal("IS_REACT_ACT_ENVIRONMENT", true);
@@ -188,12 +190,23 @@ it("renders the placeholder for an unnamed book, in the row and in its labels", 
   expect(dialog?.textContent).toContain(PLACEHOLDER);
 });
 
-it("pre-fills New Book with the placeholder for the slot the hook offers", async () => {
+it("opens New Book with an empty field hinted with the word Book (#2000)", async () => {
   await mount();
   await click(strings.newBook);
-  // `newBookNumber` is 4 in the mock: the screen renders the words.
-  expect(field()?.value).toBe(strings.bookHeading(null, 4));
-  expect(field()?.value).toBe("Book 004");
+  // Not "Book 004": field use read the number as a place to type a chapter.
+  // The field is empty and the hint is the placeholder, never the value.
+  expect(field()?.value).toBe("");
+  expect(field()?.getAttribute("placeholder")).toBe(strings.newBookHint);
+  expect(field()?.getAttribute("placeholder")).toBe("Book");
+});
+
+it("creates an unnamed book when New Book is confirmed with the field empty", async () => {
+  await mount();
+  await click(strings.newBook);
+  await click(strings.createBook);
+  // "" is the store's unnamed path: the hint word is never saved as a name,
+  // so a second unnamed book cannot collide with the first.
+  expect(mocks.createBook).toHaveBeenCalledExactlyOnceWith("", null);
 });
 
 it("seeds the rename field with the placeholder an unnamed book shows", async () => {
