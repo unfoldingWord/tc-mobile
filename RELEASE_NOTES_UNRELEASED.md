@@ -9,6 +9,10 @@ its body and empties it.
 
 ## Changed
 
+- A new install now opens in the light theme, after a dark first moment on
+  its very first launch. Phones that already have the app keep the theme
+  they have, dark unless someone switched it (#1999).
+
 ## Fixed
 
 ## Removed
