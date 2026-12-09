@@ -1,6 +1,12 @@
 import { expect, test, type Page } from "./support/test";
 
-import { DARK_FLOOR, LIGHT_FLOOR, floorOf, resolved } from "./support/theme";
+import {
+  DARK_FLOOR,
+  LIGHT_FLOOR,
+  floorOf,
+  resolved,
+  seedStoredTheme,
+} from "./support/theme";
 
 /**
  * The Settings screen (#1575), against the shipped `dist/` build: the Settings
@@ -50,6 +56,10 @@ const settings = (page: Page) =>
   page.getByRole("dialog", { name: "Settings", exact: true });
 
 test.use({ viewport: { width: 360, height: 740 } });
+
+// The theme row's name and the repaint below start from dark. A fresh context
+// is a fresh install, which decides light once its database opens (#1999).
+test.beforeEach(({ page }) => seedStoredTheme(page, "dark"));
 
 test("the ≡ menu's Settings tile opens Settings, Back to books closes it, and focus returns to the ≡", async ({
   page,

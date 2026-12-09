@@ -146,7 +146,7 @@ shows a toggle, record it.
 - **O3** Share busy glyph (#947): share a chapter. While it is packing, the
   overlay glyph is teal. A mid-run screenshot is enough.
 - **O4** Microphone refused (#948): refuse the microphone (phone Settings, then
-  Apps, then tC Mobile, then Permissions). The panel shows the mic. Tap Try
+  Apps, then translationCore Mobile, then Permissions). The panel shows the mic. Tap Try
   again, then refuse again: the numbered steps for the phone's settings appear
   with a compact header, Retry and Back stay on screen, and the steps match the
   phone's real Settings route (#1569, #1571). A first refusal still shows the
@@ -274,7 +274,7 @@ shows a toggle, record it.
   `recorder-take-cap`, which does not mark `≡`).
 - **L4** Share a book of several hours if one exists, once with the screen on
   and once locking the screen partway.
-- **L5** After sharing a book, Settings > Apps > tC Mobile > Storage: note the
+- **L5** After sharing a book, Settings > Apps > translationCore Mobile > Storage: note the
   cache size. **Clear cache** only (never Clear storage). This row is
   `couldn't reach` whenever any recording the DRI did not create for this run
   is on the phone (prerequisite 5). Otherwise press it, then confirm every

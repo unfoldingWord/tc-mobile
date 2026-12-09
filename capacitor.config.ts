@@ -22,7 +22,7 @@ import type { CapacitorConfig } from "@capacitor/cli";
  */
 const config: CapacitorConfig = {
   appId: "org.unfoldingword.tcmobile",
-  appName: "tC Mobile",
+  appName: "translationCore Mobile",
   webDir: "dist",
   android: {
     // Explicit false also clears a previous diagnostic sync.
