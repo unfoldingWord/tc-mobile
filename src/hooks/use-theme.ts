@@ -2,8 +2,10 @@ import { useCallback, useEffect, useSyncExternalStore } from "react";
 
 import { reportFailure } from "./report-failure";
 import { applySystemBarsStyle } from "./system-bars";
+import { databaseExistedBeforeOpen } from "@/lib/storage/db";
 import {
   THEME_STORAGE_KEY,
+  firstLaunchTheme,
   nextTheme,
   readStoredTheme,
   type Theme,
@@ -37,6 +39,9 @@ import {
  *     including `applyTheme`'s empty-`--s-floor` early return. jsdom resolves
  *     `--s-floor` from a stylesheet that test writes, not from the app's
  *     cascade.
+ *   - The first-launch theme (#1999) is driven in jsdom against
+ *     `fake-indexeddb` by `tests/first-launch-theme.test.ts`, and in real
+ *     Chromium by `e2e/theme-toggle.spec.ts`'s "the first-launch theme".
  *   - NOT COVERED, and not coverable here: any of it on a phone.
  *     `lib/theme.ts`'s Node table remains what pins the decision.
  *     Device evidence: `docs/progress_tracker.md` and #245.
@@ -223,6 +228,73 @@ function applyTheme(theme: Theme): void {
  */
 export function installStoredTheme(): void {
   applyTheme(currentTheme());
+  if (storedThemeIsUnset()) settleFirstLaunchTheme();
+}
+
+/**
+ * Whether a toggle has run in this page. A toggle whose write failed leaves
+ * nothing stored, and the first-launch decision must not replace a theme the
+ * person just picked.
+ */
+let toggledThisPage = false;
+
+/**
+ * True only when `localStorage` was readable and held no theme. A throwing
+ * read is not "unset": nothing could be stored either, so no decision is made
+ * and the default stands, as it always has there.
+ */
+function storedThemeIsUnset(): boolean {
+  try {
+    return window.localStorage.getItem(THEME_STORAGE_KEY) === null;
+  } catch {
+    // Same engines and same reasoning as `readTheme`'s catch: the default
+    // theme stands, and a cosmetic fallback is not a failure-log row.
+    return false;
+  }
+}
+
+/**
+ * Store the first-launch theme once nothing is stored (#1999). Requirements
+ * owner, verbatim: "Light mode for new installs only."
+ *
+ * WHY THE DATABASE AND NOT `localStorage`. Every key this app puts in
+ * `localStorage` is written by a person's action (this toggle, the Settings
+ * switches) or not at all, so an install that never touched them holds exactly
+ * what a brand-new install holds: nothing. The IndexedDB open is the one thing
+ * every launch since 1.0 has done, and its prior version is `0` only when the
+ * database did not exist (`databaseExistedBeforeOpen` in `lib/storage/db.ts`).
+ *
+ * WHY AFTER FIRST PAINT, stated as the residual it is: that open is
+ * asynchronous, so neither `index.html`'s pre-paint script nor the apply above
+ * can know the answer, and both paint the dark default while nothing is
+ * stored. So an existing install never sees light — dark before the decision,
+ * dark stored after it — and a fresh install's FIRST launch shows dark,
+ * launch intro included, until the open settles and this switches it to light.
+ * Every later launch reads the stored value before first paint.
+ *
+ * This never opens the database itself; it waits on whichever open the app
+ * makes first. If no open succeeds in this page, nothing is decided, and the
+ * next launch asks again.
+ *
+ * Written once: when this runs, a stored value (another copy's decision, or a
+ * choice) wins and nothing is written, and a toggle in this page wins too. A
+ * later release can therefore change what a new install opens in without
+ * touching anyone who already has a value.
+ */
+function settleFirstLaunchTheme(): void {
+  void databaseExistedBeforeOpen().then((existed) => {
+    if (toggledThisPage || !storedThemeIsUnset()) return;
+    const theme = firstLaunchTheme(existed);
+    if (theme !== currentTheme()) setLiveTheme(theme);
+    try {
+      window.localStorage.setItem(THEME_STORAGE_KEY, theme);
+    } catch {
+      // Not reported, like `readTheme`'s catch rather than `toggle`'s: nobody
+      // chose anything, so no choice is lost. The screen is already right for
+      // this launch; the next launch finds the database and decides dark,
+      // which is the theme every launch before #1999 showed.
+    }
+  });
 }
 
 export interface UseTheme {
@@ -262,6 +334,7 @@ export function useTheme(): UseTheme {
   }, []);
 
   const toggle = useCallback(() => {
+    toggledThisPage = true;
     const next = nextTheme(currentTheme());
     // The live value and `data-theme` move FIRST, together, so the screen is
     // correct whatever storage does next.

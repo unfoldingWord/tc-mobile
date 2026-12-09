@@ -53,7 +53,6 @@ vi.mock("@/hooks/use-books", () => ({
         languageCode: env.languageCode,
       },
     ] as BookCard[],
-    newBookNumber: 1,
     loading: false,
     loaded: true,
     error: null,

@@ -656,7 +656,7 @@ export default defineConfig(({ mode }) => {
         },
         manifest: {
           name: "translationCore Mobile",
-          short_name: "tC Mobile",
+          short_name: "translationCore Mobile",
           description:
             "Offline audio notebook and editor for oral Bible translation",
           // Same locale the document is labelled with, not a second copy of it

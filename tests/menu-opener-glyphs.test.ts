@@ -115,7 +115,6 @@ beforeEach(() => {
   vi.spyOn(HTMLCanvasElement.prototype, "getContext").mockReturnValue(null);
   mocks.books.mockReturnValue({
     books: [book],
-    newBookNumber: 2,
     loading: false,
     loaded: true,
     error: null,

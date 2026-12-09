@@ -49,7 +49,6 @@ vi.mock("@/hooks/use-books", () => ({
         chapters: [],
       },
     ] as unknown as BookCard[],
-    newBookNumber: 1,
     loading: false,
     loaded: true,
     error: null,

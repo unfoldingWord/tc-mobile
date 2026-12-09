@@ -88,6 +88,7 @@ export const table: Partial<Strings> & ThisType<Strings> = {
   segmentNameField: "Jina la kipande",
   saveName: "Hifadhi jina",
   newBookTitle: "Taja kitabu chako kipya",
+  newBookHint: "Kitabu",
   newBookClose: "Funga bila kuunda kitabu",
   createBook: "Unda kitabu",
   newChapterTitle: "Taja sura yako mpya",

@@ -31,7 +31,7 @@ entries in [the progress tracker](../progress_tracker.md). The sheet describes w
 - Row 1.8 can lose recordings. Run it after 1.1 to 1.7, in a browser profile whose recordings you
   can lose. A lost recording there is the result to report.
 - Report one comment per phone on the tracking issue: platform, device, OS version, the build
-  version shown in the app's footer, and who you are by role. Write a result code (below) against
+  version shown in the build stamp (Menu (≡) → About on the candidate; the bottom of the Books screen on v1.0.1 and other older builds), and who you are by role. Write a result code (below) against
   each row. A failed row also gets an evidence comment on its source issue or PR.
 - The dated run record belongs in `docs/progress_tracker.md`, never in a docblock or a test name.
 - Whatever comes back, quote it as seen. Do not round a "could not reach" up to a pass.
@@ -82,7 +82,7 @@ Source for the whole section: #1521 (the fix for #1518; the tracker says the dev
 ## 3. Recording, saving and the launch replay (Android and iOS)
 
 Rows 3.2, 3.4 and 3.6 need a build that includes #1725 (merged to `develop` as `6fad1065`). The
-footer stamp reads `v<version> · <short sha>`, and the short sha is the commit the build was made
+build stamp (Menu (≡) → About) reads `v<version> · <short sha>`, and the short sha is the commit the build was made
 from. Whoever posts the sheet confirms that commit contains #1725 (for example
 `git merge-base --is-ancestor 6fad1065 <short sha>` exits 0). On a build without it, the three rows
 are N.
@@ -285,20 +285,21 @@ free"). Plant test recordings only, never real work.
      the end: a new tunnel is a new URL, so a new origin with empty storage. If the tunnel drops,
      the Safari run is N; the blocking table above says what that means.
   3. Open `http://localhost:<P>` in a fresh desktop Chromium profile (and the tunnel URL in iOS
-     Safari), with the browser's language set to English. Check that the footer reads v1.0.1, and
+     Safari), with the browser's language set to English. Check that the build stamp at the bottom of the Books screen (v1.0.1 predates the move into About) reads v1.0.1, and
      plant the shelf below.
   4. Stop that server. In a checkout of the candidate (its tag, or the head of its `release/v1.2.x`
      branch), run `npm ci` and `npm run build`, and serve it on the **same port** the same way. The
      origin is then the same, and so is its IndexedDB.
-  5. Reload until the service worker has updated and the footer shows the candidate's version. That
-     reload is row 12.1's open.
+  5. Reload until the service worker has updated. The Books screen shows no build stamp, so after
+     each reload open Menu (≡) → About and read it; stop when it shows the candidate's version. That
+     reload, not the moment About opens, is row 12.1's open.
 
   **Localhost is not `tcmobile.app`; it is a stand-in.** It runs the same code, but from a
   different origin with a different service-worker history: none of the worker production has
   served since v1.0.1 shipped, no Workers static-asset layer, no custom domain. Row 12.10 is the
   live check, after the promotion.
 
-- Check that the footer reads v1.0.1 before you plant anything. Set the phone's language to
+- Check that the build stamp at the bottom of the Books screen (v1.0.1 predates the move into About) reads v1.0.1 before you plant anything. Set the phone's language to
   English for the whole section.
 - On the web stand-in, "install the candidate" below means steps 4 and 5 above, and "close the
   app" means close the tab.
@@ -338,8 +339,8 @@ Two limits of that evidence:
 
 | #     | Platform  | Action                                                                                                                                                                                                                | Expected                                                                                                                                                                                                                   | Source                        | Result |
 | ----- | --------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------- | ------ |
-| 12.1  | Both, Web | Install the candidate over v1.0.1, without uninstalling (web: serve it on the same port). Open the app.                                                                                                               | It opens to Books, not to a database screen. Every book, chapter and segment you planted is there. The footer shows the candidate's version.                                                                               | #1464, #1462, `db.ts:607-931` |        |
-| 12.2  | Both, Web | Record how long row 12.1's first open took. On the web, time it from the reload that first shows the candidate's footer; a reload before that can still be v1.0.1.                                                    | Record the time. Nothing has measured a 9 → 14 upgrade, so there is no expected value.                                                                                                                                     | #1522                         |        |
+| 12.1  | Both, Web | Install the candidate over v1.0.1, without uninstalling (web: serve it on the same port). Open the app.                                                                                                               | It opens to Books, not to a database screen. Every book, chapter and segment you planted is there. The build stamp in Menu (≡) → About shows the candidate's version.                                                      | #1464, #1462, `db.ts:607-931` |        |
+| 12.2  | Both, Web | Record how long row 12.1's first open took. On the web, time it from the reload after which About first shows the candidate's stamp, not from opening About.                                                          | Record the time. Nothing has measured a 9 → 14 upgrade, so there is no expected value.                                                                                                                                     | #1522                         |        |
 | 12.3  | Both, Web | Compare the shelf with what you wrote down.                                                                                                                                                                           | P only if the book order, every heading (the default-named book still reads `Book 001` or as before, the look-alike still reads `Book 2`), the colours, chapter names, segment names and Finished marks are all unchanged. | v10, v11 above; #169, #338    |        |
 | 12.4  | Both, Web | Play every planted segment, finished and unfinished.                                                                                                                                                                  | P only if every segment plays.                                                                                                                                                                                             | The All step above; #1421     |        |
 | 12.5  | Both, Web | Close the app and open it again. Look at the Books ≡ control.                                                                                                                                                         | Nothing changes, and Books has no failure mark. If one is lit, send the problem report and quote it.                                                                                                                       | #1464                         |        |

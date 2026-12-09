@@ -102,6 +102,7 @@ export const table: Partial<Strings> & ThisType<Strings> = {
   segmentNameField: "اسم المقطع",
   saveName: "حفظ الاسم",
   newBookTitle: "سمِّ كتابك الجديد",
+  newBookHint: "كتاب",
   newBookClose: "إغلاق دون إنشاء كتاب",
   createBook: "إنشاء الكتاب",
   newChapterTitle: "سمِّ فصلك الجديد",
