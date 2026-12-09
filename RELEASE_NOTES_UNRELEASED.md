@@ -9,6 +9,8 @@ its body and empties it.
 
 ## Changed
 
+- The version stamp moved from the bottom of the Books screen into Menu (≡) → About (#2001).
+
 ## Fixed
 
 ## Removed
