@@ -157,6 +157,12 @@ interface BooksScreenProps {
   pushLayer: (layer: Layer) => void;
   /** Unregister one by id. Idempotent. */
   popLayer: (id: string) => void;
+  /**
+   * The tester's way into the phone check (#1009): five taps on About's build
+   * stamp. `App` passes it only while opening the check is safe (nothing in
+   * hand); without it the stamp is inert.
+   */
+  onRevealPhoneCheck?: () => void;
 }
 
 /**
@@ -172,6 +178,7 @@ export function BooksScreen({
   onOpenChapter,
   pushLayer,
   popLayer,
+  onRevealPhoneCheck,
 }: BooksScreenProps) {
   const {
     books,
@@ -916,6 +923,19 @@ export function BooksScreen({
     layers.close("books:about-text");
     layers.close("books:about");
   }, [layers]);
+  // About's stamp reveals the phone check (#2001). About is itself a Back
+  // layer, and `App` refuses the reveal while any layer is registered, so it
+  // closes first; the check then replaces Books outright.
+  const revealFromAbout = useMemo(
+    () =>
+      onRevealPhoneCheck
+        ? () => {
+            closeAbout();
+            onRevealPhoneCheck();
+          }
+        : undefined,
+    [closeAbout, onRevealPhoneCheck]
+  );
   const viewLicenseText = useCallback(
     (text: LicenseText) => {
       setAboutViewing(text);
@@ -2636,6 +2656,7 @@ export function BooksScreen({
         onView={viewLicenseText}
         onBack={closeLicenseText}
         onClose={closeAbout}
+        onRevealPhoneCheck={revealFromAbout}
       />
 
       {/* New Book asks for the name before it creates anything (#314). The same

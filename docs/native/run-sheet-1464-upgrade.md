@@ -213,8 +213,8 @@ do not install. If a **newer** 1.1.x build is installed, Android refuses the
 build, record its `versionName`, and carry on from it. That is not a failed
 upgrade and "must read 1.1.0" is not a pass condition then. Never `-d`.
 Confirm with `adb shell dumpsys package org.unfoldingword.tcmobile | grep versionName`
-(`1.1.0`, or the 1.1.x you recorded). HUMAN: open the app; the build stamp at
-the foot of Books must start with that `v1.1.x`.
+(`1.1.0`, or the 1.1.x you recorded). HUMAN: open the app; the build stamp at the
+bottom of the Books screen (1.1.x predates the move into About) must start with that `v1.1.x`.
 
 ### S1 to S6 Seed the data on 1.1.0 (Route A, or add to Route B)
 

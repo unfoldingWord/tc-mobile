@@ -9,6 +9,7 @@ its body and empties it.
 
 ## Changed
 
+- The version stamp moved from the bottom of the Books screen into Menu (≡) → About (#2001).
 - A new install now opens in the light theme, after a dark first moment on
   its very first launch. Phones that already have the app keep the theme
   they have, dark unless someone switched it (#1999).

@@ -83,7 +83,7 @@ What the mechanism consists of, and what checks it — no more than this:
   `github.com/unfoldingWord/tc-mobile/tree/<commit>`, where `<commit>` is the
   build's full 40-character commit id (the `__BUILD_SHA_FULL__` build define,
   `SourceOfferLink` in `src/components/about-panel.tsx`), not the 7-character
-  footer stamp.
+  build stamp.
 - **The library's source.** The source of `@breezystack/lamejs` 1.2.7 is kept
   in this repository under `third_party/lamejs-1.2.7/`, copied without change
   from the upstream commit npm records as that release's `gitHead`

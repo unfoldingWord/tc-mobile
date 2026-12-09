@@ -1609,7 +1609,7 @@ export const stringsEn = {
   stopToErase: "Stop recording to reset.",
 
   // ── Phone check (#1009) ──────────────────────────────────────────────────
-  // A hidden tester screen, reached by five taps on the build stamp or by
+  // A hidden tester screen, reached by five taps on the build stamp in About or by
   // `?check=phone`. Its words are for a tester filling in #974, not for a
   // translator, but they are screen copy all the same and so live here. They
   // are English on purpose (S11-tester-screens, #1483): every `phoneCheck*`

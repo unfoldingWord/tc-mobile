@@ -39,6 +39,8 @@ interface AboutPanelProps {
   /** Pop the licence text back to the list. */
   onBack: () => void;
   onClose: () => void;
+  /** Five taps on the build stamp (#1009, #2001). Omitted: the stamp is inert. */
+  onRevealPhoneCheck?: () => void;
 }
 
 /**
@@ -74,6 +76,7 @@ export function AboutPanel({
   onView,
   onBack,
   onClose,
+  onRevealPhoneCheck,
 }: AboutPanelProps) {
   // Close/Escape/scrim pop the in-drawer text back to the list before they
   // close the whole drawer — so the list is always the state a fresh open sees.
@@ -224,7 +227,7 @@ export function AboutPanel({
             <span className="text-ink-muted">{strings.aboutLanguageCodes}</span>
           </section>
 
-          <BuildStamp />
+          <BuildStamp onReveal={onRevealPhoneCheck} />
         </div>
       )}
     </Menu>

@@ -19,7 +19,7 @@ import { formatPhoneCheckReport } from "@/lib/phone-check/report";
  * encode speed, the DSP benchmark's cost (#1433), storage speed and the
  * memory ceiling, and hands back a plain-text report to paste into #974.
  *
- * Reached by five taps on the build stamp (`components/build-stamp.tsx`, the
+ * Reached by five taps on the build stamp in About (`components/build-stamp.tsx`, the
  * only way in on an APK, where there is no address bar) or by `?check=phone`
  * (`app/App.tsx`). It replaces the app's screens while open, the way the
  * recovery screens do, and `App` only opens it from Books with nothing held,

@@ -875,7 +875,7 @@ runbook for undoing a bad one.
 
 **The version signal.** Every build emits `dist/version.json` (a small Vite
 plugin in `vite.config.ts`, `generateBundle`, reusing the same `pkg.version`
-and `buildSha` the footer build stamp uses) —
+and `buildSha` the build stamp in About uses) —
 `{ "version": "0.1.x", "sha": "<short sha>", "builtAt": "<ISO timestamp>" }`.
 It is deliberately not a build asset the PWA precaches (`.json` is outside
 `workbox.globPatterns` in `vite.config.ts`), so fetching it always reaches the

@@ -41,7 +41,7 @@ export interface BundleBookInput {
   readonly bookName: string;
   /** In `Book.chapterIds` order. */
   readonly chapters: readonly BundleChapterInput[];
-  /** The app's version, as the footer stamp reads it. */
+  /** The app's version, as the build stamp in About reads it. */
   readonly appVersion: string;
   /** BCP-47 tag of the interface locale (not the book's language). */
   readonly defaultLocale: string;

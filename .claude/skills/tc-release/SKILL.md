@@ -336,7 +336,7 @@ are written by hand for every release, from the published announcement.
       version than the last one, add one line naming what the versions
       in between bring.
 - [ ] Agent-allowed: draft the TestFlight "What to Test". In order: the build
-      stamp to check; a one-way data-upgrade warning whenever `DB_VERSION`
+      stamp to check, and where it is (Menu (≡) → About); a one-way data-upgrade warning whenever `DB_VERSION`
       rose since the last tester build; what is new; numbered things to try,
       each with what to look for; what has not been run on a phone; the `≡`
       report path; the release link. Keep it to about one screen.
