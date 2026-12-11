@@ -11,6 +11,55 @@ replaced. Its batches B0–B8 (#26–#34, umbrella #25) keep that name.
 
 ---
 
+## 2026-12-08 to 2026-12-09 — Sprint 8: field feedback becomes v1.3.1, `tester-build-v1.3.1` published
+
+Field testing in Africa raised a list of problems, and the requirements owner chose to fix four of them before production. Verbatim, on Zulip, 2026-12-09: "Fine on the name change" / "Light mode for new installs only." / `Yes, "Book" in their phone's OS language, if possible` / "Version number in About is fine" / "Decision: A. Put all the fixes in, one update for phones with the app already installed." The same answer asked for video walkthroughs, filed as #2002 (Backlog).
+
+### What was built
+
+Four PRs were built in parallel from 1.3.0 (`05da3869`) and merged to `develop`. Each was clean from both lenses at its merged head, with a triage comment on the PR:
+
+- #2006 (#1999): fresh installs open light, existing installs keep dark. The signal is the `oldVersion` IndexedDB reports on the first successful open, so the schema is unchanged.
+- #2003 (#1998): the installed app is named translationCore Mobile under its icon. The application and bundle ids are unchanged.
+- #2005 (#2000): New Book opens empty with a localized "Book" hint. Unnamed books keep `Book 001`. DRI (verbatim): "Keep zeros in file names (Recommended)" and "we are keeping the zeros".
+- #2004 (#2001): the build stamp moved into About, and the phone-check reveal went with it.
+
+Non-blocking follow-ups are in #2007. The iPhone microphone prompt still says "tC Mobile" and is filed as #2009 (DRI: "Leave for 1.4 (Recommended)").
+
+### The 1.3.1 cut
+
+`release/v1.3.1` was created at `05da3869`, so `develop`'s v15 schema (#1965) stays out of 1.3.x. This follows the 1.1.1 precedent. #2008 cherry-picked the four squash commits and bumped `package.json` and iOS `MARKETING_VERSION` to 1.3.1. `DB_VERSION` is 14.
+
+- **Release red team:** 0 BLOCK, 3 FIX-BEFORE-PUBLISH, 11 NOTE.
+  - F1, stale tester docs: fixed in this cut (DRI: "Fix in this cut (Recommended)"), and carried to `develop` in #2010.
+  - F2, an unanswered Codex P1 on #2006: refuted on that PR.
+  - F3, no phone run: DRI (verbatim) "Testers first, then gate prod (Recommended)".
+- **Bump merge:** by the DRI at 2026-12-09T21:20:16Z. `CUT_SHA` is `a3bcd85b3fb07f89b2420ad50a8e3c723e73f276`, and its tree equals the reviewed head `531232f9`.
+- **Promotion #2011:** DRI go/no-go (verbatim) "go". Merged by the DRI at 21:49:14Z. `PROMO_SHA` is `f6d122f2a415f6b3c00e93a355d531498e596724`, with parents `05da3869` then `a3bcd85b`.
+
+### Deploy confirmation (staging, v1.3.1)
+
+```
+Checking https://tc-mobile-staging.unfoldingword.workers.dev against version=1.3.1 sha=f6d122f2a415f6b3c00e93a355d531498e596724
+Deployed: version=1.3.1 sha=f6d122f builtAt=2026-12-09T21:51:22.453Z
+PASS: https://tc-mobile-staging.unfoldingword.workers.dev is serving the expected build.
+```
+
+### Native lanes and the publish
+
+- **Lanes:** Google Play `48413411791`, Android APK `48413411465` and iOS TestFlight `48413411302` all succeeded on `PROMO_SHA`. The APK and TestFlight runs waited for the DRI's `release-signing` approval. The TestFlight build is `1796858805`.
+- **APK:** the signer certificate SHA-256 is `eed23e1bccf9fbad8b69f2f9598fd8d97e094d23e544b71b9e91dd21c934baf2`, the same as 1.3.0's. The embedded `version.json` reads 1.3.1 at `PROMO_SHA`. The APK SHA-256 is `51d804fec41231f835faeea78cc8cf36e4f82f1f797d67aad0a85fd709aa119c`.
+- **Publish:** `tester-build-v1.3.1` was published on the DRI's ask (verbatim): "approved both, go ahead and publish it". The download-back matched. Record, with the store blurbs: https://github.com/unfoldingWord/tc-mobile/pull/2011#issuecomment-7569416018.
+
+### Open
+
+- **The production gate.** No phone has run the 1.0.1 → 1.3.1 upgrade with real recordings (#1464) or a fresh install's light theme (#1999). Both come before any `staging → main` go. Production still serves v1.0.1.
+- Whether the Play "What's new" and the TestFlight "What to Test" were pasted, and whether the TestFlight group was assigned, is not recorded here.
+- `develop`'s `RELEASE_NOTES_UNRELEASED.md` still lists the four 1.3.1 lines. The next `develop → staging` bump drops them, because they already shipped.
+- Sprint 7's milestone (ended 2026-11-29) is still open with its carry-overs.
+
+---
+
 ## 2026-11-17 — Sprint 7 day 2: `tester-build-v1.3.0` published, Sprint 6 closed
 
 One session: start of day, then the rest of the v1.3.0 tester release. No code changed.
