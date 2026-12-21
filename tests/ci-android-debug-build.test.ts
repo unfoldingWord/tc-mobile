@@ -48,12 +48,25 @@ function stepIndex(text: string, needle: string): number {
 }
 
 describe("the Android debug build job in ci.yml", () => {
-  it("runs on pull requests only, with read-only contents", () => {
+  it("runs on pull requests only, on a hosted runner, with read-only contents and a time limit", () => {
     const j = job();
     expect(j).toContain("    name: Android Debug Build\n");
     expect(j).toContain("    if: github.event_name == 'pull_request'\n");
-    expect(j).toMatch(/\n {4}permissions:\n {6}contents: read\n/);
-    expect(j).not.toMatch(/:\s*write\b/);
+    // A GitHub-hosted image is ephemeral; a self-hosted runner could hold a
+    // keystore or gradle.properties between jobs (George R1 on #2017).
+    expect(j).toMatch(/\n {4}runs-on: ubuntu-24\.04\n/);
+    expect(j).toMatch(/\n {4}timeout-minutes: 20\n/);
+    // The whole permissions block, then no `write` anywhere in the job, in
+    // any spelling (`write`, "write", a second key).
+    expect(j).toMatch(/\n {4}permissions:\n {6}contents: read\n {4}steps:\n/);
+    expect(j).not.toMatch(/write/);
+  });
+
+  it("does not keep the job token in the checkout", () => {
+    const j = job();
+    expect(j).toMatch(
+      /uses: actions\/checkout@[0-9a-f]{40} *\n {8}with:\n {10}persist-credentials: false\n/
+    );
   });
 
   it("names no secret, no environment and no signing variable", () => {
@@ -65,9 +78,12 @@ describe("the Android debug build job in ci.yml", () => {
     );
   });
 
-  it("builds the debug APK and no release or bundle task", () => {
+  it("runs exactly one Gradle command, and it is the debug build", () => {
     const j = job();
-    expect(j).toContain("run: ./gradlew assembleDebug --no-daemon");
+    // An allowlist, not a denylist of Release task names (George R1 on
+    // #2017): any other Gradle line, or a second task on this one, fails.
+    const gradle = [...j.matchAll(/^.*gradlew.*$/gm)].map((m) => m[0].trim());
+    expect(gradle).toEqual(["run: ./gradlew assembleDebug --no-daemon"]);
     expect(j).toContain("working-directory: android");
     expect(j).not.toMatch(/assemble\w*Release|bundle\w*Release|bundleDebug/);
   });

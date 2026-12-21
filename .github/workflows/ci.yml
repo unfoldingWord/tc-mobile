@@ -398,10 +398,15 @@ jobs:
     name: Android Debug Build
     if: github.event_name == 'pull_request'
     runs-on: ubuntu-24.04
+    timeout-minutes: 20
     permissions:
       contents: read
     steps:
+      # Every later step runs the PR's own code (npm lifecycle scripts, the
+      # build, Gradle), and the job never pushes, so the token is not kept.
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
 
       - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
         with:
