@@ -115,6 +115,25 @@ describe("the plugin is wired as hooks/system-bars.ts calls it (#2015)", () => {
     );
   });
 
+  // George R1 Low on #2016: an exception on the main looper is an app crash,
+  // and a call that never settles leaves the JS failure row unwritten.
+  it("rejects instead of crashing when the activity is gone, the colour does not resolve, or a call throws", () => {
+    const body = bodyAfter(plugin, "getBridge().executeOnMainThread(() ->");
+    expect(body).toMatch(
+      /if \(activity == null \|\| activity\.getWindow\(\) == null\) \{\s*call\.reject\(/
+    );
+    expect(body).toMatch(
+      /if \(!resolved \|\| value\.type < TypedValue\.TYPE_FIRST_COLOR_INT \|\| value\.type > TypedValue\.TYPE_LAST_COLOR_INT\) \{\s*call\.reject\(/
+    );
+    expect(body).toMatch(
+      /\} catch \(RuntimeException e\) \{\s*call\.reject\("[^"]+", e\);\s*\}/
+    );
+    const tryAt = body.indexOf("try {");
+    expect(tryAt).toBeGreaterThan(-1);
+    expect(body.indexOf("applyStyle(style, true)")).toBeGreaterThan(tryAt);
+    expect(body.indexOf("call.resolve();")).toBeGreaterThan(tryAt);
+  });
+
   it("applies the overlay to the activity theme and repaints the root view from it", () => {
     expect(plugin).toContain("activity.getTheme().applyStyle(style, true);");
     expect(plugin).toContain(

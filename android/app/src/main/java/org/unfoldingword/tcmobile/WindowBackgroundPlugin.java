@@ -39,13 +39,28 @@ public class WindowBackgroundPlugin extends Plugin {
             return;
         }
 
+        // Every path ends in resolve or reject, and nothing escapes onto the
+        // main looper: an exception there would crash the app over a colour.
+        // A reject reaches hooks/system-bars.ts's once-per-page failure row.
         getBridge().executeOnMainThread(() -> {
             Activity activity = getActivity();
-            activity.getTheme().applyStyle(style, true);
-            TypedValue value = new TypedValue();
-            activity.getTheme().resolveAttribute(android.R.attr.windowBackground, value, true);
-            activity.getWindow().getDecorView().setBackgroundColor(value.data);
-            call.resolve();
+            if (activity == null || activity.getWindow() == null) {
+                call.reject("Activity unavailable");
+                return;
+            }
+            try {
+                activity.getTheme().applyStyle(style, true);
+                TypedValue value = new TypedValue();
+                boolean resolved = activity.getTheme().resolveAttribute(android.R.attr.windowBackground, value, true);
+                if (!resolved || value.type < TypedValue.TYPE_FIRST_COLOR_INT || value.type > TypedValue.TYPE_LAST_COLOR_INT) {
+                    call.reject("windowBackground did not resolve to a colour");
+                    return;
+                }
+                activity.getWindow().getDecorView().setBackgroundColor(value.data);
+                call.resolve();
+            } catch (RuntimeException e) {
+                call.reject("Failed to paint the window background", e);
+            }
         });
     }
 }
