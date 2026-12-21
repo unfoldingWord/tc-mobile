@@ -20,6 +20,11 @@ its body and empties it.
 
 ## Fixed
 
+- Android: the strips behind the phone's status bar and navigation bar now
+  follow the app's light or dark theme, instead of the phone's own setting.
+  On some phones the dark theme showed a light band at the top and the
+  bottom of the screen (#2015).
+
 ## Removed
 
 ## Security

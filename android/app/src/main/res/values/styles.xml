@@ -16,6 +16,17 @@
     </style>
 
 
+    <!-- Overlays applied at runtime by WindowBackgroundPlugin (#2015): the window
+         behind the system bars takes the app's theme, not the phone's. -->
+    <style name="TcWindowDark">
+        <item name="android:windowBackground">@color/tc_floor_dark</item>
+    </style>
+
+    <style name="TcWindowLight">
+        <item name="android:windowBackground">@color/tc_floor_light</item>
+    </style>
+
+
     <style name="AppTheme.NoActionBarLaunch" parent="Theme.SplashScreen">
         <item name="android:background">@drawable/splash</item>
     </style>
