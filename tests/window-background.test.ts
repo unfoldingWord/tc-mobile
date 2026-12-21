@@ -8,6 +8,7 @@ import {
   cssScope,
   declarationValue,
   stripCssComments,
+  stripComments,
   stripHtmlComments,
 } from "./support";
 
@@ -44,11 +45,12 @@ function floorHex(theme: "dark" | "light"): string {
   const name = /^var\((--p-[a-z0-9-]+)\)$/.exec(ref)?.[1];
   if (name === undefined)
     throw new Error(`--s-floor is not a primitive: ${ref}`);
-  const primitives = stripCssComments(read("src/app/styles/1-primitives.css"));
-  const hex = new RegExp(`${name}:\\s*(#[0-9a-fA-F]{6})\\s*;`).exec(
-    primitives
-  )?.[1];
-  if (hex === undefined) throw new Error(`no hex for ${name}`);
+  const primitives = cssScope(
+    stripCssComments(read("src/app/styles/1-primitives.css")),
+    ["@layer primitives"]
+  );
+  const hex = declarationValue(cssRule(primitives, ":root"), name);
+  expect(hex).toMatch(/^#[0-9a-fA-F]{6}$/);
   return hex.toUpperCase();
 }
 
@@ -98,7 +100,9 @@ describe("the plugin is wired as hooks/system-bars.ts calls it (#2015)", () => {
 
   it("is named as the JS side registers it", () => {
     expect(plugin).toContain('@CapacitorPlugin(name = "WindowBackground")');
-    const js = read("src/hooks/system-bars.ts");
+    // The file holds no `//` or `/*` inside a string, so the string-blind
+    // strip is safe here and a commented-out call cannot satisfy the match.
+    const js = stripComments(read("src/hooks/system-bars.ts"));
     expect(js).toMatch(/registerPlugin<\w+>\(\s*"WindowBackground"\s*\)/);
   });
 
