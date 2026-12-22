@@ -433,9 +433,10 @@ it cannot mean that, by design:
 
 The build number is the run's **unix timestamp**, so builds always increase and
 never collide. TestFlight shows the marketing version **`1.3.0`**
-(`MARKETING_VERSION`), deliberately **not** the PWA's `package.json` version — see
-[README §6](README.md#6-versioning). Do not "fix" that mismatch; it is
-intentional.
+(`MARKETING_VERSION`), set separately from the PWA's `package.json` version — see
+[README §6](README.md#6-versioning). The two numbers have been equal since
+1.2.2, but nothing keeps them equal: each is set in its own place, on purpose.
+Do not tie one to the other.
 
 **TestFlight builds expire 90 days after upload.** A build uploaded in
 mid-September expires in mid-December, which covers the October training — but a

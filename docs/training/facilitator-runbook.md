@@ -248,7 +248,7 @@ default, the text there says to keep using it.
    Settings path in step 3. <!-- source: src/lib/audio/mic-refusal.ts — a dismissed prompt and an unreadable permission state both map to the same indeterminate message; a confirmed device-level block gets its own distinct message (#203, closed) -->
 5. **Show them the menu buttons before they need them.** Everything in
    this app is opened by a picture, never a word, and there are two pictures
-   that open a menu (plus the gear on the Books screen, below):
+   that open a menu:
    - **⋮** (three dots in a column) — on a book, a chapter, or a segment,
      and in the top corner of the recorder. It opens that one item's own
      actions: rename it, delete it, mark a segment done, and so on. The
@@ -264,17 +264,15 @@ default, the text there says to keep using it.
      "finished" for the same state. <!-- source: src/lib/strings.ts tileFinished ("Done", D17 #949), tileErase ("Reset", #1220), eraseSegment ("Reset segment and start over"), enterEdit ("Edit recording", the scissors), storageLow ("Mark segments finished ..."); src/components/segment-row.tsx; not device-verified; George round 1 P2-1 on PR #1297 -->
 
    - **≡** (three stacked lines) — only in the top corner of the Books screen.
-     It opens the app's menu: About, Templates, and the problem report while
-     the problem log holds an entry (§5). No recording is needed for that, and
-     clearing the log removes the report. Rename and delete stay on the
-     item's **⋮**.
-   - **The gear** — also only in the Books header, beside **≡**. It opens
-     Settings (§3, "What is new in 1.2"). Settings is no longer in the **≡**
-     menu.
+     It opens the app's menu: **Settings** (a gear tile), Templates and
+     About, and above them the problem report while the problem log holds an
+     entry (§5). No recording is needed for that, and clearing the log
+     removes the report. Rename and delete stay on the item's **⋮**. Since
+     1.3.0 Settings is that tile; in 1.2 it was a gear in the Books header.
 
    Point this out once, early: a participant who has only ever seen one of
    the glyphs will otherwise tap the wrong one and conclude nothing is
-   there. <!-- source: src/components/books-screen.tsx on origin/staging (header: the gear Control, strings.settingsOpen, then the ≡ Control; the global Menu holds FailureLogPanel while the log is non-empty, then the About and Templates tiles; SettingsPanel is its own panel); src/components/menu.tsx (hamburger prop docblock); src/components/recorder.tsx (recorderMenuOpen icon="more", #1225); src/components/books-screen.tsx (bookMenuOpen icon="more"); src/components/segments-screen.tsx (chapterMenuOpen icon="more"); src/components/segment-row.tsx (segmentMenu icon="more"); gh PR #683 (Part of #589), decided by the dev lead 2026-09-23: "please use kebab on objects and hamburger menu for global" (https://github.com/unfoldingWord/tc-mobile/pull/683#issuecomment-5787553352) -->
+   there. <!-- source: src/components/books-screen.tsx on origin/staging (header: the ≡ Control only; the global Menu holds FailureLogPanel while the log is non-empty, then the Settings tile (icon gear, strings.settingsOpen, #1871/#1878), the Templates tile and the About tile; SettingsPanel is its own panel); src/components/menu.tsx (hamburger prop docblock); src/components/recorder.tsx (recorderMenuOpen icon="more", #1225); src/components/books-screen.tsx (bookMenuOpen icon="more"); src/components/segments-screen.tsx (chapterMenuOpen icon="more"); src/components/segment-row.tsx (segmentMenu icon="more"); gh PR #683 (Part of #589), decided by the dev lead 2026-09-23: "please use kebab on objects and hamburger menu for global" (https://github.com/unfoldingWord/tc-mobile/pull/683#issuecomment-5787553352) -->
 
 ## 3. During the training
 
@@ -519,9 +517,9 @@ to 14, so 1.0.1 and 1.1.x are both older than 1.2.2's schema; DB_VERSION = 14 in
 src/lib/storage/db.ts on origin/staging); docs/progress_tracker.md 2026-11-02
 (evening) to 2026-11-03 (#1464, Android only; the iPhone row is open) -->
 
-- **A Settings screen.** A gear in the Books header opens it. It holds the light
+- **A Settings screen.** In 1.2 a gear in the Books header opens it; since 1.3.0 it is the Settings tile (a gear) in the Books **≡** menu (#1878). It holds the light
   and dark choice, "Always show chapter numbers", and "Even out the volume when
-  done". <!-- source: tester-build-v1.2.2 notes, "Settings"; src/lib/strings.ts settingsOpen, settingsChapterNumbers, settingsNormalizeOnFinished -->
+  done". <!-- source: tester-build-v1.2.2 notes, "Settings"; src/lib/strings.ts settingsOpen, settingsChapterNumbers, settingsNormalizeOnFinished; the 1.3.0 path: src/components/books-screen.tsx (the Settings Tile, icon "gear", in the global Menu, #1871) and #1878, whose merge commit is an ancestor of tester-build-v1.3.0 and not of tester-build-v1.2.2 -->
 - **Even out the volume when done is off until someone turns it on.** With it
   on, marking a segment Done evens out its loudness before the MP3 is made, and
   that cannot be undone for that segment. Nobody has listened to the result on
@@ -578,7 +576,7 @@ src/lib/storage/db.ts on origin/staging); docs/progress_tracker.md 2026-11-02
   1.3.0 it waits for 30 seconds of it, not a few, and then shows a calm notice
   that the recording stopped and what was recorded is saved; the next Record
   clears it (#1972, #1986). Write down any time it stops a recording while
-  someone was speaking or pausing (§5, `recorder-capture-stalled`). <!-- source: tester-build-v1.2.2 notes ("Changed"); src/lib/audio/capture-silence.ts (isDigitalSilence: every sample exactly zero; CAPTURE_SILENCE_MS; CAPTURE_SILENCE_MS = 30_000 since #1976); #1972 (an Android phone read a quiet room as exact zeros); #1988 (the info-tone notice, not run on a phone); §5 -->
+  someone was speaking, or in a pause shorter than about 30 seconds (§5, `recorder-capture-stalled`). <!-- source: tester-build-v1.2.2 notes ("Changed"); src/lib/audio/capture-silence.ts (isDigitalSilence: every sample exactly zero; CAPTURE_SILENCE_MS; CAPTURE_SILENCE_MS = 30_000 since #1976); #1972 (an Android phone read a quiet room as exact zeros); #1988 (the info-tone notice, not run on a phone); §5 -->
 - **A recording waiting at launch is saved quietly.** If the app closed while a
   recording was waiting to be saved, the next launch saves it, with no screen,
   if its saved copy is intact. It writes one line in the problem record that
