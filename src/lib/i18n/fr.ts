@@ -285,7 +285,7 @@ export const table: Partial<Strings> & ThisType<Strings> = {
   // Sharing
   shareChapter: "Partager le chapitre",
   shareChapterUnconfirmed:
-    "Partager le chapitre. Ce téléphone ne peut pas savoir si le dernier partage est arrivé. Sinon, touchez pour partager à nouveau.",
+    "Partager le chapitre. Ce téléphone ne peut pas savoir si le dernier partage est arrivé. S'il n'est pas arrivé, touchez pour partager à nouveau.",
   shareSend: "Partager maintenant",
   sharePreparing: "Préparation du chapitre à partager.",
   shareHandingOver: "Ouverture du menu de partage du téléphone.",
@@ -318,7 +318,7 @@ export const table: Partial<Strings> & ThisType<Strings> = {
   bookMenuTitle: "Livre",
   shareBook: "Partager le livre",
   shareBookUnconfirmed:
-    "Partager le livre. Ce téléphone ne peut pas savoir si le dernier partage est arrivé. Sinon, touchez pour partager à nouveau.",
+    "Partager le livre. Ce téléphone ne peut pas savoir si le dernier partage est arrivé. S'il n'est pas arrivé, touchez pour partager à nouveau.",
   shareBookPreparing: "Préparation du livre à partager.",
   exportProject: "Exporter le projet",
   tileExport: "Exporter",
@@ -519,7 +519,7 @@ export const table: Partial<Strings> & ThisType<Strings> = {
   storageShareSoon: "Partagez votre travail bientôt",
   shareAll: "Partager votre travail",
   shareAllUnconfirmed:
-    "Partager votre travail. Ce téléphone ne peut pas savoir si le dernier partage est arrivé. Sinon, touchez pour partager à nouveau.",
+    "Partager votre travail. Ce téléphone ne peut pas savoir si le dernier partage est arrivé. S'il n'est pas arrivé, touchez pour partager à nouveau.",
   shareAllPreparing: "Préparation de votre travail à partager.",
   shareAllNothing: "Enregistrez un segment avant de partager votre travail.",
   shareAllFailed: "Votre travail n'a pas pu être partagé. Réessayez.",
@@ -591,7 +591,7 @@ export const table: Partial<Strings> & ThisType<Strings> = {
   failuresTeach: "Envoyez ceci à votre aide si quelque chose ne marche pas.",
   shareFailureLog: "Envoyer le rapport de problèmes",
   shareFailureLogUnconfirmed:
-    "Envoyer le rapport de problèmes. Ce téléphone ne peut pas savoir si le dernier envoi est arrivé. Sinon, touchez pour envoyer à nouveau.",
+    "Envoyer le rapport de problèmes. Ce téléphone ne peut pas savoir si le dernier envoi est arrivé. S'il n'est pas arrivé, touchez pour envoyer à nouveau.",
   shareFailureLogPreparing: "Préparation du rapport de problèmes.",
   shareFailureLogNothing: "Il n'y a rien à envoyer pour l'instant.",
   shareFailureLogFailed:

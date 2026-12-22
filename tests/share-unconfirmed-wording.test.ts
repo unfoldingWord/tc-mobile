@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest";
 
 import { LOCALE_OVERRIDES } from "@/lib/i18n/locales";
+import { PENDING } from "@/lib/i18n/pending";
 import { stringsEn } from "@/lib/strings";
 
 /**
@@ -46,11 +47,19 @@ describe("the unconfirmed Share labels (#1975)", () => {
   // one shared sentence, so a screen-reader user hears which control it is.
   for (const [tag, table] of Object.entries(LOCALE_OVERRIDES)) {
     it(`${tag}: each label starts with its control's own name`, () => {
+      // Fails closed (George R1 on #2026): a missing entry fails here unless
+      // pending.ts lets this language still be waiting for it.
+      const pending = PENDING[tag] ?? [];
+      const waiting = (k: string) => pending === "all" || pending.includes(k);
       for (const [key, base] of KEYS) {
+        if (waiting(key) || waiting(base)) continue;
         const label = table[key];
         const name = table[base];
-        if (typeof label !== "string" || typeof name !== "string") continue;
-        expect(label.startsWith(name), `${tag}.${key}`).toBe(true);
+        expect(typeof name, `${tag}.${base}`).toBe("string");
+        expect(typeof label, `${tag}.${key}`).toBe("string");
+        expect(String(label).startsWith(String(name)), `${tag}.${key}`).toBe(
+          true
+        );
       }
     });
   }
