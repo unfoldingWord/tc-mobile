@@ -606,7 +606,10 @@ describe("the recorder hook: capture goes silent with no event (R13)", () => {
     await act(async () => {
       again = await ref.current!.recorder.stop();
     });
-    expect(again?.silenceSealed).toBeUndefined();
+    // A real result, so the flag read below cannot pass on a missing one
+    // (George R1 on #2022).
+    expect(again).toBeDefined();
+    expect(again!.silenceSealed).toBeUndefined();
   });
 
   // Only `start`'s clear runs here: the sealed take is cancelled, so no stop
