@@ -157,10 +157,30 @@ describe("the Books ≡ failure marker", () => {
     expect(alertMark(button)).not.toBeNull();
 
     await openMenu();
-    const panelCount = [...document.querySelectorAll("span")].filter(
-      (s) => s.textContent === strings.failuresMarker(6)
+    // Scoped to the menu dialog ≡ opened (George R1 on #2019), and read as
+    // its text, so a count nested in more markup still reads the same.
+    const dialogs = [...document.querySelectorAll('[role="dialog"]')];
+    expect(dialogs, "the menu ≡ opened").toHaveLength(1);
+    const text = dialogs[0]!.textContent ?? "";
+    expect(text).toContain(strings.failuresMarker(6));
+    expect(text).not.toContain(strings.failuresMarker(3));
+  });
+
+  // The counts agreeing anyway: one real failure, nothing else. ≡ still
+  // speaks the report's count, in the singular (George R1 on #2019).
+  it("one real failure and nothing else: ≡ speaks the report's single count", async () => {
+    counts.total = 1;
+    counts.marked = 1;
+    await mountBooks();
+
+    const button = menuButton();
+    expect(button.getAttribute("aria-label")).toBe(
+      strings.menuOpenWithFailures(1)
     );
-    expect(panelCount, "the panel's count line").toHaveLength(1);
+    expect(button.getAttribute("aria-label")).toBe(
+      "Open menu. 1 problem recorded."
+    );
+    expect(alertMark(button)).not.toBeNull();
   });
 
   it("an empty log shows neither the mark nor the report", async () => {
