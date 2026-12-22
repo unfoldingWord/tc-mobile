@@ -33,6 +33,9 @@ import { filenameSafe } from "@/lib/utils";
  *   "kung hindi pa rin ito mabuksan" (if it still won't open, #1933); the
  *   reset clause must read as a fallback after trying again, not as a second
  *   choice beside it.
+ * - The four `…Unconfirmed` Share labels (#1975) say "Hindi matiyak ng
+ *   teleponong ito kung nakarating…" (this phone can't be sure whether… it
+ *   arrived). They must read as "we don't know", not as a failure.
  *
  * Register: buttons and labels are the short command a phone's own menus use
  * ("I-record", "Ibahagi"); sentences that speak to the person are plain and
@@ -311,7 +314,7 @@ export const table: Partial<Strings> & ThisType<Strings> = {
   // Sharing
   shareChapter: "Ibahagi ang kabanata",
   shareChapterUnconfirmed:
-    "Ibahagi ang kabanata. Hindi pa nakumpirma ang huling subok: i-tap para subukan muli.",
+    "Ibahagi ang kabanata. Hindi matiyak ng teleponong ito kung nakarating ang huling ibinahagi. Kung hindi, i-tap para ibahagi muli.",
   shareSend: "Ibahagi na ngayon",
   sharePreparing: "Inihahanda ang kabanata para ibahagi.",
   shareHandingOver: "Binubuksan ang share menu ng telepono.",
@@ -342,7 +345,7 @@ export const table: Partial<Strings> & ThisType<Strings> = {
   bookMenuTitle: "Aklat",
   shareBook: "Ibahagi ang aklat",
   shareBookUnconfirmed:
-    "Ibahagi ang aklat. Hindi pa nakumpirma ang huling subok: i-tap para subukan muli.",
+    "Ibahagi ang aklat. Hindi matiyak ng teleponong ito kung nakarating ang huling ibinahagi. Kung hindi, i-tap para ibahagi muli.",
   shareBookPreparing: "Inihahanda ang aklat para ibahagi.",
   exportProject: "I-export ang proyekto",
   tileExport: "I-export",
@@ -541,7 +544,7 @@ export const table: Partial<Strings> & ThisType<Strings> = {
   storageShareSoon: "Ibahagi agad ang gawa mo",
   shareAll: "Ibahagi ang gawa mo",
   shareAllUnconfirmed:
-    "Ibahagi ang gawa mo. Hindi pa nakumpirma ang huling subok: i-tap para subukan muli.",
+    "Ibahagi ang gawa mo. Hindi matiyak ng teleponong ito kung nakarating ang huling ibinahagi. Kung hindi, i-tap para ibahagi muli.",
   shareAllPreparing: "Inihahanda ang gawa mo para ibahagi.",
   shareAllNothing: "Mag-record ng isang bahagi bago ibahagi ang gawa mo.",
   shareAllFailed: "Hindi maibahagi ang gawa mo. Subukan muli.",
@@ -609,7 +612,7 @@ export const table: Partial<Strings> & ThisType<Strings> = {
   failuresTeach: "Ipadala ito sa tumutulong sa iyo kung may hindi gumagana.",
   shareFailureLog: "Ipadala ang ulat ng problema",
   shareFailureLogUnconfirmed:
-    "Ipadala ang ulat ng problema. Hindi pa nakumpirma ang huling subok: i-tap para subukan muli.",
+    "Ipadala ang ulat ng problema. Hindi matiyak ng teleponong ito kung nakarating ang huling ipinadala. Kung hindi, i-tap para ipadala muli.",
   shareFailureLogPreparing: "Inihahanda ang ulat ng problema.",
   shareFailureLogNothing: "Walang maipapadala sa ngayon.",
   shareFailureLogFailed: "Hindi maipadala ang ulat ng problema. Subukan muli.",

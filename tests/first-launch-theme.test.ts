@@ -161,9 +161,16 @@ describe("the first-launch theme through the hook (#1999)", () => {
     await seedSchema9();
     const { db: dbModule, theme } = await fresh();
     const seen: Array<string | null> = [];
-    const observer = new MutationObserver(() => seen.push(shown()));
+    // Every record's old value plus the value after each batch (#2007, George
+    // on #2006): a light -> dark flip inside one batch would otherwise show
+    // only its final "dark".
+    const observer = new MutationObserver((records) => {
+      for (const record of records) seen.push(record.oldValue);
+      seen.push(shown());
+    });
     observer.observe(document.documentElement, {
       attributes: true,
+      attributeOldValue: true,
       attributeFilter: ["data-theme"],
     });
     theme.installStoredTheme();
@@ -243,6 +250,39 @@ describe("the first-launch theme through the hook (#1999)", () => {
     expect(stored()).toBeNull();
     await act(async () => root.unmount());
     vi.unstubAllGlobals();
+  });
+
+  // #2007 (George on #2006): the write itself failing after the decision. The
+  // spy stays in place across the open, so the decision's own `setItem` is the
+  // one that throws. The screen still shows light for this launch, nothing is
+  // stored or reported, and nothing escapes as an unhandled rejection.
+  it("a fresh install whose write throws still shows light, and stores and reports nothing", async () => {
+    const { db: dbModule, theme } = await fresh();
+    theme.installStoredTheme();
+    // Only the theme key throws (George R1 on #2020), so an unrelated write
+    // during the open cannot share this failure.
+    const realSetItem = Storage.prototype.setItem;
+    const setItem = vi
+      .spyOn(Storage.prototype, "setItem")
+      .mockImplementation(function (this: Storage, key, value) {
+        if (key === THEME_STORAGE_KEY) throw new Error("quota");
+        realSetItem.call(this, key, value);
+      });
+    const rejections: unknown[] = [];
+    const onRejection = (reason: unknown) => rejections.push(reason);
+    process.on("unhandledRejection", onRejection);
+    try {
+      await dbModule.getDb();
+      await vi.waitFor(() => expect(shown()).toBe("light"));
+      await new Promise((r) => setTimeout(r, 0));
+      expect(setItem).toHaveBeenCalledWith(THEME_STORAGE_KEY, "light");
+    } finally {
+      process.off("unhandledRejection", onRejection);
+      setItem.mockRestore();
+    }
+    expect(stored()).toBeNull();
+    expect(reportFailure).not.toHaveBeenCalled();
+    expect(rejections).toEqual([]);
   });
 
   it("decides nothing when the stored theme cannot be read", async () => {

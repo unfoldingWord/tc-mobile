@@ -271,7 +271,8 @@ export const table: Partial<Strings> & ThisType<Strings> = {
 
   // Sharing
   shareChapter: "分享这一章",
-  shareChapterUnconfirmed: "分享这一章。上次尝试未得到确认，点一下可重试。",
+  shareChapterUnconfirmed:
+    "分享这一章。这部手机无法知道上次分享是否送达。如果没有，点一下可再次分享。",
   shareSend: "现在分享",
   sharePreparing: "正在准备要分享的这一章。",
   shareHandingOver: "正在打开手机的“分享”菜单。",
@@ -294,7 +295,8 @@ export const table: Partial<Strings> & ThisType<Strings> = {
   bookMenuOpen: (book: string): string => `“${book}”的更多操作`,
   bookMenuTitle: "书",
   shareBook: "分享这本书",
-  shareBookUnconfirmed: "分享这本书。上次尝试未得到确认，点一下可重试。",
+  shareBookUnconfirmed:
+    "分享这本书。这部手机无法知道上次分享是否送达。如果没有，点一下可再次分享。",
   shareBookPreparing: "正在准备要分享的这本书。",
   licenceAskTitle: "这本书的许可证",
   licenceAskLead: "谁可以分享这些录音？这本书只需选择一次。",
@@ -469,7 +471,8 @@ export const table: Partial<Strings> & ThisType<Strings> = {
     "这部手机几乎没有空间了，新的录音可能无法保存。请把段落标记为完成，或先分享作品再删除。",
   storageShareSoon: "请尽快分享作品",
   shareAll: "分享你的作品",
-  shareAllUnconfirmed: "分享你的作品。上次尝试未得到确认，点一下可重试。",
+  shareAllUnconfirmed:
+    "分享你的作品。这部手机无法知道上次分享是否送达。如果没有，点一下可再次分享。",
   shareAllPreparing: "正在准备要分享的作品。",
   shareAllNothing: "分享作品之前，请先录一个段落。",
   shareAllFailed: "未能分享你的作品。请重试。",
@@ -520,7 +523,7 @@ export const table: Partial<Strings> & ThisType<Strings> = {
   failuresTeach: "如果有东西出了问题，请把这个发给帮助你的人。",
   shareFailureLog: "发送问题报告",
   shareFailureLogUnconfirmed:
-    "发送问题报告。上次尝试未得到确认，点一下可重试。",
+    "发送问题报告。这部手机无法知道上次发送是否送达。如果没有，点一下可再次发送。",
   shareFailureLogPreparing: "正在准备问题报告。",
   shareFailureLogNothing: "现在没有可发送的内容。",
   shareFailureLogFailed: "未能发送问题报告。请重试。",

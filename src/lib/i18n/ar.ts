@@ -297,7 +297,7 @@ export const table: Partial<Strings> & ThisType<Strings> = {
   // Sharing
   shareChapter: "مشاركة الفصل",
   shareChapterUnconfirmed:
-    "مشاركة الفصل. لم تُؤكَّد المحاولة الأخيرة: اضغط للمحاولة مرة أخرى.",
+    "مشاركة الفصل. لا يستطيع هذا الهاتف معرفة ما إذا وصلت المشاركة الأخيرة. إن لم تصل، اضغط للمشاركة مرة أخرى.",
   shareSend: "المشاركة الآن",
   sharePreparing: "جارٍ تجهيز الفصل للمشاركة.",
   shareHandingOver: "جارٍ فتح قائمة المشاركة في الهاتف.",
@@ -329,7 +329,7 @@ export const table: Partial<Strings> & ThisType<Strings> = {
   bookMenuTitle: "الكتاب",
   shareBook: "مشاركة الكتاب",
   shareBookUnconfirmed:
-    "مشاركة الكتاب. لم تُؤكَّد المحاولة الأخيرة: اضغط للمحاولة مرة أخرى.",
+    "مشاركة الكتاب. لا يستطيع هذا الهاتف معرفة ما إذا وصلت المشاركة الأخيرة. إن لم تصل، اضغط للمشاركة مرة أخرى.",
   shareBookPreparing: "جارٍ تجهيز الكتاب للمشاركة.",
   exportProject: "تصدير المشروع",
   tileExport: "تصدير",
@@ -528,7 +528,7 @@ export const table: Partial<Strings> & ThisType<Strings> = {
   storageShareSoon: "شارك عملك قريبًا",
   shareAll: "مشاركة عملك",
   shareAllUnconfirmed:
-    "مشاركة عملك. لم تُؤكَّد المحاولة الأخيرة: اضغط للمحاولة مرة أخرى.",
+    "مشاركة عملك. لا يستطيع هذا الهاتف معرفة ما إذا وصلت المشاركة الأخيرة. إن لم تصل، اضغط للمشاركة مرة أخرى.",
   shareAllPreparing: "جارٍ تجهيز عملك للمشاركة.",
   shareAllNothing: "سجّل مقطعًا قبل مشاركة عملك.",
   shareAllFailed: "تعذّرت مشاركة عملك. حاول مرة أخرى.",
@@ -592,7 +592,7 @@ export const table: Partial<Strings> & ThisType<Strings> = {
   failuresTeach: "أرسل هذا إلى مساعدك إذا كان هناك شيء لا يعمل.",
   shareFailureLog: "إرسال تقرير المشاكل",
   shareFailureLogUnconfirmed:
-    "إرسال تقرير المشاكل. لم تُؤكَّد المحاولة الأخيرة: اضغط للمحاولة مرة أخرى.",
+    "إرسال تقرير المشاكل. لا يستطيع هذا الهاتف معرفة ما إذا وصل الإرسال الأخير. إن لم يصل، اضغط للإرسال مرة أخرى.",
   shareFailureLogPreparing: "جارٍ تجهيز تقرير المشاكل.",
   shareFailureLogNothing: "لا يوجد ما يُرسَل الآن.",
   shareFailureLogFailed: "تعذّر إرسال تقرير المشاكل. حاول مرة أخرى.",

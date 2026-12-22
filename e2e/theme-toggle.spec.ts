@@ -217,11 +217,15 @@ test.describe("the first-launch theme (#1999)", () => {
       (window as unknown as { __seenThemes: typeof seen }).__seenThemes = seen;
       // Observes the document, not `<html>`: an init script can run before
       // the root element exists.
-      new MutationObserver(() =>
-        seen.push(document.documentElement.getAttribute("data-theme"))
-      ).observe(document, {
+      // Each record's old value plus the value after each batch (#2007): a
+      // flip that lands and is undone inside one batch is still recorded.
+      new MutationObserver((records) => {
+        for (const record of records) seen.push(record.oldValue);
+        seen.push(document.documentElement.getAttribute("data-theme"));
+      }).observe(document, {
         subtree: true,
         attributes: true,
+        attributeOldValue: true,
         attributeFilter: ["data-theme"],
       });
     });

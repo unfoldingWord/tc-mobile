@@ -806,9 +806,12 @@ export function SegmentRow({
                   }}
                 />
               )}
-              {/* Delete is offered whenever the screen passes a handler (a
-                  template book passes none, #1979); otherwise unconditional: reachable on a never-recorded row,
-                  unlike Clear just before it (#590's own field-tester ask).
+              {/* Delete is present exactly when the screen passes a handler.
+                  The screen omits it for a segment a template made
+                  (`fromTemplate`, #1979) and passes it for a user-added
+                  segment and for every segment of a hand-made book. It does
+                  not depend on a recording: reachable on a never-recorded
+                  row, unlike Clear just before it (#590's own field-tester ask).
                   Last in both rows. On the 3-tile (no-clip) row the spacer
                   above pushes it to the far end; on the 4-tile (hasClip) row
                   there is no spacer and it follows Clear. */}

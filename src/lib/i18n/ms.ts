@@ -278,7 +278,7 @@ export const table: Partial<Strings> & ThisType<Strings> = {
   // Sharing
   shareChapter: "Kongsi bab",
   shareChapterUnconfirmed:
-    "Kongsi bab. Cubaan terakhir belum disahkan: ketik untuk cuba lagi.",
+    "Kongsi bab. Telefon ini tidak dapat memastikan sama ada perkongsian terakhir sampai. Jika tidak, ketik untuk kongsi lagi.",
   shareSend: "Kongsi sekarang",
   sharePreparing: "Menyediakan bab untuk dikongsi.",
   shareHandingOver: "Membuka menu perkongsian telefon.",
@@ -303,7 +303,7 @@ export const table: Partial<Strings> & ThisType<Strings> = {
   bookMenuTitle: "Buku",
   shareBook: "Kongsi buku",
   shareBookUnconfirmed:
-    "Kongsi buku. Cubaan terakhir belum disahkan: ketik untuk cuba lagi.",
+    "Kongsi buku. Telefon ini tidak dapat memastikan sama ada perkongsian terakhir sampai. Jika tidak, ketik untuk kongsi lagi.",
   shareBookPreparing: "Menyediakan buku untuk dikongsi.",
   exportProject: "Eksport projek",
   tileExport: "Eksport",
@@ -486,7 +486,7 @@ export const table: Partial<Strings> & ThisType<Strings> = {
   storageShareSoon: "Kongsi kerja anda segera",
   shareAll: "Kongsi kerja anda",
   shareAllUnconfirmed:
-    "Kongsi kerja anda. Cubaan terakhir belum disahkan: ketik untuk cuba lagi.",
+    "Kongsi kerja anda. Telefon ini tidak dapat memastikan sama ada perkongsian terakhir sampai. Jika tidak, ketik untuk kongsi lagi.",
   shareAllPreparing: "Menyediakan kerja anda untuk dikongsi.",
   shareAllNothing: "Rakam satu bahagian sebelum mengongsi kerja anda.",
   shareAllFailed: "Kerja anda tidak dapat dikongsi. Cuba lagi.",
@@ -542,7 +542,7 @@ export const table: Partial<Strings> & ThisType<Strings> = {
     "Hantar ini kepada pembantu anda jika ada yang tidak berfungsi.",
   shareFailureLog: "Hantar laporan masalah",
   shareFailureLogUnconfirmed:
-    "Hantar laporan masalah. Cubaan terakhir belum disahkan: ketik untuk cuba lagi.",
+    "Hantar laporan masalah. Telefon ini tidak dapat memastikan sama ada hantaran terakhir sampai. Jika tidak, ketik untuk hantar lagi.",
   shareFailureLogPreparing: "Menyediakan laporan masalah.",
   shareFailureLogNothing: "Tiada apa-apa untuk dihantar buat masa ini.",
   shareFailureLogFailed: "Laporan masalah tidak dapat dihantar. Cuba lagi.",

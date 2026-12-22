@@ -11,29 +11,14 @@ import type { BookId, ChapterId } from "@/types/domain";
 import type { BookCard } from "@/types/view";
 
 /**
- * #36 / Codex review at `723f4e24e`: opening About used to hide the global menu
- * with a bare `setMenuOpen(false)`, leaving the `books:global-menu` Back layer
- * registered while About — which had no layer of its own — showed on top. A
- * system Back then dismissed the hidden menu (a no-op) instead of the visible
- * panel, and a following Back at the Books floor could leave the app with About
- * still up. The fix gives About's two levels their own layers — the list is
- * `books:about`, an open licence text is `books:about-text` on top of it — and
- * routes `openAbout` through `closeGlobalMenu` so the menu's layer is dropped as
- * About's is pushed.
- *
- * This drives the same first defect this file guards by simulating a system
- * Back the way `hooks/use-nav-stack.ts` does: dismiss the top layer, then remove
- * it. The `#517` delete-guard test is the harness shape (react-dom + `act()` in
- * jsdom, `pushLayer`/`popLayer` captured into a Map).
- */
-
-/**
  * #2001: the build stamp lives in About, not on the Books screen, and the five
  * taps that open the tester phone check (#1009) moved with it. This mounts the
  * real `BooksScreen` with the real `BuildStamp`: the shelf renders no stamp,
  * About does, and five taps on About's stamp close About (a registered Back
  * layer, which `App` refuses to reveal over) and then call
- * `onRevealPhoneCheck`. The harness is `about-back-navigation.test.ts`'s.
+ * `onRevealPhoneCheck`. The harness is `about-back-navigation.test.ts`'s
+ * (react-dom + `act()` in jsdom, `pushLayer`/`popLayer` captured into a Map);
+ * that file's #36 Back-layer defect is guarded there, not here (#2007).
  */
 
 const bookId = "book-0000-4000-8000-000000000001" as BookId;

@@ -47,12 +47,12 @@ const uuid = (): string => crypto.randomUUID();
  * shelf is already showing. 1-based, and rendered as "Book 001" by the string
  * table, never here (#169).
  *
- * Pure, and the single definition of the slot — both callers go through it, so
- * the placeholder the New Book field is pre-filled with (the Books screen, off
- * the shelf it has already loaded) and the slot a blank confirm actually writes
- * ({@link createBook}) cannot drift (#314). The pre-fill is DISPLAY only: an
- * untouched field is confirmed as `""`, so the row that lands is always derived
- * inside the write transaction below, never from the rendered string.
+ * Pure, and the single definition of the slot. {@link createBook} and the
+ * template book's create (`template-book.ts`) both call it inside their own
+ * write transaction, so the slot a blank confirm takes is always derived from
+ * the shelf as it is at write time (#314). The New Book field is not filled
+ * from it: it starts empty with a "Book" hint (#2000), and an empty confirm is
+ * the unnamed book this slot numbers.
  *
  * **First unused, not `count + 1`** (#360). The count-based namer this replaces
  * assumed books are only ever added. Once a book can be deleted, deleting

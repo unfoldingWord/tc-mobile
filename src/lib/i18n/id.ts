@@ -265,7 +265,7 @@ export const table: Partial<Strings> & ThisType<Strings> = {
   // Sharing
   shareChapter: "Bagikan pasal",
   shareChapterUnconfirmed:
-    "Bagikan pasal. Percobaan terakhir belum terkonfirmasi: ketuk untuk mencoba lagi.",
+    "Bagikan pasal. Ponsel ini tidak bisa memastikan apakah yang terakhir dibagikan sudah sampai. Jika belum, ketuk untuk membagikan lagi.",
   shareSend: "Bagikan sekarang",
   sharePreparing: "Menyiapkan pasal untuk dibagikan.",
   shareHandingOver: "Membuka menu berbagi di ponsel.",
@@ -290,7 +290,7 @@ export const table: Partial<Strings> & ThisType<Strings> = {
   bookMenuTitle: "Buku",
   shareBook: "Bagikan buku",
   shareBookUnconfirmed:
-    "Bagikan buku. Percobaan terakhir belum terkonfirmasi: ketuk untuk mencoba lagi.",
+    "Bagikan buku. Ponsel ini tidak bisa memastikan apakah yang terakhir dibagikan sudah sampai. Jika belum, ketuk untuk membagikan lagi.",
   shareBookPreparing: "Menyiapkan buku untuk dibagikan.",
   exportProject: "Ekspor proyek",
   tileExport: "Ekspor",
@@ -473,7 +473,7 @@ export const table: Partial<Strings> & ThisType<Strings> = {
   storageShareSoon: "Bagikan pekerjaanmu segera",
   shareAll: "Bagikan pekerjaanmu",
   shareAllUnconfirmed:
-    "Bagikan pekerjaanmu. Percobaan terakhir belum terkonfirmasi: ketuk untuk mencoba lagi.",
+    "Bagikan pekerjaanmu. Ponsel ini tidak bisa memastikan apakah yang terakhir dibagikan sudah sampai. Jika belum, ketuk untuk membagikan lagi.",
   shareAllPreparing: "Menyiapkan pekerjaanmu untuk dibagikan.",
   shareAllNothing: "Rekam satu segmen sebelum membagikan pekerjaanmu.",
   shareAllFailed: "Pekerjaanmu tidak dapat dibagikan. Coba lagi.",
@@ -528,7 +528,7 @@ export const table: Partial<Strings> & ThisType<Strings> = {
   failuresTeach: "Kirim ini ke pendampingmu jika ada yang tidak berfungsi.",
   shareFailureLog: "Kirim laporan masalah",
   shareFailureLogUnconfirmed:
-    "Kirim laporan masalah. Percobaan terakhir belum terkonfirmasi: ketuk untuk mencoba lagi.",
+    "Kirim laporan masalah. Ponsel ini tidak bisa memastikan apakah kiriman terakhir sudah sampai. Jika belum, ketuk untuk mengirim lagi.",
   shareFailureLogPreparing: "Menyiapkan laporan masalah.",
   shareFailureLogNothing: "Tidak ada yang perlu dikirim saat ini.",
   shareFailureLogFailed: "Laporan masalah tidak dapat dikirim. Coba lagi.",

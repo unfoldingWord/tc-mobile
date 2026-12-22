@@ -290,7 +290,7 @@ export const table: Partial<Strings> & ThisType<Strings> = {
   // Sharing
   shareChapter: "Compartilhar capítulo",
   shareChapterUnconfirmed:
-    "Compartilhar capítulo. A última tentativa não foi confirmada: toque para tentar novamente.",
+    "Compartilhar capítulo. Este telefone não consegue saber se o último compartilhamento chegou. Se não chegou, toque para compartilhar de novo.",
   shareSend: "Compartilhar agora",
   sharePreparing: "Preparando o capítulo para compartilhar.",
   shareHandingOver: "Abrindo o menu de compartilhamento do celular.",
@@ -324,7 +324,7 @@ export const table: Partial<Strings> & ThisType<Strings> = {
   bookMenuTitle: "Livro",
   shareBook: "Compartilhar livro",
   shareBookUnconfirmed:
-    "Compartilhar livro. A última tentativa não foi confirmada: toque para tentar novamente.",
+    "Compartilhar livro. Este telefone não consegue saber se o último compartilhamento chegou. Se não chegou, toque para compartilhar de novo.",
   shareBookPreparing: "Preparando o livro para compartilhar.",
   exportProject: "Exportar projeto",
   tileExport: "Exportar",
@@ -524,7 +524,7 @@ export const table: Partial<Strings> & ThisType<Strings> = {
   storageShareSoon: "Compartilhe seu trabalho em breve",
   shareAll: "Compartilhar seu trabalho",
   shareAllUnconfirmed:
-    "Compartilhar seu trabalho. A última tentativa não foi confirmada: toque para tentar novamente.",
+    "Compartilhar seu trabalho. Este telefone não consegue saber se o último compartilhamento chegou. Se não chegou, toque para compartilhar de novo.",
   shareAllPreparing: "Preparando seu trabalho para compartilhar.",
   shareAllNothing: "Grave um segmento antes de compartilhar seu trabalho.",
   shareAllFailed:
@@ -597,7 +597,7 @@ export const table: Partial<Strings> & ThisType<Strings> = {
   failuresTeach: "Envie isto ao seu ajudante se algo não estiver funcionando.",
   shareFailureLog: "Enviar relatório de problemas",
   shareFailureLogUnconfirmed:
-    "Enviar relatório de problemas. A última tentativa não foi confirmada: toque para tentar novamente.",
+    "Enviar relatório de problemas. Este telefone não consegue saber se o último envio chegou. Se não chegou, toque para enviar de novo.",
   shareFailureLogPreparing: "Preparando o relatório de problemas.",
   shareFailureLogNothing: "Não há nada para enviar agora.",
   shareFailureLogFailed:
