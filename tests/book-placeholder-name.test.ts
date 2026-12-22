@@ -217,7 +217,11 @@ it("passes the hint word through as a real name when it is typed", async () => {
   await click(strings.newBook);
   await type(field()!, strings.newBookHint);
   await click(strings.createBook);
-  expect(mocks.createBook).toHaveBeenCalledExactlyOnceWith("Book", null);
+  // Whatever was typed, so a future copy change keeps the contract.
+  expect(mocks.createBook).toHaveBeenCalledExactlyOnceWith(
+    strings.newBookHint,
+    null
+  );
 });
 
 it("seeds the rename field with the placeholder an unnamed book shows", async () => {

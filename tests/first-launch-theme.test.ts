@@ -259,10 +259,14 @@ describe("the first-launch theme through the hook (#1999)", () => {
   it("a fresh install whose write throws still shows light, and stores and reports nothing", async () => {
     const { db: dbModule, theme } = await fresh();
     theme.installStoredTheme();
+    // Only the theme key throws (George R1 on #2020), so an unrelated write
+    // during the open cannot share this failure.
+    const realSetItem = Storage.prototype.setItem;
     const setItem = vi
       .spyOn(Storage.prototype, "setItem")
-      .mockImplementation(() => {
-        throw new Error("quota");
+      .mockImplementation(function (this: Storage, key, value) {
+        if (key === THEME_STORAGE_KEY) throw new Error("quota");
+        realSetItem.call(this, key, value);
       });
     const rejections: unknown[] = [];
     const onRejection = (reason: unknown) => rejections.push(reason);
