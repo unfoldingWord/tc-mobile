@@ -1,4 +1,9 @@
-import { Capacitor, SystemBars, SystemBarsStyle } from "@capacitor/core";
+import {
+  Capacitor,
+  registerPlugin,
+  SystemBars,
+  SystemBarsStyle,
+} from "@capacitor/core";
 
 import { reportFailure } from "./report-failure";
 import type { Theme } from "@/lib/theme";
@@ -35,7 +40,25 @@ import type { Theme } from "@/lib/theme";
  * every mount of the Books screen, and a call that fails every time would
  * otherwise fill the 50-row log and push out a failure a facilitator needs to
  * send.
+ *
+ * THE BACKGROUND BEHIND THE BARS (#2015). The style above sets only the bars'
+ * ICONS. On a WebView older than 140, Capacitor pads the web view clear of
+ * the bars, and the bar areas show the native window's background, which the
+ * activity's DayNight theme takes from the PHONE's day/night setting. #2015
+ * reports the result: the dark theme on a phone in light mode, with a light
+ * band at the top and the bottom. `WindowBackground` is the app's own plugin
+ * (`android/.../WindowBackgroundPlugin.java`): it paints that window in the
+ * app's floor colour for the theme. It is Android only; iOS has no
+ * implementation, so the call is skipped there. Its failures go to the same
+ * once-per-page row: the bars keep their previous look, as above.
  */
+interface WindowBackgroundPlugin {
+  set(options: { theme: Theme }): Promise<void>;
+}
+
+const WindowBackground =
+  registerPlugin<WindowBackgroundPlugin>("WindowBackground");
+
 let reported = false;
 
 export function applySystemBarsStyle(theme: Theme): void {
@@ -45,6 +68,12 @@ export function applySystemBarsStyle(theme: Theme): void {
   // app from starting over a cosmetic call.
   try {
     SystemBars.setStyle({ style: systemBarsStyleFor(theme) }).catch(reportOnce);
+  } catch (cause) {
+    reportOnce(cause);
+  }
+  if (Capacitor.getPlatform() !== "android") return;
+  try {
+    WindowBackground.set({ theme }).catch(reportOnce);
   } catch (cause) {
     reportOnce(cause);
   }

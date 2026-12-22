@@ -83,7 +83,8 @@ const RESUME_CONTEXTS: readonly string[] = [
  *   row cannot tell the two apart).
  * - `"system-bars-style"`: not a recorder-sheet row, but the same rule. The
  *   native shell could not restyle the phone's status and navigation bars to
- *   match the theme (#1973). The bars keep their previous style, nothing the
+ *   match the theme (#1973), or could not paint the window behind them in the
+ *   theme's floor colour on Android (#2015). The bars keep their previous style, nothing the
  *   person made is touched and the theme toggle still works; it is written
  *   once per page so a call that fails every time cannot fill the log.
  *
