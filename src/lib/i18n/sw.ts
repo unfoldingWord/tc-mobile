@@ -289,7 +289,7 @@ export const table: Partial<Strings> & ThisType<Strings> = {
   // Sharing
   shareChapter: "Shiriki sura",
   shareChapterUnconfirmed:
-    "Shiriki sura. Jaribio la mwisho halikuthibitishwa: gusa ili ujaribu tena.",
+    "Shiriki sura. Simu hii haiwezi kujua kama ulichoshiriki mara ya mwisho kilifika. Kama hakikufika, gusa ili ushiriki tena.",
   shareSend: "Shiriki sasa",
   sharePreparing: "Inaandaa sura ili ishirikiwe.",
   shareHandingOver: "Inafungua orodha ya kushiriki ya simu.",
@@ -320,7 +320,7 @@ export const table: Partial<Strings> & ThisType<Strings> = {
   bookMenuTitle: "Kitabu",
   shareBook: "Shiriki kitabu",
   shareBookUnconfirmed:
-    "Shiriki kitabu. Jaribio la mwisho halikuthibitishwa: gusa ili ujaribu tena.",
+    "Shiriki kitabu. Simu hii haiwezi kujua kama ulichoshiriki mara ya mwisho kilifika. Kama hakikufika, gusa ili ushiriki tena.",
   shareBookPreparing: "Inaandaa kitabu ili kishirikiwe.",
   exportProject: "Hamisha mradi",
   tileExport: "Hamisha",
@@ -515,7 +515,7 @@ export const table: Partial<Strings> & ThisType<Strings> = {
   storageShareSoon: "Shiriki kazi yako hivi karibuni",
   shareAll: "Shiriki kazi yako",
   shareAllUnconfirmed:
-    "Shiriki kazi yako. Jaribio la mwisho halikuthibitishwa: gusa ili ujaribu tena.",
+    "Shiriki kazi yako. Simu hii haiwezi kujua kama ulichoshiriki mara ya mwisho kilifika. Kama hakikufika, gusa ili ushiriki tena.",
   shareAllPreparing: "Inaandaa kazi yako ili ishirikiwe.",
   shareAllNothing: "Rekodi kipande kimoja kabla ya kushiriki kazi yako.",
   shareAllFailed: "Kazi yako haikuweza kushirikiwa. Jaribu tena.",
@@ -583,7 +583,7 @@ export const table: Partial<Strings> & ThisType<Strings> = {
   failuresTeach: "Tuma hii kwa msaidizi wako ikiwa kuna kitu hakifanyi kazi.",
   shareFailureLog: "Tuma ripoti ya tatizo",
   shareFailureLogUnconfirmed:
-    "Tuma ripoti ya tatizo. Jaribio la mwisho halikuthibitishwa: gusa ili ujaribu tena.",
+    "Tuma ripoti ya tatizo. Simu hii haiwezi kujua kama ulichotuma mara ya mwisho kilifika. Kama hakikufika, gusa ili utume tena.",
   shareFailureLogPreparing: "Inaandaa ripoti ya tatizo.",
   shareFailureLogNothing: "Hakuna cha kutuma kwa sasa.",
   shareFailureLogFailed: "Ripoti ya tatizo haikuweza kutumwa. Jaribu tena.",

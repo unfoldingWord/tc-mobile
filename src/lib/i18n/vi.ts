@@ -265,7 +265,7 @@ export const table: Partial<Strings> & ThisType<Strings> = {
   // Sharing
   shareChapter: "Chia sẻ chương",
   shareChapterUnconfirmed:
-    "Chia sẻ chương. Lần thử trước chưa được xác nhận: chạm để thử lại.",
+    "Chia sẻ chương. Điện thoại này không biết lần chia sẻ trước có đến nơi không. Nếu chưa, chạm để chia sẻ lại.",
   shareSend: "Chia sẻ ngay",
   sharePreparing: "Đang chuẩn bị chương để chia sẻ.",
   shareHandingOver: "Đang mở bảng chia sẻ của điện thoại.",
@@ -290,7 +290,7 @@ export const table: Partial<Strings> & ThisType<Strings> = {
   bookMenuTitle: "Sách",
   shareBook: "Chia sẻ sách",
   shareBookUnconfirmed:
-    "Chia sẻ sách. Lần thử trước chưa được xác nhận: chạm để thử lại.",
+    "Chia sẻ sách. Điện thoại này không biết lần chia sẻ trước có đến nơi không. Nếu chưa, chạm để chia sẻ lại.",
   shareBookPreparing: "Đang chuẩn bị sách để chia sẻ.",
   exportProject: "Xuất dự án",
   tileExport: "Xuất",
@@ -473,7 +473,7 @@ export const table: Partial<Strings> & ThisType<Strings> = {
   storageShareSoon: "Hãy sớm chia sẻ phần việc của bạn",
   shareAll: "Chia sẻ phần việc của bạn",
   shareAllUnconfirmed:
-    "Chia sẻ phần việc của bạn. Lần thử trước chưa được xác nhận: chạm để thử lại.",
+    "Chia sẻ phần việc của bạn. Điện thoại này không biết lần chia sẻ trước có đến nơi không. Nếu chưa, chạm để chia sẻ lại.",
   shareAllPreparing: "Đang chuẩn bị phần việc của bạn để chia sẻ.",
   shareAllNothing: "Hãy ghi âm một đoạn trước khi chia sẻ phần việc của bạn.",
   shareAllFailed: "Không chia sẻ được phần việc của bạn. Hãy thử lại.",
@@ -529,7 +529,7 @@ export const table: Partial<Strings> & ThisType<Strings> = {
     "Hãy gửi báo cáo này cho người hướng dẫn của bạn nếu có gì không hoạt động.",
   shareFailureLog: "Gửi báo cáo sự cố",
   shareFailureLogUnconfirmed:
-    "Gửi báo cáo sự cố. Lần thử trước chưa được xác nhận: chạm để thử lại.",
+    "Gửi báo cáo sự cố. Điện thoại này không biết lần gửi trước có đến nơi không. Nếu chưa, chạm để gửi lại.",
   shareFailureLogPreparing: "Đang chuẩn bị báo cáo sự cố.",
   shareFailureLogNothing: "Hiện không có gì để gửi.",
   shareFailureLogFailed: "Không gửi được báo cáo sự cố. Hãy thử lại.",
