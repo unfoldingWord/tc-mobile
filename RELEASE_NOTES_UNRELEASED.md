@@ -20,6 +20,10 @@ its body and empties it.
 
 ## Fixed
 
+- Android: the strips behind the phone's status bar and navigation bar now
+  follow the app's light or dark theme, instead of the phone's own setting.
+  On some phones the dark theme showed a light band at the top and the
+  bottom of the screen (#2015).
 - The Books menu button (≡) now says the same number of problems as the problem report it opens. Before, the button could say 3 while the report said 6 (#1975).
 
 ## Removed
