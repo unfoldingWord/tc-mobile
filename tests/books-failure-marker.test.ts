@@ -142,16 +142,25 @@ describe("the Books ≡ failure marker", () => {
     expect(reportControl(), "the problem report's Send").toBeDefined();
   });
 
-  it("a take-cap row plus a real failure marks ≡ with the real failure's count", async () => {
-    counts.total = 2;
-    counts.marked = 1;
+  // #1975: on a device run ≡ said "3 problems recorded" over a panel reading
+  // "6 problems recorded". A real failure decides WHETHER ≡ is marked; the
+  // number it speaks is the panel's, so the two never disagree.
+  it("a take-cap row plus a real failure marks ≡, and its name speaks the report's count", async () => {
+    counts.total = 6;
+    counts.marked = 3;
     await mountBooks();
 
     const button = menuButton();
     expect(button.getAttribute("aria-label")).toBe(
-      strings.menuOpenWithFailures(1)
+      strings.menuOpenWithFailures(6)
     );
     expect(alertMark(button)).not.toBeNull();
+
+    await openMenu();
+    const panelCount = [...document.querySelectorAll("span")].filter(
+      (s) => s.textContent === strings.failuresMarker(6)
+    );
+    expect(panelCount, "the panel's count line").toHaveLength(1);
   });
 
   it("an empty log shows neither the mark nor the report", async () => {
