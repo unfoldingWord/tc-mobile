@@ -97,26 +97,37 @@ test("a tap on Play just after the ≡ sheet is flicked closed starts playback (
   expect(grip, "the grip is not laid out").not.toBeNull();
   const gripY = grip!.y + grip!.height / 2;
   expect(playY - gripY).toBeGreaterThan(100);
+  // The flick starts at Play's x on the grip's row. If a layout change ever
+  // moves Play out from under the grip, say so here, rather than as "the
+  // sheet did not close" further down (#1971, George on #1978).
+  expect(x, "Play's x is left of the grip").toBeGreaterThanOrEqual(grip!.x);
+  expect(x, "Play's x is right of the grip").toBeLessThanOrEqual(
+    grip!.x + grip!.width
+  );
 
   // Flick the grip straight down and let go over Play.
   const cdp = await page.context().newCDPSession(page);
-  await touch(cdp, "touchStart", { x, y: gripY });
-  const steps = 10;
-  for (let i = 1; i <= steps; i++) {
-    await touch(cdp, "touchMove", {
-      x,
-      y: gripY + ((playY - gripY) * i) / steps,
-    });
+  try {
+    await touch(cdp, "touchStart", { x, y: gripY });
+    const steps = 10;
+    for (let i = 1; i <= steps; i++) {
+      await touch(cdp, "touchMove", {
+        x,
+        y: gripY + ((playY - gripY) * i) / steps,
+      });
+    }
+    await touch(cdp, "touchEnd");
+    await expect(sheet).toHaveCount(0);
+
+    // The release over Play is not a tap on it.
+    await page.waitForTimeout(100);
+    await expect(playing).toHaveCount(0);
+
+    // A new tap, 100 ms after the release, is.
+    await touch(cdp, "touchStart", { x, y: playY });
+    await touch(cdp, "touchEnd");
+    await expect(playing).toBeVisible({ timeout: 1000 });
+  } finally {
+    await cdp.detach();
   }
-  await touch(cdp, "touchEnd");
-  await expect(sheet).toHaveCount(0);
-
-  // The release over Play is not a tap on it.
-  await page.waitForTimeout(100);
-  await expect(playing).toHaveCount(0);
-
-  // A new tap, 100 ms after the release, is.
-  await touch(cdp, "touchStart", { x, y: playY });
-  await touch(cdp, "touchEnd");
-  await expect(playing).toBeVisible({ timeout: 1000 });
 });
