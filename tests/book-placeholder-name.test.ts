@@ -209,6 +209,17 @@ it("creates an unnamed book when New Book is confirmed with the field empty", as
   expect(mocks.createBook).toHaveBeenCalledExactlyOnceWith("", null);
 });
 
+// #2007 (George on #2005): the hint is never the value, but someone who
+// types the hint word itself has named the book "Book", and that name is
+// passed through like any other, not read as "untouched".
+it("passes the hint word through as a real name when it is typed", async () => {
+  await mount();
+  await click(strings.newBook);
+  await type(field()!, strings.newBookHint);
+  await click(strings.createBook);
+  expect(mocks.createBook).toHaveBeenCalledExactlyOnceWith("Book", null);
+});
+
 it("seeds the rename field with the placeholder an unnamed book shows", async () => {
   await mount();
   const input = await openRename(PLACEHOLDER);

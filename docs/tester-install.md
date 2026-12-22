@@ -25,7 +25,7 @@ tried on an iPad. <!-- source: ios/App/App.xcodeproj/project.pbxproj TARGETED_DE
 2. **Install TestFlight** (free) from the App Store if you do not already have
    it. Search for "TestFlight", made by Apple.
 3. **Open the invitation** from your email and tap **Accept**, then **Install**.
-   This installs tC Mobile onto your iPhone. TestFlight shows the app's
+   This installs translationCore Mobile onto your iPhone. TestFlight shows the app's
    version as `1.3.1` with a long build number; that is normal — the app's own
    build stamp (below) is the thing to check. <!-- source: docs/native/README.md §4a (MARKETING_VERSION is 1.3.1 on release/v1.3.1, the tester build, CFBundleVersion is the run's unix timestamp, independent of the web version) -->
 4. **Open translationCore Mobile from your home screen** — tap the translationCore Mobile icon, not the
