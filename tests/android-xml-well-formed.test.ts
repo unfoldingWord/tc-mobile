@@ -22,7 +22,10 @@ const files = execFileSync(
   [
     "ls-files",
     "android/app/src/main/AndroidManifest.xml",
-    "android/app/src/main/res/*.xml",
+    // `**/` matches nested folders under git's default and `:(glob)`
+    // pathspec rules alike (George R4 on #2016), so GIT_GLOB_PATHSPECS
+    // cannot empty this list; the toContain cases below would catch that.
+    "android/app/src/main/res/**/*.xml",
   ],
   { encoding: "utf8" }
 )
@@ -30,10 +33,9 @@ const files = execFileSync(
   .filter(Boolean);
 
 function parseError(xml: string): string | null {
-  const doc = new new JSDOM("").window.DOMParser().parseFromString(
-    xml,
-    "text/xml"
-  );
+  const { window } = new JSDOM("");
+  const parser = new window.DOMParser();
+  const doc = parser.parseFromString(xml, "text/xml");
   const error = doc.getElementsByTagName("parsererror")[0];
   return error ? (error.textContent ?? "parsererror") : null;
 }
