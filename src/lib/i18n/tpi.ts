@@ -74,6 +74,10 @@ import { filenameSafe } from "@/lib/utils";
  * - `captureStoppedSilent` (#1986): "harim tasol nogat nois" (heard only no
  *   sound) stands for "heard only silence", and "i stap gut" (as in
  *   `loadFailedBody`) for "is saved"; a reader should confirm both.
+ * - The four `…Unconfirmed` Share labels (#1975): "Fon i no inap save sapos
+ *   samting yu serim las taim i kamap" stands for "this phone can't tell if
+ *   the last share went through". A reader should confirm it reads as "we
+ *   don't know", not as "it failed".
  *
  * Entries that only arrange other entries (`trail`, `sentences`, the filename
  * builders) reuse the English logic through the merged table, so the licence
@@ -328,7 +332,7 @@ export const table: Partial<Strings> & ThisType<Strings> = {
   // Sharing
   shareChapter: "Serim sapta",
   shareChapterUnconfirmed:
-    "Serim sapta. Las taim yu traim, em i no klia: presim long traim gen.",
+    "Serim sapta. Fon i no inap save sapos samting yu serim las taim i kamap. Sapos nogat, presim long serim gen.",
   shareSend: "Serim nau",
   sharePreparing: "Wok long redim sapta long serim.",
   shareHandingOver: "Wok long opim rot bilong serim long fon.",
@@ -353,7 +357,7 @@ export const table: Partial<Strings> & ThisType<Strings> = {
   bookMenuTitle: "Buk",
   shareBook: "Serim buk",
   shareBookUnconfirmed:
-    "Serim buk. Las taim yu traim, em i no klia: presim long traim gen.",
+    "Serim buk. Fon i no inap save sapos samting yu serim las taim i kamap. Sapos nogat, presim long serim gen.",
   shareBookPreparing: "Wok long redim buk long serim.",
   exportProject: "Salim projek i go ausait",
   tileExport: "Salim ausait",
@@ -543,7 +547,7 @@ export const table: Partial<Strings> & ThisType<Strings> = {
   storageShareSoon: "Serim wok bilong yu kwik",
   shareAll: "Serim wok bilong yu",
   shareAllUnconfirmed:
-    "Serim wok bilong yu. Las taim yu traim, em i no klia: presim long traim gen.",
+    "Serim wok bilong yu. Fon i no inap save sapos samting yu serim las taim i kamap. Sapos nogat, presim long serim gen.",
   shareAllPreparing: "Wok long redim wok bilong yu long serim.",
   shareAllNothing: "Rekodim wanpela hap pastaim, bihain serim wok bilong yu.",
   shareAllFailed: "I no inap serim wok bilong yu. Traim gen.",
@@ -599,7 +603,7 @@ export const table: Partial<Strings> & ThisType<Strings> = {
     "Salim dispela long man o meri i save helpim yu sapos samting i no wok.",
   shareFailureLog: "Salim ripot bilong hevi",
   shareFailureLogUnconfirmed:
-    "Salim ripot bilong hevi. Las taim yu traim, em i no klia: presim long traim gen.",
+    "Salim ripot bilong hevi. Fon i no inap save sapos samting yu salim las taim i kamap. Sapos nogat, presim long salim gen.",
   shareFailureLogPreparing: "Wok long redim ripot bilong hevi.",
   shareFailureLogNothing: "I no gat samting long salim nau.",
   shareFailureLogFailed: "I no inap salim ripot bilong hevi. Traim gen.",

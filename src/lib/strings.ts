@@ -862,9 +862,11 @@ export const stringsEn = {
   // changed icon (`control-affordance.ts`). Never "sent"/"delivered"/"failed"
   // (same rule `shareUnproven` follows): the control is enabled, a second tap
   // starts a genuine new attempt, and this label is what tells that attempt
-  // apart from a first one, not a verdict on the last one.
+  // apart from a first one, not a verdict on the last one. Worded as "this
+  // phone can't tell" (#1975, the DRI's A-37: "the idea being 'we don't
+  // know'"): on Android every share lands here, including ones that arrived.
   shareChapterUnconfirmed:
-    "Share chapter. The last attempt wasn't confirmed — tap to try again.",
+    "Share chapter. This phone can't tell if the last share went through. If it didn't, tap to share again.",
   // Tap 2 of the two-gesture flow: the File is encoded and armed, this hands it
   // to the OS share sheet. A distinct, primary action so the tap is deliberate.
   shareSend: "Share now",
@@ -950,7 +952,7 @@ export const stringsEn = {
   shareBook: "Share book",
   // See `shareChapterUnconfirmed`'s own comment — the book-menu equivalent.
   shareBookUnconfirmed:
-    "Share book. The last attempt wasn't confirmed — tap to try again.",
+    "Share book. This phone can't tell if the last share went through. If it didn't, tap to share again.",
   shareBookPreparing: "Preparing the book to share.",
   // Export project (#1457): the Scripture Bundle of one book, in the book's
   // ⋮ menu below Share book. The caption must be a word the label holds.
@@ -1416,7 +1418,7 @@ export const stringsEn = {
   // books that did not ship whole.
   shareAll: "Share your work",
   shareAllUnconfirmed:
-    "Share your work. The last attempt wasn't confirmed — tap to try again.",
+    "Share your work. This phone can't tell if the last share went through. If it didn't, tap to share again.",
   shareAllPreparing: "Preparing your work to share.",
   shareAllNothing: "Record a segment before sharing your work.",
   shareAllFailed: "Could not share your work. Try again.",
@@ -1553,7 +1555,7 @@ export const stringsEn = {
   // wiring) — the failure-log-panel equivalent (Frank at `238820a` P2, #491):
   // the idle Send control's own label once `sendUnconfirmed` is true.
   shareFailureLogUnconfirmed:
-    "Send problem report. The last attempt wasn't confirmed — tap to try again.",
+    "Send problem report. This phone can't tell if the last send went through. If it didn't, tap to send again.",
   shareFailureLogPreparing: "Preparing the problem report.",
   // The log emptied between the render that offered Share and the tap.
   shareFailureLogNothing: "There is nothing to send now.",
