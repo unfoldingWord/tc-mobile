@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <!-- The app's floor colour (--s-floor) in each theme, for the window behind
+    <!-- The app's floor colour (the s-floor CSS custom property) in each theme, for the window behind
          the system bars (#2015). tests/window-background.test.ts keeps these
          equal to src/app/styles/1-primitives.css through 2-semantic.css. -->
     <color name="tc_floor_dark">#0B1016</color>
