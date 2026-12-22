@@ -519,7 +519,7 @@ src/lib/storage/db.ts on origin/staging); docs/progress_tracker.md 2026-11-02
 
 - **A Settings screen.** In 1.2 a gear in the Books header opens it; since 1.3.0 it is the Settings tile (a gear) in the Books **≡** menu (#1878). It holds the light
   and dark choice, "Always show chapter numbers", and "Even out the volume when
-  done". <!-- source: tester-build-v1.2.2 notes, "Settings"; src/lib/strings.ts settingsOpen, settingsChapterNumbers, settingsNormalizeOnFinished -->
+  done". <!-- source: tester-build-v1.2.2 notes, "Settings"; src/lib/strings.ts settingsOpen, settingsChapterNumbers, settingsNormalizeOnFinished; the 1.3.0 path: src/components/books-screen.tsx (the Settings Tile, icon "gear", in the global Menu, #1871) and #1878, whose merge commit is an ancestor of tester-build-v1.3.0 and not of tester-build-v1.2.2 -->
 - **Even out the volume when done is off until someone turns it on.** With it
   on, marking a segment Done evens out its loudness before the MP3 is made, and
   that cannot be undone for that segment. Nobody has listened to the result on
