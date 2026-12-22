@@ -17,6 +17,10 @@ its body and empties it.
 - New book: the name box starts empty, with the word "Book" in the phone's
   language as a hint, instead of "Book 001". A book left unnamed still shows
   as "Book 001", "Book 002" and so on (#2000).
+- Android, with a screen reader: after a share, the Share buttons now say
+  the phone can't tell whether the last share went through, and to tap to
+  share again if it didn't. Before, they said the last attempt "wasn't
+  confirmed", which sounded like it had failed (#2026, #1975).
 
 ## Fixed
 
