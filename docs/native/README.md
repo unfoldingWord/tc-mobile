@@ -319,8 +319,8 @@ build and adding one would race the no-wait upload: a rerun fired before Apple
 indexes the previous build reads a stale latest and uploads a duplicate.) The
 user-facing **marketing version** stays `MARKETING_VERSION` from the project —
 **`1.3.0`** today, the native-shell version, deliberately independent of the PWA's
-`package.json` version ([§6](#6-versioning)); TestFlight therefore shows `1.3.0`, not
-the web version. Bump it in `ios/App/App.xcodeproj/project.pbxproj` for a user-facing
+`package.json` version ([§6](#6-versioning)); TestFlight therefore shows `1.3.0`, the
+marketing version. It equals the web version today, but is set separately. Bump it in `ios/App/App.xcodeproj/project.pbxproj` for a user-facing
 change.
 
 ### One-time setup (human, outside this repo)
