@@ -20,6 +20,8 @@ its body and empties it.
 
 ## Fixed
 
+- The Books menu button (≡) now says the same number of problems as the problem report it opens. Before, the button could say 3 while the report said 6 (#1975).
+
 ## Removed
 
 ## Security

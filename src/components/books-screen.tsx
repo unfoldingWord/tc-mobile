@@ -2352,9 +2352,13 @@ export function BooksScreen({
         <span className="control-hinted">
           <Control
             icon="menu"
+            // WHETHER ≡ is marked keys on the rows that light it (#1005); the
+            // NUMBER it speaks is the report's own count, so the name and the
+            // panel it opens say the same thing (#1975: "3 problems" on ≡
+            // over a panel reading "6 problems").
             label={
               markedFailureCount > 0
-                ? strings.menuOpenWithFailures(markedFailureCount)
+                ? strings.menuOpenWithFailures(failureCount)
                 : strings.menuOpen
             }
             variant="quiet"
