@@ -17,11 +17,18 @@ import { THEME_STORAGE_KEY } from "@/lib/theme";
  * What this cannot show: the native side. That `"LIGHT"` makes Android draw
  * dark icons is read from the plugin's Java source, and is for a phone to
  * confirm (#1973's device row).
+ *
+ * #2015 adds the app's own `WindowBackground` plugin, mocked at the same seam
+ * through `registerPlugin`. That it repaints the window behind the bars is
+ * read from `WindowBackgroundPlugin.java`, and is for a phone to confirm
+ * (#2015's device rows).
  */
 
 const native = vi.hoisted(() => ({
   isNative: true,
+  platform: "android",
   setStyle: vi.fn<(options: { style: string }) => Promise<void>>(),
+  setBackground: vi.fn<(options: { theme: string }) => Promise<void>>(),
 }));
 vi.mock("@capacitor/core", async (importOriginal) => {
   const actual = await importOriginal<typeof import("@capacitor/core")>();
@@ -30,8 +37,15 @@ vi.mock("@capacitor/core", async (importOriginal) => {
     Capacitor: {
       ...actual.Capacitor,
       isNativePlatform: () => native.isNative,
+      getPlatform: () => native.platform,
     },
     SystemBars: { setStyle: native.setStyle },
+    registerPlugin: (name: string) => {
+      if (name !== "WindowBackground") {
+        throw new Error(`unexpected plugin ${name}`);
+      }
+      return { set: native.setBackground };
+    },
   };
 });
 
@@ -52,13 +66,17 @@ async function freshTheme(): Promise<ThemeModule> {
 }
 
 const styles = () => native.setStyle.mock.calls.map(([o]) => o.style);
+const backgrounds = () => native.setBackground.mock.calls.map(([o]) => o.theme);
 const flush = () => new Promise((resolve) => setTimeout(resolve, 0));
 
 let root: Root;
 beforeEach(() => {
   native.isNative = true;
+  native.platform = "android";
   native.setStyle.mockReset();
   native.setStyle.mockResolvedValue(undefined);
+  native.setBackground.mockReset();
+  native.setBackground.mockResolvedValue(undefined);
   reportFailure.mockClear();
   window.localStorage.clear();
   document.documentElement.removeAttribute("data-theme");
@@ -84,9 +102,11 @@ describe("applySystemBarsStyle (#1973)", () => {
 
   it("does nothing outside the native shell", async () => {
     native.isNative = false;
+    native.platform = "web";
     const bars = await freshBars();
     bars.applySystemBarsStyle("light");
     expect(native.setStyle).not.toHaveBeenCalled();
+    expect(native.setBackground).not.toHaveBeenCalled();
   });
 
   it("reports a rejected call once per page, under system-bars-style", async () => {
@@ -134,5 +154,74 @@ describe("the theme drives the system bars (#1973)", () => {
     await act(async () => toggle!());
     await act(async () => toggle!());
     expect(styles()).toEqual(["DARK", "LIGHT", "DARK"]);
+  });
+});
+
+describe("the window behind the bars follows the app theme on Android (#2015)", () => {
+  it("paints the window for each theme on Android", async () => {
+    const bars = await freshBars();
+    bars.applySystemBarsStyle("dark");
+    bars.applySystemBarsStyle("light");
+    expect(native.setBackground.mock.calls).toEqual([
+      [{ theme: "dark" }],
+      [{ theme: "light" }],
+    ]);
+  });
+
+  it("is not called on iOS, which has no implementation", async () => {
+    native.platform = "ios";
+    const bars = await freshBars();
+    bars.applySystemBarsStyle("dark");
+    expect(native.setStyle).toHaveBeenCalledTimes(1);
+    expect(native.setBackground).not.toHaveBeenCalled();
+  });
+
+  it("still paints the window when the icon style call throws", async () => {
+    native.setStyle.mockImplementation(() => {
+      throw new Error("bridge gone");
+    });
+    const bars = await freshBars();
+    bars.applySystemBarsStyle("dark");
+    expect(backgrounds()).toEqual(["dark"]);
+  });
+
+  it("reports a rejected paint under system-bars-style, once per page with the style row", async () => {
+    native.setBackground.mockRejectedValue(new Error("not implemented"));
+    native.setStyle.mockRejectedValue(new Error("unimplemented"));
+    const bars = await freshBars();
+    bars.applySystemBarsStyle("dark");
+    bars.applySystemBarsStyle("light");
+    await flush();
+    expect(native.setBackground).toHaveBeenCalledTimes(2);
+    expect(reportFailure).toHaveBeenCalledTimes(1);
+    expect(reportFailure.mock.calls[0]?.[1]).toBe("system-bars-style");
+  });
+
+  it("reports a synchronous throw from the paint instead of letting it escape", async () => {
+    native.setBackground.mockImplementation(() => {
+      throw new Error("plugin missing");
+    });
+    const bars = await freshBars();
+    expect(() => bars.applySystemBarsStyle("dark")).not.toThrow();
+    expect(reportFailure).toHaveBeenCalledTimes(1);
+    expect(reportFailure.mock.calls[0]?.[1]).toBe("system-bars-style");
+  });
+
+  it("repaints the window from the stored theme and on every runtime toggle", async () => {
+    window.localStorage.setItem(THEME_STORAGE_KEY, "light");
+    const theme = await freshTheme();
+    theme.installStoredTheme();
+    expect(backgrounds()).toEqual(["light"]);
+    let toggle: (() => void) | null = null;
+    function Probe() {
+      const api = theme.useTheme();
+      useEffect(() => {
+        toggle = api.toggle;
+      });
+      return null;
+    }
+    await act(async () => root.render(createElement(Probe)));
+    await act(async () => toggle!());
+    expect(backgrounds().at(-1)).toBe("dark");
   });
 });
