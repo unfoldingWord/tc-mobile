@@ -582,6 +582,61 @@ describe("the recorder hook: capture goes silent with no event (R13)", () => {
     expect(stopped?.silenceSealed).toBeUndefined();
   });
 
+  // #1971 (George on #1988): the flag is cleared in two places, and the case
+  // above passes through both. Each case below can pass through only one.
+
+  // Only `stopTake`'s own clear runs here: no new take starts in between.
+  it("a second stop after a silence-sealed take does not repeat why it ended", async () => {
+    const ref = await startATake();
+    const recorder = FakeMediaRecorder.last!;
+    recorder.slice("one");
+    await act(async () => {
+      tapReadsSilence();
+    });
+
+    let sealed: StopResult | undefined;
+    await act(async () => {
+      const stopping = ref.current!.recorder.stop();
+      recorder.deliverFinal();
+      sealed = await stopping;
+    });
+    expect(sealed?.silenceSealed).toBe(true);
+
+    let again: StopResult | undefined;
+    await act(async () => {
+      again = await ref.current!.recorder.stop();
+    });
+    expect(again?.silenceSealed).toBeUndefined();
+  });
+
+  // Only `start`'s clear runs here: the sealed take is cancelled, so no stop
+  // consumes the flag before the next take starts.
+  it("a new take after a sealed take that was cancelled, not stopped, does not inherit why it ended", async () => {
+    const ref = await startATake();
+    FakeMediaRecorder.last!.slice("one");
+    await act(async () => {
+      tapReadsSilence();
+    });
+    await act(async () => {
+      ref.current!.recorder.cancel();
+    });
+
+    await act(async () => {
+      await ref.current?.recorder.start();
+      await settle();
+    });
+    const next = FakeMediaRecorder.last!;
+    next.slice("two");
+    let stopped: StopResult | undefined;
+    await act(async () => {
+      const stopping = ref.current!.recorder.stop();
+      next.deliverFinal();
+      stopped = await stopping;
+    });
+    expect(stopped?.samples).toBe(captured);
+    expect(stopped?.silenceSealed).toBeUndefined();
+  });
+
   it("a report from a cancelled take's tap changes nothing", async () => {
     const ref = await startATake();
     await act(async () => {
