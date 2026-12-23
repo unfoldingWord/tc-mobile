@@ -62,17 +62,26 @@ const WindowBackground =
 let reported = false;
 
 export function applySystemBarsStyle(theme: Theme): void {
-  if (!Capacitor.isNativePlatform()) return;
-  // A synchronous throw is caught as well as a rejection: this runs from
-  // `installStoredTheme` before React renders, where a throw would stop the
-  // app from starting over a cosmetic call.
+  // A synchronous throw is caught as well as a rejection, the platform probes
+  // included (#1971): this runs from `installStoredTheme` before React
+  // renders, where a throw would stop the app from starting over a cosmetic
+  // call. A throw from `isNativePlatform` touches no bar: with the shell
+  // unknown, no plugin is called. A throw from `getPlatform` comes after
+  // `setStyle` has already run, so the bars stay styled and only the Android
+  // window paint is skipped.
+  try {
+    if (!Capacitor.isNativePlatform()) return;
+  } catch (cause) {
+    reportOnce(cause);
+    return;
+  }
   try {
     SystemBars.setStyle({ style: systemBarsStyleFor(theme) }).catch(reportOnce);
   } catch (cause) {
     reportOnce(cause);
   }
-  if (Capacitor.getPlatform() !== "android") return;
   try {
+    if (Capacitor.getPlatform() !== "android") return;
     WindowBackground.set({ theme }).catch(reportOnce);
   } catch (cause) {
     reportOnce(cause);
