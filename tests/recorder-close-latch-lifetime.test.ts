@@ -15,13 +15,10 @@ import { restingErase } from "./support";
  * `components/recorder.tsx`: a superseded Edit-commit stop sets it, and a
  * later no-capture exit (idle Back, held-take discard) reads it in
  * `executeTail` to withhold a pending edit/clear/Finished write against the
- * OLD take. The latch is reset to `false` only where a fresh commit lands and
- * the sheet STAYS mounted — a `take`-verdict Edit-commit, or a successful
- * recovery retry. There is no reset on `close()`'s own successful save-take
- * path, and #586 review recorded why that is fine: that path always calls
- * `onExit` and unmounts the sheet, so the ref (and any staleness in it) is
- * discarded with the component instance rather than surviving to a later
- * write in the same mount.
+ * OLD take. #586 review recorded why a stale latch is harmless on `close()`'s
+ * own successful save-take path: that path always calls `onExit` and unmounts
+ * the sheet, so the ref (and any staleness in it) is discarded with the
+ * component instance rather than surviving to a later write in the same mount.
  *
  * This file pins THAT invariant only — a fresh, successful capture reaching
  * `close()` still saves and still exits even with the latch left stale
