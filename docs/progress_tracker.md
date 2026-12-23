@@ -45,7 +45,7 @@ PASS: https://tc-mobile-staging.unfoldingword.workers.dev is serving the expecte
 
 - **Lanes:** Google Play `51204706776`, Android APK `51204706843` and iOS TestFlight `51204706868` all succeeded on `PROMO_SHA`. Both Android logs show `:app:compileReleaseJavaWithJavac`. The APK's dex holds `WindowBackgroundPlugin`, which the 1.3.1 APK does not. The TestFlight build is `1797985250`.
 - **APK:** the signer certificate SHA-256 is `eed23e1bccf9fbad8b69f2f9598fd8d97e094d23e544b71b9e91dd21c934baf2`, the same as 1.3.1's. The embedded `version.json` reads 1.3.2 at `PROMO_SHA`. The APK SHA-256 is `7ad324c83e7354de7ea2d5514b5b20fcd175afe0fa286a7666d27c543b8fd6e3`.
-- **Publish:** `tester-build-v1.3.2` was published at 2026-12-23T00:40:13Z on the DRI's own ask, made in the coordinating session. The download-back matched, and the tag points at `PROMO_SHA`. Record: https://github.com/unfoldingWord/tc-mobile/pull/2029#issuecomment-7973739736.
+- **Publish:** `tester-build-v1.3.2` was published at 2026-12-23T00:40:13Z on the DRI's own ask, made in the coordinating session. The download-back matched, and the tag points at `PROMO_SHA`. The release was first published with the title `tester-build-v1.3.2`. On the DRI's pick it was retitled "translationCore Mobile 1.3.2 (tester build)", the shape earlier tester builds use and `tester-install.md` describes, with the tag, pre-release state and assets unchanged. Record: https://github.com/unfoldingWord/tc-mobile/pull/2029#issuecomment-7973739736.
 - **Stores, as the DRI reported them:**
   - Play internal testing is live as 1.3.2, version code `1797984567`. It was published past Play's missing-deobfuscation-file warning, since release minify is off.
   - The TestFlight build is assigned to the same tester groups as 1.3.1, and its external review was waiting at the time of the report.
@@ -56,7 +56,6 @@ PASS: https://tc-mobile-staging.unfoldingword.workers.dev is serving the expecte
 - **The release gate is the device check on this build.** No phone has run #2015's fix. The red team asks for the Android version to be recorded, and for an Android 14-or-older phone to be included if one is available. Its recommended one-phone install over 1.3.1, then a launch, has not been done either.
 - **The production gate is unchanged.** No phone has run the 1.0.1 → 1.3.x upgrade with real recordings (#1464), or the Android fresh-install light theme (#1999), on 1.3.2. Production still serves v1.0.1.
 - `develop`'s `RELEASE_NOTES_UNRELEASED.md` still lists #2016's line, which has now shipped in 1.3.2. The next `develop → staging` bump drops it.
-- The release's GitHub title is `tester-build-v1.3.2`, not the "translationCore Mobile 1.3.2 (tester build)" shape the earlier tester builds use and `tester-install.md` describes.
 
 ---
 
