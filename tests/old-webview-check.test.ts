@@ -2,9 +2,10 @@ import { readFileSync } from "node:fs";
 import path from "node:path";
 
 import { Linter } from "eslint";
+import ts from "typescript";
 import { describe, expect, it } from "vitest";
 
-import { stripComments, stripHtmlComments } from "./support";
+import { stripHtmlComments } from "./support";
 
 /**
  * The old-engine check in `index.html` (#1944) stays tied to the build target.
@@ -34,18 +35,97 @@ function checkSource(): string {
   return m[1];
 }
 
-function targetChrome(): number {
-  // Anchored on the `build:` block, so a `target: [` elsewhere in the file
-  // cannot be read in its place. Comments are stripped first: the prose
-  // around the setting names `build.target` too.
-  const code = stripComments(CONFIG);
-  const build = /\bbuild:\s*\{/.exec(code);
-  if (!build) throw new Error("vite.config.ts has no build block");
-  const m = /^\s*target:\s*\[([^\]]*)\]/m.exec(code.slice(build.index));
-  if (!m?.[1]) throw new Error("vite.config.ts has no build.target array");
-  const chrome = /"chrome(\d+)"/.exec(m[1]);
-  if (!chrome?.[1]) throw new Error("build.target has no chrome entry");
-  return Number(chrome[1]);
+/**
+ * `build.target`'s entries, read from the parsed config (#1954). The TypeScript
+ * parser finds the `target` property directly inside the `build` object, so a
+ * nested `target: [` (in `rollupOptions`, say), a string holding `//` or `/*`,
+ * or a comment naming `build.target` cannot be read in its place.
+ */
+function buildTarget(source: string = CONFIG): string[] {
+  const file = ts.createSourceFile(
+    "vite.config.ts",
+    source,
+    ts.ScriptTarget.Latest,
+    true,
+    ts.ScriptKind.TS
+  );
+  const nameOf = (p: ts.ObjectLiteralElementLike) =>
+    p.name && (ts.isIdentifier(p.name) || ts.isStringLiteral(p.name))
+      ? p.name.text
+      : undefined;
+  const found: string[][] = [];
+  const visit = (node: ts.Node) => {
+    if (
+      ts.isPropertyAssignment(node) &&
+      nameOf(node) === "build" &&
+      ts.isObjectLiteralExpression(node.initializer)
+    ) {
+      for (const p of node.initializer.properties) {
+        if (
+          ts.isPropertyAssignment(p) &&
+          nameOf(p) === "target" &&
+          ts.isArrayLiteralExpression(p.initializer)
+        ) {
+          found.push(
+            p.initializer.elements.map((e) => {
+              if (!ts.isStringLiteral(e)) {
+                throw new Error("build.target has a non-string entry");
+              }
+              return e.text;
+            })
+          );
+        }
+      }
+    }
+    ts.forEachChild(node, visit);
+  };
+  visit(file);
+  if (found.length !== 1) {
+    throw new Error(`expected one build.target array, found ${found.length}`);
+  }
+  return found[0]!;
+}
+
+function targetChrome(source: string = CONFIG): number {
+  const chrome = buildTarget(source)
+    .map((t) => /^chrome(\d+)$/.exec(t)?.[1])
+    .filter((n): n is string => n !== undefined);
+  if (chrome.length !== 1)
+    throw new Error("build.target has no one chrome entry");
+  return Number(chrome[0]);
+}
+
+/**
+ * Every property in capacitor.config.ts that can change a shell's scheme or
+ * origin, found by the parser (George, round 1 on #2036): a `server`,
+ * `androidScheme`, `iosScheme` or `cleartext` property, written out or as a
+ * shorthand, anywhere in the file, and any object spread, since a spread can
+ * carry `server` without naming it. Comments and strings are not properties.
+ */
+function schemeOverrides(source: string): string[] {
+  const BANNED = new Set(["server", "androidScheme", "iosScheme", "cleartext"]);
+  const file = ts.createSourceFile(
+    "capacitor.config.ts",
+    source,
+    ts.ScriptTarget.Latest,
+    true,
+    ts.ScriptKind.TS
+  );
+  const out: string[] = [];
+  const visit = (node: ts.Node) => {
+    if (ts.isSpreadAssignment(node)) out.push("...spread");
+    if (
+      (ts.isPropertyAssignment(node) ||
+        ts.isShorthandPropertyAssignment(node)) &&
+      (ts.isIdentifier(node.name) || ts.isStringLiteral(node.name)) &&
+      BANNED.has(node.name.text)
+    ) {
+      out.push(node.name.text);
+    }
+    ts.forEachChild(node, visit);
+  };
+  visit(file);
+  return out;
 }
 
 function features(): { name: string; since: number }[] {
@@ -101,6 +181,65 @@ describe("the old-engine check (#1944)", () => {
     ]);
     const names = features().map((f) => f.name);
     expect(names.filter((n) => !IN_SAFARI_15_4.has(n))).toEqual([]);
+  });
+
+  it("finds the iOS 15.4 floor in the same build.target array (#1954)", () => {
+    // The allowlist above is named for this floor. Raising or dropping it in
+    // vite.config.ts must bring someone back here to review the list.
+    const target = buildTarget();
+    expect(target).toContain("safari15.4");
+    expect(target).toContain("ios15.4");
+  });
+
+  it("reads build.target, not a nested or commented target (#1954)", () => {
+    const decoy = `export default {
+      build: {
+        // target: ["chrome1"]
+        note: "/* target: [\\"chrome1\\"] */ // target",
+        rollupOptions: { target: ["chrome2"], glob: "**/*.js" },
+        target: ["chrome111", "safari15.4", "ios15.4"],
+      },
+    };`;
+    expect(targetChrome(decoy)).toBe(111);
+    expect(() => buildTarget("export default { build: {} };")).toThrow(
+      /found 0/
+    );
+  });
+
+  it("keeps the shells on Capacitor's default schemes (#1954)", () => {
+    // index.html's comment says no supported origin is insecure, so the
+    // check never meets a missing `crypto.randomUUID` there. That holds only
+    // while capacitor.config.ts overrides no scheme. Capacitor 8's defaults
+    // are `https` on Android and `capacitor` on iOS (`@default` in
+    // @capacitor/cli's declarations).
+    const cap = readFileSync(path.join(ROOT, "capacitor.config.ts"), "utf8");
+    expect(schemeOverrides(cap)).toEqual([]);
+  });
+
+  it("catches a scheme override however it is written (#1954)", () => {
+    expect(
+      schemeOverrides(
+        `const config = { appId: "x", server: { androidScheme: "http" } };`
+      )
+    ).toEqual(["server", "androidScheme"]);
+    // A shorthand `server` whose object lives elsewhere names no scheme key.
+    expect(
+      schemeOverrides(
+        `const server = { url: "http://x" }; const config = { appId: "x", server };`
+      )
+    ).toEqual(["server"]);
+    // A spread can carry `server` without naming it.
+    expect(
+      schemeOverrides(
+        `const extra = {}; const config = { appId: "x", ...extra };`
+      )
+    ).toEqual(["...spread"]);
+    // A comment or a string naming the keys is not an override.
+    expect(
+      schemeOverrides(
+        `// server: { androidScheme: "http" }\nconst config = { appId: "server: androidScheme" };`
+      )
+    ).toEqual([]);
   });
 
   it("runs before the module bundle, and the module tag is untouched", () => {

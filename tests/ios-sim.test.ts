@@ -66,6 +66,25 @@ function fakes(
   return { deps, calls, out, err, evaluated };
 }
 
+/**
+ * A `simctl boot` call, and only that: `simctl bootstatus` is a different
+ * command and must not count (#1954).
+ */
+function isBootCall(args: string): boolean {
+  return args === "simctl boot" || args.startsWith("simctl boot ");
+}
+
+describe("isBootCall (#1954)", () => {
+  it("counts simctl boot with or without a device", () => {
+    expect(isBootCall("simctl boot")).toBe(true);
+    expect(isBootCall("simctl boot U-26")).toBe(true);
+  });
+
+  it("does not count simctl bootstatus", () => {
+    expect(isBootCall("simctl bootstatus U-26 -b")).toBe(false);
+  });
+});
+
 describe("usage", () => {
   it("exits 2 with the command list for no command or an unknown one", async () => {
     for (const argv of [[], ["frobnicate"]]) {
@@ -164,9 +183,7 @@ describe("boot --device (#1891)", () => {
     );
     // Neither candidate may reach `simctl boot`: a guess between two is the defect.
     const booted = f.calls.map((c) => c.args.join(" "));
-    expect(booted).not.toContain("simctl boot U-26");
-    expect(booted).not.toContain("simctl boot U-27");
-    expect(booted.filter((a) => a.startsWith("simctl boot"))).toEqual([]);
+    expect(booted.filter(isBootCall)).toEqual([]);
   });
 
   it("says a selector that matches neither a name nor a UDID did so (#1899)", async () => {

@@ -314,8 +314,10 @@
       `crypto.randomUUID` exists only in a secure context, so it is required
       only where the page is one. On an insecure origin (a plain-http LAN
       page) it is absent, the check passes, and the page still throws on its
-      own: no supported origin is insecure (the web origins are https and the
-      Capacitor shells serve a secure context), so no screen is shown there.
+      own: no supported origin is insecure (the web origins are https, and
+      `capacitor.config.ts` sets no `server` block, so the shells keep
+      Capacitor's default schemes; `tests/old-webview-check.test.ts` fails if
+      one is set), so no screen is shown there.
 
       The sentence is English only. This runs before any app code, so it
       cannot read `lib/strings.ts` or the locale tables, and no translation
