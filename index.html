@@ -319,9 +319,11 @@
       Capacitor's default schemes; `tests/old-webview-check.test.ts` fails if
       one is set), so no screen is shown there.
 
-      The sentence is English only. This runs before any app code, so it
-      cannot read `lib/strings.ts` or the locale tables, and no translation
-      of it has been made. Colours are literal hex values with a token
+      The sentence is `oldWebViewUpdate` from the string tables (#1953).
+      This runs before any app code, so it cannot read `lib/strings.ts` or
+      the locale tables: it carries its own copy of each live language's
+      sentence and of the resolver's rules, which
+      `tests/old-webview-sentence.test.ts` holds equal to both. Colours are literal hex values with a token
       comment beside each, the pattern `#launch-intro` above uses, because the
       stylesheets are part of the bundle that may not run. No failure-log
       row: the log is IndexedDB code in that same bundle. Works offline: it is

@@ -104,6 +104,8 @@ describe("the old-WebView sentence (#1953)", () => {
       expect(shown.text, locale.tag).toBe(
         LOCALE_OVERRIDES[locale.tag]?.oldWebViewUpdate
       );
+      // The name under the icon is kept as written in every language (#1998).
+      expect(shown.text, locale.tag).toContain("translationCore Mobile");
     }
   });
 
@@ -142,7 +144,9 @@ describe("the old-WebView sentence (#1953)", () => {
 
   it("shows English when the phone reports nothing usable", () => {
     const english = { text: stringsEn.oldWebViewUpdate, lang: "en" };
-    expect(show(undefined, undefined)).toEqual(english);
+    // No list, and a language that is a string but no tag: both are forced,
+    // so jsdom's own default cannot stand in for them.
+    expect(show(undefined, "")).toEqual(english);
     expect(show([42, null])).toEqual(english);
   });
 });
