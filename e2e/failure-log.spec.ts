@@ -32,10 +32,13 @@ import { expect, test } from "./support/test";
 const FORCED = "e2e forced failure";
 
 /** Make the page raise one real unhandled rejection. */
-async function forceFailure(page: import("@playwright/test").Page) {
-  await page.evaluate((message) => {
-    void Promise.reject(new Error(message));
-  }, FORCED);
+async function forceFailure(
+  page: import("@playwright/test").Page,
+  message: string = FORCED
+) {
+  await page.evaluate((text) => {
+    void Promise.reject(new Error(text));
+  }, message);
 }
 
 /** The `≡` control, found by role — the only text layer this UI has. */
@@ -127,14 +130,25 @@ test("the log survives a reload — the reason the feature exists", async ({
   );
 });
 
-test("repeated failures count up rather than collapsing", async ({ page }) => {
+test("a repeat folds into one row, and a different failure counts up", async ({
+  page,
+}) => {
   await forceFailure(page);
   await expect(menuControl(page)).toHaveAccessibleName(
     "Open menu. 1 problem recorded."
   );
-  // A DISTINCT object each time, so the funnel's identity dedup does not apply
-  // — two genuine failures are two rows.
+  // A DISTINCT object with the same message: past the funnel's identity dedup,
+  // so it reaches the store, which folds it into the newest row as a count
+  // (#1233 item 35). Asserting "1" here would pass before that write lands, so
+  // the proof is the next step: writes land in order, so once the different
+  // failure shows, the repeat has landed too, and the count is 2, not 3.
   await forceFailure(page);
+  await forceFailure(page, "e2e forced failure, a different one");
+  await expect(menuControl(page)).toHaveAccessibleName(
+    "Open menu. 2 problems recorded."
+  );
+  // And from the store itself, with nothing carried in memory.
+  await page.reload();
   await expect(menuControl(page)).toHaveAccessibleName(
     "Open menu. 2 problems recorded."
   );
@@ -619,7 +633,8 @@ test("a failure landing between the two gestures drops the armed snapshot", asyn
   await expect(page.getByRole("button", { name: "Share now" })).toBeVisible();
 
   // A second failure lands before tap 2.
-  await forceFailure(page);
+  // A different message, so it is a second row and not a fold (#1233 item 35).
+  await forceFailure(page, "e2e forced failure, a second one");
 
   const menu = page.getByRole("dialog", { name: "Menu" });
   await expect(menu.getByText("2 problems recorded")).toBeVisible();
@@ -830,7 +845,8 @@ test("a failure landing while the share sheet is open keeps the menu open", asyn
   await send.click();
 
   // A second failure lands while the person is still choosing an app.
-  await forceFailure(page);
+  // A different message, so it is a second row and not a fold (#1233 item 35).
+  await forceFailure(page, "e2e forced failure, a second one");
   await expect(menu.getByText("2 problems recorded")).toBeVisible();
 
   // They pick one; `navigator.share` resolves.

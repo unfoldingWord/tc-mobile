@@ -27,6 +27,11 @@ its body and empties it.
 
 ## Fixed
 
+- The problem report (Books menu ≡) now keeps one row for a problem that
+  happens again and again in a row, with how many times and when it last
+  happened, instead of a new row each time. A long run of one problem no
+  longer pushes out the earlier rows that show how it started, and the
+  number on ≡ counts that problem once (#1233).
 - Android: the strips behind the phone's status bar and navigation bar now
   follow the app's light or dark theme, instead of the phone's own setting.
   On some phones the dark theme showed a light band at the top and the
