@@ -208,6 +208,35 @@ describe("the sink: a take-cap row is logged but does not mark ≡", () => {
     expect(snapshot()).toEqual({ total: 2, marked: 1 });
   });
 
+  it("when the post-write re-read fails, a fold onto an earlier session's row lifts a cold 0 to 1 (#1233 item 35)", async () => {
+    // George R1 on #2038: a fold proves a row exists, so a page whose cache is
+    // still 0 (no count read has landed) must not keep showing 0.
+    reportFailure(new Error("boom"), "save-take");
+    await flushFailureLog();
+    const [row] = await failuresStore.readFailures();
+    expect(row?.context).toBe("save-take");
+    await clearFailureLog();
+    expect(snapshot()).toEqual({ total: 0, marked: 0 });
+    // An earlier session's row, written straight to the store: the cache stays cold.
+    await appendFailure({
+      at: 1000,
+      context: "save-take",
+      message: row!.message,
+    });
+
+    vi.spyOn(failuresStore, "countFailures").mockRejectedValueOnce(
+      new Error("connection terminated")
+    );
+    vi.spyOn(failuresStore, "countMarkedFailures").mockRejectedValueOnce(
+      new Error("connection terminated")
+    );
+    reportFailure(new Error("boom"), "save-take");
+    await flushFailureLog();
+
+    expect(await countFailures()).toBe(1);
+    expect(snapshot()).toEqual({ total: 1, marked: 1 });
+  });
+
   it("when the post-write re-read fails, a folded repeat does not advance the marker (#1233 item 35)", async () => {
     reportFailure(new Error("cap"), "recorder-take-cap");
     reportFailure(new Error("boom"), "save-take");

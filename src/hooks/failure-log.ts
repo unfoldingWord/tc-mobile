@@ -235,16 +235,23 @@ async function markLogWritten(context: string, added: boolean): Promise<void> {
     // The append landed, so the store holds one more than it did — up to the
     // ring's limit, past which the same append also pruned. Not routed through
     // `refreshCount()`: that enqueues, and this already runs inside a lane op.
-    // A fold (#1233 item 35) updated a row and added none, so it adds nothing.
-    if (added) logCount = Math.min(logCount + 1, FAILURE_LOG_LIMIT);
+    // A fold (#1233 item 35) updated a row and added none, so it adds nothing,
+    // but it proves a row exists: a page whose first write folds into an
+    // earlier session's row must not keep a cold 0.
+    logCount = added
+      ? Math.min(logCount + 1, FAILURE_LOG_LIMIT)
+      : Math.max(logCount, 1);
   }
   try {
     markedCount = await countMarkedFailures();
   } catch {
     // The same floor for the marker, but only when the row that landed is one
     // that lights it: an informational row must not mark ≡ by the back door.
-    if (added && lightsFailureMarker(context)) {
-      markedCount = Math.min(markedCount + 1, logCount);
+    // A fold of a lighting row proves a marked row exists, so floor it at one.
+    if (lightsFailureMarker(context)) {
+      markedCount = added
+        ? Math.min(markedCount + 1, logCount)
+        : Math.min(Math.max(markedCount, 1), logCount);
     }
   }
   logGeneration += 1;

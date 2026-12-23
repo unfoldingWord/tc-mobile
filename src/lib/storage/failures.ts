@@ -19,10 +19,12 @@
  * ── The ring, and what "idempotent" means for a log ──
  *
  * AGENTS.md requires every write to be safely re-runnable or documented as to
- * why not. This one is NOT: appending the same failure twice appends two rows,
+ * why not. This one is NOT: appending the same failure twice records it twice,
  * on purpose. A log's value is that it counts occurrences — a save that fails
- * ten times is a different fact from one that failed once, and de-duplicating by
- * content would erase exactly the signal a maintainer is looking for.
+ * ten times is a different fact from one that failed once. A repeat of the
+ * newest row folds into it as a count (`repeats`, #1233 item 35) rather than a
+ * second row, so the count is kept without the repeats crowding out the rows
+ * before them.
  * `reportFailure` already collapses the one double-arrival that is an artifact
  * rather than a repeat (the same object reaching both the boundary and the
  * `window` feed in one tick), which is the right layer for that.
