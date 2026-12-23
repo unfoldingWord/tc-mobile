@@ -1700,6 +1700,14 @@ export const stringsEn = {
   chapterPlayStarted: (heading: string): string => `Playing ${heading}`,
   chapterPlayPaused: (heading: string): string => `${heading} paused`,
   chapterPlayFinished: (heading: string): string => `${heading} finished`,
+  /**
+   * The old-WebView update screen (#1944, #1953). Read by the inline ES5 check
+   * in `index.html`, which runs before any app code and so keeps its own copy
+   * of each live language's sentence; `tests/old-webview-sentence.test.ts`
+   * holds that copy equal to these tables. Not read by `src/`.
+   */
+  oldWebViewUpdate:
+    "Update Android System WebView in Google Play, then open translationCore Mobile again.",
 } as const;
 
 /**

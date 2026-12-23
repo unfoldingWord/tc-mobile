@@ -27,6 +27,11 @@ its body and empties it.
 
 ## Fixed
 
+- On an Android phone whose System WebView is too old to run the app, the
+  screen that asks for the update now shows its sentence in the phone's language (every
+  language the app is live in) and names the app translationCore Mobile, as
+  it appears under the icon. The translations are machine drafts awaiting a
+  reader (#1953).
 - The problem report (Books menu ≡) now keeps one row for a problem that
   happens again and again in a row, with how many times and when it last
   happened, instead of a new row each time. A long run of one problem no

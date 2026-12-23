@@ -639,4 +639,6 @@ export const table: Partial<Strings> & ThisType<Strings> = {
   chapterPlayStarted: (heading: string): string => `Reproduzindo ${heading}`,
   chapterPlayPaused: (heading: string): string => `${heading} em pausa`,
   chapterPlayFinished: (heading: string): string => `${heading} terminou`,
+  oldWebViewUpdate:
+    "Atualize o Android System WebView no Google Play e depois abra o translationCore Mobile novamente.",
 };

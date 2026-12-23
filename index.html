@@ -319,9 +319,11 @@
       Capacitor's default schemes; `tests/old-webview-check.test.ts` fails if
       one is set), so no screen is shown there.
 
-      The sentence is English only. This runs before any app code, so it
-      cannot read `lib/strings.ts` or the locale tables, and no translation
-      of it has been made. Colours are literal hex values with a token
+      The sentence is `oldWebViewUpdate` from the string tables (#1953).
+      This runs before any app code, so it cannot read `lib/strings.ts` or
+      the locale tables: it carries its own copy of each live language's
+      sentence and of the resolver's rules, which
+      `tests/old-webview-sentence.test.ts` holds equal to both. Colours are literal hex values with a token
       comment beside each, the pattern `#launch-intro` above uses, because the
       stylesheets are part of the bundle that may not run. No failure-log
       row: the log is IndexedDB code in that same bundle. Works offline: it is
@@ -397,10 +399,67 @@
           '<path stroke="' +
           accent +
           '" d="M80 100V52M62 70l18-18 18 18"/>' +
-          "</svg>" +
-          '<p style="margin:24px 0 0;max-width:20em">' +
-          "Update Android System WebView in Google Play, then open tC Mobile again." +
-          "</p>";
+          "</svg>";
+
+        // The sentence in each live language (#1953): a copy of
+        // `oldWebViewUpdate` in src/lib/strings.ts and src/lib/i18n/, because
+        // this runs before any app code. Chosen by the app's own rules
+        // (src/lib/i18n/resolve.ts): the first listed language whose base is
+        // here wins, `in` is `id`, `fil` is `tl`, every Chinese tag is the
+        // Simplified text, and anything else is English. A language on the
+        // go-live hold (Arabic) is left out, as the app leaves it out.
+        // tests/old-webview-sentence.test.ts keeps this equal to the tables.
+        var TEXT = {
+          en: "Update Android System WebView in Google Play, then open translationCore Mobile again.",
+          es: "Actualiza Android System WebView en Google Play y luego vuelve a abrir translationCore Mobile.",
+          fr: "Mettez à jour Android System WebView dans Google Play, puis rouvrez translationCore Mobile.",
+          hi: "Google Play में Android System WebView अपडेट करें, फिर translationCore Mobile दोबारा खोलें।",
+          id: "Perbarui Android System WebView di Google Play, lalu buka translationCore Mobile lagi.",
+          ms: "Kemas kini Android System WebView di Google Play, kemudian buka translationCore Mobile semula.",
+          pt: "Atualize o Android System WebView no Google Play e depois abra o translationCore Mobile novamente.",
+          ru: "Обновите Android System WebView в Google Play, затем снова откройте translationCore Mobile.",
+          sw: "Sasisha Android System WebView kwenye Google Play, kisha fungua translationCore Mobile tena.",
+          tl: "I-update ang Android System WebView sa Google Play, pagkatapos ay buksan muli ang translationCore Mobile.",
+          tpi: "Apdetim Android System WebView long Google Play, na opim translationCore Mobile gen.",
+          vi: "Hãy cập nhật Android System WebView trong Google Play, rồi mở lại translationCore Mobile.",
+          zh: "请在 Google Play 中更新 Android System WebView，然后重新打开 translationCore Mobile。",
+        };
+        var ALIAS = { in: "id", fil: "tl" };
+        var TAG = { zh: "zh-Hans" };
+        var langs = [];
+        try {
+          langs =
+            Array.isArray(navigator.languages) && navigator.languages.length > 0
+              ? navigator.languages
+              : typeof navigator.language === "string"
+                ? [navigator.language]
+                : [];
+        } catch (e) {
+          // A WebView that throws here gets the English sentence.
+        }
+        var chosen = "en";
+        for (var j = 0; j < langs.length; j++) {
+          if (typeof langs[j] !== "string") continue;
+          var tag = langs[j].replace(/^\s+|\s+$/g, "");
+          if (!/^[a-z0-9]+([-_][a-z0-9]+)*$/i.test(tag)) continue;
+          var base = tag.split(/[-_]/)[0].toLowerCase();
+          if (Object.prototype.hasOwnProperty.call(ALIAS, base))
+            base = ALIAS[base];
+          if (Object.prototype.hasOwnProperty.call(TEXT, base)) {
+            chosen = base;
+            break;
+          }
+        }
+        var sentence = document.createElement("p");
+        sentence.style.cssText = "margin:24px 0 0;max-width:20em";
+        sentence.setAttribute(
+          "lang",
+          Object.prototype.hasOwnProperty.call(TAG, chosen)
+            ? TAG[chosen]
+            : chosen
+        );
+        sentence.textContent = TEXT[chosen];
+        screen.appendChild(sentence);
         document.body.appendChild(screen);
       })();
     </script>
