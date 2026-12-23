@@ -69,8 +69,7 @@ export const table: Partial<Strings> & ThisType<Strings> = {
   addChapter: (bookName: string): string => `${bookName} में अध्याय जोड़ें`,
   openChapter: (heading: string): string => `${heading} खोलें`,
   bookHeading: (name: string | null, number: number | null): string =>
-    name ??
-    (number === null ? "" : `पुस्तक ${String(number).padStart(3, "0")}`),
+    name ?? (number === null ? "" : `पुस्तक ${String(number).padStart(3, "0")}`),
   chapterName: (n: number): string => `अध्याय ${n}`,
   chapterHeading(name: string | null, n: number): string {
     return name ?? this.chapterName(n);
@@ -191,8 +190,7 @@ export const table: Partial<Strings> & ThisType<Strings> = {
   takeRecoverShared: "रिकॉर्डिंग साझा हो गई।",
   takeRecoverDone: "पूर्ण",
   takeRecoverDiscard: "यह रिकॉर्डिंग हटाएँ",
-  takeRecoverDiscardArmed:
-    "इस रिकॉर्डिंग को हमेशा के लिए हटाने हेतु दोबारा टैप करें",
+  takeRecoverDiscardArmed: "इस रिकॉर्डिंग को हमेशा के लिए हटाने हेतु दोबारा टैप करें",
   takeRecoverDiscardHint: "हटाने के लिए दोबारा टैप करें।",
   playbackFailed: "यह रिकॉर्डिंग चलाई नहीं जा सकी।",
   micNoDevice: "इस डिवाइस पर कोई माइक्रोफ़ोन नहीं मिला।",
@@ -230,8 +228,7 @@ export const table: Partial<Strings> & ThisType<Strings> = {
   captureUnfinished: "यह रिकॉर्डिंग पूरी नहीं हो सकी।",
   captureStoppedSilent:
     "रिकॉर्डिंग रुक गई, क्योंकि माइक्रोफ़ोन ने सिर्फ़ खामोशी सुनी। आपने जो रिकॉर्ड किया, वह सहेजा गया है।",
-  blockedByTake:
-    'रिकॉर्डिंग सहेजने के लिए "मेनू बंद करें", फिर "रिकॉर्डर बंद करें" चुनें।',
+  blockedByTake: 'रिकॉर्डिंग सहेजने के लिए "मेनू बंद करें", फिर "रिकॉर्डर बंद करें" चुनें।',
   micStarting: "माइक्रोफ़ोन अभी चालू हो रहा है।",
   nothingRecorded: "अभी तक कुछ रिकॉर्ड नहीं हुआ।",
   nothingStored: "रीसेट करने के लिए कुछ सहेजा नहीं है।",
@@ -246,12 +243,10 @@ export const table: Partial<Strings> & ThisType<Strings> = {
   reorderMoved: (from: number, to: number): string =>
     `खंड ${from} अब खंड ${to} है।`,
   reorderStayed: (n: number): string => `खंड ${n} अपनी जगह पर ही रहा।`,
-  chapterReorderLifted: (n: number): string =>
-    `अध्याय ${n} को ले जाया जा रहा है।`,
+  chapterReorderLifted: (n: number): string => `अध्याय ${n} को ले जाया जा रहा है।`,
   chapterReorderMoved: (from: number, to: number): string =>
     `अध्याय ${from} अब अध्याय ${to} है।`,
-  chapterReorderStayed: (n: number): string =>
-    `अध्याय ${n} अपनी जगह पर ही रहा।`,
+  chapterReorderStayed: (n: number): string => `अध्याय ${n} अपनी जगह पर ही रहा।`,
   bookReorderLifted: (heading: string): string => `ले जाना: ${heading}`,
   bookReorderMoved: (heading: string, to: number): string =>
     `शेल्फ़ पर ${heading} की जगह अब ${to} है।`,
@@ -279,8 +274,7 @@ export const table: Partial<Strings> & ThisType<Strings> = {
   deleteBookYes: "हाँ, पुस्तक हटाएँ",
   deleteBookFailed: "यह पुस्तक हटाई नहीं जा सकी। फिर से कोशिश करें।",
   deleteSegment: "खंड हटाएँ",
-  deleteSegmentConfirmTitle: (ordinal: number): string =>
-    `खंड ${ordinal} हटाएँ?`,
+  deleteSegmentConfirmTitle: (ordinal: number): string => `खंड ${ordinal} हटाएँ?`,
   deleteSegmentConfirm: "हटाएँ",
   deleteSegmentFailed: "यह खंड हटाया नहीं जा सका। फिर से कोशिश करें।",
   chapterMenuOpen: "इस अध्याय के लिए और विकल्प",
@@ -435,9 +429,7 @@ export const table: Partial<Strings> & ThisType<Strings> = {
         : this.takeRecoverDiscard;
   },
   saveFailedDiscardHint(editOnly: boolean): string {
-    return editOnly
-      ? "छोड़ने के लिए दोबारा टैप करें।"
-      : this.takeRecoverDiscardHint;
+    return editOnly ? "छोड़ने के लिए दोबारा टैप करें।" : this.takeRecoverDiscardHint;
   },
   saveFailedNeedsUpdate: (editOnly: boolean): string =>
     editOnly
@@ -448,9 +440,7 @@ export const table: Partial<Strings> & ThisType<Strings> = {
       ? "यह पुस्तक अब नहीं है। आपके बदलाव सहेजे नहीं जा सकते।"
       : "यह पुस्तक अब नहीं है। यह रिकॉर्डिंग सहेजी नहीं जा सकती।",
   saveFailedUnknown: (editOnly: boolean): string =>
-    editOnly
-      ? "आपके बदलाव सहेजे नहीं जा सके।"
-      : "यह रिकॉर्डिंग सहेजी नहीं जा सकी।",
+    editOnly ? "आपके बदलाव सहेजे नहीं जा सके।" : "यह रिकॉर्डिंग सहेजी नहीं जा सकी।",
   saveFailedUpdateLoses: (editOnly: boolean): string =>
     editOnly
       ? "ऐप की यह प्रति इन्हें सहेज नहीं सकती। फिर से शुरू करने पर ये खो जाएँगे, लेकिन नया संस्करण पाने का यही एकमात्र तरीका है।"
@@ -502,8 +492,7 @@ export const table: Partial<Strings> & ThisType<Strings> = {
     }
   },
   appReloading: "फिर से शुरू हो रहा है…",
-  appReloadHeld:
-    "यह समस्या अभी सहेजी नहीं जा सकी। इसे भेजें, या फिर से कोशिश करें।",
+  appReloadHeld: "यह समस्या अभी सहेजी नहीं जा सकी। इसे भेजें, या फिर से कोशिश करें।",
   encoderFailing:
     "यह फ़ोन रिकॉर्डिंग को छोटा नहीं कर सका। कुछ भी खोया नहीं है — ऐप फिर से शुरू करने से मदद मिल सकती है।",
 
