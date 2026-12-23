@@ -66,21 +66,25 @@ export default defineConfig({
   // failure-only upload step in ci.yml archives as `playwright-report/`.
   reporter: [["list"], ["html", { open: "never" }]],
   use: { trace: "retain-on-failure" },
+  // Three previews of one project run at once on purpose (the builds above).
+  // Vite 8.4's command lock refuses a second `vite preview` for the same
+  // project, so each command here passes `--bypass-lock`. The npm scripts
+  // keep the lock for a preview started by hand.
   webServer: [
     {
-      command: `npm run preview:e2e -- --port ${PORT_E2E} --strictPort`,
+      command: `npm run preview:e2e -- --port ${PORT_E2E} --strictPort --bypass-lock`,
       url: `http://127.0.0.1:${PORT_E2E}`,
       reuseExistingServer: !process.env.CI,
       timeout: 30_000,
     },
     {
-      command: `npm run preview -- --port ${PORT_DIST} --strictPort`,
+      command: `npm run preview -- --port ${PORT_DIST} --strictPort --bypass-lock`,
       url: `http://127.0.0.1:${PORT_DIST}`,
       reuseExistingServer: !process.env.CI,
       timeout: 30_000,
     },
     {
-      command: `npm run preview:templates -- --port ${PORT_TEMPLATES} --strictPort`,
+      command: `npm run preview:templates -- --port ${PORT_TEMPLATES} --strictPort --bypass-lock`,
       url: `http://127.0.0.1:${PORT_TEMPLATES}`,
       reuseExistingServer: !process.env.CI,
       timeout: 30_000,
