@@ -31,6 +31,7 @@ import type { BookCard } from "@/types/view";
 const bookId = "book-0000-4000-8000-000000000001" as BookId;
 const shelf = (): BookCard[] => [
   {
+    fromTemplate: false,
     bookId,
     name: "Mark",
     number: 1,

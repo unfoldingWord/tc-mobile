@@ -92,6 +92,7 @@ function chapter(
 }
 
 const mark: BookCard = {
+  fromTemplate: false,
   bookId: bookId(1),
   name: "Mark",
   number: 1,
@@ -100,6 +101,7 @@ const mark: BookCard = {
   chapters: [chapter(1, 1), chapter(1, 2, { totalCount: 0, recordedCount: 0 })],
 };
 const ruth: BookCard = {
+  fromTemplate: false,
   bookId: bookId(2),
   name: "Ruth",
   number: 2,

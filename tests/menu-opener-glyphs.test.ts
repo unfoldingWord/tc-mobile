@@ -89,6 +89,7 @@ vi.mock("@/hooks/use-chapter-share", () => ({
 // inert weight.
 
 const book: BookCard = {
+  fromTemplate: false,
   bookId: "book" as BookId,
   name: "Genesis",
   number: 1,

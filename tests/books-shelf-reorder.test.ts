@@ -88,6 +88,7 @@ const luke = "book-0000-4000-8000-000000000003" as BookId;
 
 const shelf = (): BookCard[] => [
   {
+    fromTemplate: false,
     bookId: mark,
     name: "Mark",
     number: 1,
@@ -104,8 +105,22 @@ const shelf = (): BookCard[] => [
       },
     ],
   },
-  { bookId: ruth, name: "Ruth", number: 1, coverColourKey: null, chapters: [] },
-  { bookId: luke, name: null, number: 2, coverColourKey: null, chapters: [] },
+  {
+    fromTemplate: false,
+    bookId: ruth,
+    name: "Ruth",
+    number: 1,
+    coverColourKey: null,
+    chapters: [],
+  },
+  {
+    fromTemplate: false,
+    bookId: luke,
+    name: null,
+    number: 2,
+    coverColourKey: null,
+    chapters: [],
+  },
 ];
 
 function rect(top: number, height: number): DOMRect {

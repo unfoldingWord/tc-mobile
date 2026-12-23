@@ -24,8 +24,20 @@ const namedId = "book-0000-4000-8000-000000000002" as BookId;
 
 const mocks = vi.hoisted(() => ({ createBook: vi.fn() }));
 const shelf = (): BookCard[] => [
-  { bookId: unnamedId, name: null, number: 3, chapters: [] },
-  { bookId: namedId, name: "Mark", number: 1, chapters: [] },
+  {
+    fromTemplate: false,
+    bookId: unnamedId,
+    name: null,
+    number: 3,
+    chapters: [],
+  },
+  {
+    fromTemplate: false,
+    bookId: namedId,
+    name: "Mark",
+    number: 1,
+    chapters: [],
+  },
 ];
 let books: BookCard[] = shelf();
 

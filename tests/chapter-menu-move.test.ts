@@ -119,6 +119,7 @@ function chapter(i: number, extra: Partial<ChapterRow> = {}): ChapterRow {
 }
 const shelf = (): BookCard[] => [
   {
+    fromTemplate: false,
     bookId: mark,
     name: "Mark",
     number: 1,

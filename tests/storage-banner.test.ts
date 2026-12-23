@@ -389,6 +389,7 @@ describe("tap 1 -> tap 2 hands focus to the armed Send (#1046 item 2)", () => {
 
 describe("Books shows the banner where the #247 line was", () => {
   const recorded: BookCard = {
+    fromTemplate: false,
     bookId: "book-0000-4000-8000-000000000001" as BookId,
     name: "Mark",
     number: 1,

@@ -32,6 +32,7 @@ const chapter = (recordedCount: number, n = 1): ChapterRow => ({
 });
 
 const book = (n: number, chapters: readonly ChapterRow[] = []): BookCard => ({
+  fromTemplate: false,
   bookId: bookId(n),
   name: `Book ${n}`,
   number: n,

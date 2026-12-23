@@ -103,13 +103,21 @@ const mark = "book-0000-4000-8000-000000000001" as BookId;
 const ruth = "book-0000-4000-8000-000000000002" as BookId;
 const shelf = (): BookCard[] => [
   {
+    fromTemplate: false,
     bookId: mark,
     name: "Mark",
     number: 1,
     coverColourKey: "teal",
     chapters: [],
   },
-  { bookId: ruth, name: "Ruth", number: 1, coverColourKey: null, chapters: [] },
+  {
+    fromTemplate: false,
+    bookId: ruth,
+    name: "Ruth",
+    number: 1,
+    coverColourKey: null,
+    chapters: [],
+  },
 ];
 
 let root: Root;

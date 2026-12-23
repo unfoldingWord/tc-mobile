@@ -107,7 +107,14 @@ afterEach(async () => {
 
 async function shelfShare(licence: BookCard["licence"], pick?: string) {
   mocks.books = [
-    { bookId: mark, name: "Mark", number: 1, licence, chapters: [] },
+    {
+      fromTemplate: false,
+      bookId: mark,
+      name: "Mark",
+      number: 1,
+      licence,
+      chapters: [],
+    },
   ];
   await act(async () => {
     root.render(
@@ -170,7 +177,14 @@ describe("the shelf's Share Book names its files with the licence (#1579)", () =
     // the ask reads the book back. What is shared is that stored licence; a
     // share built from the tapped row would label the files CC0.
     mocks.books = [
-      { bookId: mark, name: "Mark", number: 1, licence: null, chapters: [] },
+      {
+        fromTemplate: false,
+        bookId: mark,
+        name: "Mark",
+        number: 1,
+        licence: null,
+        chapters: [],
+      },
     ];
     mocks.setBookLicence.mockImplementation(async () => {
       throw Object.assign(new Error("locked"), {
@@ -245,7 +259,14 @@ describe("the shelf's Share Book names its files with the licence (#1579)", () =
       () => new Promise((resolve) => (release = resolve))
     );
     mocks.books = [
-      { bookId: mark, name: "Mark", number: 1, licence: null, chapters: [] },
+      {
+        fromTemplate: false,
+        bookId: mark,
+        name: "Mark",
+        number: 1,
+        licence: null,
+        chapters: [],
+      },
     ];
     await act(async () => {
       root.render(
@@ -298,7 +319,14 @@ describe("the shelf's Share Book names its files with the licence (#1579)", () =
       () => new Promise((resolve) => (release = resolve))
     );
     mocks.books = [
-      { bookId: mark, name: "Mark", number: 1, licence: null, chapters: [] },
+      {
+        fromTemplate: false,
+        bookId: mark,
+        name: "Mark",
+        number: 1,
+        licence: null,
+        chapters: [],
+      },
     ];
     const layers: Layer[] = [];
     await act(async () => {
@@ -348,7 +376,14 @@ describe("the shelf's Share Book names its files with the licence (#1579)", () =
     );
     // The shelf keeps handing back a card whose licence is still null.
     mocks.books = [
-      { bookId: mark, name: "Mark", number: 1, licence: null, chapters: [] },
+      {
+        fromTemplate: false,
+        bookId: mark,
+        name: "Mark",
+        number: 1,
+        licence: null,
+        chapters: [],
+      },
     ];
     await act(async () => {
       root.render(

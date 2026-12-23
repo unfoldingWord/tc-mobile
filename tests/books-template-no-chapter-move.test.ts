@@ -142,18 +142,23 @@ afterEach(async () => {
   vi.restoreAllMocks();
 });
 
+const screen = () =>
+  createElement(BooksScreen, {
+    audio: idleChapterAudio(),
+    onOpenChapter: vi.fn(),
+    pushLayer: vi.fn(),
+    popLayer: vi.fn(),
+  });
+
+/** Re-renders the mounted screen with the book now reading as template-made. */
+async function becomeTemplate() {
+  state.books = shelf(true);
+  await act(async () => root.render(screen()));
+}
+
 async function mount(fromTemplate: boolean) {
   state.books = shelf(fromTemplate);
-  await act(async () =>
-    root.render(
-      createElement(BooksScreen, {
-        audio: idleChapterAudio(),
-        onOpenChapter: vi.fn(),
-        pushLayer: vi.fn(),
-        popLayer: vi.fn(),
-      })
-    )
-  );
+  await act(async () => root.render(screen()));
   const toggle = [...document.querySelectorAll("button")].find(
     (b) => b.getAttribute("aria-label") === strings.bookRow("Mark", 3, false)
   )!;
@@ -211,5 +216,41 @@ describe("chapter Move in a template book (#1985)", () => {
     await act(async () => pointer(button, "pointermove", 249));
     await act(async () => pointer(button, "pointerup", 249));
     expect(moveChapter).toHaveBeenCalledWith("ch0", 2);
+  });
+});
+
+/**
+ * #1971 (George on #1987): each of the two Move gates pinned on its own. With
+ * the book template-made from the start, neither is reachable alone: no ⋮ is
+ * drawn and no hold handle is wired, so the menu's early return and the
+ * gesture's `enabled` conjunct are both behind a gate that already holds. Each
+ * case below opens the way on a hand-made book and only then lets the same
+ * book read as template-made, so the gate under test is the one left.
+ */
+describe("each chapter-Move gate on its own (#1971)", () => {
+  it("refuses Move from a chapter menu opened before the book read as template-made", async () => {
+    await mount(false);
+    await act(async () => rowMenus()[0]!.click());
+    await becomeTemplate();
+    const down = [...document.querySelectorAll("button")].filter(
+      (b) => b.getAttribute("aria-label") === strings.moveDown
+    );
+    expect(down, "the open sheet still draws Move down").toHaveLength(1);
+    await act(async () => down[0]!.click());
+    await act(async () => vi.advanceTimersByTime(1000));
+    expect(moveChapter).not.toHaveBeenCalled();
+  });
+
+  it("drops no write when a lifted chapter's book reads as template-made before the drop", async () => {
+    await mount(false);
+    const button = rows()[0]!.querySelector("button")!;
+    await act(async () => pointer(button, "pointerdown", 34));
+    await act(async () => vi.advanceTimersByTime(450));
+    await act(async () => pointer(button, "pointermove", 249));
+    expect(document.querySelector(".books-lifted")).not.toBeNull();
+    await becomeTemplate();
+    await act(async () => pointer(button, "pointerup", 249));
+    await act(async () => vi.advanceTimersByTime(1000));
+    expect(moveChapter).not.toHaveBeenCalled();
   });
 });

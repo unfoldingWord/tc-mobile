@@ -43,6 +43,7 @@ const made: Chapter = {
 const mocks = vi.hoisted(() => ({ addChapter: vi.fn() }));
 const shelf = (): BookCard[] => [
   {
+    fromTemplate: false,
     bookId,
     name: bookName,
     number: 1,

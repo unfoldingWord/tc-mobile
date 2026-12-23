@@ -52,6 +52,7 @@ vi.mock("@/hooks/use-storage-persistence", () => ({
 }));
 
 const book: BookCard = {
+  fromTemplate: false,
   bookId: "book" as BookId,
   name: "Genesis",
   number: 1,

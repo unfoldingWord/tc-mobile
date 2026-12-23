@@ -37,6 +37,7 @@ const bookId = "book-0000-4000-8000-000000000001" as BookId;
 const bookName = "Mark";
 const shelf = (): BookCard[] => [
   {
+    fromTemplate: false,
     bookId,
     name: bookName,
     number: 1,

@@ -52,6 +52,7 @@ const row = (id: string, number: number): ChapterRow => ({
   recordedCount: 0,
 });
 const card = (id: string, chapters: ChapterRow[]): BookCard => ({
+  fromTemplate: false,
   bookId: id as BookId,
   name: id,
   number: 1,

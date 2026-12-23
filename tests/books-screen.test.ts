@@ -262,6 +262,7 @@ describe("O4 Books list, state 03 (#942)", () => {
     const derived = resolveCoverKey({ id: bookId(1), coverColourKey: null });
     const stored = COVER_COLOUR_KEYS.find((key) => key !== derived)!;
     const chosen: BookCard = {
+      fromTemplate: false,
       bookId: bookId(1),
       name: "Mark",
       number: 1,
@@ -269,6 +270,7 @@ describe("O4 Books list, state 03 (#942)", () => {
       chapters: [],
     };
     const unchosen: BookCard = {
+      fromTemplate: false,
       bookId: bookId(2),
       name: "Ruth",
       number: 1,
@@ -302,6 +304,7 @@ describe("O4 Books list, state 03 (#942)", () => {
   it("badges read the slot, and an unnamed template chapter's title keeps the template's number (#1272 B, Q1 (b))", async () => {
     await mount([
       {
+        fromTemplate: false,
         bookId: bookId(1),
         name: "Mark",
         number: 1,
@@ -334,6 +337,7 @@ describe("O4 Books list, state 03 (#942)", () => {
   it("gives a chapter row a 44 badge, the play control's room, and a title line with its name, the default when it has none (#1219)", async () => {
     await mount([
       {
+        fromTemplate: false,
         bookId: bookId(1),
         name: "Mark",
         number: 1,
@@ -376,6 +380,7 @@ describe("O4 Books list, state 03 (#942)", () => {
   it("draws one dot per segment, finished, then recorded, then empty", async () => {
     await mount([
       {
+        fromTemplate: false,
         bookId: bookId(1),
         name: "Mark",
         number: 1,
@@ -412,6 +417,7 @@ describe("O4 Books list, state 03 (#942)", () => {
     );
     await mount([
       {
+        fromTemplate: false,
         bookId: bookId(1),
         name: "Mark",
         number: 1,
@@ -452,6 +458,7 @@ describe("O4 Books list, state 03 (#942)", () => {
   it("takes the largest size that fits: 13/6, stepping down to 5/2", async () => {
     await mount([
       {
+        fromTemplate: false,
         bookId: bookId(1),
         name: "Mark",
         number: 1,
@@ -480,6 +487,7 @@ describe("O4 Books list, state 03 (#942)", () => {
   it("names every button, in reading order", async () => {
     const shelf: BookCard[] = [
       {
+        fromTemplate: false,
         bookId: bookId(1),
         name: "Mark",
         number: 1,
@@ -490,6 +498,7 @@ describe("O4 Books list, state 03 (#942)", () => {
         ],
       },
       {
+        fromTemplate: false,
         bookId: bookId(2),
         name: "Ruth",
         number: 1,
@@ -543,6 +552,7 @@ describe("O4 Books header and empty shelf, state 01 (#942)", () => {
   it("makes the header's New book #941's shared square button once the shelf has books", async () => {
     await mount([
       {
+        fromTemplate: false,
         bookId: bookId(1),
         name: "Mark",
         number: 1,
@@ -572,6 +582,7 @@ describe("the guided ring lands on the intended control (#604, #834)", () => {
       "add-chapter: a new book's + (#834), with another book on the shelf",
       [
         {
+          fromTemplate: false,
           bookId: bookId(2),
           name: "Ruth",
           number: 1,
@@ -579,6 +590,7 @@ describe("the guided ring lands on the intended control (#604, #834)", () => {
           chapters: [],
         },
         {
+          fromTemplate: false,
           bookId: bookId(1),
           name: "Mark",
           number: 1,
@@ -592,6 +604,7 @@ describe("the guided ring lands on the intended control (#604, #834)", () => {
       "expand-book: the collapsed book's toggle",
       [
         {
+          fromTemplate: false,
           bookId: bookId(1),
           name: "Mark",
           number: 1,
@@ -605,6 +618,7 @@ describe("the guided ring lands on the intended control (#604, #834)", () => {
       "open-chapter: the first chapter row",
       [
         {
+          fromTemplate: false,
           bookId: bookId(1),
           name: "Mark",
           number: 1,
@@ -737,6 +751,7 @@ describe("right-to-left names on the shelf (#1267)", () => {
   const ARABIC = "مرقس.";
   const shelf = (): BookCard[] => [
     {
+      fromTemplate: false,
       bookId: bookId(1),
       name: HEBREW,
       number: 1,
