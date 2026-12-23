@@ -172,9 +172,10 @@ export const table: Partial<Strings> & ThisType<Strings> = {
   micBack: "رجوع",
   micStepsLabel: "خطوات تشغيل الميكروفون",
   micStepOpenSettings: "افتح الإعدادات في هاتفك",
-  micStepAndroidApp: "اضغط على التطبيقات، ثم tC Mobile، ثم الأذونات",
+  micStepAndroidApp:
+    "اضغط على التطبيقات، ثم translationCore Mobile، ثم الأذونات",
   micStepIosApp: "اضغط على الخصوصية والأمن، ثم الميكروفون",
-  micStepIosAppOn: "شغّل tC Mobile",
+  micStepIosAppOn: "شغّل translationCore Mobile",
   micStepMicOn: "شغّل الميكروفون",
   micStepComeBack: "ارجع إلى هنا واضغط «حاول مرة أخرى»",
   finishedWriteFailed: "تعذّر حفظ علامة الاكتمال.",
@@ -387,7 +388,7 @@ export const table: Partial<Strings> & ThisType<Strings> = {
   shareBookNothing: "سجّل مقطعًا قبل مشاركة هذا الكتاب.",
   shareBookFailed: "تعذّرت مشاركة هذا الكتاب. حاول مرة أخرى.",
   shareBookFailedWeb:
-    "تعذّرت مشاركة هذا الكتاب. مشاركة الكتاب تعمل في تطبيق tC Mobile.",
+    "تعذّرت مشاركة هذا الكتاب. مشاركة الكتاب تعمل في تطبيق translationCore Mobile.",
   shareBookMissing: (n: number): string =>
     plural(
       n,
@@ -532,7 +533,8 @@ export const table: Partial<Strings> & ThisType<Strings> = {
   shareAllPreparing: "جارٍ تجهيز عملك للمشاركة.",
   shareAllNothing: "سجّل مقطعًا قبل مشاركة عملك.",
   shareAllFailed: "تعذّرت مشاركة عملك. حاول مرة أخرى.",
-  shareAllFailedWeb: "تعذّرت مشاركة عملك. استخدم تطبيق tC Mobile لمشاركته.",
+  shareAllFailedWeb:
+    "تعذّرت مشاركة عملك. استخدم تطبيق translationCore Mobile لمشاركته.",
   shareAllStorage:
     "لا توجد في هذا الهاتف مساحة لتجهيز عملك. حدّد المقاطع المكتملة، ثم حاول مرة أخرى.",
   shareAllMissing: (n: number): string =>

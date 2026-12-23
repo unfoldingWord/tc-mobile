@@ -155,9 +155,10 @@ export const table: Partial<Strings> & ThisType<Strings> = {
   micBack: "Kembali",
   micStepsLabel: "Langkah untuk menghidupkan mikrofon",
   micStepOpenSettings: "Buka Tetapan pada telefon anda",
-  micStepAndroidApp: "Ketik Apl, kemudian tC Mobile, kemudian Kebenaran",
+  micStepAndroidApp:
+    "Ketik Apl, kemudian translationCore Mobile, kemudian Kebenaran",
   micStepIosApp: "Ketik Privasi & Keselamatan, kemudian Mikrofon",
-  micStepIosAppOn: "Hidupkan tC Mobile",
+  micStepIosAppOn: "Hidupkan translationCore Mobile",
   micStepMicOn: "Hidupkan Mikrofon",
   micStepComeBack: "Kembali ke sini dan ketik Cuba lagi",
   finishedWriteFailed: "Tanda selesai tidak dapat disimpan.",
@@ -355,7 +356,7 @@ export const table: Partial<Strings> & ThisType<Strings> = {
   shareBookNothing: "Rakam satu bahagian sebelum mengongsi buku ini.",
   shareBookFailed: "Buku ini tidak dapat dikongsi. Cuba lagi.",
   shareBookFailedWeb:
-    "Buku ini tidak dapat dikongsi. Perkongsian buku hanya boleh dibuat dalam aplikasi tC Mobile.",
+    "Buku ini tidak dapat dikongsi. Perkongsian buku hanya boleh dibuat dalam aplikasi translationCore Mobile.",
   shareBookMissing: (n: number): string =>
     plural(n, { other: "{n} bab tidak dapat disertakan." }),
   shareBookPartial(n: number): string {
@@ -491,7 +492,7 @@ export const table: Partial<Strings> & ThisType<Strings> = {
   shareAllNothing: "Rakam satu bahagian sebelum mengongsi kerja anda.",
   shareAllFailed: "Kerja anda tidak dapat dikongsi. Cuba lagi.",
   shareAllFailedWeb:
-    "Kerja anda tidak dapat dikongsi. Gunakan aplikasi tC Mobile untuk mengongsinya.",
+    "Kerja anda tidak dapat dikongsi. Gunakan aplikasi translationCore Mobile untuk mengongsinya.",
   shareAllStorage:
     "Telefon ini tiada ruang untuk menyediakan kerja anda. Tandakan bahagian sebagai selesai, kemudian cuba lagi.",
   shareAllMissing: (n: number): string =>

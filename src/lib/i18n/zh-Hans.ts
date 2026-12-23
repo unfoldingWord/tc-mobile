@@ -18,7 +18,7 @@ import { filenameSafe } from "@/lib/utils";
  * "请" request. A book is "书", a chapter "章", a segment "段落" and a
  * recording "录音" (glossary rows 1 to 4). The recorder screen is "录音机",
  * so it does not collide with the verb "录音". Words the glossary keeps as
- * they are stay Latin: "tC Mobile", "MIT", "GitHub" and the file extensions
+ * they are stay Latin: "translationCore Mobile", "MIT", "GitHub" and the file extensions
  * and licence tags in a file name.
  *
  * Plurals: Chinese has one CLDR category, `other`, so every count entry
@@ -153,9 +153,9 @@ export const table: Partial<Strings> & ThisType<Strings> = {
   micBack: "返回",
   micStepsLabel: "如何打开麦克风",
   micStepOpenSettings: "打开手机上的“设置”",
-  micStepAndroidApp: "点“应用”，再点 tC Mobile，再点“权限”",
+  micStepAndroidApp: "点“应用”，再点 translationCore Mobile，再点“权限”",
   micStepIosApp: "点“隐私与安全性”，再点“麦克风”",
-  micStepIosAppOn: "打开 tC Mobile",
+  micStepIosAppOn: "打开 translationCore Mobile",
   micStepMicOn: "打开“麦克风”",
   micStepComeBack: "回到这里，点“重试”",
   finishedWriteFailed: "未能保存“完成”标记。",
@@ -316,7 +316,8 @@ export const table: Partial<Strings> & ThisType<Strings> = {
     `${name} (${label})`,
   shareBookNothing: "分享这本书之前，请先录一个段落。",
   shareBookFailed: "未能分享这本书。请重试。",
-  shareBookFailedWeb: "未能分享这本书。请在 tC Mobile 应用中分享书。",
+  shareBookFailedWeb:
+    "未能分享这本书。请在 translationCore Mobile 应用中分享书。",
   shareBookMissing: (n: number): string =>
     plural(n, { other: "有 {n} 章未能包含在内。" }),
   shareBookPartial(n: number): string {
@@ -476,7 +477,7 @@ export const table: Partial<Strings> & ThisType<Strings> = {
   shareAllPreparing: "正在准备要分享的作品。",
   shareAllNothing: "分享作品之前，请先录一个段落。",
   shareAllFailed: "未能分享你的作品。请重试。",
-  shareAllFailedWeb: "未能分享你的作品。请使用 tC Mobile 应用。",
+  shareAllFailedWeb: "未能分享你的作品。请使用 translationCore Mobile 应用。",
   shareAllStorage:
     "这部手机没有足够的空间来准备你的作品。请把段落标记为完成，然后重试。",
   shareAllMissing: (n: number): string =>

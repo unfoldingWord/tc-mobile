@@ -186,9 +186,10 @@ export const table: Partial<Strings> & ThisType<Strings> = {
   micBack: "Bumalik",
   micStepsLabel: "Mga hakbang para i-on ang mikropono",
   micStepOpenSettings: "Buksan ang Mga Setting ng iyong telepono",
-  micStepAndroidApp: "I-tap ang Apps, saka tC Mobile, saka Permissions",
+  micStepAndroidApp:
+    "I-tap ang Apps, saka translationCore Mobile, saka Permissions",
   micStepIosApp: "I-tap ang Privacy at Security, saka Mikropono",
-  micStepIosAppOn: "I-on ang tC Mobile",
+  micStepIosAppOn: "I-on ang translationCore Mobile",
   micStepMicOn: "I-on ang Mikropono",
   micStepComeBack: "Bumalik dito at i-tap ang Subukan muli",
   finishedWriteFailed: "Hindi ma-save ang marka na tapos na.",
@@ -398,7 +399,7 @@ export const table: Partial<Strings> & ThisType<Strings> = {
   shareBookNothing: "Mag-record ng isang bahagi bago ibahagi ang aklat na ito.",
   shareBookFailed: "Hindi maibahagi ang aklat na ito. Subukan muli.",
   shareBookFailedWeb:
-    "Hindi maibahagi ang aklat na ito. Sa app na tC Mobile lang maibabahagi ang aklat.",
+    "Hindi maibahagi ang aklat na ito. Sa app na translationCore Mobile lang maibabahagi ang aklat.",
   shareBookMissing: (n: number): string =>
     plural(n, {
       one: "{n} kabanata ang hindi naisama.",
@@ -549,7 +550,7 @@ export const table: Partial<Strings> & ThisType<Strings> = {
   shareAllNothing: "Mag-record ng isang bahagi bago ibahagi ang gawa mo.",
   shareAllFailed: "Hindi maibahagi ang gawa mo. Subukan muli.",
   shareAllFailedWeb:
-    "Hindi maibahagi ang gawa mo. Gamitin ang app na tC Mobile para ibahagi ito.",
+    "Hindi maibahagi ang gawa mo. Gamitin ang app na translationCore Mobile para ibahagi ito.",
   shareAllStorage:
     "Walang sapat na espasyo ang telepono na ito para ihanda ang gawa mo. Markahan na tapos na ang mga bahagi, saka subukan muli.",
   shareAllMissing: (n: number): string =>

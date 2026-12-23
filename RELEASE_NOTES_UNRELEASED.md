@@ -27,6 +27,11 @@ its body and empties it.
 
 ## Fixed
 
+- The steps for turning the microphone back on now tell you to find
+  translationCore Mobile in your phone's Settings, the name the phone shows
+  for the app, instead of tC Mobile. A browser that can't share a book or
+  your work now points to the translationCore Mobile app by that name too
+  (#2039).
 - On an Android phone whose System WebView is too old to run the app, the
   screen that asks for the update now shows its sentence in the phone's language (every
   language the app is live in) and names the app translationCore Mobile, as

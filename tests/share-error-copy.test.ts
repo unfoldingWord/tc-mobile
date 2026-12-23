@@ -129,7 +129,7 @@ describe("shareErrorText", () => {
   it("points a failed book share on the web build to the app, and keeps the native retry line (#272)", () => {
     // Plain Node reads as the web build.
     expect(shareErrorText("failed", "book")).toBe(strings.shareBookFailedWeb);
-    expect(strings.shareBookFailedWeb).toMatch(/tC Mobile app/);
+    expect(strings.shareBookFailedWeb).toMatch(/translationCore Mobile app/);
     expect(strings.shareBookFailedWeb).not.toMatch(/try again/i);
 
     const native = vi

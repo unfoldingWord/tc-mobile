@@ -34,7 +34,7 @@ tried on an iPad. <!-- source: ios/App/App.xcodeproj/project.pbxproj TARGETED_DE
    any other app.
 5. **Check the build stamp** in Menu (≡) → About. It should
    start `v1.3.2 ·`. If it shows an older name (for example `v1.0.1`),
-   open TestFlight and tap **Update** on tC Mobile; if TestFlight offers no
+   open TestFlight and tap **Update** on translationCore Mobile; if TestFlight offers no
    newer build, tell us rather than deleting the app — **deleting the app
    deletes every recording on it.** <!-- source: docs/native/README.md §4a (a tester whose group is not assigned the new build stays on the old one; happened on 1.0.0-rc.1); docs/training/facilitator-runbook.md §2 (never uninstall to update) -->
 
