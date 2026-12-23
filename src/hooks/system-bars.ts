@@ -65,8 +65,10 @@ export function applySystemBarsStyle(theme: Theme): void {
   // A synchronous throw is caught as well as a rejection, the platform probes
   // included (#1971): this runs from `installStoredTheme` before React
   // renders, where a throw would stop the app from starting over a cosmetic
-  // call. Each step has its own `try`, so a throw from the platform probe
-  // still leaves the bars styled.
+  // call. A throw from `isNativePlatform` touches no bar: with the shell
+  // unknown, no plugin is called. A throw from `getPlatform` comes after
+  // `setStyle` has already run, so the bars stay styled and only the Android
+  // window paint is skipped.
   try {
     if (!Capacitor.isNativePlatform()) return;
   } catch (cause) {
