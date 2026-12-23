@@ -254,8 +254,9 @@ TestFlight only; **App Store submission is out of scope** (#262).
 4. **Microphone permission:** the app records audio and iOS terminates the
    first `getUserMedia` request in WKWebView if no usage-description string is
    present. `NSMicrophoneUsageDescription` now **ships in the committed shell**
-   (`ios/App/App/Info.plist`: _"tC Mobile uses the microphone to record spoken
-   translations."_) — no Mac step is needed to add it. Adjust the copy here if
+   (`ios/App/App/Info.plist`: _"translationCore Mobile uses the microphone to
+   record spoken translations."_, with a copy per app language in
+   `<tag>.lproj/InfoPlist.strings`) — no Mac step is needed to add it. Adjust the copy here if
    the wording changes, but do not remove the key: the recording path is the
    product's whole point (#262 / #86 C1–C2, PR #265).
    The prompt is localized per app language in `ios/App/App/<tag>.lproj/InfoPlist.strings`

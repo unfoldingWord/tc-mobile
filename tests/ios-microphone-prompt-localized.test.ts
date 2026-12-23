@@ -173,10 +173,39 @@ describe("iOS microphone prompt, one per complete app language", () => {
 
   it("keeps the Info.plist default and the app name in English", () => {
     expect(english).toBe(
-      "tC Mobile uses the microphone to record spoken translations."
+      "translationCore Mobile uses the microphone to record spoken translations."
     );
     expect(plist).toMatch(
       /<key>CFBundleDisplayName<\/key>\s*<string>translationCore Mobile<\/string>/
     );
+  });
+});
+
+/**
+ * #2009: the prompt names the app the icon names. The installed name
+ * (`CFBundleDisplayName`) has no localized copies, so the icon reads the same
+ * in every language, and each prompt must use it. The short form the app was
+ * known by before #1998 must not come back in any of them.
+ */
+describe("the microphone prompt names the installed app (#2009)", () => {
+  const displayName =
+    /<key>CFBundleDisplayName<\/key>\s*<string>([^<]*)<\/string>/.exec(
+      plist
+    )?.[1];
+  const prompts: [string, string][] = [
+    ["en (Info.plist)", english ?? ""],
+    ...completeLocales.map((tag): [string, string] => [tag, promptOf(tag)]),
+  ];
+
+  it("reads the installed name from Info.plist", () => {
+    expect(displayName).toBe("translationCore Mobile");
+  });
+
+  it.each(prompts)("%s: names the installed app", (_tag, prompt) => {
+    expect(prompt).toContain(displayName);
+  });
+
+  it.each(prompts)("%s: no longer says tC Mobile", (_tag, prompt) => {
+    expect(prompt).not.toMatch(/\btC Mobile\b/);
   });
 });
