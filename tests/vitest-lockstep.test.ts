@@ -229,6 +229,35 @@ describe("vitest and its @vitest/* packages stay in lockstep (#1954)", () => {
     ]);
   });
 
+  it("passes a valid nested install the root copy disagrees with", () => {
+    const nested: Lock = {
+      packages: {
+        "node_modules/@vitest/coverage-v8": {
+          version: "5.1.0",
+          peerDependencies: { vitest: "5.1.0" },
+        },
+        "node_modules/@vitest/coverage-v8/node_modules/vitest": {
+          version: "5.1.0",
+        },
+        "node_modules/vitest": { version: "5.1.2" },
+      },
+    };
+    expect(lockProblems(nested)).toEqual([]);
+  });
+
+  it("goes red on the copy an edge resolves to, an ancestor's first", () => {
+    const shadowed: Lock = {
+      packages: {
+        "node_modules/a/node_modules/b": { dependencies: { vitest: "5.1.0" } },
+        "node_modules/a/node_modules/vitest": { version: "5.1.1" },
+        "node_modules/vitest": { version: "5.1.0" },
+      },
+    };
+    expect(lockProblems(shadowed)).toEqual([
+      "node_modules/a/node_modules/b wants vitest@5.1.0, installed 5.1.1",
+    ]);
+  });
+
   it("ignores range edges and peers that are not installed", () => {
     const ok: Lock = {
       packages: {
