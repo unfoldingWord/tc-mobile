@@ -84,7 +84,14 @@ beforeEach(() => {
   mocks.report.mockReset();
   mocks.getBook.mockReset();
   mocks.books = [
-    { bookId: mark, name: "Mark", number: 1, licence: null, chapters: [] },
+    {
+      fromTemplate: false,
+      bookId: mark,
+      name: "Mark",
+      number: 1,
+      licence: null,
+      chapters: [],
+    },
   ];
   consoleError = vi.spyOn(console, "error").mockImplementation(() => {});
   document.body.innerHTML = "<div id='root'></div>";

@@ -95,13 +95,21 @@ function chapter(i: number, extra: Partial<ChapterRow> = {}): ChapterRow {
 }
 const shelf = (): BookCard[] => [
   {
+    fromTemplate: false,
     bookId: mark,
     name: "Mark",
     number: 1,
     coverColourKey: "teal",
     chapters: [chapter(0), chapter(1), chapter(2, { name: "Mark 3" })],
   },
-  { bookId: ruth, name: "Ruth", number: 1, coverColourKey: null, chapters: [] },
+  {
+    fromTemplate: false,
+    bookId: ruth,
+    name: "Ruth",
+    number: 1,
+    coverColourKey: null,
+    chapters: [],
+  },
 ];
 
 function rect(top: number, height: number): DOMRect {

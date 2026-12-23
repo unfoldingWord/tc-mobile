@@ -129,7 +129,14 @@ function screen() {
 
 async function openMenu(licence: BookCard["licence"]) {
   mocks.books = [
-    { bookId: mark, name: "Mark", number: 1, licence, chapters: [] },
+    {
+      fromTemplate: false,
+      bookId: mark,
+      name: "Mark",
+      number: 1,
+      licence,
+      chapters: [],
+    },
   ];
   await act(async () => {
     root.render(screen());

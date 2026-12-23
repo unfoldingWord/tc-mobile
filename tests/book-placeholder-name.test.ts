@@ -43,8 +43,20 @@ const PLACEHOLDER = "Book 003";
 
 const mocks = vi.hoisted(() => ({ renameBook: vi.fn(), createBook: vi.fn() }));
 const shelf = (): BookCard[] => [
-  { bookId: unnamedId, name: null, number: 3, chapters: [] },
-  { bookId: namedId, name: "Mark", number: 1, chapters: [] },
+  {
+    fromTemplate: false,
+    bookId: unnamedId,
+    name: null,
+    number: 3,
+    chapters: [],
+  },
+  {
+    fromTemplate: false,
+    bookId: namedId,
+    name: "Mark",
+    number: 1,
+    chapters: [],
+  },
 ];
 let books: BookCard[] = shelf();
 

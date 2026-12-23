@@ -49,6 +49,7 @@ vi.mock("@/hooks/use-books", () => ({
         name: "Mark",
         number: 1,
         coverColourKey: "teal",
+        fromTemplate: false,
         chapters: [],
         languageCode: env.languageCode,
       },

@@ -95,9 +95,10 @@ export interface BookCard {
   /**
    * True when the book was made from a template (`Book.provenance.kind`), so
    * its chapter order is the template's and a chapter has no Move (#1985).
-   * Optional so a test fixture can omit it; a card without it is hand-made.
+   * Required, so a card literal that forgets it fails to compile rather than
+   * offering chapter Move on a template book (#1971).
    */
-  readonly fromTemplate?: boolean;
+  readonly fromTemplate: boolean;
 }
 
 // ── Segments screen (B3) ───────────────────────────────────────────────────

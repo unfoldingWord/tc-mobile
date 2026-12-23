@@ -101,6 +101,7 @@ describe("reportUnlessStale", () => {
 });
 
 const card = (id: string, name = id): BookCard => ({
+  fromTemplate: false,
   bookId: id as BookId,
   name,
   number: 1,
@@ -166,6 +167,7 @@ const chapterCard = (
   bookId_: BookId,
   chapters: BookCard["chapters"] = []
 ): BookCard => ({
+  fromTemplate: false,
   bookId: bookId_,
   name: `Book ${bookId_}`,
   number: 1,
