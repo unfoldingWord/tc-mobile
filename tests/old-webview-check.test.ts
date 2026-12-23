@@ -5,7 +5,6 @@ import { Linter } from "eslint";
 import ts from "typescript";
 import { describe, expect, it } from "vitest";
 
-import { stripCodeComments } from "./strip-code-comments";
 import { stripHtmlComments } from "./support";
 
 /**
@@ -96,6 +95,39 @@ function targetChrome(source: string = CONFIG): number {
   return Number(chrome[0]);
 }
 
+/**
+ * Every property in capacitor.config.ts that can change a shell's scheme or
+ * origin, found by the parser (George, round 1 on #2036): a `server`,
+ * `androidScheme`, `iosScheme` or `cleartext` property, written out or as a
+ * shorthand, anywhere in the file, and any object spread, since a spread can
+ * carry `server` without naming it. Comments and strings are not properties.
+ */
+function schemeOverrides(source: string): string[] {
+  const BANNED = new Set(["server", "androidScheme", "iosScheme", "cleartext"]);
+  const file = ts.createSourceFile(
+    "capacitor.config.ts",
+    source,
+    ts.ScriptTarget.Latest,
+    true,
+    ts.ScriptKind.TS
+  );
+  const out: string[] = [];
+  const visit = (node: ts.Node) => {
+    if (ts.isSpreadAssignment(node)) out.push("...spread");
+    if (
+      (ts.isPropertyAssignment(node) ||
+        ts.isShorthandPropertyAssignment(node)) &&
+      (ts.isIdentifier(node.name) || ts.isStringLiteral(node.name)) &&
+      BANNED.has(node.name.text)
+    ) {
+      out.push(node.name.text);
+    }
+    ts.forEachChild(node, visit);
+  };
+  visit(file);
+  return out;
+}
+
 function features(): { name: string; since: number }[] {
   const out: { name: string; since: number }[] = [];
   const re = /name:\s*"([^"]+)",\s*since:\s*(\d+)/g;
@@ -163,6 +195,7 @@ describe("the old-engine check (#1944)", () => {
     const decoy = `export default {
       build: {
         // target: ["chrome1"]
+        note: "/* target: [\\"chrome1\\"] */ // target",
         rollupOptions: { target: ["chrome2"], glob: "**/*.js" },
         target: ["chrome111", "safari15.4", "ios15.4"],
       },
@@ -176,14 +209,37 @@ describe("the old-engine check (#1944)", () => {
   it("keeps the shells on Capacitor's default schemes (#1954)", () => {
     // index.html's comment says no supported origin is insecure, so the
     // check never meets a missing `crypto.randomUUID` there. That holds only
-    // while capacitor.config.ts overrides no scheme. Read with its comments
-    // removed by the parser, since a comment could name these keys.
-    const cap = stripCodeComments(
-      readFileSync(path.join(ROOT, "capacitor.config.ts"), "utf8"),
-      "capacitor.config.ts"
-    );
-    expect(cap).toMatch(/appId:/);
-    expect(cap).not.toMatch(/\bserver\s*:|androidScheme|iosScheme|cleartext/);
+    // while capacitor.config.ts overrides no scheme. Capacitor 8's defaults
+    // are `https` on Android and `capacitor` on iOS (`@default` in
+    // @capacitor/cli's declarations).
+    const cap = readFileSync(path.join(ROOT, "capacitor.config.ts"), "utf8");
+    expect(schemeOverrides(cap)).toEqual([]);
+  });
+
+  it("catches a scheme override however it is written (#1954)", () => {
+    expect(
+      schemeOverrides(
+        `const config = { appId: "x", server: { androidScheme: "http" } };`
+      )
+    ).toEqual(["server", "androidScheme"]);
+    // A shorthand `server` whose object lives elsewhere names no scheme key.
+    expect(
+      schemeOverrides(
+        `const server = { url: "http://x" }; const config = { appId: "x", server };`
+      )
+    ).toEqual(["server"]);
+    // A spread can carry `server` without naming it.
+    expect(
+      schemeOverrides(
+        `const extra = {}; const config = { appId: "x", ...extra };`
+      )
+    ).toEqual(["...spread"]);
+    // A comment or a string naming the keys is not an override.
+    expect(
+      schemeOverrides(
+        `// server: { androidScheme: "http" }\nconst config = { appId: "server: androidScheme" };`
+      )
+    ).toEqual([]);
   });
 
   it("runs before the module bundle, and the module tag is untouched", () => {

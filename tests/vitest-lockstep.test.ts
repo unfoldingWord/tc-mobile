@@ -28,6 +28,7 @@ type Manifest = { devDependencies?: Record<string, string> };
 type LockEntry = {
   version?: string;
   dependencies?: Record<string, string>;
+  devDependencies?: Record<string, string>;
   peerDependencies?: Record<string, string>;
 };
 type Lock = { packages: Record<string, LockEntry> };
@@ -60,28 +61,62 @@ function pinProblems(manifest: Manifest): string[] {
   return out;
 }
 
-/** Every exact edge into the family: [from, to, wanted, installed]. */
-function familyEdges(lock: Lock): [string, string, string, string | null][] {
-  const out: [string, string, string, string | null][] = [];
+/**
+ * The lockfile key `to` resolves to when required from the package at `from`,
+ * the way Node looks it up: `from`'s own `node_modules` first, then each
+ * enclosing package's, then the root's. So a nested copy at another version is
+ * the one checked, not the root copy (Frank, round 1 on #2036).
+ */
+function resolveFrom(lock: Lock, from: string, to: string): string | null {
+  let dir = from;
+  for (;;) {
+    const key = dir ? `${dir}/node_modules/${to}` : `node_modules/${to}`;
+    if (lock.packages[key]) return key;
+    if (!dir) return null;
+    const up = dir.lastIndexOf("/node_modules/");
+    dir = up >= 0 ? dir.slice(0, up) : "";
+  }
+}
+
+/**
+ * Every exact edge into the family: [from, to, wanted, installed, required].
+ * `dependencies` and `devDependencies` (the root's direct pins live there)
+ * are required; a `peerDependencies` edge may be absent, since vitest names
+ * peers such as `@vitest/ui` that this repo doesn't install.
+ */
+function familyEdges(
+  lock: Lock
+): [string, string, string, string | null, boolean][] {
+  const out: [string, string, string, string | null, boolean][] = [];
   for (const [from, entry] of Object.entries(lock.packages)) {
-    const edges = { ...entry.peerDependencies, ...entry.dependencies };
-    for (const [to, wanted] of Object.entries(edges)) {
-      if (!isFamily(to) || !EXACT.test(wanted)) continue;
-      const installed = lock.packages[`node_modules/${to}`]?.version ?? null;
-      out.push([from || "(root)", to, wanted, installed]);
+    const groups: [Record<string, string> | undefined, boolean][] = [
+      [entry.peerDependencies, false],
+      [entry.devDependencies, true],
+      [entry.dependencies, true],
+    ];
+    for (const [edges, required] of groups) {
+      for (const [to, wanted] of Object.entries(edges ?? {})) {
+        if (!isFamily(to) || !EXACT.test(wanted)) continue;
+        const key = resolveFrom(lock, from, to);
+        const installed = key ? (lock.packages[key]?.version ?? null) : null;
+        out.push([from || "(root)", to, wanted, installed, required]);
+      }
     }
   }
   return out;
 }
 
-/** Exact edges whose target is installed at another version. */
+/** Exact edges whose target is installed at another version, or missing. */
 function lockProblems(lock: Lock): string[] {
-  return familyEdges(lock)
-    .filter(([, , wanted, installed]) => installed && installed !== wanted)
-    .map(
-      ([from, to, wanted, installed]) =>
-        `${from} wants ${to}@${wanted}, installed ${installed}`
-    );
+  const out: string[] = [];
+  for (const [from, to, wanted, installed, required] of familyEdges(lock)) {
+    if (installed === null) {
+      if (required) out.push(`${from} needs ${to}@${wanted}, not installed`);
+    } else if (installed !== wanted) {
+      out.push(`${from} wants ${to}@${wanted}, installed ${installed}`);
+    }
+  }
+  return out;
 }
 
 const manifest = readJson<Manifest>("package.json");
@@ -93,6 +128,8 @@ describe("vitest and its @vitest/* packages stay in lockstep (#1954)", () => {
     expect(directPins(manifest).map(([n]) => n)).toContain("vitest");
     expect(directPins(manifest).length).toBeGreaterThanOrEqual(2);
     const checked = familyEdges(lock).filter(([, , , i]) => i !== null);
+    // The root's own pins are among them, not only package-to-package edges.
+    expect(checked.some(([from]) => from === "(root)")).toBe(true);
     expect(checked.length).toBeGreaterThanOrEqual(2);
   });
 
@@ -134,6 +171,61 @@ describe("vitest and its @vitest/* packages stay in lockstep (#1954)", () => {
     };
     expect(lockProblems(moved)).toEqual([
       "node_modules/@vitest/coverage-v8 wants vitest@5.1.0, installed 5.1.2",
+    ]);
+  });
+
+  it("checks a nested copy against the edge that resolves to it", () => {
+    // Frank's round-1 shape: the root copy is newer, but the dependent has
+    // its own nested copy at the version it asks for, which is what Node
+    // loads for it. That is a valid layout and must pass.
+    const nested: Lock = {
+      packages: {
+        "node_modules/vitest": { version: "5.1.2" },
+        "node_modules/some-plugin": {
+          version: "1.0.0",
+          peerDependencies: { vitest: "5.1.0" },
+        },
+        "node_modules/some-plugin/node_modules/vitest": { version: "5.1.0" },
+      },
+    };
+    expect(lockProblems(nested)).toEqual([]);
+  });
+
+  it("goes red when the copy an edge resolves to is the wrong version", () => {
+    const wrong: Lock = {
+      packages: {
+        "node_modules/vitest": { version: "5.1.0" },
+        "node_modules/some-plugin": {
+          version: "1.0.0",
+          peerDependencies: { vitest: "5.1.0" },
+        },
+        "node_modules/some-plugin/node_modules/vitest": { version: "5.1.2" },
+        "node_modules/a/node_modules/b": {
+          version: "1.0.0",
+          dependencies: { "@vitest/spy": "5.1.0" },
+        },
+        "node_modules/a/node_modules/@vitest/spy": { version: "5.1.1" },
+      },
+    };
+    expect(lockProblems(wrong)).toEqual([
+      "node_modules/some-plugin wants vitest@5.1.0, installed 5.1.2",
+      "node_modules/a/node_modules/b wants @vitest/spy@5.1.0, installed 5.1.1",
+    ]);
+  });
+
+  it("goes red when a root pin or a required dependency is not what is installed", () => {
+    const broken: Lock = {
+      packages: {
+        "": { devDependencies: { vitest: "5.1.2" } },
+        "node_modules/vitest": {
+          version: "5.1.0",
+          dependencies: { "@vitest/mocker": "5.1.0" },
+        },
+      },
+    };
+    expect(lockProblems(broken)).toEqual([
+      "(root) wants vitest@5.1.2, installed 5.1.0",
+      "node_modules/vitest needs @vitest/mocker@5.1.0, not installed",
     ]);
   });
 
