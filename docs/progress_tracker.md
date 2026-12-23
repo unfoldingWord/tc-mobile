@@ -11,6 +11,55 @@ replaced. Its batches B0–B8 (#26–#34, umbrella #25) keep that name.
 
 ---
 
+## 2026-12-22 to 2026-12-23 — Sprint 9: held 1.3.1 becomes v1.3.2 with the Android bar fix, `tester-build-v1.3.2` published
+
+On Android, a light band showed at the top and the bottom of the screen in the dark theme when the phone was in light mode (#2015). 1.3.1 was held from production for it. The DRI's plan of record (A-31, 2026-12-21) turns the held 1.3.1 into 1.3.2, per the no-go rule: a new release branch at the 1.3.1 tester build, with the fix cherry-picked from `develop`.
+
+### The fix
+
+#2016 adds a local `WindowBackground` plugin. It applies a style overlay so the native window background behind the system bars resolves to the app's floor colour in each theme, and it repaints the root view. `hooks/system-bars.ts` calls it on every theme apply. The PR took five bench rounds and merged to `develop` as `9e57754c`. Its last head, `b7258d58`, was clean from both lenses, with the new Android Debug Build job (#2017) green.
+
+That job's first real build of #2016 caught a defect the Node tests could not: a `--` inside an XML comment in `colors.xml` failed `:app:mergeDebugResources`. It was fixed in the PR, and `tests/android-xml-well-formed.test.ts` now parses every committed Android XML file. A Codex-bot P1 on #2016 was deferred to this build's device check (A-34).
+
+### The 1.3.2 cut
+
+- **Branch:** `release/v1.3.2` was created at `f6d122f2` (1.3.1), so `develop`'s v15 schema (#1965) stays out of 1.3.x.
+- **#2028:** carries the version bump to 1.3.2 and a `cherry-pick -x` of `9e57754c`; every file is byte-identical to `develop`'s. `DB_VERSION` is 14, and `src/lib/storage` is unchanged since 1.3.1.
+- **Release red team:** 0 BLOCK, 1 FIX-BEFORE-PUBLISH, 10 NOTE, 2 FALSE, 4 OVERSTATED, 5 MISSING CONTEXT.
+  - The FIX-BEFORE-PUBLISH item, upgrade-safety warnings missing from the draft tester note, was corrected for the DRI (A-41, A-42).
+  - The PR body's FALSE and OVERSTATED claims were corrected in place.
+  - Summary: https://github.com/unfoldingWord/tc-mobile/pull/2028#issuecomment-7971863319.
+- **Review:** #2028 was clean from both lenses in round 1, at `fd48b4ea`.
+- **Bump merge:** by the DRI at 2026-12-22T23:43:13Z (A-43). `CUT_SHA` is `e86343afdd84e91a00ae8154376fcdfa83849e5b`, and its tree equals the reviewed head `fd48b4ea`.
+- **Promotion #2029:** merged by the DRI at 2026-12-23T00:07:07Z (A-44). `PROMO_SHA` is `c897af252c1ec96f3bd24640b9f6ee876ed7eea1`, with parents `f6d122f2` then `e86343af`.
+
+### Deploy confirmation (staging, v1.3.2)
+
+```
+Checking https://tc-mobile-staging.unfoldingword.workers.dev against version=1.3.2 sha=c897af252c1ec96f3bd24640b9f6ee876ed7eea1
+Deployed: version=1.3.2 sha=c897af2 builtAt=2026-12-23T00:09:07.412Z
+PASS: https://tc-mobile-staging.unfoldingword.workers.dev is serving the expected build.
+```
+
+### Native lanes and the publish
+
+- **Lanes:** Google Play `51204706776`, Android APK `51204706843` and iOS TestFlight `51204706868` all succeeded on `PROMO_SHA`. Both Android logs show `:app:compileReleaseJavaWithJavac`. The APK's dex holds `WindowBackgroundPlugin`, which the 1.3.1 APK does not. The TestFlight build is `1797985250`.
+- **APK:** the signer certificate SHA-256 is `eed23e1bccf9fbad8b69f2f9598fd8d97e094d23e544b71b9e91dd21c934baf2`, the same as 1.3.1's. The embedded `version.json` reads 1.3.2 at `PROMO_SHA`. The APK SHA-256 is `7ad324c83e7354de7ea2d5514b5b20fcd175afe0fa286a7666d27c543b8fd6e3`.
+- **Publish:** `tester-build-v1.3.2` was published at 2026-12-23T00:40:13Z on the DRI's own ask, made in the coordinating session. The download-back matched, and the tag points at `PROMO_SHA`. Record: https://github.com/unfoldingWord/tc-mobile/pull/2029#issuecomment-7973739736.
+- **Stores, as the DRI reported them:**
+  - Play internal testing is live as 1.3.2, version code `1797984567`. It was published past Play's missing-deobfuscation-file warning, since release minify is off.
+  - The TestFlight build is assigned to the same tester groups as 1.3.1, and its external review was waiting at the time of the report.
+  - The Play "What's new" and TestFlight "What to Test" text is #2028's tester line, without the issue link, ending "Everything else is the same as 1.3.1."
+
+### Open
+
+- **The release gate is the device check on this build.** No phone has run #2015's fix. The red team asks for the Android version to be recorded, and for an Android 14-or-older phone to be included if one is available. Its recommended one-phone install over 1.3.1, then a launch, has not been done either.
+- **The production gate is unchanged.** No phone has run the 1.0.1 → 1.3.x upgrade with real recordings (#1464), or the Android fresh-install light theme (#1999), on 1.3.2. Production still serves v1.0.1.
+- `develop`'s `RELEASE_NOTES_UNRELEASED.md` still lists #2016's line, which has now shipped in 1.3.2. The next `develop → staging` bump drops it.
+- The release's GitHub title is `tester-build-v1.3.2`, not the "translationCore Mobile 1.3.2 (tester build)" shape the earlier tester builds use and `tester-install.md` describes.
+
+---
+
 ## 2026-12-08 to 2026-12-09 — Sprint 8: field feedback becomes v1.3.1, `tester-build-v1.3.1` published
 
 Field testing in Africa raised a list of problems, and the requirements owner chose to fix four of them before production. Verbatim, on Zulip, 2026-12-09: "Fine on the name change" / "Light mode for new installs only." / `Yes, "Book" in their phone's OS language, if possible` / "Version number in About is fine" / "Decision: A. Put all the fixes in, one update for phones with the app already installed." The same answer asked for video walkthroughs, filed as #2002 (Backlog).
