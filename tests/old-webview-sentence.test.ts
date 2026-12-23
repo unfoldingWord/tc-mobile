@@ -101,7 +101,9 @@ describe("the old-WebView sentence (#1953)", () => {
     for (const locale of live) {
       const shown = show([locale.tag]);
       expect(shown.lang, locale.tag).toBe(locale.tag);
-      expect(shown.text, locale.tag).not.toBe(stringsEn.oldWebViewUpdate);
+      expect(shown.text, locale.tag).toBe(
+        LOCALE_OVERRIDES[locale.tag]?.oldWebViewUpdate
+      );
     }
   });
 
