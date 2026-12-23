@@ -172,10 +172,12 @@ The app is for people who may not read (AGENTS.md, "Purpose"). So:
   either word to a translation.
 - **Kept as they are in every language**: `MP3`, `.mp3`, `.zip`, the licence
   names (`MIT`, `LGPL-3.0`, `GPL-3.0`, `CC BY-SA 4.0`, `CC BY-SA 3.0`), the
-  product name translationCore Mobile (the store name, and the name under
-  the icon and in Settings since #1998; #2039), and the name unfoldingWord
-  (always camelCase, never translated or re-cased). These are the allowlist the check in #1485
-  reads, plus the per-language supplement in section 9, item 5.
+  product name translationCore Mobile, and the name unfoldingWord (always
+  camelCase, never translated or re-cased). translationCore Mobile is the store
+  name and, since #1998, the name under the icon and in Settings (#2039). The
+  per-language supplement is section 9, item 5. The draft-quality check (#1485)
+  takes its exemptions from code (`BRAND` and `ALLOW_LATIN` in
+  `tests/i18n-draft-quality.test.ts`), not from this file.
 
 **The one word for clearing a recording (R18).** At `origin/develop` the
 English table still spells this three ways: the tile caption `tileErase` is

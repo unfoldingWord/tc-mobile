@@ -302,7 +302,7 @@ describe("the recorder hook: a track that goes muted mid-take", () => {
       root.render(createElement(Probe, { ref }));
     });
     await act(async () => {
-      await ref.current?.recorder.start();
+      await ref.current!.recorder.start();
       await settle();
     });
     expect(ref.current?.recorder.state).toBe("recording");
@@ -502,7 +502,7 @@ describe("the recorder hook: capture goes silent with no event (R13)", () => {
       root.render(createElement(Probe, { ref }));
     });
     await act(async () => {
-      await ref.current?.recorder.start();
+      await ref.current!.recorder.start();
       await settle();
     });
     expect(ref.current?.recorder.state).toBe("recording");
@@ -567,7 +567,7 @@ describe("the recorder hook: capture goes silent with no event (R13)", () => {
 
     // The next take, ended by a Stop, carries no such reason.
     await act(async () => {
-      await ref.current?.recorder.start();
+      await ref.current!.recorder.start();
       await settle();
     });
     const next = FakeMediaRecorder.last!;
@@ -578,6 +578,7 @@ describe("the recorder hook: capture goes silent with no event (R13)", () => {
       next.deliverFinal();
       stopped = await stopping;
     });
+    expect(stopped).toBeDefined();
     expect(stopped?.samples).toBe(captured);
     expect(stopped?.silenceSealed).toBeUndefined();
   });
@@ -625,7 +626,7 @@ describe("the recorder hook: capture goes silent with no event (R13)", () => {
     });
 
     await act(async () => {
-      await ref.current?.recorder.start();
+      await ref.current!.recorder.start();
       await settle();
     });
     const next = FakeMediaRecorder.last!;
@@ -636,6 +637,7 @@ describe("the recorder hook: capture goes silent with no event (R13)", () => {
       next.deliverFinal();
       stopped = await stopping;
     });
+    expect(stopped).toBeDefined();
     expect(stopped?.samples).toBe(captured);
     expect(stopped?.silenceSealed).toBeUndefined();
   });
@@ -660,7 +662,7 @@ describe("the recorder hook: capture goes silent with no event (R13)", () => {
       ref.current!.recorder.cancel();
     });
     await act(async () => {
-      await ref.current?.recorder.start();
+      await ref.current!.recorder.start();
       await settle();
     });
     expect(ref.current?.recorder.state).toBe("recording");

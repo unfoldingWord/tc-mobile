@@ -51,8 +51,8 @@ const uuid = (): string => crypto.randomUUID();
  * template book's create (`template-book.ts`) both call it inside their own
  * write transaction, so the slot a blank confirm takes is always derived from
  * the shelf as it is at write time (#314). The New Book field is not filled
- * from it: it starts empty with a "Book" hint (#2000), and an empty confirm is
- * the unnamed book this slot numbers.
+ * from it: it starts empty, hinted with `strings.newBookHint` (#2000), and an
+ * empty confirm is the unnamed book this slot numbers.
  *
  * **First unused, not `count + 1`** (#360). The count-based namer this replaces
  * assumed books are only ever added. Once a book can be deleted, deleting
