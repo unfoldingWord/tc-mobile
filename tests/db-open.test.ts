@@ -726,7 +726,7 @@ describe("another copy of the app upgrades the database (versionchange)", () => 
     // The open loses the race in every "waiting" case, and may reject later
     // (the test closes its connection); that rejection must not go unhandled.
     const opened = newer.db.then(() => "opened");
-    opened.catch(() => undefined);
+    void opened.catch(() => undefined);
     // Clear the timer when the open wins, so a 3 s guard does not outlive its
     // case. `finally` also runs when the open rejects.
     return Promise.race<string>([opened, waiting]).finally(() =>
