@@ -27,6 +27,11 @@ its body and empties it.
 
 ## Fixed
 
+- On an Android phone whose System WebView is too old to run the app, the
+  screen that asks for the update now shows its sentence in the phone's language (every
+  language the app is live in) and names the app translationCore Mobile, as
+  it appears under the icon. The translations are machine drafts awaiting a
+  reader (#1953).
 - Android: the strips behind the phone's status bar and navigation bar now
   follow the app's light or dark theme, instead of the phone's own setting.
   On some phones the dark theme showed a light band at the top and the

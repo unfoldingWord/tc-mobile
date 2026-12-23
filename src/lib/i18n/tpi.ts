@@ -78,6 +78,9 @@ import { filenameSafe } from "@/lib/utils";
  *   samting yu serim las taim i kamap" stands for "this phone can't tell if
  *   the last share went through". A reader should confirm it reads as "we
  *   don't know", not as "it failed".
+ * - `oldWebViewUpdate` (#1953): "Apdetim ... long Google Play, na opim
+ *   translationCore Mobile gen". A reader should confirm "opim" reads as
+ *   opening the app, and "apdetim" as updating it.
  *
  * Entries that only arrange other entries (`trail`, `sentences`, the filename
  * builders) reuse the English logic through the merged table, so the licence
@@ -644,4 +647,6 @@ export const table: Partial<Strings> & ThisType<Strings> = {
   chapterPlayStarted: (heading: string): string => `Wok long pleim ${heading}`,
   chapterPlayPaused: (heading: string): string => `${heading} i stop liklik`,
   chapterPlayFinished: (heading: string): string => `${heading} i pinis`,
+  oldWebViewUpdate:
+    "Apdetim Android System WebView long Google Play, na opim translationCore Mobile gen.",
 };
