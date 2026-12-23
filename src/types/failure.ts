@@ -31,4 +31,12 @@ export interface StoredFailure {
   readonly stack?: string;
   /** React's component tree for a render throw, when the report carried one. */
   readonly componentStack?: string;
+  /**
+   * How many MORE times the same failure (same `context` and `message`)
+   * happened straight after this one; absent means once (#1233 item 35).
+   * `at`, `stack` and `componentStack` stay the first occurrence's.
+   */
+  readonly repeats?: number;
+  /** The newest repeat's time, `Date.now()`; set only with `repeats`. */
+  readonly lastAt?: number;
 }

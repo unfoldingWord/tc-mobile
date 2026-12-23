@@ -228,21 +228,22 @@ function notifyLog(): void {
  * doing that, not an equality guard here, and the difference matters: a guard
  * here would also have suppressed the generation the panel needs.
  */
-async function markLogWritten(context: string): Promise<void> {
+async function markLogWritten(context: string, added: boolean): Promise<void> {
   try {
     logCount = await countFailures();
   } catch {
     // The append landed, so the store holds one more than it did — up to the
     // ring's limit, past which the same append also pruned. Not routed through
     // `refreshCount()`: that enqueues, and this already runs inside a lane op.
-    logCount = Math.min(logCount + 1, FAILURE_LOG_LIMIT);
+    // A fold (#1233 item 35) updated a row and added none, so it adds nothing.
+    if (added) logCount = Math.min(logCount + 1, FAILURE_LOG_LIMIT);
   }
   try {
     markedCount = await countMarkedFailures();
   } catch {
     // The same floor for the marker, but only when the row that landed is one
     // that lights it: an informational row must not mark ≡ by the back door.
-    if (lightsFailureMarker(context)) {
+    if (added && lightsFailureMarker(context)) {
       markedCount = Math.min(markedCount + 1, logCount);
     }
   }
@@ -482,7 +483,7 @@ export function installFailureLog(): () => void {
  */
 async function writeEntry(entry: StoredFailure): Promise<void> {
   try {
-    await appendFailure(entry);
+    const result = await appendFailure(entry);
     if (entry.context === "render") {
       renderRowLanded = true;
       pendingRenderRow = null;
@@ -493,7 +494,9 @@ async function writeEntry(entry: StoredFailure): Promise<void> {
     // Awaited, so the store update stays inside the op that caused it — which
     // is also what makes `flushFailureLog` cover the count and the generation,
     // not just the row.
-    await markLogWritten(entry.context);
+    // Anything but a fold counts as an add, including an `undefined` from a
+    // test double, which keeps the fallback as it was before folding existed.
+    await markLogWritten(entry.context, result !== "folded");
   } catch (writeFailure) {
     // Recorded before the swallow, so the crash screen can tell a refused write
     // from a settled lane. The swallow itself stays: this function IS the

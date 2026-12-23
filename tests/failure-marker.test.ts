@@ -207,4 +207,18 @@ describe("the sink: a take-cap row is logged but does not mark ≡", () => {
     await flushFailureLog();
     expect(snapshot()).toEqual({ total: 2, marked: 1 });
   });
+
+  it("when the post-write re-read fails, a folded repeat does not advance the marker (#1233 item 35)", async () => {
+    reportFailure(new Error("cap"), "recorder-take-cap");
+    reportFailure(new Error("boom"), "save-take");
+    await flushFailureLog();
+    expect(snapshot()).toEqual({ total: 2, marked: 1 });
+
+    vi.spyOn(failuresStore, "countMarkedFailures").mockRejectedValueOnce(
+      new Error("connection terminated")
+    );
+    reportFailure(new Error("boom"), "save-take");
+    await flushFailureLog();
+    expect(snapshot()).toEqual({ total: 2, marked: 1 });
+  });
 });

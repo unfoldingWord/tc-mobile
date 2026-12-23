@@ -50,13 +50,17 @@ export const FAILURE_LOG_LIMIT = 50;
 
 /**
  * Append one entry, then drop the oldest rows until the log is within its
- * limit. One transaction, so a reader never sees an over-long log.
+ * limit. One transaction, so a reader never sees an over-long log. An entry
+ * with the same `context` and `message` as the newest row is folded into that
+ * row instead (`repeats`, `lastAt`), and the result says which happened.
  *
  * Rejects like any other write. The caller — the sink in
  * `hooks/failure-log.ts` — must swallow that: a log write that failed cannot be
  * reported through the funnel it is the destination of.
  */
-export async function appendFailure(entry: StoredFailure): Promise<void> {
+export async function appendFailure(
+  entry: StoredFailure
+): Promise<"added" | "folded"> {
   const db = await getDb();
   const tx = db.transaction(
     "failures",
@@ -97,6 +101,27 @@ export async function appendFailure(entry: StoredFailure): Promise<void> {
   // only says the rejection has been looked at.
   void done.catch(() => undefined);
   const store = tx.objectStore("failures");
+
+  // A repeat of the newest row folds into it (#1233 item 35): one failure
+  // repeating on every tap would otherwise fill the log and prune the rows that
+  // show how it started. Read in this same transaction, so no other append can
+  // land between the read and the update. Only the newest row is compared, so
+  // only consecutive repeats fold.
+  const newest = await store.openCursor(null, "prev");
+  if (
+    newest &&
+    newest.value.context === entry.context &&
+    newest.value.message === entry.message
+  ) {
+    await newest.update({
+      ...newest.value,
+      repeats: (newest.value.repeats ?? 0) + 1,
+      lastAt: entry.at,
+    });
+    await done;
+    return "folded";
+  }
+
   await store.add(entry);
 
   // Prune from the front. `count()` inside the same transaction sees the row
@@ -113,6 +138,7 @@ export async function appendFailure(entry: StoredFailure): Promise<void> {
     }
   }
   await done;
+  return "added";
 }
 
 /**

@@ -173,8 +173,9 @@ describe("the failure store", () => {
 
   it("counts without reading the rows", async () => {
     expect(await countFailures()).toBe(0);
-    await appendFailure(entry());
-    await appendFailure(entry());
+    // Two different failures: a repeat of the same one folds (#1233 item 35).
+    await appendFailure(entry({ message: "one" }));
+    await appendFailure(entry({ message: "two" }));
     expect(await countFailures()).toBe(2);
   });
 
@@ -232,13 +233,15 @@ describe("the failure store", () => {
     }
   });
 
-  it("appends a repeated failure twice rather than de-duplicating it", async () => {
-    // Deliberate, and documented in the module: a save that failed ten times is
-    // a different fact from one that failed once, and that count is the signal
-    // the log exists to carry.
+  it("keeps a repeated failure's count when it folds the repeat", async () => {
+    // A save that failed ten times is a different fact from one that failed
+    // once, and that count is the signal the log exists to carry. Since
+    // #1233 item 35 a consecutive repeat folds into one row, so the count is
+    // carried by `repeats` instead of by a second row; it is never dropped.
     await appendFailure(entry({ message: "same" }));
     await appendFailure(entry({ message: "same" }));
-    expect(await countFailures()).toBe(2);
+    expect(await countFailures()).toBe(1);
+    expect((await readFailures())[0]?.repeats).toBe(1);
   });
 });
 
@@ -366,8 +369,8 @@ describe("the durable sink", () => {
     });
     const spy = vi
       .spyOn(failuresStore, "appendFailure")
-      .mockImplementationOnce(() => first)
-      .mockImplementation(() => Promise.resolve());
+      .mockImplementationOnce(() => first.then(() => "added" as const))
+      .mockImplementation(() => Promise.resolve("added" as const));
 
     // Real turns, not only microtasks. A landed append now also re-reads the
     // count into the module store before the lane advances (George R2 P2-1),
@@ -452,7 +455,7 @@ describe("the durable sink", () => {
     vi.spyOn(failuresStore, "appendFailure").mockImplementationOnce(
       async (entry) => {
         await held;
-        await real(entry);
+        return real(entry);
       }
     );
 
@@ -519,7 +522,7 @@ describe("the durable sink", () => {
     vi.spyOn(failuresStore, "appendFailure").mockImplementationOnce(
       async (entry) => {
         await held;
-        await real(entry);
+        return real(entry);
       }
     );
 
@@ -699,6 +702,24 @@ describe("the count a fresh snapshot inherits", () => {
     expect(await countFailures()).toBe(FAILURE_LOG_LIMIT);
     expect(snapshot()).toBe(`<span>${FAILURE_LOG_LIMIT}</span>`);
   });
+
+  it("does not advance the count for a folded repeat when the re-read fails", async () => {
+    // #1233 item 35: a repeat of the newest row folds into it and adds no row,
+    // so the fallback's +1 would show a number the store never held.
+    reportFailure(new Error("same"), "playback-take");
+    await flushFailureLog();
+    expect(snapshot()).toBe("<span>1</span>");
+
+    const spy = vi
+      .spyOn(failuresStore, "countFailures")
+      .mockRejectedValueOnce(new Error("connection terminated"));
+    reportFailure(new Error("same"), "playback-take");
+    await flushFailureLog();
+    spy.mockRestore();
+
+    expect(await countFailures()).toBe(1);
+    expect(snapshot()).toBe("<span>1</span>");
+  });
 });
 
 /**
@@ -738,7 +759,7 @@ describe("every read of the log is on the write lane", () => {
     vi.spyOn(failuresStore, "appendFailure").mockImplementationOnce(
       async (pending) => {
         await held;
-        await realAppend(pending);
+        return realAppend(pending);
       }
     );
 
@@ -776,7 +797,7 @@ describe("every read of the log is on the write lane", () => {
     vi.spyOn(failuresStore, "appendFailure").mockImplementationOnce(
       async (pending) => {
         await held;
-        await realAppend(pending);
+        return realAppend(pending);
       }
     );
 

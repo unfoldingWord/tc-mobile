@@ -211,6 +211,20 @@ export function describeCause(cause: unknown): {
  * someone in another timezone than the phone that produced it, and the whole
  * value of the line is correlating it with a build and a session.
  */
+/**
+ * A folded row's count and last time, for its header line (#1233 item 35):
+ * ` ×37, last <ISO>`. Empty for a row that happened once, so its text is the
+ * same as before folding existed.
+ */
+function repeatNote(entry: StoredFailure): string {
+  if (entry.repeats === undefined || entry.repeats < 1) return "";
+  const last =
+    entry.lastAt === undefined
+      ? ""
+      : `, last ${new Date(entry.lastAt).toISOString()}`;
+  return ` ×${entry.repeats + 1}${last}`;
+}
+
 export function formatFailureLog(
   entries: readonly StoredFailure[],
   appVersion: string
@@ -226,7 +240,7 @@ export function formatFailureLog(
 
   const body = entries.map((entry) => {
     const lines = [
-      `── ${new Date(entry.at).toISOString()} [${entry.context}]`,
+      `── ${new Date(entry.at).toISOString()} [${entry.context}]${repeatNote(entry)}`,
       entry.message,
     ];
     if (entry.stack !== undefined) lines.push(entry.stack);
