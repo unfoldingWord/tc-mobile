@@ -60,6 +60,21 @@ function pinProblems(manifest: Manifest): string[] {
   return out;
 }
 
+/**
+ * The version `to` resolves to from the package at `from`, the way Node
+ * looks it up: `from`'s own `node_modules` first, then each ancestor's, then
+ * the root's. Null when no copy is installed on that path.
+ */
+function resolvedVersion(lock: Lock, from: string, to: string): string | null {
+  for (let dir = from; ; ) {
+    const hit = lock.packages[`${dir ? `${dir}/` : ""}node_modules/${to}`];
+    if (hit) return hit.version ?? null;
+    if (!dir) return null;
+    const cut = dir.lastIndexOf("/node_modules/");
+    dir = cut === -1 ? "" : dir.slice(0, cut);
+  }
+}
+
 /** Every exact edge into the family: [from, to, wanted, installed]. */
 function familyEdges(lock: Lock): [string, string, string, string | null][] {
   const out: [string, string, string, string | null][] = [];
@@ -67,7 +82,7 @@ function familyEdges(lock: Lock): [string, string, string, string | null][] {
     const edges = { ...entry.peerDependencies, ...entry.dependencies };
     for (const [to, wanted] of Object.entries(edges)) {
       if (!isFamily(to) || !EXACT.test(wanted)) continue;
-      const installed = lock.packages[`node_modules/${to}`]?.version ?? null;
+      const installed = resolvedVersion(lock, from, to);
       out.push([from || "(root)", to, wanted, installed]);
     }
   }
@@ -134,6 +149,35 @@ describe("vitest and its @vitest/* packages stay in lockstep (#1954)", () => {
     };
     expect(lockProblems(moved)).toEqual([
       "node_modules/@vitest/coverage-v8 wants vitest@5.1.0, installed 5.1.2",
+    ]);
+  });
+
+  it("passes a valid nested install the root copy disagrees with", () => {
+    const nested: Lock = {
+      packages: {
+        "node_modules/@vitest/coverage-v8": {
+          version: "5.1.0",
+          peerDependencies: { vitest: "5.1.0" },
+        },
+        "node_modules/@vitest/coverage-v8/node_modules/vitest": {
+          version: "5.1.0",
+        },
+        "node_modules/vitest": { version: "5.1.2" },
+      },
+    };
+    expect(lockProblems(nested)).toEqual([]);
+  });
+
+  it("goes red on the copy an edge resolves to, an ancestor's first", () => {
+    const shadowed: Lock = {
+      packages: {
+        "node_modules/a/node_modules/b": { dependencies: { vitest: "5.1.0" } },
+        "node_modules/a/node_modules/vitest": { version: "5.1.1" },
+        "node_modules/vitest": { version: "5.1.0" },
+      },
+    };
+    expect(lockProblems(shadowed)).toEqual([
+      "node_modules/a/node_modules/b wants vitest@5.1.0, installed 5.1.1",
     ]);
   });
 
