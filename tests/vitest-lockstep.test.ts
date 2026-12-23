@@ -66,7 +66,7 @@ function pinProblems(manifest: Manifest): string[] {
  * the root's. Null when no copy is installed on that path.
  */
 function resolvedVersion(lock: Lock, from: string, to: string): string | null {
-  for (let dir = from; ; ) {
+  for (let dir = from; ;) {
     const hit = lock.packages[`${dir ? `${dir}/` : ""}node_modules/${to}`];
     if (hit) return hit.version ?? null;
     if (!dir) return null;
