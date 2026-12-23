@@ -13,7 +13,7 @@ import { filenameSafe } from "@/lib/utils";
  * is "अध्याय", the word Hindi Bibles use (glossary row 2), a book is
  * "पुस्तक" and a segment "खंड". Words a Hindi phone already borrows from
  * English are written in Devanagari ("रिकॉर्ड", "माइक्रोफ़ोन", "ज़ूम", "मेनू",
- * "ऐप"); the only Latin kept is what the glossary keeps: "tC Mobile", "MIT",
+ * "ऐप"); the only Latin kept is what the glossary keeps: "translationCore Mobile", "MIT",
  * the file extensions and the licence tags in a file name, and "GitHub".
  * Digits are 0 to 9 (R19), never Devanagari digits.
  *
@@ -160,9 +160,10 @@ export const table: Partial<Strings> & ThisType<Strings> = {
   micBack: "वापस जाएँ",
   micStepsLabel: "माइक्रोफ़ोन चालू करने के चरण",
   micStepOpenSettings: "अपने फ़ोन में सेटिंग खोलें",
-  micStepAndroidApp: "ऐप्स पर टैप करें, फिर tC Mobile, फिर अनुमतियाँ",
+  micStepAndroidApp:
+    "ऐप्स पर टैप करें, फिर translationCore Mobile, फिर अनुमतियाँ",
   micStepIosApp: "गोपनीयता और सुरक्षा पर टैप करें, फिर माइक्रोफ़ोन",
-  micStepIosAppOn: "tC Mobile चालू करें",
+  micStepIosAppOn: "translationCore Mobile चालू करें",
   micStepMicOn: "माइक्रोफ़ोन चालू करें",
   micStepComeBack: "यहाँ वापस आएँ और फिर से कोशिश करें पर टैप करें",
   finishedWriteFailed: "पूर्ण का निशान सहेजा नहीं जा सका।",
@@ -376,7 +377,7 @@ export const table: Partial<Strings> & ThisType<Strings> = {
   shareBookNothing: "इस पुस्तक को साझा करने से पहले एक खंड रिकॉर्ड करें।",
   shareBookFailed: "यह पुस्तक साझा नहीं हो सकी। फिर से कोशिश करें।",
   shareBookFailedWeb:
-    "यह पुस्तक साझा नहीं हो सकी। पुस्तक साझा करना tC Mobile ऐप में काम करता है।",
+    "यह पुस्तक साझा नहीं हो सकी। पुस्तक साझा करना translationCore Mobile ऐप में काम करता है।",
   shareBookMissing: (n: number): string =>
     plural(n, {
       one: "{n} अध्याय शामिल नहीं किया जा सका।",
@@ -522,7 +523,7 @@ export const table: Partial<Strings> & ThisType<Strings> = {
   shareAllNothing: "अपना काम साझा करने से पहले एक खंड रिकॉर्ड करें।",
   shareAllFailed: "आपका काम साझा नहीं हो सका। फिर से कोशिश करें।",
   shareAllFailedWeb:
-    "आपका काम साझा नहीं हो सका। इसे साझा करने के लिए tC Mobile ऐप इस्तेमाल करें।",
+    "आपका काम साझा नहीं हो सका। इसे साझा करने के लिए translationCore Mobile ऐप इस्तेमाल करें।",
   shareAllStorage:
     "इस फ़ोन में आपका काम तैयार करने की जगह नहीं है। खंडों को पूर्ण चिह्नित करें, उसके बाद फिर से कोशिश करें।",
   shareAllMissing: (n: number): string =>

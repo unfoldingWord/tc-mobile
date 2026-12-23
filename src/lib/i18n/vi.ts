@@ -145,9 +145,9 @@ export const table: Partial<Strings> & ThisType<Strings> = {
   micBack: "Quay lại",
   micStepsLabel: "Các bước bật micrô",
   micStepOpenSettings: "Mở Cài đặt trên điện thoại của bạn",
-  micStepAndroidApp: "Chạm Ứng dụng, rồi tC Mobile, rồi Quyền",
+  micStepAndroidApp: "Chạm Ứng dụng, rồi translationCore Mobile, rồi Quyền",
   micStepIosApp: "Chạm Quyền riêng tư & Bảo mật, rồi Micrô",
-  micStepIosAppOn: "Bật tC Mobile",
+  micStepIosAppOn: "Bật translationCore Mobile",
   micStepMicOn: "Bật Micrô",
   micStepComeBack: "Quay lại đây và chạm Thử lại",
   finishedWriteFailed: "Chưa lưu được dấu xong.",
@@ -342,7 +342,7 @@ export const table: Partial<Strings> & ThisType<Strings> = {
   shareBookNothing: "Hãy ghi âm một đoạn trước khi chia sẻ sách này.",
   shareBookFailed: "Không chia sẻ được sách này. Hãy thử lại.",
   shareBookFailedWeb:
-    "Không chia sẻ được sách này. Chỉ có thể chia sẻ sách trong ứng dụng tC Mobile.",
+    "Không chia sẻ được sách này. Chỉ có thể chia sẻ sách trong ứng dụng translationCore Mobile.",
   shareBookMissing: (n: number): string =>
     plural(n, { other: "Không thể đưa {n} chương vào." }),
   shareBookPartial(n: number): string {
@@ -478,7 +478,7 @@ export const table: Partial<Strings> & ThisType<Strings> = {
   shareAllNothing: "Hãy ghi âm một đoạn trước khi chia sẻ phần việc của bạn.",
   shareAllFailed: "Không chia sẻ được phần việc của bạn. Hãy thử lại.",
   shareAllFailedWeb:
-    "Không chia sẻ được phần việc của bạn. Hãy dùng ứng dụng tC Mobile để chia sẻ.",
+    "Không chia sẻ được phần việc của bạn. Hãy dùng ứng dụng translationCore Mobile để chia sẻ.",
   shareAllStorage:
     "Điện thoại này không đủ chỗ trống để chuẩn bị phần việc của bạn. Hãy đánh dấu các đoạn là xong, rồi thử lại.",
   shareAllMissing: (n: number): string =>

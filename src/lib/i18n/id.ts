@@ -143,9 +143,9 @@ export const table: Partial<Strings> & ThisType<Strings> = {
   micBack: "Kembali",
   micStepsLabel: "Langkah menyalakan mikrofon",
   micStepOpenSettings: "Buka Pengaturan di ponselmu",
-  micStepAndroidApp: "Ketuk Aplikasi, lalu tC Mobile, lalu Izin",
+  micStepAndroidApp: "Ketuk Aplikasi, lalu translationCore Mobile, lalu Izin",
   micStepIosApp: "Ketuk Privasi & Keamanan, lalu Mikrofon",
-  micStepIosAppOn: "Nyalakan tC Mobile",
+  micStepIosAppOn: "Nyalakan translationCore Mobile",
   micStepMicOn: "Nyalakan Mikrofon",
   micStepComeBack: "Kembali ke sini dan ketuk Coba lagi",
   finishedWriteFailed: "Tanda selesai tidak dapat disimpan.",
@@ -342,7 +342,7 @@ export const table: Partial<Strings> & ThisType<Strings> = {
   shareBookNothing: "Rekam satu segmen sebelum membagikan buku ini.",
   shareBookFailed: "Buku ini tidak dapat dibagikan. Coba lagi.",
   shareBookFailedWeb:
-    "Buku ini tidak dapat dibagikan. Berbagi buku hanya bisa dilakukan di aplikasi tC Mobile.",
+    "Buku ini tidak dapat dibagikan. Berbagi buku hanya bisa dilakukan di aplikasi translationCore Mobile.",
   shareBookMissing: (n: number): string =>
     plural(n, { other: "{n} pasal tidak dapat disertakan." }),
   shareBookPartial(n: number): string {
@@ -478,7 +478,7 @@ export const table: Partial<Strings> & ThisType<Strings> = {
   shareAllNothing: "Rekam satu segmen sebelum membagikan pekerjaanmu.",
   shareAllFailed: "Pekerjaanmu tidak dapat dibagikan. Coba lagi.",
   shareAllFailedWeb:
-    "Pekerjaanmu tidak dapat dibagikan. Gunakan aplikasi tC Mobile untuk membagikannya.",
+    "Pekerjaanmu tidak dapat dibagikan. Gunakan aplikasi translationCore Mobile untuk membagikannya.",
   shareAllStorage:
     "Ponsel ini tidak punya ruang untuk menyiapkan pekerjaanmu. Tandai segmen sebagai selesai, lalu coba lagi.",
   shareAllMissing: (n: number): string =>

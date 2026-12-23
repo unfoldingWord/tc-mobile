@@ -14,7 +14,7 @@ import { filenameSafe } from "@/lib/utils";
  * попытку"). A book is "книга", a chapter "глава" (the word Russian Bibles
  * use), a segment "фрагмент" and a recording "запись" (glossary rows 1 to 4).
  * The recorder screen is "диктофон", so it never collides with the noun
- * "запись". Words the glossary keeps as they are stay Latin: "tC Mobile",
+ * "запись". Words the glossary keeps as they are stay Latin: "translationCore Mobile",
  * "MIT", "GitHub" and the file extensions and licence tags in a file name.
  * Digits are 0 to 9 (R19).
  *
@@ -168,10 +168,10 @@ export const table: Partial<Strings> & ThisType<Strings> = {
   micStepsLabel: "Как включить микрофон",
   micStepOpenSettings: "Откройте «Настройки» на телефоне",
   micStepAndroidApp:
-    "Нажмите «Приложения», затем tC Mobile, затем «Разрешения»",
+    "Нажмите «Приложения», затем translationCore Mobile, затем «Разрешения»",
   micStepIosApp:
     "Нажмите «Конфиденциальность и безопасность», затем «Микрофон»",
-  micStepIosAppOn: "Включите tC Mobile",
+  micStepIosAppOn: "Включите translationCore Mobile",
   micStepMicOn: "Включите «Микрофон»",
   micStepComeBack: "Вернитесь сюда и нажмите «Повторить»",
   finishedWriteFailed: "Не удалось сохранить отметку «Готово».",
@@ -342,7 +342,7 @@ export const table: Partial<Strings> & ThisType<Strings> = {
   shareBookNothing: "Запишите фрагмент, прежде чем делиться этой книгой.",
   shareBookFailed: "Не удалось поделиться этой книгой. Повторите попытку.",
   shareBookFailedWeb:
-    "Не удалось поделиться этой книгой. Делиться книгой можно в приложении tC Mobile.",
+    "Не удалось поделиться этой книгой. Делиться книгой можно в приложении translationCore Mobile.",
   shareBookMissing: (n: number): string =>
     plural(n, {
       one: "Не удалось включить {n} главу.",
@@ -555,7 +555,7 @@ export const table: Partial<Strings> & ThisType<Strings> = {
   shareAllNothing: "Запишите фрагмент, прежде чем делиться своей работой.",
   shareAllFailed: "Не удалось поделиться вашей работой. Повторите попытку.",
   shareAllFailedWeb:
-    "Не удалось поделиться вашей работой. Используйте приложение tC Mobile.",
+    "Не удалось поделиться вашей работой. Используйте приложение translationCore Mobile.",
   shareAllStorage:
     "На этом телефоне нет места, чтобы подготовить вашу работу. Отметьте фрагменты как готовые и повторите попытку.",
   shareAllMissing: (n: number): string =>

@@ -169,7 +169,7 @@ default, the text there says to keep using it.
    database schema"; screen text read from src/lib/strings.ts dbOutOfDate, not seen on a device -->
 
    **The same rules apply to testers and to participants.** On an iPhone,
-   open TestFlight, choose the newest build of tC Mobile and tap **Update**
+   open TestFlight, choose the newest build of translationCore Mobile and tap **Update**
    (or **Install**). On Android, open the newest `app-release.apk` and
    install it over the old one. On both, deleting the app erases every
    recording on it. If Android refuses to install over the old app, stop
@@ -321,7 +321,7 @@ been measured on a device yet.
   this check. Remove nothing until that chapter's file has been opened and
   checked at the agreed destination. In a browser on Android
   the button can also fail after building with "Could not share your work.
-  Use the tC Mobile app to share it." (§4); share chapter by chapter there. <!-- source: src/hooks/use-library-share.ts (roomForExport checked before the encode; InsufficientStorageError); src/lib/export/book.ts roomForExport and EXPORT_HEADROOM_FACTOR = 2 ("No device reading backs this figure"); src/lib/strings.ts shareAllStorage, shareAllFailedWeb (PR #1339); Share Chapter and Share Book have no roomForExport caller (grep of src/); src/hooks/share-target.ts selectShareRoute ("unsupported" when canShare rejects the file; the native route never consults canShare); not device-verified; George round 1 P2-2 on PR #1297 -->
+  Use the translationCore Mobile app to share it." (§4); share chapter by chapter there. <!-- source: src/hooks/use-library-share.ts (roomForExport checked before the encode; InsufficientStorageError); src/lib/export/book.ts roomForExport and EXPORT_HEADROOM_FACTOR = 2 ("No device reading backs this figure"); src/lib/strings.ts shareAllStorage, shareAllFailedWeb (PR #1339); Share Chapter and Share Book have no roomForExport caller (grep of src/); src/hooks/share-target.ts selectShareRoute ("unsupported" when canShare rejects the file; the native route never consults canShare); not device-verified; George round 1 P2-2 on PR #1297 -->
 
   The words of the three warnings are:
   - "This phone is running low on space. Mark segments finished to free up
@@ -721,9 +721,9 @@ src/lib/storage/db.ts on origin/staging); docs/progress_tracker.md 2026-11-02
   claim is made here -->
 - **Share Book and Share your work in the browser version on Android** can
   fail after the file is built: Share Book says "Could not share this book.
-  Sharing a book works in the tC Mobile app." and the storage banner's Share
-  your work says "Could not share your work. Use the tC Mobile app to share
-  it." Both hand over a zip, which Chrome on Android is read as not
+  Sharing a book works in the translationCore Mobile app." and the storage
+  banner's Share your work says "Could not share your work. Use the
+  translationCore Mobile app to share it." Both hand over a zip, which Chrome on Android is read as not
   accepting for sharing (the project's reading, not re-run on a phone); a
   chapter is a plain MP3 and is not affected, so share chapter by chapter
   there. The installed Android app sends a share by

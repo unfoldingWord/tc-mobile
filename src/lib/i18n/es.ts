@@ -149,9 +149,10 @@ export const table: Partial<Strings> & ThisType<Strings> = {
   micBack: "Volver",
   micStepsLabel: "Pasos para activar el micrófono",
   micStepOpenSettings: "Abre la configuración de tu teléfono",
-  micStepAndroidApp: "Toca Aplicaciones, luego tC Mobile y luego Permisos",
+  micStepAndroidApp:
+    "Toca Aplicaciones, luego translationCore Mobile y luego Permisos",
   micStepIosApp: "Toca Privacidad y seguridad y luego Micrófono",
-  micStepIosAppOn: "Activa tC Mobile",
+  micStepIosAppOn: "Activa translationCore Mobile",
   micStepMicOn: "Activa el micrófono",
   micStepComeBack: "Vuelve aquí y toca Intentar de nuevo",
   finishedWriteFailed: "No se pudo guardar la marca de hecho.",
@@ -376,7 +377,7 @@ export const table: Partial<Strings> & ThisType<Strings> = {
   shareBookNothing: "Graba un segmento antes de compartir este libro.",
   shareBookFailed: "No se pudo compartir este libro. Intenta de nuevo.",
   shareBookFailedWeb:
-    "No se pudo compartir este libro. Compartir un libro funciona en la aplicación tC Mobile.",
+    "No se pudo compartir este libro. Compartir un libro funciona en la aplicación translationCore Mobile.",
   shareBookMissing: (n: number): string =>
     plural(n, {
       one: "No se pudo incluir {n} capítulo.",
@@ -523,7 +524,7 @@ export const table: Partial<Strings> & ThisType<Strings> = {
   shareAllNothing: "Graba un segmento antes de compartir tu trabajo.",
   shareAllFailed: "No se pudo compartir tu trabajo. Intenta de nuevo.",
   shareAllFailedWeb:
-    "No se pudo compartir tu trabajo. Usa la aplicación tC Mobile para compartirlo.",
+    "No se pudo compartir tu trabajo. Usa la aplicación translationCore Mobile para compartirlo.",
   shareAllStorage:
     "Este teléfono no tiene espacio para preparar tu trabajo. Marca los segmentos hechos y luego intenta de nuevo.",
   shareAllMissing: (n: number): string =>

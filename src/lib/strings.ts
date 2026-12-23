@@ -439,9 +439,9 @@ export const stringsEn = {
   // beside it. The wording awaits the requirements owner.
   micStepsLabel: "Steps to turn the microphone on",
   micStepOpenSettings: "Open Settings on your phone",
-  micStepAndroidApp: "Tap Apps, then tC Mobile, then Permissions",
+  micStepAndroidApp: "Tap Apps, then translationCore Mobile, then Permissions",
   micStepIosApp: "Tap Privacy & Security, then Microphone",
-  micStepIosAppOn: "Turn tC Mobile on",
+  micStepIosAppOn: "Turn translationCore Mobile on",
   micStepMicOn: "Turn Microphone on",
   micStepComeBack: "Come back here and tap Try again",
   finishedWriteFailed: "Could not save the finished mark.",
@@ -1031,7 +1031,7 @@ export const stringsEn = {
   // device-confirmed. Other browsers can still be retried from the same menu
   // item, so no "try again" is promised.
   shareBookFailedWeb:
-    "Could not share this book. Sharing a book works in the tC Mobile app.",
+    "Could not share this book. Sharing a book works in the translationCore Mobile app.",
   // `missing` counts whole chapters left out of the zip — a chapter with no
   // resolvable audio at all.
   shareBookMissing: (n: number): string =>
@@ -1427,7 +1427,7 @@ export const stringsEn = {
   // indicates Android Chrome refuses inside `share()`, after the encode, so
   // trying again would not help there. Not device-confirmed.
   shareAllFailedWeb:
-    "Could not share your work. Use the tC Mobile app to share it.",
+    "Could not share your work. Use the translationCore Mobile app to share it.",
   // `roomForExport` said the phone has too little free space to build the
   // archive, checked before any encode. The way out is the one the storage
   // lines above already name: finished segments take much less room.

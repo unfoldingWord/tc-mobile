@@ -145,7 +145,7 @@ describe("libraryShareErrorText", () => {
     expect(libraryShareProgressText(outcome("failed"), "failed")).toBe(
       strings.shareAllFailedWeb
     );
-    expect(strings.shareAllFailedWeb).toMatch(/tC Mobile app/);
+    expect(strings.shareAllFailedWeb).toMatch(/translationCore Mobile app/);
     expect(strings.shareAllFailedWeb).not.toMatch(/try again/i);
 
     const native = vi

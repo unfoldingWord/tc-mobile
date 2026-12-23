@@ -211,9 +211,9 @@ export const table: Partial<Strings> & ThisType<Strings> = {
   micBack: "Go bek",
   micStepsLabel: "Ol rot bilong onim maikrofon",
   micStepOpenSettings: "Opim Settings long fon bilong yu",
-  micStepAndroidApp: "Presim Apps, na tC Mobile, na Permissions",
+  micStepAndroidApp: "Presim Apps, na translationCore Mobile, na Permissions",
   micStepIosApp: "Presim Privacy & Security, na Microphone",
-  micStepIosAppOn: "Onim tC Mobile",
+  micStepIosAppOn: "Onim translationCore Mobile",
   micStepMicOn: "Onim Microphone",
   micStepComeBack: "Kam bek hia na presim Traim gen",
   finishedWriteFailed: "I no inap sevim mak bilong pinis.",
@@ -412,7 +412,7 @@ export const table: Partial<Strings> & ThisType<Strings> = {
   shareBookNothing: "Rekodim wanpela hap pastaim, bihain serim dispela buk.",
   shareBookFailed: "I no inap serim dispela buk. Traim gen.",
   shareBookFailedWeb:
-    "I no inap serim dispela buk. Yu ken serim buk long app tC Mobile tasol.",
+    "I no inap serim dispela buk. Yu ken serim buk long app translationCore Mobile tasol.",
   shareBookMissing: (n: number): string =>
     plural(n, { other: "{n} sapta i no inap i go insait." }),
   shareBookPartial(n: number): string {
@@ -555,7 +555,7 @@ export const table: Partial<Strings> & ThisType<Strings> = {
   shareAllNothing: "Rekodim wanpela hap pastaim, bihain serim wok bilong yu.",
   shareAllFailed: "I no inap serim wok bilong yu. Traim gen.",
   shareAllFailedWeb:
-    "I no inap serim wok bilong yu. Yusim app tC Mobile long serim.",
+    "I no inap serim wok bilong yu. Yusim app translationCore Mobile long serim.",
   shareAllStorage:
     "Dispela fon i no gat inap ples long redim wok bilong yu. Makim ol hap i pinis, na traim gen.",
   shareAllMissing: (n: number): string =>

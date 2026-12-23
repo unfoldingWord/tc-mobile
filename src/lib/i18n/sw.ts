@@ -161,9 +161,10 @@ export const table: Partial<Strings> & ThisType<Strings> = {
   micBack: "Rudi",
   micStepsLabel: "Hatua za kuwasha maikrofoni",
   micStepOpenSettings: "Fungua Mipangilio kwenye simu yako",
-  micStepAndroidApp: "Gusa Programu, kisha tC Mobile, kisha Ruhusa",
+  micStepAndroidApp:
+    "Gusa Programu, kisha translationCore Mobile, kisha Ruhusa",
   micStepIosApp: "Gusa Faragha na Usalama, kisha Maikrofoni",
-  micStepIosAppOn: "Washa tC Mobile",
+  micStepIosAppOn: "Washa translationCore Mobile",
   micStepMicOn: "Washa Maikrofoni",
   micStepComeBack: "Rudi hapa kisha uguse Jaribu tena",
   finishedWriteFailed: "Alama ya kukamilika haikuhifadhiwa.",
@@ -377,7 +378,7 @@ export const table: Partial<Strings> & ThisType<Strings> = {
   shareBookNothing: "Rekodi kipande kimoja kabla ya kushiriki kitabu hiki.",
   shareBookFailed: "Kitabu hiki hakikuweza kushirikiwa. Jaribu tena.",
   shareBookFailedWeb:
-    "Kitabu hiki hakikuweza kushirikiwa. Kushiriki kitabu kunawezekana tu kwenye programu ya tC Mobile.",
+    "Kitabu hiki hakikuweza kushirikiwa. Kushiriki kitabu kunawezekana tu kwenye programu ya translationCore Mobile.",
   shareBookMissing: (n: number): string =>
     plural(n, {
       one: "Sura {n} haikuweza kujumuishwa.",
@@ -520,7 +521,7 @@ export const table: Partial<Strings> & ThisType<Strings> = {
   shareAllNothing: "Rekodi kipande kimoja kabla ya kushiriki kazi yako.",
   shareAllFailed: "Kazi yako haikuweza kushirikiwa. Jaribu tena.",
   shareAllFailedWeb:
-    "Kazi yako haikuweza kushirikiwa. Tumia programu ya tC Mobile kuishiriki.",
+    "Kazi yako haikuweza kushirikiwa. Tumia programu ya translationCore Mobile kuishiriki.",
   shareAllStorage:
     "Simu hii haina nafasi ya kuandaa kazi yako. Weka alama kwamba vipande vimekamilika, kisha jaribu tena.",
   shareAllMissing: (n: number): string =>

@@ -150,9 +150,10 @@ export const table: Partial<Strings> & ThisType<Strings> = {
   micBack: "Retour",
   micStepsLabel: "Étapes pour activer le microphone",
   micStepOpenSettings: "Ouvrez les réglages de votre téléphone",
-  micStepAndroidApp: "Touchez Applications, puis tC Mobile, puis Autorisations",
+  micStepAndroidApp:
+    "Touchez Applications, puis translationCore Mobile, puis Autorisations",
   micStepIosApp: "Touchez Confidentialité et sécurité, puis Microphone",
-  micStepIosAppOn: "Activez tC Mobile",
+  micStepIosAppOn: "Activez translationCore Mobile",
   micStepMicOn: "Activez le microphone",
   micStepComeBack: "Revenez ici et touchez Réessayer",
   finishedWriteFailed: "La marque « terminé » n'a pas pu être sauvegardée.",
@@ -377,7 +378,7 @@ export const table: Partial<Strings> & ThisType<Strings> = {
   shareBookNothing: "Enregistrez un segment avant de partager ce livre.",
   shareBookFailed: "Ce livre n'a pas pu être partagé. Réessayez.",
   shareBookFailedWeb:
-    "Ce livre n'a pas pu être partagé. Le partage d'un livre fonctionne dans l'application tC Mobile.",
+    "Ce livre n'a pas pu être partagé. Le partage d'un livre fonctionne dans l'application translationCore Mobile.",
   shareBookMissing: (n: number): string =>
     plural(n, {
       one: "{n} chapitre n'a pas pu être inclus.",
@@ -524,7 +525,7 @@ export const table: Partial<Strings> & ThisType<Strings> = {
   shareAllNothing: "Enregistrez un segment avant de partager votre travail.",
   shareAllFailed: "Votre travail n'a pas pu être partagé. Réessayez.",
   shareAllFailedWeb:
-    "Votre travail n'a pas pu être partagé. Utilisez l'application tC Mobile pour le partager.",
+    "Votre travail n'a pas pu être partagé. Utilisez l'application translationCore Mobile pour le partager.",
   shareAllStorage:
     "Ce téléphone n'a pas assez d'espace pour préparer votre travail. Marquez des segments comme terminés, puis réessayez.",
   shareAllMissing: (n: number): string =>
