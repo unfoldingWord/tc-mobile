@@ -27,6 +27,7 @@ import { THEME_STORAGE_KEY } from "@/lib/theme";
 const native = vi.hoisted(() => ({
   isNative: true,
   platform: "android",
+  throwFrom: null as "isNativePlatform" | "getPlatform" | null,
   setStyle: vi.fn<(options: { style: string }) => Promise<void>>(),
   setBackground: vi.fn<(options: { theme: string }) => Promise<void>>(),
 }));
@@ -36,8 +37,14 @@ vi.mock("@capacitor/core", async (importOriginal) => {
     ...actual,
     Capacitor: {
       ...actual.Capacitor,
-      isNativePlatform: () => native.isNative,
-      getPlatform: () => native.platform,
+      isNativePlatform: () => {
+        if (native.throwFrom === "isNativePlatform") throw new Error("probe");
+        return native.isNative;
+      },
+      getPlatform: () => {
+        if (native.throwFrom === "getPlatform") throw new Error("probe");
+        return native.platform;
+      },
     },
     SystemBars: { setStyle: native.setStyle },
     registerPlugin: (name: string) => {
@@ -73,6 +80,7 @@ let root: Root;
 beforeEach(() => {
   native.isNative = true;
   native.platform = "android";
+  native.throwFrom = null;
   native.setStyle.mockReset();
   native.setStyle.mockResolvedValue(undefined);
   native.setBackground.mockReset();
@@ -128,6 +136,41 @@ describe("applySystemBarsStyle (#1973)", () => {
     expect(() => bars.applySystemBarsStyle("light")).not.toThrow();
     expect(reportFailure).toHaveBeenCalledTimes(1);
     expect(reportFailure.mock.calls[0]?.[1]).toBe("system-bars-style");
+  });
+});
+
+/**
+ * #1971 (George on #1977): the platform probes ran outside the `try`, so a
+ * throw from either one escaped `applySystemBarsStyle`, and with it
+ * `installStoredTheme`, before React renders, over a cosmetic call.
+ */
+describe("a throwing platform probe stays inside (#1971)", () => {
+  it("reports a throw from isNativePlatform and touches no bar", async () => {
+    native.throwFrom = "isNativePlatform";
+    const bars = await freshBars();
+    expect(() => bars.applySystemBarsStyle("light")).not.toThrow();
+    expect(native.setStyle).not.toHaveBeenCalled();
+    expect(native.setBackground).not.toHaveBeenCalled();
+    expect(reportFailure).toHaveBeenCalledTimes(1);
+    expect(reportFailure.mock.calls[0]?.[1]).toBe("system-bars-style");
+  });
+
+  it("still styles the bars when only getPlatform throws, and reports it", async () => {
+    native.throwFrom = "getPlatform";
+    const bars = await freshBars();
+    expect(() => bars.applySystemBarsStyle("light")).not.toThrow();
+    expect(styles()).toEqual(["LIGHT"]);
+    expect(native.setBackground).not.toHaveBeenCalled();
+    expect(reportFailure).toHaveBeenCalledTimes(1);
+    expect(reportFailure.mock.calls[0]?.[1]).toBe("system-bars-style");
+  });
+
+  it("lets installStoredTheme finish when the probe throws", async () => {
+    native.throwFrom = "isNativePlatform";
+    window.localStorage.setItem(THEME_STORAGE_KEY, "light");
+    const theme = await freshTheme();
+    expect(() => theme.installStoredTheme()).not.toThrow();
+    expect(document.documentElement.getAttribute("data-theme")).toBe("light");
   });
 });
 

@@ -142,13 +142,19 @@ afterEach(async () => {
   vi.restoreAllMocks();
 });
 
-const screen = () =>
-  createElement(BooksScreen, {
+// Made once per test (George on #2031): a re-render through `screen()` then
+// changes the books and nothing else, so no effect keyed on these props can
+// reset an open menu or a lifted row and quietly hollow out a pin.
+let props: Parameters<typeof BooksScreen>[0];
+beforeEach(() => {
+  props = {
     audio: idleChapterAudio(),
     onOpenChapter: vi.fn(),
     pushLayer: vi.fn(),
     popLayer: vi.fn(),
-  });
+  };
+});
+const screen = () => createElement(BooksScreen, props);
 
 /** Re-renders the mounted screen with the book now reading as template-made. */
 async function becomeTemplate() {
