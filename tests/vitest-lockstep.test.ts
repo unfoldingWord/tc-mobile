@@ -30,6 +30,7 @@ type LockEntry = {
   dependencies?: Record<string, string>;
   devDependencies?: Record<string, string>;
   peerDependencies?: Record<string, string>;
+  optionalDependencies?: Record<string, string>;
 };
 type Lock = { packages: Record<string, LockEntry> };
 
@@ -82,7 +83,10 @@ function resolveFrom(lock: Lock, from: string, to: string): string | null {
  * Every exact edge into the family: [from, to, wanted, installed, required].
  * `dependencies` and `devDependencies` (the root's direct pins live there)
  * are required; a `peerDependencies` edge may be absent, since vitest names
- * peers such as `@vitest/ui` that this repo doesn't install.
+ * peers such as `@vitest/ui` that this repo doesn't install, and so may an
+ * `optionalDependencies` edge, which npm skips when it can't install it. An
+ * absent peer or optional edge passes; one installed at another version is
+ * still red (#1954).
  */
 function familyEdges(
   lock: Lock
@@ -91,6 +95,7 @@ function familyEdges(
   for (const [from, entry] of Object.entries(lock.packages)) {
     const groups: [Record<string, string> | undefined, boolean][] = [
       [entry.peerDependencies, false],
+      [entry.optionalDependencies, false],
       [entry.devDependencies, true],
       [entry.dependencies, true],
     ];
@@ -273,5 +278,30 @@ describe("vitest and its @vitest/* packages stay in lockstep (#1954)", () => {
       },
     };
     expect(lockProblems(ok)).toEqual([]);
+  });
+
+  it("lets an optional edge be absent, but not installed at another version", () => {
+    const absent: Lock = {
+      packages: {
+        "node_modules/vitest": {
+          version: "5.1.0",
+          optionalDependencies: { "@vitest/browser": "5.1.0" },
+        },
+      },
+    };
+    expect(lockProblems(absent)).toEqual([]);
+
+    const skewed: Lock = {
+      packages: {
+        "node_modules/vitest": {
+          version: "5.1.0",
+          optionalDependencies: { "@vitest/browser": "5.1.0" },
+        },
+        "node_modules/@vitest/browser": { version: "5.0.9" },
+      },
+    };
+    expect(lockProblems(skewed)).toEqual([
+      "node_modules/vitest wants @vitest/browser@5.1.0, installed 5.0.9",
+    ]);
   });
 });

@@ -61,9 +61,15 @@ describe("the app's name in the string tables (#2039)", () => {
     const found: string[] = [];
     for (const [tag, table] of tables) {
       for (const [key, value] of Object.entries(table)) {
-        if (typeof value === "string" && value.includes("tC Mobile")) {
-          found.push(`${tag}.${key}`);
-        }
+        // A parameterised entry is a function whose source holds its template
+        // literal, so its text is read from there (#2044).
+        const text =
+          typeof value === "string"
+            ? value
+            : typeof value === "function"
+              ? value.toString()
+              : "";
+        if (text.includes("tC Mobile")) found.push(`${tag}.${key}`);
       }
     }
     expect(found).toEqual([]);

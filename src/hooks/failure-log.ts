@@ -232,12 +232,13 @@ async function markLogWritten(context: string, added: boolean): Promise<void> {
   try {
     logCount = await countFailures();
   } catch {
-    // The append landed, so the store holds one more than it did — up to the
-    // ring's limit, past which the same append also pruned. Not routed through
+    // The write landed, but the re-count failed, so the count is worked out
+    // from what the write did. An add put one more row in the store, up to the
+    // ring's limit, past which the same write also pruned. A fold (#1233 item
+    // 35) updated the newest row and added none, so the count does not move,
+    // but a row certainly exists: a page whose first write folds into an
+    // earlier session's row must not keep a cold 0. Not routed through
     // `refreshCount()`: that enqueues, and this already runs inside a lane op.
-    // A fold (#1233 item 35) updated a row and added none, so it adds nothing,
-    // but it proves a row exists: a page whose first write folds into an
-    // earlier session's row must not keep a cold 0.
     logCount = added
       ? Math.min(logCount + 1, FAILURE_LOG_LIMIT)
       : Math.max(logCount, 1);

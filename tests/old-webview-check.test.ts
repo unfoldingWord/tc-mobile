@@ -39,8 +39,24 @@ function checkSource(): string {
  * `build.target`'s entries, read from the parsed config (#1954). The TypeScript
  * parser finds the `target` property directly inside the `build` object, so a
  * nested `target: [` (in `rollupOptions`, say), a string holding `//` or `/*`,
- * or a comment naming `build.target` cannot be read in its place.
+ * or a comment naming `build.target` cannot be read in its place. An
+ * `as const`, a `satisfies` or parentheses around the object or the array are
+ * looked through, so an ordinary TypeScript spelling is read rather than
+ * failing as "found 0" (#1954).
  */
+function unwrap(node: ts.Expression): ts.Expression {
+  let e = node;
+  while (
+    ts.isAsExpression(e) ||
+    ts.isSatisfiesExpression(e) ||
+    ts.isParenthesizedExpression(e) ||
+    ts.isTypeAssertionExpression(e)
+  ) {
+    e = e.expression;
+  }
+  return e;
+}
+
 function buildTarget(source: string = CONFIG): string[] {
   const file = ts.createSourceFile(
     "vite.config.ts",
@@ -55,19 +71,19 @@ function buildTarget(source: string = CONFIG): string[] {
       : undefined;
   const found: string[][] = [];
   const visit = (node: ts.Node) => {
-    if (
-      ts.isPropertyAssignment(node) &&
-      nameOf(node) === "build" &&
-      ts.isObjectLiteralExpression(node.initializer)
-    ) {
-      for (const p of node.initializer.properties) {
-        if (
-          ts.isPropertyAssignment(p) &&
-          nameOf(p) === "target" &&
-          ts.isArrayLiteralExpression(p.initializer)
-        ) {
+    const build =
+      ts.isPropertyAssignment(node) && nameOf(node) === "build"
+        ? unwrap(node.initializer)
+        : undefined;
+    if (build && ts.isObjectLiteralExpression(build)) {
+      for (const p of build.properties) {
+        const target =
+          ts.isPropertyAssignment(p) && nameOf(p) === "target"
+            ? unwrap(p.initializer)
+            : undefined;
+        if (target && ts.isArrayLiteralExpression(target)) {
           found.push(
-            p.initializer.elements.map((e) => {
+            target.elements.map((e) => {
               if (!ts.isStringLiteral(e)) {
                 throw new Error("build.target has a non-string entry");
               }
@@ -204,6 +220,27 @@ describe("the old-engine check (#1944)", () => {
     expect(() => buildTarget("export default { build: {} };")).toThrow(
       /found 0/
     );
+  });
+
+  it("reads a target written with as const, satisfies or parentheses (#1954)", () => {
+    const forms = [
+      `target: ["chrome111", "ios15.4"] as const,`,
+      `target: ["chrome111", "ios15.4"] satisfies string[],`,
+      `target: (["chrome111", "ios15.4"]),`,
+      `target: (["chrome111", "ios15.4"] as const) satisfies readonly string[],`,
+    ];
+    for (const form of forms) {
+      expect(
+        buildTarget(`export default { build: { ${form} } };`),
+        form
+      ).toEqual(["chrome111", "ios15.4"]);
+    }
+    // The same, around the build object itself.
+    expect(
+      targetChrome(
+        `export default { build: ({ target: ["chrome111"] }) satisfies object };`
+      )
+    ).toBe(111);
   });
 
   it("keeps the shells on Capacitor's default schemes (#1954)", () => {

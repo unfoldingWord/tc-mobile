@@ -216,14 +216,20 @@ test("tap 1 renders the log to a text File, tap 2 hands it over", async ({
   });
   await page.reload();
 
+  // The same failure twice, then a different one (#1233 item 35, #2040): the
+  // repeat folds into the first row, so the file carries two entries, one of
+  // them counted. Waiting on "2 problems" waits for all three writes, which
+  // land in order.
   await forceFailure(page);
+  await forceFailure(page);
+  await forceFailure(page, "e2e forced failure, a different one");
   await expect(menuControl(page)).toHaveAccessibleName(
-    "Open menu. 1 problem recorded."
+    "Open menu. 2 problems recorded."
   );
   await menuControl(page).click();
 
   const menu = page.getByRole("dialog", { name: "Menu" });
-  await expect(menu.getByText("1 problem recorded")).toBeVisible();
+  await expect(menu.getByText("2 problems recorded")).toBeVisible();
 
   // Tap 1 — read, render, arm. The control becomes the primary "Share now".
   await page.getByRole("button", { name: "Send problem report" }).click();
@@ -245,9 +251,14 @@ test("tap 1 renders the log to a text File, tap 2 hands it over", async ({
   expect(file.name).not.toContain(":");
   // The real entry, through the real funnel and the real store.
   expect(file.text).toContain("tc-mobile failure log");
-  expect(file.text).toContain("entries: 1");
+  expect(file.text).toContain("entries: 2");
   expect(file.text).toContain("[unhandled-rejection]");
   expect(file.text).toContain(FORCED);
+  // The folded row says how many times and when last; the other row does not.
+  expect(
+    file.text.match(/\[unhandled-rejection\] ×2, last \d{4}-\d\d-\d\dT/g)
+  ).toHaveLength(1);
+  expect(file.text.match(/×/g)).toHaveLength(1);
   // Never the string "undefined" where a field was absent.
   expect(file.text).not.toContain("undefined");
 });
