@@ -65,11 +65,12 @@ interface Entry {
   id: string;
   source: string;
   revision: string;
-  path: string;
+  path?: string;
+  asset?: string;
   file: string;
   sha256: string;
   provisional: boolean;
-  titles?: { path: string; file: string; sha256: string }[];
+  titles?: { path?: string; asset?: string; file: string; sha256: string }[];
 }
 
 /** A manifest in a fresh directory, with each file written beside it. */
@@ -515,5 +516,116 @@ describe("readPinned keeps every file inside the manifest's directory", () => {
     const run = bake(["--manifest", manifest], OPTED_IN);
     expect(run.err).toBe("");
     expect(run.status).toBe(0);
+  });
+});
+
+describe("where a file came from: a path at the revision, or a release asset (#1797)", () => {
+  const releasedTable = () =>
+    JSON.stringify({
+      packageId: "bible-passages:TIT",
+      version: "0.1.0",
+      language: "en",
+      chapters: {},
+      segments: { "TIT.1.1-3": "Greeting" },
+    });
+
+  /** Titus released at v0.1.0, named by its release asset rather than a path. */
+  const fromAsset = (over: Partial<Entry> = {}) => {
+    const text = releasedTitus("v0.1.0");
+    const entry: Entry = {
+      ...titusEntry(text, { provisional: false, revision: "v0.1.0" }),
+      asset: "TIT.json",
+      ...over,
+    };
+    if (!("path" in over)) delete entry.path;
+    return { entry, text };
+  };
+
+  it("bakes a released entry that names a release asset instead of a path", () => {
+    const { entry, text } = fromAsset();
+    const { manifest } = workspace([entry], { "TIT.json": text });
+    const run = bake(["--manifest", manifest], { WORKERS_CI_BRANCH: "main" });
+    expect(run.err).toBe("");
+    expect(run.status).toBe(0);
+    expect(run.out).toMatch(/^baked bible-passages:TIT 0\.1\.0$/m);
+  });
+
+  it("refuses an entry that names both a path and an asset", () => {
+    const { entry, text } = fromAsset({ path: "dist/tc-mobile/TIT.json" });
+    const { manifest } = workspace([entry], { "TIT.json": text });
+    const run = bake(["--manifest", manifest]);
+    expect(run.status).toBe(1);
+    expect(run.err).toMatch(
+      /bible-passages:TIT.*names both "path" and "asset"/
+    );
+  });
+
+  it("refuses an entry that names neither a path nor an asset", () => {
+    const { entry, text } = fromAsset();
+    delete entry.asset;
+    const { manifest } = workspace([entry], { "TIT.json": text });
+    const run = bake(["--manifest", manifest]);
+    expect(run.status).toBe(1);
+    expect(run.err).toMatch(
+      /bible-passages:TIT.*names neither "path" nor "asset"/
+    );
+  });
+
+  it("refuses an asset on an entry pinned to a commit: only a release has assets", () => {
+    const text = readFileSync(TITUS_FIXTURE, "utf8");
+    const entry: Entry = { ...titusEntry(text), asset: "TIT.json" };
+    delete entry.path;
+    const { manifest } = workspace([entry], { "TIT.json": text });
+    const run = bake(["--manifest", manifest]);
+    expect(run.status).toBe(1);
+    expect(run.err).toMatch(
+      new RegExp(
+        `bible-passages:TIT.*asset TIT\\.json needs a release tag vX\\.Y\\.Z, not ${TITUS_COMMIT}`
+      )
+    );
+  });
+
+  it("holds a title table to the same rule: an asset bakes, both is refused", () => {
+    const { entry, text } = fromAsset();
+    const ok = workspace(
+      [
+        {
+          ...entry,
+          titles: [
+            {
+              asset: "titles.en.TIT.json",
+              file: "t.json",
+              sha256: sha256(releasedTable()),
+            },
+          ],
+        },
+      ],
+      { "TIT.json": text, "t.json": releasedTable() }
+    );
+    const good = bake(["--manifest", ok.manifest]);
+    expect(good.err).toBe("");
+    expect(good.out).toMatch(
+      /^baked bible-passages:TIT 0\.1\.0, 1 title table$/m
+    );
+
+    const both = workspace(
+      [
+        {
+          ...entry,
+          titles: [
+            {
+              path: "t",
+              asset: "titles.en.TIT.json",
+              file: "t.json",
+              sha256: sha256(releasedTable()),
+            },
+          ],
+        },
+      ],
+      { "TIT.json": text, "t.json": releasedTable() }
+    );
+    const bad = bake(["--manifest", both.manifest]);
+    expect(bad.status).toBe(1);
+    expect(bad.err).toMatch(/t\.json.*names both "path" and "asset"/);
   });
 });
