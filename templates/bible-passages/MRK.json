@@ -1,0 +1,3151 @@
+{
+  "format": "tc-mobile-template",
+  "formatVersion": 0,
+  "id": "bible-passages:MRK",
+  "version": "0.1.0",
+  "kind": "bible-book",
+  "bookCode": "MRK",
+  "title": { "en": "Mark" },
+  "titleLanguages": ["en"],
+  "dataLicence": "CC-BY-SA-4.0",
+  "recordingLicence": "CC-BY-SA-4.0",
+  "attribution": "Berean Standard Bible (BSB), section headings, public domain; unfoldingWord versification, CC BY-SA 4.0. Original work available at https://door43.org/; unfoldingWord chunk divisions, CC BY-SA 4.0. Original work available at https://door43.org/",
+  "source": {
+    "url": "https://github.com/unfoldingWord/bible-passages",
+    "revision": "v0.1.0"
+  },
+  "chapters": [
+    {
+      "key": "MRK.1",
+      "number": 1,
+      "segments": [
+        {
+          "key": "MRK.1.1-3",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 1,
+            "startVerse": 1,
+            "endChapter": 1,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.1.4-6",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 1,
+            "startVerse": 4,
+            "endChapter": 1,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.1.7-8",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 1,
+            "startVerse": 7,
+            "endChapter": 1,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.1.9-11",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 1,
+            "startVerse": 9,
+            "endChapter": 1,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.1.12-13",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 1,
+            "startVerse": 12,
+            "endChapter": 1,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.1.14-15",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 1,
+            "startVerse": 14,
+            "endChapter": 1,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.1.16-18",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 1,
+            "startVerse": 16,
+            "endChapter": 1,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.1.19-20",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 1,
+            "startVerse": 19,
+            "endChapter": 1,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.1.21-22",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 1,
+            "startVerse": 21,
+            "endChapter": 1,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.1.23-26",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 1,
+            "startVerse": 23,
+            "endChapter": 1,
+            "endVerse": 26
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.1.27-28",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 1,
+            "startVerse": 27,
+            "endChapter": 1,
+            "endVerse": 28
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.1.29-31",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 1,
+            "startVerse": 29,
+            "endChapter": 1,
+            "endVerse": 31
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.1.32-34",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 1,
+            "startVerse": 32,
+            "endChapter": 1,
+            "endVerse": 34
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.1.35-37",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 1,
+            "startVerse": 35,
+            "endChapter": 1,
+            "endVerse": 37
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.1.38-39",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 1,
+            "startVerse": 38,
+            "endChapter": 1,
+            "endVerse": 39
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.1.40-42",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 1,
+            "startVerse": 40,
+            "endChapter": 1,
+            "endVerse": 42
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.1.43-44",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 1,
+            "startVerse": 43,
+            "endChapter": 1,
+            "endVerse": 44
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.1.45-45",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 1,
+            "startVerse": 45,
+            "endChapter": 1,
+            "endVerse": 45
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "MRK.2",
+      "number": 2,
+      "segments": [
+        {
+          "key": "MRK.2.1-2",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 2,
+            "startVerse": 1,
+            "endChapter": 2,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.2.3-4",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 2,
+            "startVerse": 3,
+            "endChapter": 2,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.2.5-7",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 2,
+            "startVerse": 5,
+            "endChapter": 2,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.2.8-9",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 2,
+            "startVerse": 8,
+            "endChapter": 2,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.2.10-12",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 2,
+            "startVerse": 10,
+            "endChapter": 2,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.2.13-14",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 2,
+            "startVerse": 13,
+            "endChapter": 2,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.2.15-16",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 2,
+            "startVerse": 15,
+            "endChapter": 2,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.2.17-17",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 2,
+            "startVerse": 17,
+            "endChapter": 2,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.2.18-19",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 2,
+            "startVerse": 18,
+            "endChapter": 2,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.2.20-20",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 2,
+            "startVerse": 20,
+            "endChapter": 2,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.2.21-21",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 2,
+            "startVerse": 21,
+            "endChapter": 2,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.2.22-22",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 2,
+            "startVerse": 22,
+            "endChapter": 2,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.2.23-24",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 2,
+            "startVerse": 23,
+            "endChapter": 2,
+            "endVerse": 24
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.2.25-26",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 2,
+            "startVerse": 25,
+            "endChapter": 2,
+            "endVerse": 26
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.2.27-28",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 2,
+            "startVerse": 27,
+            "endChapter": 2,
+            "endVerse": 28
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "MRK.3",
+      "number": 3,
+      "segments": [
+        {
+          "key": "MRK.3.1-2",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 3,
+            "startVerse": 1,
+            "endChapter": 3,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.3.3-4",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 3,
+            "startVerse": 3,
+            "endChapter": 3,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.3.5-6",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 3,
+            "startVerse": 5,
+            "endChapter": 3,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.3.7-8",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 3,
+            "startVerse": 7,
+            "endChapter": 3,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.3.9-10",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 3,
+            "startVerse": 9,
+            "endChapter": 3,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.3.11-12",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 3,
+            "startVerse": 11,
+            "endChapter": 3,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.3.13-16",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 3,
+            "startVerse": 13,
+            "endChapter": 3,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.3.17-19",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 3,
+            "startVerse": 17,
+            "endChapter": 3,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.3.20-22",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 3,
+            "startVerse": 20,
+            "endChapter": 3,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.3.23-25",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 3,
+            "startVerse": 23,
+            "endChapter": 3,
+            "endVerse": 25
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.3.26-27",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 3,
+            "startVerse": 26,
+            "endChapter": 3,
+            "endVerse": 27
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.3.28-30",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 3,
+            "startVerse": 28,
+            "endChapter": 3,
+            "endVerse": 30
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.3.31-32",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 3,
+            "startVerse": 31,
+            "endChapter": 3,
+            "endVerse": 32
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.3.33-35",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 3,
+            "startVerse": 33,
+            "endChapter": 3,
+            "endVerse": 35
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "MRK.4",
+      "number": 4,
+      "segments": [
+        {
+          "key": "MRK.4.1-2",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 4,
+            "startVerse": 1,
+            "endChapter": 4,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.4.3-5",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 4,
+            "startVerse": 3,
+            "endChapter": 4,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.4.6-7",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 4,
+            "startVerse": 6,
+            "endChapter": 4,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.4.8-9",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 4,
+            "startVerse": 8,
+            "endChapter": 4,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.4.10-12",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 4,
+            "startVerse": 10,
+            "endChapter": 4,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.4.13-15",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 4,
+            "startVerse": 13,
+            "endChapter": 4,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.4.16-17",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 4,
+            "startVerse": 16,
+            "endChapter": 4,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.4.18-20",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 4,
+            "startVerse": 18,
+            "endChapter": 4,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.4.21-23",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 4,
+            "startVerse": 21,
+            "endChapter": 4,
+            "endVerse": 23
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.4.24-25",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 4,
+            "startVerse": 24,
+            "endChapter": 4,
+            "endVerse": 25
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.4.26-29",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 4,
+            "startVerse": 26,
+            "endChapter": 4,
+            "endVerse": 29
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.4.30-32",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 4,
+            "startVerse": 30,
+            "endChapter": 4,
+            "endVerse": 32
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.4.33-34",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 4,
+            "startVerse": 33,
+            "endChapter": 4,
+            "endVerse": 34
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.4.35-37",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 4,
+            "startVerse": 35,
+            "endChapter": 4,
+            "endVerse": 37
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.4.38-39",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 4,
+            "startVerse": 38,
+            "endChapter": 4,
+            "endVerse": 39
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.4.40-41",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 4,
+            "startVerse": 40,
+            "endChapter": 4,
+            "endVerse": 41
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "MRK.5",
+      "number": 5,
+      "segments": [
+        {
+          "key": "MRK.5.1-2",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 5,
+            "startVerse": 1,
+            "endChapter": 5,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.5.3-4",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 5,
+            "startVerse": 3,
+            "endChapter": 5,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.5.5-6",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 5,
+            "startVerse": 5,
+            "endChapter": 5,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.5.7-8",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 5,
+            "startVerse": 7,
+            "endChapter": 5,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.5.9-10",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 5,
+            "startVerse": 9,
+            "endChapter": 5,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.5.11-13",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 5,
+            "startVerse": 11,
+            "endChapter": 5,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.5.14-15",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 5,
+            "startVerse": 14,
+            "endChapter": 5,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.5.16-17",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 5,
+            "startVerse": 16,
+            "endChapter": 5,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.5.18-20",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 5,
+            "startVerse": 18,
+            "endChapter": 5,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.5.21-24",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 5,
+            "startVerse": 21,
+            "endChapter": 5,
+            "endVerse": 24
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.5.25-27",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 5,
+            "startVerse": 25,
+            "endChapter": 5,
+            "endVerse": 27
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.5.28-29",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 5,
+            "startVerse": 28,
+            "endChapter": 5,
+            "endVerse": 29
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.5.30-32",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 5,
+            "startVerse": 30,
+            "endChapter": 5,
+            "endVerse": 32
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.5.33-34",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 5,
+            "startVerse": 33,
+            "endChapter": 5,
+            "endVerse": 34
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.5.35-35",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 5,
+            "startVerse": 35,
+            "endChapter": 5,
+            "endVerse": 35
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.5.36-38",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 5,
+            "startVerse": 36,
+            "endChapter": 5,
+            "endVerse": 38
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.5.39-40",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 5,
+            "startVerse": 39,
+            "endChapter": 5,
+            "endVerse": 40
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.5.41-43",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 5,
+            "startVerse": 41,
+            "endChapter": 5,
+            "endVerse": 43
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "MRK.6",
+      "number": 6,
+      "segments": [
+        {
+          "key": "MRK.6.1-3",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 6,
+            "startVerse": 1,
+            "endChapter": 6,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.6.4-6",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 6,
+            "startVerse": 4,
+            "endChapter": 6,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.6.7-9",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 6,
+            "startVerse": 7,
+            "endChapter": 6,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.6.10-11",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 6,
+            "startVerse": 10,
+            "endChapter": 6,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.6.12-13",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 6,
+            "startVerse": 12,
+            "endChapter": 6,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.6.14-15",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 6,
+            "startVerse": 14,
+            "endChapter": 6,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.6.16-17",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 6,
+            "startVerse": 16,
+            "endChapter": 6,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.6.18-20",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 6,
+            "startVerse": 18,
+            "endChapter": 6,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.6.21-22",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 6,
+            "startVerse": 21,
+            "endChapter": 6,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.6.23-25",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 6,
+            "startVerse": 23,
+            "endChapter": 6,
+            "endVerse": 25
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.6.26-29",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 6,
+            "startVerse": 26,
+            "endChapter": 6,
+            "endVerse": 29
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.6.30-32",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 6,
+            "startVerse": 30,
+            "endChapter": 6,
+            "endVerse": 32
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.6.33-34",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 6,
+            "startVerse": 33,
+            "endChapter": 6,
+            "endVerse": 34
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.6.35-36",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 6,
+            "startVerse": 35,
+            "endChapter": 6,
+            "endVerse": 36
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.6.37-38",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 6,
+            "startVerse": 37,
+            "endChapter": 6,
+            "endVerse": 38
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.6.39-41",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 6,
+            "startVerse": 39,
+            "endChapter": 6,
+            "endVerse": 41
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.6.42-44",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 6,
+            "startVerse": 42,
+            "endChapter": 6,
+            "endVerse": 44
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.6.45-47",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 6,
+            "startVerse": 45,
+            "endChapter": 6,
+            "endVerse": 47
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.6.48-50",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 6,
+            "startVerse": 48,
+            "endChapter": 6,
+            "endVerse": 50
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.6.51-52",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 6,
+            "startVerse": 51,
+            "endChapter": 6,
+            "endVerse": 52
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.6.53-55",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 6,
+            "startVerse": 53,
+            "endChapter": 6,
+            "endVerse": 55
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.6.56-56",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 6,
+            "startVerse": 56,
+            "endChapter": 6,
+            "endVerse": 56
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "MRK.7",
+      "number": 7,
+      "segments": [
+        {
+          "key": "MRK.7.1-1",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 7,
+            "startVerse": 1,
+            "endChapter": 7,
+            "endVerse": 1
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.7.2-4",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 7,
+            "startVerse": 2,
+            "endChapter": 7,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.7.5-5",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 7,
+            "startVerse": 5,
+            "endChapter": 7,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.7.6-7",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 7,
+            "startVerse": 6,
+            "endChapter": 7,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.7.8-10",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 7,
+            "startVerse": 8,
+            "endChapter": 7,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.7.11-13",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 7,
+            "startVerse": 11,
+            "endChapter": 7,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.7.14-16",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 7,
+            "startVerse": 14,
+            "endChapter": 7,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.7.17-19",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 7,
+            "startVerse": 17,
+            "endChapter": 7,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.7.20-23",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 7,
+            "startVerse": 20,
+            "endChapter": 7,
+            "endVerse": 23
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.7.24-26",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 7,
+            "startVerse": 24,
+            "endChapter": 7,
+            "endVerse": 26
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.7.27-28",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 7,
+            "startVerse": 27,
+            "endChapter": 7,
+            "endVerse": 28
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.7.29-30",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 7,
+            "startVerse": 29,
+            "endChapter": 7,
+            "endVerse": 30
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.7.31-32",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 7,
+            "startVerse": 31,
+            "endChapter": 7,
+            "endVerse": 32
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.7.33-35",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 7,
+            "startVerse": 33,
+            "endChapter": 7,
+            "endVerse": 35
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.7.36-37",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 7,
+            "startVerse": 36,
+            "endChapter": 7,
+            "endVerse": 37
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "MRK.8",
+      "number": 8,
+      "segments": [
+        {
+          "key": "MRK.8.1-4",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 8,
+            "startVerse": 1,
+            "endChapter": 8,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.8.5-6",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 8,
+            "startVerse": 5,
+            "endChapter": 8,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.8.7-10",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 8,
+            "startVerse": 7,
+            "endChapter": 8,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.8.11-13",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 8,
+            "startVerse": 11,
+            "endChapter": 8,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.8.14-15",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 8,
+            "startVerse": 14,
+            "endChapter": 8,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.8.16-17",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 8,
+            "startVerse": 16,
+            "endChapter": 8,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.8.18-19",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 8,
+            "startVerse": 18,
+            "endChapter": 8,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.8.20-21",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 8,
+            "startVerse": 20,
+            "endChapter": 8,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.8.22-23",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 8,
+            "startVerse": 22,
+            "endChapter": 8,
+            "endVerse": 23
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.8.24-26",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 8,
+            "startVerse": 24,
+            "endChapter": 8,
+            "endVerse": 26
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.8.27-28",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 8,
+            "startVerse": 27,
+            "endChapter": 8,
+            "endVerse": 28
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.8.29-30",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 8,
+            "startVerse": 29,
+            "endChapter": 8,
+            "endVerse": 30
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.8.31-32",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 8,
+            "startVerse": 31,
+            "endChapter": 8,
+            "endVerse": 32
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.8.33-33",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 8,
+            "startVerse": 33,
+            "endChapter": 8,
+            "endVerse": 33
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.8.34-34",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 8,
+            "startVerse": 34,
+            "endChapter": 8,
+            "endVerse": 34
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.8.35-37",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 8,
+            "startVerse": 35,
+            "endChapter": 8,
+            "endVerse": 37
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.8.38-38",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 8,
+            "startVerse": 38,
+            "endChapter": 8,
+            "endVerse": 38
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "MRK.9",
+      "number": 9,
+      "segments": [
+        {
+          "key": "MRK.9.1-3",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 9,
+            "startVerse": 1,
+            "endChapter": 9,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.9.4-6",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 9,
+            "startVerse": 4,
+            "endChapter": 9,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.9.7-8",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 9,
+            "startVerse": 7,
+            "endChapter": 9,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.9.9-10",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 9,
+            "startVerse": 9,
+            "endChapter": 9,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.9.11-13",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 9,
+            "startVerse": 11,
+            "endChapter": 9,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.9.14-16",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 9,
+            "startVerse": 14,
+            "endChapter": 9,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.9.17-19",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 9,
+            "startVerse": 17,
+            "endChapter": 9,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.9.20-22",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 9,
+            "startVerse": 20,
+            "endChapter": 9,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.9.23-25",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 9,
+            "startVerse": 23,
+            "endChapter": 9,
+            "endVerse": 25
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.9.26-27",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 9,
+            "startVerse": 26,
+            "endChapter": 9,
+            "endVerse": 27
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.9.28-29",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 9,
+            "startVerse": 28,
+            "endChapter": 9,
+            "endVerse": 29
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.9.30-32",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 9,
+            "startVerse": 30,
+            "endChapter": 9,
+            "endVerse": 32
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.9.33-35",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 9,
+            "startVerse": 33,
+            "endChapter": 9,
+            "endVerse": 35
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.9.36-37",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 9,
+            "startVerse": 36,
+            "endChapter": 9,
+            "endVerse": 37
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.9.38-39",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 9,
+            "startVerse": 38,
+            "endChapter": 9,
+            "endVerse": 39
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.9.40-41",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 9,
+            "startVerse": 40,
+            "endChapter": 9,
+            "endVerse": 41
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.9.42-44",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 9,
+            "startVerse": 42,
+            "endChapter": 9,
+            "endVerse": 44
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.9.45-46",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 9,
+            "startVerse": 45,
+            "endChapter": 9,
+            "endVerse": 46
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.9.47-48",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 9,
+            "startVerse": 47,
+            "endChapter": 9,
+            "endVerse": 48
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.9.49-50",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 9,
+            "startVerse": 49,
+            "endChapter": 9,
+            "endVerse": 50
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "MRK.10",
+      "number": 10,
+      "segments": [
+        {
+          "key": "MRK.10.1-4",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 10,
+            "startVerse": 1,
+            "endChapter": 10,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.10.5-6",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 10,
+            "startVerse": 5,
+            "endChapter": 10,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.10.7-9",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 10,
+            "startVerse": 7,
+            "endChapter": 10,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.10.10-12",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 10,
+            "startVerse": 10,
+            "endChapter": 10,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.10.13-14",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 10,
+            "startVerse": 13,
+            "endChapter": 10,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.10.15-16",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 10,
+            "startVerse": 15,
+            "endChapter": 10,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.10.17-19",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 10,
+            "startVerse": 17,
+            "endChapter": 10,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.10.20-22",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 10,
+            "startVerse": 20,
+            "endChapter": 10,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.10.23-25",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 10,
+            "startVerse": 23,
+            "endChapter": 10,
+            "endVerse": 25
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.10.26-28",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 10,
+            "startVerse": 26,
+            "endChapter": 10,
+            "endVerse": 28
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.10.29-31",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 10,
+            "startVerse": 29,
+            "endChapter": 10,
+            "endVerse": 31
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.10.32-34",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 10,
+            "startVerse": 32,
+            "endChapter": 10,
+            "endVerse": 34
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.10.35-37",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 10,
+            "startVerse": 35,
+            "endChapter": 10,
+            "endVerse": 37
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.10.38-40",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 10,
+            "startVerse": 38,
+            "endChapter": 10,
+            "endVerse": 40
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.10.41-42",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 10,
+            "startVerse": 41,
+            "endChapter": 10,
+            "endVerse": 42
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.10.43-45",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 10,
+            "startVerse": 43,
+            "endChapter": 10,
+            "endVerse": 45
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.10.46-48",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 10,
+            "startVerse": 46,
+            "endChapter": 10,
+            "endVerse": 48
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.10.49-50",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 10,
+            "startVerse": 49,
+            "endChapter": 10,
+            "endVerse": 50
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.10.51-52",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 10,
+            "startVerse": 51,
+            "endChapter": 10,
+            "endVerse": 52
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "MRK.11",
+      "number": 11,
+      "segments": [
+        {
+          "key": "MRK.11.1-3",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 11,
+            "startVerse": 1,
+            "endChapter": 11,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.11.4-6",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 11,
+            "startVerse": 4,
+            "endChapter": 11,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.11.7-10",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 11,
+            "startVerse": 7,
+            "endChapter": 11,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.11.11-11",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 11,
+            "startVerse": 11,
+            "endChapter": 11,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.11.12-12",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 11,
+            "startVerse": 12,
+            "endChapter": 11,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.11.13-14",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 11,
+            "startVerse": 13,
+            "endChapter": 11,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.11.15-16",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 11,
+            "startVerse": 15,
+            "endChapter": 11,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.11.17-19",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 11,
+            "startVerse": 17,
+            "endChapter": 11,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.11.20-21",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 11,
+            "startVerse": 20,
+            "endChapter": 11,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.11.22-23",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 11,
+            "startVerse": 22,
+            "endChapter": 11,
+            "endVerse": 23
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.11.24-25",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 11,
+            "startVerse": 24,
+            "endChapter": 11,
+            "endVerse": 25
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.11.26-26",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 11,
+            "startVerse": 26,
+            "endChapter": 11,
+            "endVerse": 26
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.11.27-28",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 11,
+            "startVerse": 27,
+            "endChapter": 11,
+            "endVerse": 28
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.11.29-30",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 11,
+            "startVerse": 29,
+            "endChapter": 11,
+            "endVerse": 30
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.11.31-33",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 11,
+            "startVerse": 31,
+            "endChapter": 11,
+            "endVerse": 33
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "MRK.12",
+      "number": 12,
+      "segments": [
+        {
+          "key": "MRK.12.1-3",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 12,
+            "startVerse": 1,
+            "endChapter": 12,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.12.4-5",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 12,
+            "startVerse": 4,
+            "endChapter": 12,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.12.6-7",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 12,
+            "startVerse": 6,
+            "endChapter": 12,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.12.8-9",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 12,
+            "startVerse": 8,
+            "endChapter": 12,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.12.10-12",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 12,
+            "startVerse": 10,
+            "endChapter": 12,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.12.13-15",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 12,
+            "startVerse": 13,
+            "endChapter": 12,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.12.16-17",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 12,
+            "startVerse": 16,
+            "endChapter": 12,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.12.18-19",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 12,
+            "startVerse": 18,
+            "endChapter": 12,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.12.20-23",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 12,
+            "startVerse": 20,
+            "endChapter": 12,
+            "endVerse": 23
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.12.24-25",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 12,
+            "startVerse": 24,
+            "endChapter": 12,
+            "endVerse": 25
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.12.26-27",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 12,
+            "startVerse": 26,
+            "endChapter": 12,
+            "endVerse": 27
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.12.28-31",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 12,
+            "startVerse": 28,
+            "endChapter": 12,
+            "endVerse": 31
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.12.32-34",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 12,
+            "startVerse": 32,
+            "endChapter": 12,
+            "endVerse": 34
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.12.35-37",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 12,
+            "startVerse": 35,
+            "endChapter": 12,
+            "endVerse": 37
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.12.38-40",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 12,
+            "startVerse": 38,
+            "endChapter": 12,
+            "endVerse": 40
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.12.41-42",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 12,
+            "startVerse": 41,
+            "endChapter": 12,
+            "endVerse": 42
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.12.43-44",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 12,
+            "startVerse": 43,
+            "endChapter": 12,
+            "endVerse": 44
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "MRK.13",
+      "number": 13,
+      "segments": [
+        {
+          "key": "MRK.13.1-2",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 13,
+            "startVerse": 1,
+            "endChapter": 13,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.13.3-4",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 13,
+            "startVerse": 3,
+            "endChapter": 13,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.13.5-6",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 13,
+            "startVerse": 5,
+            "endChapter": 13,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.13.7-8",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 13,
+            "startVerse": 7,
+            "endChapter": 13,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.13.9-10",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 13,
+            "startVerse": 9,
+            "endChapter": 13,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.13.11-13",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 13,
+            "startVerse": 11,
+            "endChapter": 13,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.13.14-16",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 13,
+            "startVerse": 14,
+            "endChapter": 13,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.13.17-20",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 13,
+            "startVerse": 17,
+            "endChapter": 13,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.13.21-23",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 13,
+            "startVerse": 21,
+            "endChapter": 13,
+            "endVerse": 23
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.13.24-27",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 13,
+            "startVerse": 24,
+            "endChapter": 13,
+            "endVerse": 27
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.13.28-29",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 13,
+            "startVerse": 28,
+            "endChapter": 13,
+            "endVerse": 29
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.13.30-31",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 13,
+            "startVerse": 30,
+            "endChapter": 13,
+            "endVerse": 31
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.13.32-32",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 13,
+            "startVerse": 32,
+            "endChapter": 13,
+            "endVerse": 32
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.13.33-34",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 13,
+            "startVerse": 33,
+            "endChapter": 13,
+            "endVerse": 34
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.13.35-37",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 13,
+            "startVerse": 35,
+            "endChapter": 13,
+            "endVerse": 37
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "MRK.14",
+      "number": 14,
+      "segments": [
+        {
+          "key": "MRK.14.1-2",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 14,
+            "startVerse": 1,
+            "endChapter": 14,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.14.3-5",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 14,
+            "startVerse": 3,
+            "endChapter": 14,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.14.6-9",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 14,
+            "startVerse": 6,
+            "endChapter": 14,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.14.10-11",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 14,
+            "startVerse": 10,
+            "endChapter": 14,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.14.12-14",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 14,
+            "startVerse": 12,
+            "endChapter": 14,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.14.15-16",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 14,
+            "startVerse": 15,
+            "endChapter": 14,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.14.17-19",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 14,
+            "startVerse": 17,
+            "endChapter": 14,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.14.20-21",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 14,
+            "startVerse": 20,
+            "endChapter": 14,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.14.22-25",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 14,
+            "startVerse": 22,
+            "endChapter": 14,
+            "endVerse": 25
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.14.26-26",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 14,
+            "startVerse": 26,
+            "endChapter": 14,
+            "endVerse": 26
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.14.27-27",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 14,
+            "startVerse": 27,
+            "endChapter": 14,
+            "endVerse": 27
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.14.28-29",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 14,
+            "startVerse": 28,
+            "endChapter": 14,
+            "endVerse": 29
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.14.30-31",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 14,
+            "startVerse": 30,
+            "endChapter": 14,
+            "endVerse": 31
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.14.32-34",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 14,
+            "startVerse": 32,
+            "endChapter": 14,
+            "endVerse": 34
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.14.35-36",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 14,
+            "startVerse": 35,
+            "endChapter": 14,
+            "endVerse": 36
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.14.37-39",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 14,
+            "startVerse": 37,
+            "endChapter": 14,
+            "endVerse": 39
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.14.40-42",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 14,
+            "startVerse": 40,
+            "endChapter": 14,
+            "endVerse": 42
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.14.43-46",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 14,
+            "startVerse": 43,
+            "endChapter": 14,
+            "endVerse": 46
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.14.47-50",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 14,
+            "startVerse": 47,
+            "endChapter": 14,
+            "endVerse": 50
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.14.51-52",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 14,
+            "startVerse": 51,
+            "endChapter": 14,
+            "endVerse": 52
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.14.53-54",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 14,
+            "startVerse": 53,
+            "endChapter": 14,
+            "endVerse": 54
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.14.55-56",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 14,
+            "startVerse": 55,
+            "endChapter": 14,
+            "endVerse": 56
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.14.57-59",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 14,
+            "startVerse": 57,
+            "endChapter": 14,
+            "endVerse": 59
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.14.60-62",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 14,
+            "startVerse": 60,
+            "endChapter": 14,
+            "endVerse": 62
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.14.63-65",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 14,
+            "startVerse": 63,
+            "endChapter": 14,
+            "endVerse": 65
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.14.66-68",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 14,
+            "startVerse": 66,
+            "endChapter": 14,
+            "endVerse": 68
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.14.69-70",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 14,
+            "startVerse": 69,
+            "endChapter": 14,
+            "endVerse": 70
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.14.71-72",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 14,
+            "startVerse": 71,
+            "endChapter": 14,
+            "endVerse": 72
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "MRK.15",
+      "number": 15,
+      "segments": [
+        {
+          "key": "MRK.15.1-3",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 15,
+            "startVerse": 1,
+            "endChapter": 15,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.15.4-5",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 15,
+            "startVerse": 4,
+            "endChapter": 15,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.15.6-8",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 15,
+            "startVerse": 6,
+            "endChapter": 15,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.15.9-11",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 15,
+            "startVerse": 9,
+            "endChapter": 15,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.15.12-13",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 15,
+            "startVerse": 12,
+            "endChapter": 15,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.15.14-15",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 15,
+            "startVerse": 14,
+            "endChapter": 15,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.15.16-18",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 15,
+            "startVerse": 16,
+            "endChapter": 15,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.15.19-20",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 15,
+            "startVerse": 19,
+            "endChapter": 15,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.15.21-21",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 15,
+            "startVerse": 21,
+            "endChapter": 15,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.15.22-24",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 15,
+            "startVerse": 22,
+            "endChapter": 15,
+            "endVerse": 24
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.15.25-28",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 15,
+            "startVerse": 25,
+            "endChapter": 15,
+            "endVerse": 28
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.15.29-30",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 15,
+            "startVerse": 29,
+            "endChapter": 15,
+            "endVerse": 30
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.15.31-32",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 15,
+            "startVerse": 31,
+            "endChapter": 15,
+            "endVerse": 32
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.15.33-35",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 15,
+            "startVerse": 33,
+            "endChapter": 15,
+            "endVerse": 35
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.15.36-38",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 15,
+            "startVerse": 36,
+            "endChapter": 15,
+            "endVerse": 38
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.15.39-41",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 15,
+            "startVerse": 39,
+            "endChapter": 15,
+            "endVerse": 41
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.15.42-44",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 15,
+            "startVerse": 42,
+            "endChapter": 15,
+            "endVerse": 44
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.15.45-47",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 15,
+            "startVerse": 45,
+            "endChapter": 15,
+            "endVerse": 47
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "MRK.16",
+      "number": 16,
+      "segments": [
+        {
+          "key": "MRK.16.1-2",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 16,
+            "startVerse": 1,
+            "endChapter": 16,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.16.3-4",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 16,
+            "startVerse": 3,
+            "endChapter": 16,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.16.5-7",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 16,
+            "startVerse": 5,
+            "endChapter": 16,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.16.8-8",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 16,
+            "startVerse": 8,
+            "endChapter": 16,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.16.9-11",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 16,
+            "startVerse": 9,
+            "endChapter": 16,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.16.12-13",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 16,
+            "startVerse": 12,
+            "endChapter": 16,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.16.14-16",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 16,
+            "startVerse": 14,
+            "endChapter": 16,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.16.17-18",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 16,
+            "startVerse": 17,
+            "endChapter": 16,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "MRK.16.19-20",
+          "reference": {
+            "book": "MRK",
+            "startChapter": 16,
+            "startVerse": 19,
+            "endChapter": 16,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        }
+      ]
+    }
+  ]
+}

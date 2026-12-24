@@ -62,12 +62,28 @@ TC_BAKE_PROVISIONAL_TEMPLATES=1 TC_BAKE_BRANCH=my-branch node scripts/bake-templ
 `GITHUB_ACTIONS` is set), so it cannot stand in for a branch variable a CI
 build did not provide.
 
-## `bible-passages/TIT.json`
+## `bible-passages/`
 
-The Bible Passages dataset's Titus package, `dist/tc-mobile/TIT.json` at
-`main` `ce92d4a1ffd6377cb5636c28c6b92328da5ed2b4`, provisional. It is the same
-bytes as `tests/fixtures/templates/bible-passages-TIT.json` (#1791). Licence:
-CC BY-SA 4.0 (the dataset's `LICENSE`; the package's own `dataLicence` and
-`attribution` fields say the same). When the dataset tags v0.1.0, the copy is
-replaced from the tag, the entry is pinned to the tag, and `provisional`
-becomes `false`.
+The Bible Passages dataset's 66 Bible book packages and their English title
+tables, vendored from its **v0.1.0 release assets**
+(<https://github.com/unfoldingWord/bible-passages/releases/tag/v0.1.0>):
+`<BOOK>.json` as `bible-passages/<BOOK>.json` and `titles.en.<BOOK>.json` as
+`bible-passages/titles/en/<BOOK>.json`, byte for byte. Each manifest entry
+names its `asset` and pins its SHA-256, and each pin matched the digest
+GitHub publishes for that asset when it was vendored (#1797). The entries are
+in canonical book order, Genesis to Revelation, which is the order the
+Template Library lists them in. None is provisional, so every build bakes
+them.
+
+Licence: CC BY-SA 4.0 (each package's `dataLicence` and `attribution`:
+unfoldingWord's versification and chunk divisions, and section headings from
+the Berean Standard Bible, public domain). They are credited in Menu (≡) →
+About & licenses (`src/components/licenses.ts`).
+
+`tests/fixtures/templates/bible-passages-TIT.json` is the dataset's earlier,
+pre-release Titus (#1791); the shipped Titus differs from it only in its
+release stamp, `version` and `source.revision`, which a test pins.
+
+To take a newer release, download its assets, replace the files, and rewrite
+each entry's `revision`, `asset` and `sha256` together; the bake refuses a
+package whose own `source.revision` and `version` don't match the tag.

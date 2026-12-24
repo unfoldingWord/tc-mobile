@@ -1,0 +1,925 @@
+{
+  "format": "tc-mobile-template",
+  "formatVersion": 0,
+  "id": "bible-passages:SNG",
+  "version": "0.1.0",
+  "kind": "bible-book",
+  "bookCode": "SNG",
+  "title": { "en": "Song of Songs" },
+  "titleLanguages": ["en"],
+  "dataLicence": "CC-BY-SA-4.0",
+  "recordingLicence": "CC-BY-SA-4.0",
+  "attribution": "Berean Standard Bible (BSB), section headings, public domain; unfoldingWord® Literal Text (ULT), unfoldingWord/en_ult v91, book name only, CC BY-SA 4.0. Original work available at https://www.unfoldingword.org/ult; unfoldingWord versification, CC BY-SA 4.0. Original work available at https://door43.org/; unfoldingWord chunk divisions, CC BY-SA 4.0. Original work available at https://door43.org/",
+  "source": {
+    "url": "https://github.com/unfoldingWord/bible-passages",
+    "revision": "v0.1.0"
+  },
+  "chapters": [
+    {
+      "key": "SNG.1",
+      "number": 1,
+      "segments": [
+        {
+          "key": "SNG.1.1-4",
+          "reference": {
+            "book": "SNG",
+            "startChapter": 1,
+            "startVerse": 1,
+            "endChapter": 1,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "SNG.1.5-6",
+          "reference": {
+            "book": "SNG",
+            "startChapter": 1,
+            "startVerse": 5,
+            "endChapter": 1,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "SNG.1.7-7",
+          "reference": {
+            "book": "SNG",
+            "startChapter": 1,
+            "startVerse": 7,
+            "endChapter": 1,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "SNG.1.8-8",
+          "reference": {
+            "book": "SNG",
+            "startChapter": 1,
+            "startVerse": 8,
+            "endChapter": 1,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "SNG.1.9-11",
+          "reference": {
+            "book": "SNG",
+            "startChapter": 1,
+            "startVerse": 9,
+            "endChapter": 1,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "SNG.1.12-14",
+          "reference": {
+            "book": "SNG",
+            "startChapter": 1,
+            "startVerse": 12,
+            "endChapter": 1,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "SNG.1.15-15",
+          "reference": {
+            "book": "SNG",
+            "startChapter": 1,
+            "startVerse": 15,
+            "endChapter": 1,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "SNG.1.16-17",
+          "reference": {
+            "book": "SNG",
+            "startChapter": 1,
+            "startVerse": 16,
+            "endChapter": 1,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "SNG.2",
+      "number": 2,
+      "segments": [
+        {
+          "key": "SNG.2.1-2",
+          "reference": {
+            "book": "SNG",
+            "startChapter": 2,
+            "startVerse": 1,
+            "endChapter": 2,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "SNG.2.3-4",
+          "reference": {
+            "book": "SNG",
+            "startChapter": 2,
+            "startVerse": 3,
+            "endChapter": 2,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "SNG.2.5-6",
+          "reference": {
+            "book": "SNG",
+            "startChapter": 2,
+            "startVerse": 5,
+            "endChapter": 2,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "SNG.2.7-7",
+          "reference": {
+            "book": "SNG",
+            "startChapter": 2,
+            "startVerse": 7,
+            "endChapter": 2,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "SNG.2.8-9",
+          "reference": {
+            "book": "SNG",
+            "startChapter": 2,
+            "startVerse": 8,
+            "endChapter": 2,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "SNG.2.10-11",
+          "reference": {
+            "book": "SNG",
+            "startChapter": 2,
+            "startVerse": 10,
+            "endChapter": 2,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "SNG.2.12-13",
+          "reference": {
+            "book": "SNG",
+            "startChapter": 2,
+            "startVerse": 12,
+            "endChapter": 2,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "SNG.2.14-14",
+          "reference": {
+            "book": "SNG",
+            "startChapter": 2,
+            "startVerse": 14,
+            "endChapter": 2,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "SNG.2.15-15",
+          "reference": {
+            "book": "SNG",
+            "startChapter": 2,
+            "startVerse": 15,
+            "endChapter": 2,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "SNG.2.16-17",
+          "reference": {
+            "book": "SNG",
+            "startChapter": 2,
+            "startVerse": 16,
+            "endChapter": 2,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "SNG.3",
+      "number": 3,
+      "segments": [
+        {
+          "key": "SNG.3.1-2",
+          "reference": {
+            "book": "SNG",
+            "startChapter": 3,
+            "startVerse": 1,
+            "endChapter": 3,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "SNG.3.3-4",
+          "reference": {
+            "book": "SNG",
+            "startChapter": 3,
+            "startVerse": 3,
+            "endChapter": 3,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "SNG.3.5-5",
+          "reference": {
+            "book": "SNG",
+            "startChapter": 3,
+            "startVerse": 5,
+            "endChapter": 3,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "SNG.3.6-7",
+          "reference": {
+            "book": "SNG",
+            "startChapter": 3,
+            "startVerse": 6,
+            "endChapter": 3,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "SNG.3.8-9",
+          "reference": {
+            "book": "SNG",
+            "startChapter": 3,
+            "startVerse": 8,
+            "endChapter": 3,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "SNG.3.10-11",
+          "reference": {
+            "book": "SNG",
+            "startChapter": 3,
+            "startVerse": 10,
+            "endChapter": 3,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "SNG.4",
+      "number": 4,
+      "segments": [
+        {
+          "key": "SNG.4.1-1",
+          "reference": {
+            "book": "SNG",
+            "startChapter": 4,
+            "startVerse": 1,
+            "endChapter": 4,
+            "endVerse": 1
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "SNG.4.2-2",
+          "reference": {
+            "book": "SNG",
+            "startChapter": 4,
+            "startVerse": 2,
+            "endChapter": 4,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "SNG.4.3-3",
+          "reference": {
+            "book": "SNG",
+            "startChapter": 4,
+            "startVerse": 3,
+            "endChapter": 4,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "SNG.4.4-5",
+          "reference": {
+            "book": "SNG",
+            "startChapter": 4,
+            "startVerse": 4,
+            "endChapter": 4,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "SNG.4.6-7",
+          "reference": {
+            "book": "SNG",
+            "startChapter": 4,
+            "startVerse": 6,
+            "endChapter": 4,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "SNG.4.8-8",
+          "reference": {
+            "book": "SNG",
+            "startChapter": 4,
+            "startVerse": 8,
+            "endChapter": 4,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "SNG.4.9-9",
+          "reference": {
+            "book": "SNG",
+            "startChapter": 4,
+            "startVerse": 9,
+            "endChapter": 4,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "SNG.4.10-11",
+          "reference": {
+            "book": "SNG",
+            "startChapter": 4,
+            "startVerse": 10,
+            "endChapter": 4,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "SNG.4.12-14",
+          "reference": {
+            "book": "SNG",
+            "startChapter": 4,
+            "startVerse": 12,
+            "endChapter": 4,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "SNG.4.15-16",
+          "reference": {
+            "book": "SNG",
+            "startChapter": 4,
+            "startVerse": 15,
+            "endChapter": 4,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "SNG.5",
+      "number": 5,
+      "segments": [
+        {
+          "key": "SNG.5.1-1",
+          "reference": {
+            "book": "SNG",
+            "startChapter": 5,
+            "startVerse": 1,
+            "endChapter": 5,
+            "endVerse": 1
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "SNG.5.2-2",
+          "reference": {
+            "book": "SNG",
+            "startChapter": 5,
+            "startVerse": 2,
+            "endChapter": 5,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "SNG.5.3-4",
+          "reference": {
+            "book": "SNG",
+            "startChapter": 5,
+            "startVerse": 3,
+            "endChapter": 5,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "SNG.5.5-5",
+          "reference": {
+            "book": "SNG",
+            "startChapter": 5,
+            "startVerse": 5,
+            "endChapter": 5,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "SNG.5.6-6",
+          "reference": {
+            "book": "SNG",
+            "startChapter": 5,
+            "startVerse": 6,
+            "endChapter": 5,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "SNG.5.7-7",
+          "reference": {
+            "book": "SNG",
+            "startChapter": 5,
+            "startVerse": 7,
+            "endChapter": 5,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "SNG.5.8-8",
+          "reference": {
+            "book": "SNG",
+            "startChapter": 5,
+            "startVerse": 8,
+            "endChapter": 5,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "SNG.5.9-9",
+          "reference": {
+            "book": "SNG",
+            "startChapter": 5,
+            "startVerse": 9,
+            "endChapter": 5,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "SNG.5.10-11",
+          "reference": {
+            "book": "SNG",
+            "startChapter": 5,
+            "startVerse": 10,
+            "endChapter": 5,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "SNG.5.12-12",
+          "reference": {
+            "book": "SNG",
+            "startChapter": 5,
+            "startVerse": 12,
+            "endChapter": 5,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "SNG.5.13-13",
+          "reference": {
+            "book": "SNG",
+            "startChapter": 5,
+            "startVerse": 13,
+            "endChapter": 5,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "SNG.5.14-14",
+          "reference": {
+            "book": "SNG",
+            "startChapter": 5,
+            "startVerse": 14,
+            "endChapter": 5,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "SNG.5.15-15",
+          "reference": {
+            "book": "SNG",
+            "startChapter": 5,
+            "startVerse": 15,
+            "endChapter": 5,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "SNG.5.16-16",
+          "reference": {
+            "book": "SNG",
+            "startChapter": 5,
+            "startVerse": 16,
+            "endChapter": 5,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "SNG.6",
+      "number": 6,
+      "segments": [
+        {
+          "key": "SNG.6.1-1",
+          "reference": {
+            "book": "SNG",
+            "startChapter": 6,
+            "startVerse": 1,
+            "endChapter": 6,
+            "endVerse": 1
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "SNG.6.2-3",
+          "reference": {
+            "book": "SNG",
+            "startChapter": 6,
+            "startVerse": 2,
+            "endChapter": 6,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "SNG.6.4-4",
+          "reference": {
+            "book": "SNG",
+            "startChapter": 6,
+            "startVerse": 4,
+            "endChapter": 6,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "SNG.6.5-5",
+          "reference": {
+            "book": "SNG",
+            "startChapter": 6,
+            "startVerse": 5,
+            "endChapter": 6,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "SNG.6.6-7",
+          "reference": {
+            "book": "SNG",
+            "startChapter": 6,
+            "startVerse": 6,
+            "endChapter": 6,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "SNG.6.8-9",
+          "reference": {
+            "book": "SNG",
+            "startChapter": 6,
+            "startVerse": 8,
+            "endChapter": 6,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "SNG.6.10-10",
+          "reference": {
+            "book": "SNG",
+            "startChapter": 6,
+            "startVerse": 10,
+            "endChapter": 6,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "SNG.6.11-12",
+          "reference": {
+            "book": "SNG",
+            "startChapter": 6,
+            "startVerse": 11,
+            "endChapter": 6,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "SNG.6.13-13",
+          "reference": {
+            "book": "SNG",
+            "startChapter": 6,
+            "startVerse": 13,
+            "endChapter": 6,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "SNG.7",
+      "number": 7,
+      "segments": [
+        {
+          "key": "SNG.7.1-1",
+          "reference": {
+            "book": "SNG",
+            "startChapter": 7,
+            "startVerse": 1,
+            "endChapter": 7,
+            "endVerse": 1
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "SNG.7.2-2",
+          "reference": {
+            "book": "SNG",
+            "startChapter": 7,
+            "startVerse": 2,
+            "endChapter": 7,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "SNG.7.3-4",
+          "reference": {
+            "book": "SNG",
+            "startChapter": 7,
+            "startVerse": 3,
+            "endChapter": 7,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "SNG.7.5-6",
+          "reference": {
+            "book": "SNG",
+            "startChapter": 7,
+            "startVerse": 5,
+            "endChapter": 7,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "SNG.7.7-8",
+          "reference": {
+            "book": "SNG",
+            "startChapter": 7,
+            "startVerse": 7,
+            "endChapter": 7,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "SNG.7.9-9",
+          "reference": {
+            "book": "SNG",
+            "startChapter": 7,
+            "startVerse": 9,
+            "endChapter": 7,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "SNG.7.10-11",
+          "reference": {
+            "book": "SNG",
+            "startChapter": 7,
+            "startVerse": 10,
+            "endChapter": 7,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "SNG.7.12-12",
+          "reference": {
+            "book": "SNG",
+            "startChapter": 7,
+            "startVerse": 12,
+            "endChapter": 7,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "SNG.7.13-13",
+          "reference": {
+            "book": "SNG",
+            "startChapter": 7,
+            "startVerse": 13,
+            "endChapter": 7,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "SNG.8",
+      "number": 8,
+      "segments": [
+        {
+          "key": "SNG.8.1-1",
+          "reference": {
+            "book": "SNG",
+            "startChapter": 8,
+            "startVerse": 1,
+            "endChapter": 8,
+            "endVerse": 1
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "SNG.8.2-3",
+          "reference": {
+            "book": "SNG",
+            "startChapter": 8,
+            "startVerse": 2,
+            "endChapter": 8,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "SNG.8.4-4",
+          "reference": {
+            "book": "SNG",
+            "startChapter": 8,
+            "startVerse": 4,
+            "endChapter": 8,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "SNG.8.5-5",
+          "reference": {
+            "book": "SNG",
+            "startChapter": 8,
+            "startVerse": 5,
+            "endChapter": 8,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "SNG.8.6-6",
+          "reference": {
+            "book": "SNG",
+            "startChapter": 8,
+            "startVerse": 6,
+            "endChapter": 8,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "SNG.8.7-7",
+          "reference": {
+            "book": "SNG",
+            "startChapter": 8,
+            "startVerse": 7,
+            "endChapter": 8,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "SNG.8.8-8",
+          "reference": {
+            "book": "SNG",
+            "startChapter": 8,
+            "startVerse": 8,
+            "endChapter": 8,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "SNG.8.9-9",
+          "reference": {
+            "book": "SNG",
+            "startChapter": 8,
+            "startVerse": 9,
+            "endChapter": 8,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "SNG.8.10-10",
+          "reference": {
+            "book": "SNG",
+            "startChapter": 8,
+            "startVerse": 10,
+            "endChapter": 8,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "SNG.8.11-12",
+          "reference": {
+            "book": "SNG",
+            "startChapter": 8,
+            "startVerse": 11,
+            "endChapter": 8,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "SNG.8.13-13",
+          "reference": {
+            "book": "SNG",
+            "startChapter": 8,
+            "startVerse": 13,
+            "endChapter": 8,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "SNG.8.14-14",
+          "reference": {
+            "book": "SNG",
+            "startChapter": 8,
+            "startVerse": 14,
+            "endChapter": 8,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        }
+      ]
+    }
+  ]
+}

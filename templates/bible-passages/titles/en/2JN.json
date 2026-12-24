@@ -1,0 +1,10 @@
+{
+  "packageId": "bible-passages:2JN",
+  "version": "0.1.0",
+  "language": "en",
+  "chapters": {},
+  "segments": {
+    "2JN.1.7-8": "John warns believers about deceivers who deny Christ",
+    "2JN.1.9-11": "Believers must not welcome those who bring false teaching"
+  }
+}

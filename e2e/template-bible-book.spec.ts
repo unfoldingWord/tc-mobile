@@ -5,18 +5,19 @@ import { expect, test, type Page } from "./support/test";
  * a production-mode build that opts in to the provisional template packages
  * (`npm run build:templates`, which sets TC_BAKE_PROVISIONAL_TEMPLATES=1 and
  * names a non-main branch in TC_BAKE_BRANCH for a build outside CI; see
- * `scripts/bake-template-packages.mjs`). Only that build carries the
- * provisional Titus package, so this spec has a build and a preview of its
- * own, and the default `npm run build` stays as it was. That the default
- * build lists no Titus is asserted against `dist/`, in
- * `template-library.spec.ts`.
+ * `scripts/bake-template-packages.mjs`). Titus was provisional when this
+ * spec was written; since #1797 it is one of the 66 released books that every
+ * build bakes, and the manifest holds no provisional package, so this build
+ * lists the same books as the default one (whose list
+ * `template-library.spec.ts` pins against `dist/`). The spec keeps its own
+ * build so a provisional package can be driven here again.
  *
  * Menu → Templates → "Titus" → Create with the name the field is filled in
  * with → the shelf shows "Titus" with 3 chapters, and chapters 1, 2 and 3
  * open on 9, 7 and 9 segments: the counts of the vendored package
  * (`templates/bible-passages/TIT.json`). Nothing is seeded, and nothing is
- * recorded. Not covered: titles (the dataset has no title table yet), any
- * phone, the soft keyboard and a screen reader.
+ * recorded. Not covered: the segment titles the English title table gives,
+ * any phone, the soft keyboard and a screen reader.
  */
 test.use({ viewport: { width: 360, height: 740 } });
 
@@ -36,7 +37,7 @@ test("create Titus from the Template Library: 3 chapters of 9, 7 and 9 segments 
   await page.getByRole("button", { name: "Templates", exact: true }).click();
   await expect(panel(page)).toBeVisible();
 
-  // OBS first, then Titus: the package list's order.
+  // OBS first, then the books in canonical order: Titus is the 56th.
   // The list is read again on every open and is busy while it loads; a row
   // clicked before it settles is inert (#1747), so wait for it (#1804).
   await expect(panel(page).locator(".settings-list")).toHaveAttribute(
@@ -44,7 +45,8 @@ test("create Titus from the Template Library: 3 chapters of 9, 7 and 9 segments 
     "false"
   );
   const rows = panel(page).locator("button.template-row .template-row-title");
-  await expect(rows).toHaveText(["Open Bible Stories", "Titus"]);
+  await expect(rows.nth(0)).toHaveText("Open Bible Stories");
+  await expect(rows.nth(56)).toHaveText("Titus");
 
   // Scoped to the panel: a bare role query would also match a shelf row.
   await panel(page)

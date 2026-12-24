@@ -1,0 +1,312 @@
+{
+  "format": "tc-mobile-template",
+  "formatVersion": 0,
+  "id": "bible-passages:NAM",
+  "version": "0.1.0",
+  "kind": "bible-book",
+  "bookCode": "NAM",
+  "title": { "en": "Nahum" },
+  "titleLanguages": ["en"],
+  "dataLicence": "CC-BY-SA-4.0",
+  "recordingLicence": "CC-BY-SA-4.0",
+  "attribution": "Berean Standard Bible (BSB), section headings, public domain; unfoldingWord versification, CC BY-SA 4.0. Original work available at https://door43.org/; unfoldingWord chunk divisions, CC BY-SA 4.0. Original work available at https://door43.org/",
+  "source": {
+    "url": "https://github.com/unfoldingWord/bible-passages",
+    "revision": "v0.1.0"
+  },
+  "chapters": [
+    {
+      "key": "NAM.1",
+      "number": 1,
+      "segments": [
+        {
+          "key": "NAM.1.1-1",
+          "reference": {
+            "book": "NAM",
+            "startChapter": 1,
+            "startVerse": 1,
+            "endChapter": 1,
+            "endVerse": 1
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NAM.1.2-3",
+          "reference": {
+            "book": "NAM",
+            "startChapter": 1,
+            "startVerse": 2,
+            "endChapter": 1,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NAM.1.4-5",
+          "reference": {
+            "book": "NAM",
+            "startChapter": 1,
+            "startVerse": 4,
+            "endChapter": 1,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NAM.1.6-6",
+          "reference": {
+            "book": "NAM",
+            "startChapter": 1,
+            "startVerse": 6,
+            "endChapter": 1,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NAM.1.7-8",
+          "reference": {
+            "book": "NAM",
+            "startChapter": 1,
+            "startVerse": 7,
+            "endChapter": 1,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NAM.1.9-11",
+          "reference": {
+            "book": "NAM",
+            "startChapter": 1,
+            "startVerse": 9,
+            "endChapter": 1,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NAM.1.12-13",
+          "reference": {
+            "book": "NAM",
+            "startChapter": 1,
+            "startVerse": 12,
+            "endChapter": 1,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NAM.1.14-14",
+          "reference": {
+            "book": "NAM",
+            "startChapter": 1,
+            "startVerse": 14,
+            "endChapter": 1,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NAM.1.15-15",
+          "reference": {
+            "book": "NAM",
+            "startChapter": 1,
+            "startVerse": 15,
+            "endChapter": 1,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "NAM.2",
+      "number": 2,
+      "segments": [
+        {
+          "key": "NAM.2.1-2",
+          "reference": {
+            "book": "NAM",
+            "startChapter": 2,
+            "startVerse": 1,
+            "endChapter": 2,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NAM.2.3-4",
+          "reference": {
+            "book": "NAM",
+            "startChapter": 2,
+            "startVerse": 3,
+            "endChapter": 2,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NAM.2.5-5",
+          "reference": {
+            "book": "NAM",
+            "startChapter": 2,
+            "startVerse": 5,
+            "endChapter": 2,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NAM.2.6-7",
+          "reference": {
+            "book": "NAM",
+            "startChapter": 2,
+            "startVerse": 6,
+            "endChapter": 2,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NAM.2.8-10",
+          "reference": {
+            "book": "NAM",
+            "startChapter": 2,
+            "startVerse": 8,
+            "endChapter": 2,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NAM.2.11-12",
+          "reference": {
+            "book": "NAM",
+            "startChapter": 2,
+            "startVerse": 11,
+            "endChapter": 2,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NAM.2.13-13",
+          "reference": {
+            "book": "NAM",
+            "startChapter": 2,
+            "startVerse": 13,
+            "endChapter": 2,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "NAM.3",
+      "number": 3,
+      "segments": [
+        {
+          "key": "NAM.3.1-2",
+          "reference": {
+            "book": "NAM",
+            "startChapter": 3,
+            "startVerse": 1,
+            "endChapter": 3,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NAM.3.3-4",
+          "reference": {
+            "book": "NAM",
+            "startChapter": 3,
+            "startVerse": 3,
+            "endChapter": 3,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NAM.3.5-7",
+          "reference": {
+            "book": "NAM",
+            "startChapter": 3,
+            "startVerse": 5,
+            "endChapter": 3,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NAM.3.8-9",
+          "reference": {
+            "book": "NAM",
+            "startChapter": 3,
+            "startVerse": 8,
+            "endChapter": 3,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NAM.3.10-11",
+          "reference": {
+            "book": "NAM",
+            "startChapter": 3,
+            "startVerse": 10,
+            "endChapter": 3,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NAM.3.12-13",
+          "reference": {
+            "book": "NAM",
+            "startChapter": 3,
+            "startVerse": 12,
+            "endChapter": 3,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NAM.3.14-15",
+          "reference": {
+            "book": "NAM",
+            "startChapter": 3,
+            "startVerse": 14,
+            "endChapter": 3,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NAM.3.16-17",
+          "reference": {
+            "book": "NAM",
+            "startChapter": 3,
+            "startVerse": 16,
+            "endChapter": 3,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NAM.3.18-19",
+          "reference": {
+            "book": "NAM",
+            "startChapter": 3,
+            "startVerse": 18,
+            "endChapter": 3,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        }
+      ]
+    }
+  ]
+}

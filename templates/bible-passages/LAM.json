@@ -1,0 +1,786 @@
+{
+  "format": "tc-mobile-template",
+  "formatVersion": 0,
+  "id": "bible-passages:LAM",
+  "version": "0.1.0",
+  "kind": "bible-book",
+  "bookCode": "LAM",
+  "title": { "en": "Lamentations" },
+  "titleLanguages": ["en"],
+  "dataLicence": "CC-BY-SA-4.0",
+  "recordingLicence": "CC-BY-SA-4.0",
+  "attribution": "Berean Standard Bible (BSB), section headings, public domain; unfoldingWord versification, CC BY-SA 4.0. Original work available at https://door43.org/; unfoldingWord chunk divisions, CC BY-SA 4.0. Original work available at https://door43.org/",
+  "source": {
+    "url": "https://github.com/unfoldingWord/bible-passages",
+    "revision": "v0.1.0"
+  },
+  "chapters": [
+    {
+      "key": "LAM.1",
+      "number": 1,
+      "segments": [
+        {
+          "key": "LAM.1.1-2",
+          "reference": {
+            "book": "LAM",
+            "startChapter": 1,
+            "startVerse": 1,
+            "endChapter": 1,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LAM.1.3-3",
+          "reference": {
+            "book": "LAM",
+            "startChapter": 1,
+            "startVerse": 3,
+            "endChapter": 1,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LAM.1.4-5",
+          "reference": {
+            "book": "LAM",
+            "startChapter": 1,
+            "startVerse": 4,
+            "endChapter": 1,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LAM.1.6-6",
+          "reference": {
+            "book": "LAM",
+            "startChapter": 1,
+            "startVerse": 6,
+            "endChapter": 1,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LAM.1.7-7",
+          "reference": {
+            "book": "LAM",
+            "startChapter": 1,
+            "startVerse": 7,
+            "endChapter": 1,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LAM.1.8-9",
+          "reference": {
+            "book": "LAM",
+            "startChapter": 1,
+            "startVerse": 8,
+            "endChapter": 1,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LAM.1.10-10",
+          "reference": {
+            "book": "LAM",
+            "startChapter": 1,
+            "startVerse": 10,
+            "endChapter": 1,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LAM.1.11-12",
+          "reference": {
+            "book": "LAM",
+            "startChapter": 1,
+            "startVerse": 11,
+            "endChapter": 1,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LAM.1.13-14",
+          "reference": {
+            "book": "LAM",
+            "startChapter": 1,
+            "startVerse": 13,
+            "endChapter": 1,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LAM.1.15-15",
+          "reference": {
+            "book": "LAM",
+            "startChapter": 1,
+            "startVerse": 15,
+            "endChapter": 1,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LAM.1.16-17",
+          "reference": {
+            "book": "LAM",
+            "startChapter": 1,
+            "startVerse": 16,
+            "endChapter": 1,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LAM.1.18-19",
+          "reference": {
+            "book": "LAM",
+            "startChapter": 1,
+            "startVerse": 18,
+            "endChapter": 1,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LAM.1.20-20",
+          "reference": {
+            "book": "LAM",
+            "startChapter": 1,
+            "startVerse": 20,
+            "endChapter": 1,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LAM.1.21-22",
+          "reference": {
+            "book": "LAM",
+            "startChapter": 1,
+            "startVerse": 21,
+            "endChapter": 1,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "LAM.2",
+      "number": 2,
+      "segments": [
+        {
+          "key": "LAM.2.1-2",
+          "reference": {
+            "book": "LAM",
+            "startChapter": 2,
+            "startVerse": 1,
+            "endChapter": 2,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LAM.2.3-4",
+          "reference": {
+            "book": "LAM",
+            "startChapter": 2,
+            "startVerse": 3,
+            "endChapter": 2,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LAM.2.5-6",
+          "reference": {
+            "book": "LAM",
+            "startChapter": 2,
+            "startVerse": 5,
+            "endChapter": 2,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LAM.2.7-7",
+          "reference": {
+            "book": "LAM",
+            "startChapter": 2,
+            "startVerse": 7,
+            "endChapter": 2,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LAM.2.8-9",
+          "reference": {
+            "book": "LAM",
+            "startChapter": 2,
+            "startVerse": 8,
+            "endChapter": 2,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LAM.2.10-10",
+          "reference": {
+            "book": "LAM",
+            "startChapter": 2,
+            "startVerse": 10,
+            "endChapter": 2,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LAM.2.11-12",
+          "reference": {
+            "book": "LAM",
+            "startChapter": 2,
+            "startVerse": 11,
+            "endChapter": 2,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LAM.2.13-14",
+          "reference": {
+            "book": "LAM",
+            "startChapter": 2,
+            "startVerse": 13,
+            "endChapter": 2,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LAM.2.15-16",
+          "reference": {
+            "book": "LAM",
+            "startChapter": 2,
+            "startVerse": 15,
+            "endChapter": 2,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LAM.2.17-17",
+          "reference": {
+            "book": "LAM",
+            "startChapter": 2,
+            "startVerse": 17,
+            "endChapter": 2,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LAM.2.18-19",
+          "reference": {
+            "book": "LAM",
+            "startChapter": 2,
+            "startVerse": 18,
+            "endChapter": 2,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LAM.2.20-20",
+          "reference": {
+            "book": "LAM",
+            "startChapter": 2,
+            "startVerse": 20,
+            "endChapter": 2,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LAM.2.21-22",
+          "reference": {
+            "book": "LAM",
+            "startChapter": 2,
+            "startVerse": 21,
+            "endChapter": 2,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "LAM.3",
+      "number": 3,
+      "segments": [
+        {
+          "key": "LAM.3.1-4",
+          "reference": {
+            "book": "LAM",
+            "startChapter": 3,
+            "startVerse": 1,
+            "endChapter": 3,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LAM.3.5-8",
+          "reference": {
+            "book": "LAM",
+            "startChapter": 3,
+            "startVerse": 5,
+            "endChapter": 3,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LAM.3.9-11",
+          "reference": {
+            "book": "LAM",
+            "startChapter": 3,
+            "startVerse": 9,
+            "endChapter": 3,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LAM.3.12-15",
+          "reference": {
+            "book": "LAM",
+            "startChapter": 3,
+            "startVerse": 12,
+            "endChapter": 3,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LAM.3.16-18",
+          "reference": {
+            "book": "LAM",
+            "startChapter": 3,
+            "startVerse": 16,
+            "endChapter": 3,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LAM.3.19-21",
+          "reference": {
+            "book": "LAM",
+            "startChapter": 3,
+            "startVerse": 19,
+            "endChapter": 3,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LAM.3.22-24",
+          "reference": {
+            "book": "LAM",
+            "startChapter": 3,
+            "startVerse": 22,
+            "endChapter": 3,
+            "endVerse": 24
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LAM.3.25-29",
+          "reference": {
+            "book": "LAM",
+            "startChapter": 3,
+            "startVerse": 25,
+            "endChapter": 3,
+            "endVerse": 29
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LAM.3.30-33",
+          "reference": {
+            "book": "LAM",
+            "startChapter": 3,
+            "startVerse": 30,
+            "endChapter": 3,
+            "endVerse": 33
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LAM.3.34-36",
+          "reference": {
+            "book": "LAM",
+            "startChapter": 3,
+            "startVerse": 34,
+            "endChapter": 3,
+            "endVerse": 36
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LAM.3.37-39",
+          "reference": {
+            "book": "LAM",
+            "startChapter": 3,
+            "startVerse": 37,
+            "endChapter": 3,
+            "endVerse": 39
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LAM.3.40-43",
+          "reference": {
+            "book": "LAM",
+            "startChapter": 3,
+            "startVerse": 40,
+            "endChapter": 3,
+            "endVerse": 43
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LAM.3.44-47",
+          "reference": {
+            "book": "LAM",
+            "startChapter": 3,
+            "startVerse": 44,
+            "endChapter": 3,
+            "endVerse": 47
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LAM.3.48-50",
+          "reference": {
+            "book": "LAM",
+            "startChapter": 3,
+            "startVerse": 48,
+            "endChapter": 3,
+            "endVerse": 50
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LAM.3.51-54",
+          "reference": {
+            "book": "LAM",
+            "startChapter": 3,
+            "startVerse": 51,
+            "endChapter": 3,
+            "endVerse": 54
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LAM.3.55-57",
+          "reference": {
+            "book": "LAM",
+            "startChapter": 3,
+            "startVerse": 55,
+            "endChapter": 3,
+            "endVerse": 57
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LAM.3.58-61",
+          "reference": {
+            "book": "LAM",
+            "startChapter": 3,
+            "startVerse": 58,
+            "endChapter": 3,
+            "endVerse": 61
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LAM.3.62-63",
+          "reference": {
+            "book": "LAM",
+            "startChapter": 3,
+            "startVerse": 62,
+            "endChapter": 3,
+            "endVerse": 63
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LAM.3.64-66",
+          "reference": {
+            "book": "LAM",
+            "startChapter": 3,
+            "startVerse": 64,
+            "endChapter": 3,
+            "endVerse": 66
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "LAM.4",
+      "number": 4,
+      "segments": [
+        {
+          "key": "LAM.4.1-2",
+          "reference": {
+            "book": "LAM",
+            "startChapter": 4,
+            "startVerse": 1,
+            "endChapter": 4,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LAM.4.3-3",
+          "reference": {
+            "book": "LAM",
+            "startChapter": 4,
+            "startVerse": 3,
+            "endChapter": 4,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LAM.4.4-5",
+          "reference": {
+            "book": "LAM",
+            "startChapter": 4,
+            "startVerse": 4,
+            "endChapter": 4,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LAM.4.6-6",
+          "reference": {
+            "book": "LAM",
+            "startChapter": 4,
+            "startVerse": 6,
+            "endChapter": 4,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LAM.4.7-8",
+          "reference": {
+            "book": "LAM",
+            "startChapter": 4,
+            "startVerse": 7,
+            "endChapter": 4,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LAM.4.9-10",
+          "reference": {
+            "book": "LAM",
+            "startChapter": 4,
+            "startVerse": 9,
+            "endChapter": 4,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LAM.4.11-11",
+          "reference": {
+            "book": "LAM",
+            "startChapter": 4,
+            "startVerse": 11,
+            "endChapter": 4,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LAM.4.12-13",
+          "reference": {
+            "book": "LAM",
+            "startChapter": 4,
+            "startVerse": 12,
+            "endChapter": 4,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LAM.4.14-15",
+          "reference": {
+            "book": "LAM",
+            "startChapter": 4,
+            "startVerse": 14,
+            "endChapter": 4,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LAM.4.16-16",
+          "reference": {
+            "book": "LAM",
+            "startChapter": 4,
+            "startVerse": 16,
+            "endChapter": 4,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LAM.4.17-18",
+          "reference": {
+            "book": "LAM",
+            "startChapter": 4,
+            "startVerse": 17,
+            "endChapter": 4,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LAM.4.19-20",
+          "reference": {
+            "book": "LAM",
+            "startChapter": 4,
+            "startVerse": 19,
+            "endChapter": 4,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LAM.4.21-22",
+          "reference": {
+            "book": "LAM",
+            "startChapter": 4,
+            "startVerse": 21,
+            "endChapter": 4,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "LAM.5",
+      "number": 5,
+      "segments": [
+        {
+          "key": "LAM.5.1-4",
+          "reference": {
+            "book": "LAM",
+            "startChapter": 5,
+            "startVerse": 1,
+            "endChapter": 5,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LAM.5.5-7",
+          "reference": {
+            "book": "LAM",
+            "startChapter": 5,
+            "startVerse": 5,
+            "endChapter": 5,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LAM.5.8-10",
+          "reference": {
+            "book": "LAM",
+            "startChapter": 5,
+            "startVerse": 8,
+            "endChapter": 5,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LAM.5.11-12",
+          "reference": {
+            "book": "LAM",
+            "startChapter": 5,
+            "startVerse": 11,
+            "endChapter": 5,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LAM.5.13-14",
+          "reference": {
+            "book": "LAM",
+            "startChapter": 5,
+            "startVerse": 13,
+            "endChapter": 5,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LAM.5.15-16",
+          "reference": {
+            "book": "LAM",
+            "startChapter": 5,
+            "startVerse": 15,
+            "endChapter": 5,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LAM.5.17-18",
+          "reference": {
+            "book": "LAM",
+            "startChapter": 5,
+            "startVerse": 17,
+            "endChapter": 5,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LAM.5.19-22",
+          "reference": {
+            "book": "LAM",
+            "startChapter": 5,
+            "startVerse": 19,
+            "endChapter": 5,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        }
+      ]
+    }
+  ]
+}
