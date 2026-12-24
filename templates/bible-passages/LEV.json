@@ -1,0 +1,4273 @@
+{
+  "format": "tc-mobile-template",
+  "formatVersion": 0,
+  "id": "bible-passages:LEV",
+  "version": "0.1.0",
+  "kind": "bible-book",
+  "bookCode": "LEV",
+  "title": { "en": "Leviticus" },
+  "titleLanguages": ["en"],
+  "dataLicence": "CC-BY-SA-4.0",
+  "recordingLicence": "CC-BY-SA-4.0",
+  "attribution": "Berean Standard Bible (BSB), section headings, public domain; unfoldingWord versification, CC BY-SA 4.0. Original work available at https://door43.org/; unfoldingWord chunk divisions, CC BY-SA 4.0. Original work available at https://door43.org/",
+  "source": {
+    "url": "https://github.com/unfoldingWord/bible-passages",
+    "revision": "v0.1.0"
+  },
+  "chapters": [
+    {
+      "key": "LEV.1",
+      "number": 1,
+      "segments": [
+        {
+          "key": "LEV.1.1-2",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 1,
+            "startVerse": 1,
+            "endChapter": 1,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.1.3-4",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 1,
+            "startVerse": 3,
+            "endChapter": 1,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.1.5-6",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 1,
+            "startVerse": 5,
+            "endChapter": 1,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.1.7-9",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 1,
+            "startVerse": 7,
+            "endChapter": 1,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.1.10-11",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 1,
+            "startVerse": 10,
+            "endChapter": 1,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.1.12-13",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 1,
+            "startVerse": 12,
+            "endChapter": 1,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.1.14-15",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 1,
+            "startVerse": 14,
+            "endChapter": 1,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.1.16-17",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 1,
+            "startVerse": 16,
+            "endChapter": 1,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "LEV.2",
+      "number": 2,
+      "segments": [
+        {
+          "key": "LEV.2.1-3",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 2,
+            "startVerse": 1,
+            "endChapter": 2,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.2.4-5",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 2,
+            "startVerse": 4,
+            "endChapter": 2,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.2.6-7",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 2,
+            "startVerse": 6,
+            "endChapter": 2,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.2.8-10",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 2,
+            "startVerse": 8,
+            "endChapter": 2,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.2.11-13",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 2,
+            "startVerse": 11,
+            "endChapter": 2,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.2.14-16",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 2,
+            "startVerse": 14,
+            "endChapter": 2,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "LEV.3",
+      "number": 3,
+      "segments": [
+        {
+          "key": "LEV.3.1-2",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 3,
+            "startVerse": 1,
+            "endChapter": 3,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.3.3-5",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 3,
+            "startVerse": 3,
+            "endChapter": 3,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.3.6-8",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 3,
+            "startVerse": 6,
+            "endChapter": 3,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.3.9-11",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 3,
+            "startVerse": 9,
+            "endChapter": 3,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.3.12-14",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 3,
+            "startVerse": 12,
+            "endChapter": 3,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.3.15-17",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 3,
+            "startVerse": 15,
+            "endChapter": 3,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "LEV.4",
+      "number": 4,
+      "segments": [
+        {
+          "key": "LEV.4.1-3",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 4,
+            "startVerse": 1,
+            "endChapter": 4,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.4.4-5",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 4,
+            "startVerse": 4,
+            "endChapter": 4,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.4.6-7",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 4,
+            "startVerse": 6,
+            "endChapter": 4,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.4.8-10",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 4,
+            "startVerse": 8,
+            "endChapter": 4,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.4.11-12",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 4,
+            "startVerse": 11,
+            "endChapter": 4,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.4.13-15",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 4,
+            "startVerse": 13,
+            "endChapter": 4,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.4.16-17",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 4,
+            "startVerse": 16,
+            "endChapter": 4,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.4.18-19",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 4,
+            "startVerse": 18,
+            "endChapter": 4,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.4.20-21",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 4,
+            "startVerse": 20,
+            "endChapter": 4,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.4.22-23",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 4,
+            "startVerse": 22,
+            "endChapter": 4,
+            "endVerse": 23
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.4.24-25",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 4,
+            "startVerse": 24,
+            "endChapter": 4,
+            "endVerse": 25
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.4.26-26",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 4,
+            "startVerse": 26,
+            "endChapter": 4,
+            "endVerse": 26
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.4.27-28",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 4,
+            "startVerse": 27,
+            "endChapter": 4,
+            "endVerse": 28
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.4.29-30",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 4,
+            "startVerse": 29,
+            "endChapter": 4,
+            "endVerse": 30
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.4.31-31",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 4,
+            "startVerse": 31,
+            "endChapter": 4,
+            "endVerse": 31
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.4.32-33",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 4,
+            "startVerse": 32,
+            "endChapter": 4,
+            "endVerse": 33
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.4.34-35",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 4,
+            "startVerse": 34,
+            "endChapter": 4,
+            "endVerse": 35
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "LEV.5",
+      "number": 5,
+      "segments": [
+        {
+          "key": "LEV.5.1-2",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 5,
+            "startVerse": 1,
+            "endChapter": 5,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.5.3-4",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 5,
+            "startVerse": 3,
+            "endChapter": 5,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.5.5-6",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 5,
+            "startVerse": 5,
+            "endChapter": 5,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.5.7-9",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 5,
+            "startVerse": 7,
+            "endChapter": 5,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.5.10-10",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 5,
+            "startVerse": 10,
+            "endChapter": 5,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.5.11-11",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 5,
+            "startVerse": 11,
+            "endChapter": 5,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.5.12-13",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 5,
+            "startVerse": 12,
+            "endChapter": 5,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.5.14-16",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 5,
+            "startVerse": 14,
+            "endChapter": 5,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.5.17-19",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 5,
+            "startVerse": 17,
+            "endChapter": 5,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "LEV.6",
+      "number": 6,
+      "segments": [
+        {
+          "key": "LEV.6.1-4",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 6,
+            "startVerse": 1,
+            "endChapter": 6,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.6.5-7",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 6,
+            "startVerse": 5,
+            "endChapter": 6,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.6.8-9",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 6,
+            "startVerse": 8,
+            "endChapter": 6,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.6.10-11",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 6,
+            "startVerse": 10,
+            "endChapter": 6,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.6.12-13",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 6,
+            "startVerse": 12,
+            "endChapter": 6,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.6.14-15",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 6,
+            "startVerse": 14,
+            "endChapter": 6,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.6.16-18",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 6,
+            "startVerse": 16,
+            "endChapter": 6,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.6.19-20",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 6,
+            "startVerse": 19,
+            "endChapter": 6,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.6.21-23",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 6,
+            "startVerse": 21,
+            "endChapter": 6,
+            "endVerse": 23
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.6.24-26",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 6,
+            "startVerse": 24,
+            "endChapter": 6,
+            "endVerse": 26
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.6.27-28",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 6,
+            "startVerse": 27,
+            "endChapter": 6,
+            "endVerse": 28
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.6.29-30",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 6,
+            "startVerse": 29,
+            "endChapter": 6,
+            "endVerse": 30
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "LEV.7",
+      "number": 7,
+      "segments": [
+        {
+          "key": "LEV.7.1-4",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 7,
+            "startVerse": 1,
+            "endChapter": 7,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.7.5-6",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 7,
+            "startVerse": 5,
+            "endChapter": 7,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.7.7-8",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 7,
+            "startVerse": 7,
+            "endChapter": 7,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.7.9-10",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 7,
+            "startVerse": 9,
+            "endChapter": 7,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.7.11-12",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 7,
+            "startVerse": 11,
+            "endChapter": 7,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.7.13-14",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 7,
+            "startVerse": 13,
+            "endChapter": 7,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.7.15-16",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 7,
+            "startVerse": 15,
+            "endChapter": 7,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.7.17-18",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 7,
+            "startVerse": 17,
+            "endChapter": 7,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.7.19-20",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 7,
+            "startVerse": 19,
+            "endChapter": 7,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.7.21-21",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 7,
+            "startVerse": 21,
+            "endChapter": 7,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.7.22-24",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 7,
+            "startVerse": 22,
+            "endChapter": 7,
+            "endVerse": 24
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.7.25-27",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 7,
+            "startVerse": 25,
+            "endChapter": 7,
+            "endVerse": 27
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.7.28-30",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 7,
+            "startVerse": 28,
+            "endChapter": 7,
+            "endVerse": 30
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.7.31-32",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 7,
+            "startVerse": 31,
+            "endChapter": 7,
+            "endVerse": 32
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.7.33-34",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 7,
+            "startVerse": 33,
+            "endChapter": 7,
+            "endVerse": 34
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.7.35-36",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 7,
+            "startVerse": 35,
+            "endChapter": 7,
+            "endVerse": 36
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.7.37-38",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 7,
+            "startVerse": 37,
+            "endChapter": 7,
+            "endVerse": 38
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "LEV.8",
+      "number": 8,
+      "segments": [
+        {
+          "key": "LEV.8.1-3",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 8,
+            "startVerse": 1,
+            "endChapter": 8,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.8.4-5",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 8,
+            "startVerse": 4,
+            "endChapter": 8,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.8.6-7",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 8,
+            "startVerse": 6,
+            "endChapter": 8,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.8.8-9",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 8,
+            "startVerse": 8,
+            "endChapter": 8,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.8.10-11",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 8,
+            "startVerse": 10,
+            "endChapter": 8,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.8.12-13",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 8,
+            "startVerse": 12,
+            "endChapter": 8,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.8.14-15",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 8,
+            "startVerse": 14,
+            "endChapter": 8,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.8.16-17",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 8,
+            "startVerse": 16,
+            "endChapter": 8,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.8.18-19",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 8,
+            "startVerse": 18,
+            "endChapter": 8,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.8.20-21",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 8,
+            "startVerse": 20,
+            "endChapter": 8,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.8.22-24",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 8,
+            "startVerse": 22,
+            "endChapter": 8,
+            "endVerse": 24
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.8.25-27",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 8,
+            "startVerse": 25,
+            "endChapter": 8,
+            "endVerse": 27
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.8.28-29",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 8,
+            "startVerse": 28,
+            "endChapter": 8,
+            "endVerse": 29
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.8.30-30",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 8,
+            "startVerse": 30,
+            "endChapter": 8,
+            "endVerse": 30
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.8.31-33",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 8,
+            "startVerse": 31,
+            "endChapter": 8,
+            "endVerse": 33
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.8.34-36",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 8,
+            "startVerse": 34,
+            "endChapter": 8,
+            "endVerse": 36
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "LEV.9",
+      "number": 9,
+      "segments": [
+        {
+          "key": "LEV.9.1-2",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 9,
+            "startVerse": 1,
+            "endChapter": 9,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.9.3-5",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 9,
+            "startVerse": 3,
+            "endChapter": 9,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.9.6-7",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 9,
+            "startVerse": 6,
+            "endChapter": 9,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.9.8-9",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 9,
+            "startVerse": 8,
+            "endChapter": 9,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.9.10-11",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 9,
+            "startVerse": 10,
+            "endChapter": 9,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.9.12-14",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 9,
+            "startVerse": 12,
+            "endChapter": 9,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.9.15-17",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 9,
+            "startVerse": 15,
+            "endChapter": 9,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.9.18-19",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 9,
+            "startVerse": 18,
+            "endChapter": 9,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.9.20-21",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 9,
+            "startVerse": 20,
+            "endChapter": 9,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.9.22-24",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 9,
+            "startVerse": 22,
+            "endChapter": 9,
+            "endVerse": 24
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "LEV.10",
+      "number": 10,
+      "segments": [
+        {
+          "key": "LEV.10.1-2",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 10,
+            "startVerse": 1,
+            "endChapter": 10,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.10.3-4",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 10,
+            "startVerse": 3,
+            "endChapter": 10,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.10.5-7",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 10,
+            "startVerse": 5,
+            "endChapter": 10,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.10.8-11",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 10,
+            "startVerse": 8,
+            "endChapter": 10,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.10.12-13",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 10,
+            "startVerse": 12,
+            "endChapter": 10,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.10.14-15",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 10,
+            "startVerse": 14,
+            "endChapter": 10,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.10.16-18",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 10,
+            "startVerse": 16,
+            "endChapter": 10,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.10.19-20",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 10,
+            "startVerse": 19,
+            "endChapter": 10,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "LEV.11",
+      "number": 11,
+      "segments": [
+        {
+          "key": "LEV.11.1-2",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 11,
+            "startVerse": 1,
+            "endChapter": 11,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.11.3-4",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 11,
+            "startVerse": 3,
+            "endChapter": 11,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.11.5-8",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 11,
+            "startVerse": 5,
+            "endChapter": 11,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.11.9-10",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 11,
+            "startVerse": 9,
+            "endChapter": 11,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.11.11-12",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 11,
+            "startVerse": 11,
+            "endChapter": 11,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.11.13-16",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 11,
+            "startVerse": 13,
+            "endChapter": 11,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.11.17-19",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 11,
+            "startVerse": 17,
+            "endChapter": 11,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.11.20-23",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 11,
+            "startVerse": 20,
+            "endChapter": 11,
+            "endVerse": 23
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.11.24-25",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 11,
+            "startVerse": 24,
+            "endChapter": 11,
+            "endVerse": 25
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.11.26-28",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 11,
+            "startVerse": 26,
+            "endChapter": 11,
+            "endVerse": 28
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.11.29-30",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 11,
+            "startVerse": 29,
+            "endChapter": 11,
+            "endVerse": 30
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.11.31-33",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 11,
+            "startVerse": 31,
+            "endChapter": 11,
+            "endVerse": 33
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.11.34-35",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 11,
+            "startVerse": 34,
+            "endChapter": 11,
+            "endVerse": 35
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.11.36-38",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 11,
+            "startVerse": 36,
+            "endChapter": 11,
+            "endVerse": 38
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.11.39-40",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 11,
+            "startVerse": 39,
+            "endChapter": 11,
+            "endVerse": 40
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.11.41-42",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 11,
+            "startVerse": 41,
+            "endChapter": 11,
+            "endVerse": 42
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.11.43-45",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 11,
+            "startVerse": 43,
+            "endChapter": 11,
+            "endVerse": 45
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.11.46-47",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 11,
+            "startVerse": 46,
+            "endChapter": 11,
+            "endVerse": 47
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "LEV.12",
+      "number": 12,
+      "segments": [
+        {
+          "key": "LEV.12.1-3",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 12,
+            "startVerse": 1,
+            "endChapter": 12,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.12.4-5",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 12,
+            "startVerse": 4,
+            "endChapter": 12,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.12.6-6",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 12,
+            "startVerse": 6,
+            "endChapter": 12,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.12.7-8",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 12,
+            "startVerse": 7,
+            "endChapter": 12,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "LEV.13",
+      "number": 13,
+      "segments": [
+        {
+          "key": "LEV.13.1-2",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 13,
+            "startVerse": 1,
+            "endChapter": 13,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.13.3-4",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 13,
+            "startVerse": 3,
+            "endChapter": 13,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.13.5-6",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 13,
+            "startVerse": 5,
+            "endChapter": 13,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.13.7-8",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 13,
+            "startVerse": 7,
+            "endChapter": 13,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.13.9-11",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 13,
+            "startVerse": 9,
+            "endChapter": 13,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.13.12-14",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 13,
+            "startVerse": 12,
+            "endChapter": 13,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.13.15-17",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 13,
+            "startVerse": 15,
+            "endChapter": 13,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.13.18-20",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 13,
+            "startVerse": 18,
+            "endChapter": 13,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.13.21-23",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 13,
+            "startVerse": 21,
+            "endChapter": 13,
+            "endVerse": 23
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.13.24-25",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 13,
+            "startVerse": 24,
+            "endChapter": 13,
+            "endVerse": 25
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.13.26-28",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 13,
+            "startVerse": 26,
+            "endChapter": 13,
+            "endVerse": 28
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.13.29-30",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 13,
+            "startVerse": 29,
+            "endChapter": 13,
+            "endVerse": 30
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.13.31-31",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 13,
+            "startVerse": 31,
+            "endChapter": 13,
+            "endVerse": 31
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.13.32-33",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 13,
+            "startVerse": 32,
+            "endChapter": 13,
+            "endVerse": 33
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.13.34-34",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 13,
+            "startVerse": 34,
+            "endChapter": 13,
+            "endVerse": 34
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.13.35-37",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 13,
+            "startVerse": 35,
+            "endChapter": 13,
+            "endVerse": 37
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.13.38-39",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 13,
+            "startVerse": 38,
+            "endChapter": 13,
+            "endVerse": 39
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.13.40-41",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 13,
+            "startVerse": 40,
+            "endChapter": 13,
+            "endVerse": 41
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.13.42-44",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 13,
+            "startVerse": 42,
+            "endChapter": 13,
+            "endVerse": 44
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.13.45-46",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 13,
+            "startVerse": 45,
+            "endChapter": 13,
+            "endVerse": 46
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.13.47-49",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 13,
+            "startVerse": 47,
+            "endChapter": 13,
+            "endVerse": 49
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.13.50-52",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 13,
+            "startVerse": 50,
+            "endChapter": 13,
+            "endVerse": 52
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.13.53-55",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 13,
+            "startVerse": 53,
+            "endChapter": 13,
+            "endVerse": 55
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.13.56-58",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 13,
+            "startVerse": 56,
+            "endChapter": 13,
+            "endVerse": 58
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.13.59-59",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 13,
+            "startVerse": 59,
+            "endChapter": 13,
+            "endVerse": 59
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "LEV.14",
+      "number": 14,
+      "segments": [
+        {
+          "key": "LEV.14.1-2",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 14,
+            "startVerse": 1,
+            "endChapter": 14,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.14.3-5",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 14,
+            "startVerse": 3,
+            "endChapter": 14,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.14.6-7",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 14,
+            "startVerse": 6,
+            "endChapter": 14,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.14.8-9",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 14,
+            "startVerse": 8,
+            "endChapter": 14,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.14.10-11",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 14,
+            "startVerse": 10,
+            "endChapter": 14,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.14.12-13",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 14,
+            "startVerse": 12,
+            "endChapter": 14,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.14.14-16",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 14,
+            "startVerse": 14,
+            "endChapter": 14,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.14.17-18",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 14,
+            "startVerse": 17,
+            "endChapter": 14,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.14.19-20",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 14,
+            "startVerse": 19,
+            "endChapter": 14,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.14.21-23",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 14,
+            "startVerse": 21,
+            "endChapter": 14,
+            "endVerse": 23
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.14.24-25",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 14,
+            "startVerse": 24,
+            "endChapter": 14,
+            "endVerse": 25
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.14.26-27",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 14,
+            "startVerse": 26,
+            "endChapter": 14,
+            "endVerse": 27
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.14.28-29",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 14,
+            "startVerse": 28,
+            "endChapter": 14,
+            "endVerse": 29
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.14.30-32",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 14,
+            "startVerse": 30,
+            "endChapter": 14,
+            "endVerse": 32
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.14.33-35",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 14,
+            "startVerse": 33,
+            "endChapter": 14,
+            "endVerse": 35
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.14.36-38",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 14,
+            "startVerse": 36,
+            "endChapter": 14,
+            "endVerse": 38
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.14.39-40",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 14,
+            "startVerse": 39,
+            "endChapter": 14,
+            "endVerse": 40
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.14.41-42",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 14,
+            "startVerse": 41,
+            "endChapter": 14,
+            "endVerse": 42
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.14.43-44",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 14,
+            "startVerse": 43,
+            "endChapter": 14,
+            "endVerse": 44
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.14.45-47",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 14,
+            "startVerse": 45,
+            "endChapter": 14,
+            "endVerse": 47
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.14.48-48",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 14,
+            "startVerse": 48,
+            "endChapter": 14,
+            "endVerse": 48
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.14.49-51",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 14,
+            "startVerse": 49,
+            "endChapter": 14,
+            "endVerse": 51
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.14.52-53",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 14,
+            "startVerse": 52,
+            "endChapter": 14,
+            "endVerse": 53
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.14.54-57",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 14,
+            "startVerse": 54,
+            "endChapter": 14,
+            "endVerse": 57
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "LEV.15",
+      "number": 15,
+      "segments": [
+        {
+          "key": "LEV.15.1-3",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 15,
+            "startVerse": 1,
+            "endChapter": 15,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.15.4-5",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 15,
+            "startVerse": 4,
+            "endChapter": 15,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.15.6-7",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 15,
+            "startVerse": 6,
+            "endChapter": 15,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.15.8-9",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 15,
+            "startVerse": 8,
+            "endChapter": 15,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.15.10-12",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 15,
+            "startVerse": 10,
+            "endChapter": 15,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.15.13-15",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 15,
+            "startVerse": 13,
+            "endChapter": 15,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.15.16-18",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 15,
+            "startVerse": 16,
+            "endChapter": 15,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.15.19-20",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 15,
+            "startVerse": 19,
+            "endChapter": 15,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.15.21-23",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 15,
+            "startVerse": 21,
+            "endChapter": 15,
+            "endVerse": 23
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.15.24-24",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 15,
+            "startVerse": 24,
+            "endChapter": 15,
+            "endVerse": 24
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.15.25-27",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 15,
+            "startVerse": 25,
+            "endChapter": 15,
+            "endVerse": 27
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.15.28-30",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 15,
+            "startVerse": 28,
+            "endChapter": 15,
+            "endVerse": 30
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.15.31-31",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 15,
+            "startVerse": 31,
+            "endChapter": 15,
+            "endVerse": 31
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.15.32-33",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 15,
+            "startVerse": 32,
+            "endChapter": 15,
+            "endVerse": 33
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "LEV.16",
+      "number": 16,
+      "segments": [
+        {
+          "key": "LEV.16.1-2",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 16,
+            "startVerse": 1,
+            "endChapter": 16,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.16.3-5",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 16,
+            "startVerse": 3,
+            "endChapter": 16,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.16.6-7",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 16,
+            "startVerse": 6,
+            "endChapter": 16,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.16.8-10",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 16,
+            "startVerse": 8,
+            "endChapter": 16,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.16.11-11",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 16,
+            "startVerse": 11,
+            "endChapter": 16,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.16.12-13",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 16,
+            "startVerse": 12,
+            "endChapter": 16,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.16.14-14",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 16,
+            "startVerse": 14,
+            "endChapter": 16,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.16.15-16",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 16,
+            "startVerse": 15,
+            "endChapter": 16,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.16.17-19",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 16,
+            "startVerse": 17,
+            "endChapter": 16,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.16.20-22",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 16,
+            "startVerse": 20,
+            "endChapter": 16,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.16.23-24",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 16,
+            "startVerse": 23,
+            "endChapter": 16,
+            "endVerse": 24
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.16.25-26",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 16,
+            "startVerse": 25,
+            "endChapter": 16,
+            "endVerse": 26
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.16.27-28",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 16,
+            "startVerse": 27,
+            "endChapter": 16,
+            "endVerse": 28
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.16.29-31",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 16,
+            "startVerse": 29,
+            "endChapter": 16,
+            "endVerse": 31
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.16.32-33",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 16,
+            "startVerse": 32,
+            "endChapter": 16,
+            "endVerse": 33
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.16.34-34",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 16,
+            "startVerse": 34,
+            "endChapter": 16,
+            "endVerse": 34
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "LEV.17",
+      "number": 17,
+      "segments": [
+        {
+          "key": "LEV.17.1-4",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 17,
+            "startVerse": 1,
+            "endChapter": 17,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.17.5-6",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 17,
+            "startVerse": 5,
+            "endChapter": 17,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.17.7-7",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 17,
+            "startVerse": 7,
+            "endChapter": 17,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.17.8-9",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 17,
+            "startVerse": 8,
+            "endChapter": 17,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.17.10-11",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 17,
+            "startVerse": 10,
+            "endChapter": 17,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.17.12-13",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 17,
+            "startVerse": 12,
+            "endChapter": 17,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.17.14-14",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 17,
+            "startVerse": 14,
+            "endChapter": 17,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.17.15-16",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 17,
+            "startVerse": 15,
+            "endChapter": 17,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "LEV.18",
+      "number": 18,
+      "segments": [
+        {
+          "key": "LEV.18.1-3",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 18,
+            "startVerse": 1,
+            "endChapter": 18,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.18.4-5",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 18,
+            "startVerse": 4,
+            "endChapter": 18,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.18.6-8",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 18,
+            "startVerse": 6,
+            "endChapter": 18,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.18.9-11",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 18,
+            "startVerse": 9,
+            "endChapter": 18,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.18.12-14",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 18,
+            "startVerse": 12,
+            "endChapter": 18,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.18.15-16",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 18,
+            "startVerse": 15,
+            "endChapter": 18,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.18.17-18",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 18,
+            "startVerse": 17,
+            "endChapter": 18,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.18.19-20",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 18,
+            "startVerse": 19,
+            "endChapter": 18,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.18.21-21",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 18,
+            "startVerse": 21,
+            "endChapter": 18,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.18.22-23",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 18,
+            "startVerse": 22,
+            "endChapter": 18,
+            "endVerse": 23
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.18.24-25",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 18,
+            "startVerse": 24,
+            "endChapter": 18,
+            "endVerse": 25
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.18.26-28",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 18,
+            "startVerse": 26,
+            "endChapter": 18,
+            "endVerse": 28
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.18.29-30",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 18,
+            "startVerse": 29,
+            "endChapter": 18,
+            "endVerse": 30
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "LEV.19",
+      "number": 19,
+      "segments": [
+        {
+          "key": "LEV.19.1-4",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 19,
+            "startVerse": 1,
+            "endChapter": 19,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.19.5-8",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 19,
+            "startVerse": 5,
+            "endChapter": 19,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.19.9-10",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 19,
+            "startVerse": 9,
+            "endChapter": 19,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.19.11-12",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 19,
+            "startVerse": 11,
+            "endChapter": 19,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.19.13-14",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 19,
+            "startVerse": 13,
+            "endChapter": 19,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.19.15-16",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 19,
+            "startVerse": 15,
+            "endChapter": 19,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.19.17-18",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 19,
+            "startVerse": 17,
+            "endChapter": 19,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.19.19-19",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 19,
+            "startVerse": 19,
+            "endChapter": 19,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.19.20-22",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 19,
+            "startVerse": 20,
+            "endChapter": 19,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.19.23-25",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 19,
+            "startVerse": 23,
+            "endChapter": 19,
+            "endVerse": 25
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.19.26-28",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 19,
+            "startVerse": 26,
+            "endChapter": 19,
+            "endVerse": 28
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.19.29-30",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 19,
+            "startVerse": 29,
+            "endChapter": 19,
+            "endVerse": 30
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.19.31-31",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 19,
+            "startVerse": 31,
+            "endChapter": 19,
+            "endVerse": 31
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.19.32-32",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 19,
+            "startVerse": 32,
+            "endChapter": 19,
+            "endVerse": 32
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.19.33-34",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 19,
+            "startVerse": 33,
+            "endChapter": 19,
+            "endVerse": 34
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.19.35-37",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 19,
+            "startVerse": 35,
+            "endChapter": 19,
+            "endVerse": 37
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "LEV.20",
+      "number": 20,
+      "segments": [
+        {
+          "key": "LEV.20.1-2",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 20,
+            "startVerse": 1,
+            "endChapter": 20,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.20.3-5",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 20,
+            "startVerse": 3,
+            "endChapter": 20,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.20.6-7",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 20,
+            "startVerse": 6,
+            "endChapter": 20,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.20.8-9",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 20,
+            "startVerse": 8,
+            "endChapter": 20,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.20.10-12",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 20,
+            "startVerse": 10,
+            "endChapter": 20,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.20.13-14",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 20,
+            "startVerse": 13,
+            "endChapter": 20,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.20.15-16",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 20,
+            "startVerse": 15,
+            "endChapter": 20,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.20.17-18",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 20,
+            "startVerse": 17,
+            "endChapter": 20,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.20.19-21",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 20,
+            "startVerse": 19,
+            "endChapter": 20,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.20.22-23",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 20,
+            "startVerse": 22,
+            "endChapter": 20,
+            "endVerse": 23
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.20.24-25",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 20,
+            "startVerse": 24,
+            "endChapter": 20,
+            "endVerse": 25
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.20.26-26",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 20,
+            "startVerse": 26,
+            "endChapter": 20,
+            "endVerse": 26
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.20.27-27",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 20,
+            "startVerse": 27,
+            "endChapter": 20,
+            "endVerse": 27
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "LEV.21",
+      "number": 21,
+      "segments": [
+        {
+          "key": "LEV.21.1-3",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 21,
+            "startVerse": 1,
+            "endChapter": 21,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.21.4-6",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 21,
+            "startVerse": 4,
+            "endChapter": 21,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.21.7-9",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 21,
+            "startVerse": 7,
+            "endChapter": 21,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.21.10-12",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 21,
+            "startVerse": 10,
+            "endChapter": 21,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.21.13-15",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 21,
+            "startVerse": 13,
+            "endChapter": 21,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.21.16-17",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 21,
+            "startVerse": 16,
+            "endChapter": 21,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.21.18-21",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 21,
+            "startVerse": 18,
+            "endChapter": 21,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.21.22-24",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 21,
+            "startVerse": 22,
+            "endChapter": 21,
+            "endVerse": 24
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "LEV.22",
+      "number": 22,
+      "segments": [
+        {
+          "key": "LEV.22.1-3",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 22,
+            "startVerse": 1,
+            "endChapter": 22,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.22.4-6",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 22,
+            "startVerse": 4,
+            "endChapter": 22,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.22.7-9",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 22,
+            "startVerse": 7,
+            "endChapter": 22,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.22.10-11",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 22,
+            "startVerse": 10,
+            "endChapter": 22,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.22.12-13",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 22,
+            "startVerse": 12,
+            "endChapter": 22,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.22.14-16",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 22,
+            "startVerse": 14,
+            "endChapter": 22,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.22.17-19",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 22,
+            "startVerse": 17,
+            "endChapter": 22,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.22.20-21",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 22,
+            "startVerse": 20,
+            "endChapter": 22,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.22.22-23",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 22,
+            "startVerse": 22,
+            "endChapter": 22,
+            "endVerse": 23
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.22.24-25",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 22,
+            "startVerse": 24,
+            "endChapter": 22,
+            "endVerse": 25
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.22.26-27",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 22,
+            "startVerse": 26,
+            "endChapter": 22,
+            "endVerse": 27
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.22.28-30",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 22,
+            "startVerse": 28,
+            "endChapter": 22,
+            "endVerse": 30
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.22.31-33",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 22,
+            "startVerse": 31,
+            "endChapter": 22,
+            "endVerse": 33
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "LEV.23",
+      "number": 23,
+      "segments": [
+        {
+          "key": "LEV.23.1-2",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 23,
+            "startVerse": 1,
+            "endChapter": 23,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.23.3-3",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 23,
+            "startVerse": 3,
+            "endChapter": 23,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.23.4-6",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 23,
+            "startVerse": 4,
+            "endChapter": 23,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.23.7-8",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 23,
+            "startVerse": 7,
+            "endChapter": 23,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.23.9-11",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 23,
+            "startVerse": 9,
+            "endChapter": 23,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.23.12-14",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 23,
+            "startVerse": 12,
+            "endChapter": 23,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.23.15-16",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 23,
+            "startVerse": 15,
+            "endChapter": 23,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.23.17-18",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 23,
+            "startVerse": 17,
+            "endChapter": 23,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.23.19-21",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 23,
+            "startVerse": 19,
+            "endChapter": 23,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.23.22-22",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 23,
+            "startVerse": 22,
+            "endChapter": 23,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.23.23-25",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 23,
+            "startVerse": 23,
+            "endChapter": 23,
+            "endVerse": 25
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.23.26-27",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 23,
+            "startVerse": 26,
+            "endChapter": 23,
+            "endVerse": 27
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.23.28-29",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 23,
+            "startVerse": 28,
+            "endChapter": 23,
+            "endVerse": 29
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.23.30-32",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 23,
+            "startVerse": 30,
+            "endChapter": 23,
+            "endVerse": 32
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.23.33-34",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 23,
+            "startVerse": 33,
+            "endChapter": 23,
+            "endVerse": 34
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.23.35-36",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 23,
+            "startVerse": 35,
+            "endChapter": 23,
+            "endVerse": 36
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.23.37-38",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 23,
+            "startVerse": 37,
+            "endChapter": 23,
+            "endVerse": 38
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.23.39-39",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 23,
+            "startVerse": 39,
+            "endChapter": 23,
+            "endVerse": 39
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.23.40-41",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 23,
+            "startVerse": 40,
+            "endChapter": 23,
+            "endVerse": 41
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.23.42-44",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 23,
+            "startVerse": 42,
+            "endChapter": 23,
+            "endVerse": 44
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "LEV.24",
+      "number": 24,
+      "segments": [
+        {
+          "key": "LEV.24.1-2",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 24,
+            "startVerse": 1,
+            "endChapter": 24,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.24.3-4",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 24,
+            "startVerse": 3,
+            "endChapter": 24,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.24.5-6",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 24,
+            "startVerse": 5,
+            "endChapter": 24,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.24.7-9",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 24,
+            "startVerse": 7,
+            "endChapter": 24,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.24.10-12",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 24,
+            "startVerse": 10,
+            "endChapter": 24,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.24.13-14",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 24,
+            "startVerse": 13,
+            "endChapter": 24,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.24.15-16",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 24,
+            "startVerse": 15,
+            "endChapter": 24,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.24.17-18",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 24,
+            "startVerse": 17,
+            "endChapter": 24,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.24.19-21",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 24,
+            "startVerse": 19,
+            "endChapter": 24,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.24.22-23",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 24,
+            "startVerse": 22,
+            "endChapter": 24,
+            "endVerse": 23
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "LEV.25",
+      "number": 25,
+      "segments": [
+        {
+          "key": "LEV.25.1-2",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 25,
+            "startVerse": 1,
+            "endChapter": 25,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.25.3-4",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 25,
+            "startVerse": 3,
+            "endChapter": 25,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.25.5-7",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 25,
+            "startVerse": 5,
+            "endChapter": 25,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.25.8-9",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 25,
+            "startVerse": 8,
+            "endChapter": 25,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.25.10-10",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 25,
+            "startVerse": 10,
+            "endChapter": 25,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.25.11-12",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 25,
+            "startVerse": 11,
+            "endChapter": 25,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.25.13-14",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 25,
+            "startVerse": 13,
+            "endChapter": 25,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.25.15-17",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 25,
+            "startVerse": 15,
+            "endChapter": 25,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.25.18-19",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 25,
+            "startVerse": 18,
+            "endChapter": 25,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.25.20-22",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 25,
+            "startVerse": 20,
+            "endChapter": 25,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.25.23-25",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 25,
+            "startVerse": 23,
+            "endChapter": 25,
+            "endVerse": 25
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.25.26-28",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 25,
+            "startVerse": 26,
+            "endChapter": 25,
+            "endVerse": 28
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.25.29-30",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 25,
+            "startVerse": 29,
+            "endChapter": 25,
+            "endVerse": 30
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.25.31-32",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 25,
+            "startVerse": 31,
+            "endChapter": 25,
+            "endVerse": 32
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.25.33-34",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 25,
+            "startVerse": 33,
+            "endChapter": 25,
+            "endVerse": 34
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.25.35-38",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 25,
+            "startVerse": 35,
+            "endChapter": 25,
+            "endVerse": 38
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.25.39-41",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 25,
+            "startVerse": 39,
+            "endChapter": 25,
+            "endVerse": 41
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.25.42-44",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 25,
+            "startVerse": 42,
+            "endChapter": 25,
+            "endVerse": 44
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.25.45-46",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 25,
+            "startVerse": 45,
+            "endChapter": 25,
+            "endVerse": 46
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.25.47-48",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 25,
+            "startVerse": 47,
+            "endChapter": 25,
+            "endVerse": 48
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.25.49-50",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 25,
+            "startVerse": 49,
+            "endChapter": 25,
+            "endVerse": 50
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.25.51-52",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 25,
+            "startVerse": 51,
+            "endChapter": 25,
+            "endVerse": 52
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.25.53-55",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 25,
+            "startVerse": 53,
+            "endChapter": 25,
+            "endVerse": 55
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "LEV.26",
+      "number": 26,
+      "segments": [
+        {
+          "key": "LEV.26.1-2",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 26,
+            "startVerse": 1,
+            "endChapter": 26,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.26.3-4",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 26,
+            "startVerse": 3,
+            "endChapter": 26,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.26.5-6",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 26,
+            "startVerse": 5,
+            "endChapter": 26,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.26.7-8",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 26,
+            "startVerse": 7,
+            "endChapter": 26,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.26.9-10",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 26,
+            "startVerse": 9,
+            "endChapter": 26,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.26.11-13",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 26,
+            "startVerse": 11,
+            "endChapter": 26,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.26.14-15",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 26,
+            "startVerse": 14,
+            "endChapter": 26,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.26.16-17",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 26,
+            "startVerse": 16,
+            "endChapter": 26,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.26.18-20",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 26,
+            "startVerse": 18,
+            "endChapter": 26,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.26.21-22",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 26,
+            "startVerse": 21,
+            "endChapter": 26,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.26.23-24",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 26,
+            "startVerse": 23,
+            "endChapter": 26,
+            "endVerse": 24
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.26.25-26",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 26,
+            "startVerse": 25,
+            "endChapter": 26,
+            "endVerse": 26
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.26.27-28",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 26,
+            "startVerse": 27,
+            "endChapter": 26,
+            "endVerse": 28
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.26.29-30",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 26,
+            "startVerse": 29,
+            "endChapter": 26,
+            "endVerse": 30
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.26.31-33",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 26,
+            "startVerse": 31,
+            "endChapter": 26,
+            "endVerse": 33
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.26.34-36",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 26,
+            "startVerse": 34,
+            "endChapter": 26,
+            "endVerse": 36
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.26.37-39",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 26,
+            "startVerse": 37,
+            "endChapter": 26,
+            "endVerse": 39
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.26.40-42",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 26,
+            "startVerse": 40,
+            "endChapter": 26,
+            "endVerse": 42
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.26.43-43",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 26,
+            "startVerse": 43,
+            "endChapter": 26,
+            "endVerse": 43
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.26.44-45",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 26,
+            "startVerse": 44,
+            "endChapter": 26,
+            "endVerse": 45
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.26.46-46",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 26,
+            "startVerse": 46,
+            "endChapter": 26,
+            "endVerse": 46
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "LEV.27",
+      "number": 27,
+      "segments": [
+        {
+          "key": "LEV.27.1-2",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 27,
+            "startVerse": 1,
+            "endChapter": 27,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.27.3-4",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 27,
+            "startVerse": 3,
+            "endChapter": 27,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.27.5-6",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 27,
+            "startVerse": 5,
+            "endChapter": 27,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.27.7-8",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 27,
+            "startVerse": 7,
+            "endChapter": 27,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.27.9-10",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 27,
+            "startVerse": 9,
+            "endChapter": 27,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.27.11-13",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 27,
+            "startVerse": 11,
+            "endChapter": 27,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.27.14-15",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 27,
+            "startVerse": 14,
+            "endChapter": 27,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.27.16-16",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 27,
+            "startVerse": 16,
+            "endChapter": 27,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.27.17-18",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 27,
+            "startVerse": 17,
+            "endChapter": 27,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.27.19-21",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 27,
+            "startVerse": 19,
+            "endChapter": 27,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.27.22-23",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 27,
+            "startVerse": 22,
+            "endChapter": 27,
+            "endVerse": 23
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.27.24-25",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 27,
+            "startVerse": 24,
+            "endChapter": 27,
+            "endVerse": 25
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.27.26-27",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 27,
+            "startVerse": 26,
+            "endChapter": 27,
+            "endVerse": 27
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.27.28-29",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 27,
+            "startVerse": 28,
+            "endChapter": 27,
+            "endVerse": 29
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.27.30-31",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 27,
+            "startVerse": 30,
+            "endChapter": 27,
+            "endVerse": 31
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.27.32-33",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 27,
+            "startVerse": 32,
+            "endChapter": 27,
+            "endVerse": 33
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "LEV.27.34-34",
+          "reference": {
+            "book": "LEV",
+            "startChapter": 27,
+            "startVerse": 34,
+            "endChapter": 27,
+            "endVerse": 34
+          },
+          "thumbnail": null
+        }
+      ]
+    }
+  ]
+}

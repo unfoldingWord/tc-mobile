@@ -1,0 +1,7469 @@
+{
+  "format": "tc-mobile-template",
+  "formatVersion": 0,
+  "id": "bible-passages:GEN",
+  "version": "0.1.0",
+  "kind": "bible-book",
+  "bookCode": "GEN",
+  "title": { "en": "Genesis" },
+  "titleLanguages": ["en"],
+  "dataLicence": "CC-BY-SA-4.0",
+  "recordingLicence": "CC-BY-SA-4.0",
+  "attribution": "Berean Standard Bible (BSB), section headings, public domain; unfoldingWord versification, CC BY-SA 4.0. Original work available at https://door43.org/; unfoldingWord chunk divisions, CC BY-SA 4.0. Original work available at https://door43.org/",
+  "source": {
+    "url": "https://github.com/unfoldingWord/bible-passages",
+    "revision": "v0.1.0"
+  },
+  "chapters": [
+    {
+      "key": "GEN.1",
+      "number": 1,
+      "segments": [
+        {
+          "key": "GEN.1.1-2",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 1,
+            "startVerse": 1,
+            "endChapter": 1,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.1.3-5",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 1,
+            "startVerse": 3,
+            "endChapter": 1,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.1.6-8",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 1,
+            "startVerse": 6,
+            "endChapter": 1,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.1.9-10",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 1,
+            "startVerse": 9,
+            "endChapter": 1,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.1.11-13",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 1,
+            "startVerse": 11,
+            "endChapter": 1,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.1.14-15",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 1,
+            "startVerse": 14,
+            "endChapter": 1,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.1.16-19",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 1,
+            "startVerse": 16,
+            "endChapter": 1,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.1.20-21",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 1,
+            "startVerse": 20,
+            "endChapter": 1,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.1.22-23",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 1,
+            "startVerse": 22,
+            "endChapter": 1,
+            "endVerse": 23
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.1.24-25",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 1,
+            "startVerse": 24,
+            "endChapter": 1,
+            "endVerse": 25
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.1.26-27",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 1,
+            "startVerse": 26,
+            "endChapter": 1,
+            "endVerse": 27
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.1.28-29",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 1,
+            "startVerse": 28,
+            "endChapter": 1,
+            "endVerse": 29
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.1.30-31",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 1,
+            "startVerse": 30,
+            "endChapter": 1,
+            "endVerse": 31
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "GEN.2",
+      "number": 2,
+      "segments": [
+        {
+          "key": "GEN.2.1-3",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 2,
+            "startVerse": 1,
+            "endChapter": 2,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.2.4-6",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 2,
+            "startVerse": 4,
+            "endChapter": 2,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.2.7-8",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 2,
+            "startVerse": 7,
+            "endChapter": 2,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.2.9-10",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 2,
+            "startVerse": 9,
+            "endChapter": 2,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.2.11-12",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 2,
+            "startVerse": 11,
+            "endChapter": 2,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.2.13-14",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 2,
+            "startVerse": 13,
+            "endChapter": 2,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.2.15-17",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 2,
+            "startVerse": 15,
+            "endChapter": 2,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.2.18-20",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 2,
+            "startVerse": 18,
+            "endChapter": 2,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.2.21-23",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 2,
+            "startVerse": 21,
+            "endChapter": 2,
+            "endVerse": 23
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.2.24-25",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 2,
+            "startVerse": 24,
+            "endChapter": 2,
+            "endVerse": 25
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "GEN.3",
+      "number": 3,
+      "segments": [
+        {
+          "key": "GEN.3.1-3",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 3,
+            "startVerse": 1,
+            "endChapter": 3,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.3.4-6",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 3,
+            "startVerse": 4,
+            "endChapter": 3,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.3.7-7",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 3,
+            "startVerse": 7,
+            "endChapter": 3,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.3.8-8",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 3,
+            "startVerse": 8,
+            "endChapter": 3,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.3.9-11",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 3,
+            "startVerse": 9,
+            "endChapter": 3,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.3.12-13",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 3,
+            "startVerse": 12,
+            "endChapter": 3,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.3.14-15",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 3,
+            "startVerse": 14,
+            "endChapter": 3,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.3.16-16",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 3,
+            "startVerse": 16,
+            "endChapter": 3,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.3.17-19",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 3,
+            "startVerse": 17,
+            "endChapter": 3,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.3.20-20",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 3,
+            "startVerse": 20,
+            "endChapter": 3,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.3.21-21",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 3,
+            "startVerse": 21,
+            "endChapter": 3,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.3.22-24",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 3,
+            "startVerse": 22,
+            "endChapter": 3,
+            "endVerse": 24
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "GEN.4",
+      "number": 4,
+      "segments": [
+        {
+          "key": "GEN.4.1-2",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 4,
+            "startVerse": 1,
+            "endChapter": 4,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.4.3-5",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 4,
+            "startVerse": 3,
+            "endChapter": 4,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.4.6-7",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 4,
+            "startVerse": 6,
+            "endChapter": 4,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.4.8-9",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 4,
+            "startVerse": 8,
+            "endChapter": 4,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.4.10-12",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 4,
+            "startVerse": 10,
+            "endChapter": 4,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.4.13-15",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 4,
+            "startVerse": 13,
+            "endChapter": 4,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.4.16-16",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 4,
+            "startVerse": 16,
+            "endChapter": 4,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.4.17-17",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 4,
+            "startVerse": 17,
+            "endChapter": 4,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.4.18-19",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 4,
+            "startVerse": 18,
+            "endChapter": 4,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.4.20-22",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 4,
+            "startVerse": 20,
+            "endChapter": 4,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.4.23-24",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 4,
+            "startVerse": 23,
+            "endChapter": 4,
+            "endVerse": 24
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.4.25-26",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 4,
+            "startVerse": 25,
+            "endChapter": 4,
+            "endVerse": 26
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "GEN.5",
+      "number": 5,
+      "segments": [
+        {
+          "key": "GEN.5.1-2",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 5,
+            "startVerse": 1,
+            "endChapter": 5,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.5.3-5",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 5,
+            "startVerse": 3,
+            "endChapter": 5,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.5.6-8",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 5,
+            "startVerse": 6,
+            "endChapter": 5,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.5.9-11",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 5,
+            "startVerse": 9,
+            "endChapter": 5,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.5.12-14",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 5,
+            "startVerse": 12,
+            "endChapter": 5,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.5.15-17",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 5,
+            "startVerse": 15,
+            "endChapter": 5,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.5.18-20",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 5,
+            "startVerse": 18,
+            "endChapter": 5,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.5.21-24",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 5,
+            "startVerse": 21,
+            "endChapter": 5,
+            "endVerse": 24
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.5.25-27",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 5,
+            "startVerse": 25,
+            "endChapter": 5,
+            "endVerse": 27
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.5.28-29",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 5,
+            "startVerse": 28,
+            "endChapter": 5,
+            "endVerse": 29
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.5.30-31",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 5,
+            "startVerse": 30,
+            "endChapter": 5,
+            "endVerse": 31
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.5.32-32",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 5,
+            "startVerse": 32,
+            "endChapter": 5,
+            "endVerse": 32
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "GEN.6",
+      "number": 6,
+      "segments": [
+        {
+          "key": "GEN.6.1-3",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 6,
+            "startVerse": 1,
+            "endChapter": 6,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.6.4-4",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 6,
+            "startVerse": 4,
+            "endChapter": 6,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.6.5-6",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 6,
+            "startVerse": 5,
+            "endChapter": 6,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.6.7-7",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 6,
+            "startVerse": 7,
+            "endChapter": 6,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.6.8-8",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 6,
+            "startVerse": 8,
+            "endChapter": 6,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.6.9-10",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 6,
+            "startVerse": 9,
+            "endChapter": 6,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.6.11-12",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 6,
+            "startVerse": 11,
+            "endChapter": 6,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.6.13-15",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 6,
+            "startVerse": 13,
+            "endChapter": 6,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.6.16-17",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 6,
+            "startVerse": 16,
+            "endChapter": 6,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.6.18-19",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 6,
+            "startVerse": 18,
+            "endChapter": 6,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.6.20-22",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 6,
+            "startVerse": 20,
+            "endChapter": 6,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "GEN.7",
+      "number": 7,
+      "segments": [
+        {
+          "key": "GEN.7.1-3",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 7,
+            "startVerse": 1,
+            "endChapter": 7,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.7.4-5",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 7,
+            "startVerse": 4,
+            "endChapter": 7,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.7.6-7",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 7,
+            "startVerse": 6,
+            "endChapter": 7,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.7.8-10",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 7,
+            "startVerse": 8,
+            "endChapter": 7,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.7.11-12",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 7,
+            "startVerse": 11,
+            "endChapter": 7,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.7.13-14",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 7,
+            "startVerse": 13,
+            "endChapter": 7,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.7.15-16",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 7,
+            "startVerse": 15,
+            "endChapter": 7,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.7.17-18",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 7,
+            "startVerse": 17,
+            "endChapter": 7,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.7.19-20",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 7,
+            "startVerse": 19,
+            "endChapter": 7,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.7.21-22",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 7,
+            "startVerse": 21,
+            "endChapter": 7,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.7.23-24",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 7,
+            "startVerse": 23,
+            "endChapter": 7,
+            "endVerse": 24
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "GEN.8",
+      "number": 8,
+      "segments": [
+        {
+          "key": "GEN.8.1-3",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 8,
+            "startVerse": 1,
+            "endChapter": 8,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.8.4-5",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 8,
+            "startVerse": 4,
+            "endChapter": 8,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.8.6-7",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 8,
+            "startVerse": 6,
+            "endChapter": 8,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.8.8-9",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 8,
+            "startVerse": 8,
+            "endChapter": 8,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.8.10-12",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 8,
+            "startVerse": 10,
+            "endChapter": 8,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.8.13-14",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 8,
+            "startVerse": 13,
+            "endChapter": 8,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.8.15-17",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 8,
+            "startVerse": 15,
+            "endChapter": 8,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.8.18-19",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 8,
+            "startVerse": 18,
+            "endChapter": 8,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.8.20-22",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 8,
+            "startVerse": 20,
+            "endChapter": 8,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "GEN.9",
+      "number": 9,
+      "segments": [
+        {
+          "key": "GEN.9.1-2",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 9,
+            "startVerse": 1,
+            "endChapter": 9,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.9.3-4",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 9,
+            "startVerse": 3,
+            "endChapter": 9,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.9.5-7",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 9,
+            "startVerse": 5,
+            "endChapter": 9,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.9.8-10",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 9,
+            "startVerse": 8,
+            "endChapter": 9,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.9.11-13",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 9,
+            "startVerse": 11,
+            "endChapter": 9,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.9.14-15",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 9,
+            "startVerse": 14,
+            "endChapter": 9,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.9.16-17",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 9,
+            "startVerse": 16,
+            "endChapter": 9,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.9.18-19",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 9,
+            "startVerse": 18,
+            "endChapter": 9,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.9.20-21",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 9,
+            "startVerse": 20,
+            "endChapter": 9,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.9.22-23",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 9,
+            "startVerse": 22,
+            "endChapter": 9,
+            "endVerse": 23
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.9.24-25",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 9,
+            "startVerse": 24,
+            "endChapter": 9,
+            "endVerse": 25
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.9.26-27",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 9,
+            "startVerse": 26,
+            "endChapter": 9,
+            "endVerse": 27
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.9.28-29",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 9,
+            "startVerse": 28,
+            "endChapter": 9,
+            "endVerse": 29
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "GEN.10",
+      "number": 10,
+      "segments": [
+        {
+          "key": "GEN.10.1-1",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 10,
+            "startVerse": 1,
+            "endChapter": 10,
+            "endVerse": 1
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.10.2-5",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 10,
+            "startVerse": 2,
+            "endChapter": 10,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.10.6-7",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 10,
+            "startVerse": 6,
+            "endChapter": 10,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.10.8-10",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 10,
+            "startVerse": 8,
+            "endChapter": 10,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.10.11-14",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 10,
+            "startVerse": 11,
+            "endChapter": 10,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.10.15-18",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 10,
+            "startVerse": 15,
+            "endChapter": 10,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.10.19-20",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 10,
+            "startVerse": 19,
+            "endChapter": 10,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.10.21-23",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 10,
+            "startVerse": 21,
+            "endChapter": 10,
+            "endVerse": 23
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.10.24-25",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 10,
+            "startVerse": 24,
+            "endChapter": 10,
+            "endVerse": 25
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.10.26-29",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 10,
+            "startVerse": 26,
+            "endChapter": 10,
+            "endVerse": 29
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.10.30-31",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 10,
+            "startVerse": 30,
+            "endChapter": 10,
+            "endVerse": 31
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.10.32-32",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 10,
+            "startVerse": 32,
+            "endChapter": 10,
+            "endVerse": 32
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "GEN.11",
+      "number": 11,
+      "segments": [
+        {
+          "key": "GEN.11.1-2",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 11,
+            "startVerse": 1,
+            "endChapter": 11,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.11.3-4",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 11,
+            "startVerse": 3,
+            "endChapter": 11,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.11.5-7",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 11,
+            "startVerse": 5,
+            "endChapter": 11,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.11.8-9",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 11,
+            "startVerse": 8,
+            "endChapter": 11,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.11.10-11",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 11,
+            "startVerse": 10,
+            "endChapter": 11,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.11.12-13",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 11,
+            "startVerse": 12,
+            "endChapter": 11,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.11.14-15",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 11,
+            "startVerse": 14,
+            "endChapter": 11,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.11.16-17",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 11,
+            "startVerse": 16,
+            "endChapter": 11,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.11.18-19",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 11,
+            "startVerse": 18,
+            "endChapter": 11,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.11.20-21",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 11,
+            "startVerse": 20,
+            "endChapter": 11,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.11.22-23",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 11,
+            "startVerse": 22,
+            "endChapter": 11,
+            "endVerse": 23
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.11.24-26",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 11,
+            "startVerse": 24,
+            "endChapter": 11,
+            "endVerse": 26
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.11.27-28",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 11,
+            "startVerse": 27,
+            "endChapter": 11,
+            "endVerse": 28
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.11.29-30",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 11,
+            "startVerse": 29,
+            "endChapter": 11,
+            "endVerse": 30
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.11.31-32",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 11,
+            "startVerse": 31,
+            "endChapter": 11,
+            "endVerse": 32
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "GEN.12",
+      "number": 12,
+      "segments": [
+        {
+          "key": "GEN.12.1-3",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 12,
+            "startVerse": 1,
+            "endChapter": 12,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.12.4-5",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 12,
+            "startVerse": 4,
+            "endChapter": 12,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.12.6-7",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 12,
+            "startVerse": 6,
+            "endChapter": 12,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.12.8-9",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 12,
+            "startVerse": 8,
+            "endChapter": 12,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.12.10-13",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 12,
+            "startVerse": 10,
+            "endChapter": 12,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.12.14-16",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 12,
+            "startVerse": 14,
+            "endChapter": 12,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.12.17-20",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 12,
+            "startVerse": 17,
+            "endChapter": 12,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "GEN.13",
+      "number": 13,
+      "segments": [
+        {
+          "key": "GEN.13.1-2",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 13,
+            "startVerse": 1,
+            "endChapter": 13,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.13.3-4",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 13,
+            "startVerse": 3,
+            "endChapter": 13,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.13.5-7",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 13,
+            "startVerse": 5,
+            "endChapter": 13,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.13.8-9",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 13,
+            "startVerse": 8,
+            "endChapter": 13,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.13.10-11",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 13,
+            "startVerse": 10,
+            "endChapter": 13,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.13.12-13",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 13,
+            "startVerse": 12,
+            "endChapter": 13,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.13.14-15",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 13,
+            "startVerse": 14,
+            "endChapter": 13,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.13.16-18",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 13,
+            "startVerse": 16,
+            "endChapter": 13,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "GEN.14",
+      "number": 14,
+      "segments": [
+        {
+          "key": "GEN.14.1-2",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 14,
+            "startVerse": 1,
+            "endChapter": 14,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.14.3-6",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 14,
+            "startVerse": 3,
+            "endChapter": 14,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.14.7-9",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 14,
+            "startVerse": 7,
+            "endChapter": 14,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.14.10-12",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 14,
+            "startVerse": 10,
+            "endChapter": 14,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.14.13-14",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 14,
+            "startVerse": 13,
+            "endChapter": 14,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.14.15-16",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 14,
+            "startVerse": 15,
+            "endChapter": 14,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.14.17-18",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 14,
+            "startVerse": 17,
+            "endChapter": 14,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.14.19-20",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 14,
+            "startVerse": 19,
+            "endChapter": 14,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.14.21-24",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 14,
+            "startVerse": 21,
+            "endChapter": 14,
+            "endVerse": 24
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "GEN.15",
+      "number": 15,
+      "segments": [
+        {
+          "key": "GEN.15.1-3",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 15,
+            "startVerse": 1,
+            "endChapter": 15,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.15.4-5",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 15,
+            "startVerse": 4,
+            "endChapter": 15,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.15.6-7",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 15,
+            "startVerse": 6,
+            "endChapter": 15,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.15.8-8",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 15,
+            "startVerse": 8,
+            "endChapter": 15,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.15.9-11",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 15,
+            "startVerse": 9,
+            "endChapter": 15,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.15.12-13",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 15,
+            "startVerse": 12,
+            "endChapter": 15,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.15.14-16",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 15,
+            "startVerse": 14,
+            "endChapter": 15,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.15.17-21",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 15,
+            "startVerse": 17,
+            "endChapter": 15,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "GEN.16",
+      "number": 16,
+      "segments": [
+        {
+          "key": "GEN.16.1-4",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 16,
+            "startVerse": 1,
+            "endChapter": 16,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.16.5-6",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 16,
+            "startVerse": 5,
+            "endChapter": 16,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.16.7-8",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 16,
+            "startVerse": 7,
+            "endChapter": 16,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.16.9-10",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 16,
+            "startVerse": 9,
+            "endChapter": 16,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.16.11-12",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 16,
+            "startVerse": 11,
+            "endChapter": 16,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.16.13-14",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 16,
+            "startVerse": 13,
+            "endChapter": 16,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.16.15-16",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 16,
+            "startVerse": 15,
+            "endChapter": 16,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "GEN.17",
+      "number": 17,
+      "segments": [
+        {
+          "key": "GEN.17.1-2",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 17,
+            "startVerse": 1,
+            "endChapter": 17,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.17.3-6",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 17,
+            "startVerse": 3,
+            "endChapter": 17,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.17.7-8",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 17,
+            "startVerse": 7,
+            "endChapter": 17,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.17.9-11",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 17,
+            "startVerse": 9,
+            "endChapter": 17,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.17.12-14",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 17,
+            "startVerse": 12,
+            "endChapter": 17,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.17.15-16",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 17,
+            "startVerse": 15,
+            "endChapter": 17,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.17.17-18",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 17,
+            "startVerse": 17,
+            "endChapter": 17,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.17.19-21",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 17,
+            "startVerse": 19,
+            "endChapter": 17,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.17.22-23",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 17,
+            "startVerse": 22,
+            "endChapter": 17,
+            "endVerse": 23
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.17.24-27",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 17,
+            "startVerse": 24,
+            "endChapter": 17,
+            "endVerse": 27
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "GEN.18",
+      "number": 18,
+      "segments": [
+        {
+          "key": "GEN.18.1-2",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 18,
+            "startVerse": 1,
+            "endChapter": 18,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.18.3-5",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 18,
+            "startVerse": 3,
+            "endChapter": 18,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.18.6-8",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 18,
+            "startVerse": 6,
+            "endChapter": 18,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.18.9-10",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 18,
+            "startVerse": 9,
+            "endChapter": 18,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.18.11-12",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 18,
+            "startVerse": 11,
+            "endChapter": 18,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.18.13-15",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 18,
+            "startVerse": 13,
+            "endChapter": 18,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.18.16-19",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 18,
+            "startVerse": 16,
+            "endChapter": 18,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.18.20-21",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 18,
+            "startVerse": 20,
+            "endChapter": 18,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.18.22-23",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 18,
+            "startVerse": 22,
+            "endChapter": 18,
+            "endVerse": 23
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.18.24-26",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 18,
+            "startVerse": 24,
+            "endChapter": 18,
+            "endVerse": 26
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.18.27-28",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 18,
+            "startVerse": 27,
+            "endChapter": 18,
+            "endVerse": 28
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.18.29-31",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 18,
+            "startVerse": 29,
+            "endChapter": 18,
+            "endVerse": 31
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.18.32-33",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 18,
+            "startVerse": 32,
+            "endChapter": 18,
+            "endVerse": 33
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "GEN.19",
+      "number": 19,
+      "segments": [
+        {
+          "key": "GEN.19.1-3",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 19,
+            "startVerse": 1,
+            "endChapter": 19,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.19.4-5",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 19,
+            "startVerse": 4,
+            "endChapter": 19,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.19.6-8",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 19,
+            "startVerse": 6,
+            "endChapter": 19,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.19.9-9",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 19,
+            "startVerse": 9,
+            "endChapter": 19,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.19.10-11",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 19,
+            "startVerse": 10,
+            "endChapter": 19,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.19.12-13",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 19,
+            "startVerse": 12,
+            "endChapter": 19,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.19.14-15",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 19,
+            "startVerse": 14,
+            "endChapter": 19,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.19.16-17",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 19,
+            "startVerse": 16,
+            "endChapter": 19,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.19.18-20",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 19,
+            "startVerse": 18,
+            "endChapter": 19,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.19.21-22",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 19,
+            "startVerse": 21,
+            "endChapter": 19,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.19.23-23",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 19,
+            "startVerse": 23,
+            "endChapter": 19,
+            "endVerse": 23
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.19.24-25",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 19,
+            "startVerse": 24,
+            "endChapter": 19,
+            "endVerse": 25
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.19.26-28",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 19,
+            "startVerse": 26,
+            "endChapter": 19,
+            "endVerse": 28
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.19.29-29",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 19,
+            "startVerse": 29,
+            "endChapter": 19,
+            "endVerse": 29
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.19.30-30",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 19,
+            "startVerse": 30,
+            "endChapter": 19,
+            "endVerse": 30
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.19.31-33",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 19,
+            "startVerse": 31,
+            "endChapter": 19,
+            "endVerse": 33
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.19.34-35",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 19,
+            "startVerse": 34,
+            "endChapter": 19,
+            "endVerse": 35
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.19.36-38",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 19,
+            "startVerse": 36,
+            "endChapter": 19,
+            "endVerse": 38
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "GEN.20",
+      "number": 20,
+      "segments": [
+        {
+          "key": "GEN.20.1-3",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 20,
+            "startVerse": 1,
+            "endChapter": 20,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.20.4-5",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 20,
+            "startVerse": 4,
+            "endChapter": 20,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.20.6-7",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 20,
+            "startVerse": 6,
+            "endChapter": 20,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.20.8-9",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 20,
+            "startVerse": 8,
+            "endChapter": 20,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.20.10-12",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 20,
+            "startVerse": 10,
+            "endChapter": 20,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.20.13-14",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 20,
+            "startVerse": 13,
+            "endChapter": 20,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.20.15-16",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 20,
+            "startVerse": 15,
+            "endChapter": 20,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.20.17-18",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 20,
+            "startVerse": 17,
+            "endChapter": 20,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "GEN.21",
+      "number": 21,
+      "segments": [
+        {
+          "key": "GEN.21.1-4",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 21,
+            "startVerse": 1,
+            "endChapter": 21,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.21.5-7",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 21,
+            "startVerse": 5,
+            "endChapter": 21,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.21.8-8",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 21,
+            "startVerse": 8,
+            "endChapter": 21,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.21.9-9",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 21,
+            "startVerse": 9,
+            "endChapter": 21,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.21.10-11",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 21,
+            "startVerse": 10,
+            "endChapter": 21,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.21.12-13",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 21,
+            "startVerse": 12,
+            "endChapter": 21,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.21.14-16",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 21,
+            "startVerse": 14,
+            "endChapter": 21,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.21.17-18",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 21,
+            "startVerse": 17,
+            "endChapter": 21,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.21.19-21",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 21,
+            "startVerse": 19,
+            "endChapter": 21,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.21.22-24",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 21,
+            "startVerse": 22,
+            "endChapter": 21,
+            "endVerse": 24
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.21.25-27",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 21,
+            "startVerse": 25,
+            "endChapter": 21,
+            "endVerse": 27
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.21.28-30",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 21,
+            "startVerse": 28,
+            "endChapter": 21,
+            "endVerse": 30
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.21.31-32",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 21,
+            "startVerse": 31,
+            "endChapter": 21,
+            "endVerse": 32
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.21.33-34",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 21,
+            "startVerse": 33,
+            "endChapter": 21,
+            "endVerse": 34
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "GEN.22",
+      "number": 22,
+      "segments": [
+        {
+          "key": "GEN.22.1-3",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 22,
+            "startVerse": 1,
+            "endChapter": 22,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.22.4-6",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 22,
+            "startVerse": 4,
+            "endChapter": 22,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.22.7-8",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 22,
+            "startVerse": 7,
+            "endChapter": 22,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.22.9-10",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 22,
+            "startVerse": 9,
+            "endChapter": 22,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.22.11-12",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 22,
+            "startVerse": 11,
+            "endChapter": 22,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.22.13-14",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 22,
+            "startVerse": 13,
+            "endChapter": 22,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.22.15-17",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 22,
+            "startVerse": 15,
+            "endChapter": 22,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.22.18-19",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 22,
+            "startVerse": 18,
+            "endChapter": 22,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.22.20-22",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 22,
+            "startVerse": 20,
+            "endChapter": 22,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.22.23-24",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 22,
+            "startVerse": 23,
+            "endChapter": 22,
+            "endVerse": 24
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "GEN.23",
+      "number": 23,
+      "segments": [
+        {
+          "key": "GEN.23.1-2",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 23,
+            "startVerse": 1,
+            "endChapter": 23,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.23.3-4",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 23,
+            "startVerse": 3,
+            "endChapter": 23,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.23.5-6",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 23,
+            "startVerse": 5,
+            "endChapter": 23,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.23.7-9",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 23,
+            "startVerse": 7,
+            "endChapter": 23,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.23.10-11",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 23,
+            "startVerse": 10,
+            "endChapter": 23,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.23.12-13",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 23,
+            "startVerse": 12,
+            "endChapter": 23,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.23.14-16",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 23,
+            "startVerse": 14,
+            "endChapter": 23,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.23.17-18",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 23,
+            "startVerse": 17,
+            "endChapter": 23,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.23.19-20",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 23,
+            "startVerse": 19,
+            "endChapter": 23,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "GEN.24",
+      "number": 24,
+      "segments": [
+        {
+          "key": "GEN.24.1-4",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 24,
+            "startVerse": 1,
+            "endChapter": 24,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.24.5-7",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 24,
+            "startVerse": 5,
+            "endChapter": 24,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.24.8-9",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 24,
+            "startVerse": 8,
+            "endChapter": 24,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.24.10-11",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 24,
+            "startVerse": 10,
+            "endChapter": 24,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.24.12-14",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 24,
+            "startVerse": 12,
+            "endChapter": 24,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.24.15-16",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 24,
+            "startVerse": 15,
+            "endChapter": 24,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.24.17-18",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 24,
+            "startVerse": 17,
+            "endChapter": 24,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.24.19-20",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 24,
+            "startVerse": 19,
+            "endChapter": 24,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.24.21-23",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 24,
+            "startVerse": 21,
+            "endChapter": 24,
+            "endVerse": 23
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.24.24-25",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 24,
+            "startVerse": 24,
+            "endChapter": 24,
+            "endVerse": 25
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.24.26-27",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 24,
+            "startVerse": 26,
+            "endChapter": 24,
+            "endVerse": 27
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.24.28-30",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 24,
+            "startVerse": 28,
+            "endChapter": 24,
+            "endVerse": 30
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.24.31-32",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 24,
+            "startVerse": 31,
+            "endChapter": 24,
+            "endVerse": 32
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.24.33-35",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 24,
+            "startVerse": 33,
+            "endChapter": 24,
+            "endVerse": 35
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.24.36-38",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 24,
+            "startVerse": 36,
+            "endChapter": 24,
+            "endVerse": 38
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.24.39-41",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 24,
+            "startVerse": 39,
+            "endChapter": 24,
+            "endVerse": 41
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.24.42-44",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 24,
+            "startVerse": 42,
+            "endChapter": 24,
+            "endVerse": 44
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.24.45-46",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 24,
+            "startVerse": 45,
+            "endChapter": 24,
+            "endVerse": 46
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.24.47-48",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 24,
+            "startVerse": 47,
+            "endChapter": 24,
+            "endVerse": 48
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.24.49-49",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 24,
+            "startVerse": 49,
+            "endChapter": 24,
+            "endVerse": 49
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.24.50-51",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 24,
+            "startVerse": 50,
+            "endChapter": 24,
+            "endVerse": 51
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.24.52-53",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 24,
+            "startVerse": 52,
+            "endChapter": 24,
+            "endVerse": 53
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.24.54-55",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 24,
+            "startVerse": 54,
+            "endChapter": 24,
+            "endVerse": 55
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.24.56-58",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 24,
+            "startVerse": 56,
+            "endChapter": 24,
+            "endVerse": 58
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.24.59-60",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 24,
+            "startVerse": 59,
+            "endChapter": 24,
+            "endVerse": 60
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.24.61-61",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 24,
+            "startVerse": 61,
+            "endChapter": 24,
+            "endVerse": 61
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.24.62-62",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 24,
+            "startVerse": 62,
+            "endChapter": 24,
+            "endVerse": 62
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.24.63-65",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 24,
+            "startVerse": 63,
+            "endChapter": 24,
+            "endVerse": 65
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.24.66-67",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 24,
+            "startVerse": 66,
+            "endChapter": 24,
+            "endVerse": 67
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "GEN.25",
+      "number": 25,
+      "segments": [
+        {
+          "key": "GEN.25.1-4",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 25,
+            "startVerse": 1,
+            "endChapter": 25,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.25.5-6",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 25,
+            "startVerse": 5,
+            "endChapter": 25,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.25.7-8",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 25,
+            "startVerse": 7,
+            "endChapter": 25,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.25.9-11",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 25,
+            "startVerse": 9,
+            "endChapter": 25,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.25.12-12",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 25,
+            "startVerse": 12,
+            "endChapter": 25,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.25.13-16",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 25,
+            "startVerse": 13,
+            "endChapter": 25,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.25.17-18",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 25,
+            "startVerse": 17,
+            "endChapter": 25,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.25.19-20",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 25,
+            "startVerse": 19,
+            "endChapter": 25,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.25.21-22",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 25,
+            "startVerse": 21,
+            "endChapter": 25,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.25.23-23",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 25,
+            "startVerse": 23,
+            "endChapter": 25,
+            "endVerse": 23
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.25.24-26",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 25,
+            "startVerse": 24,
+            "endChapter": 25,
+            "endVerse": 26
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.25.27-28",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 25,
+            "startVerse": 27,
+            "endChapter": 25,
+            "endVerse": 28
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.25.29-30",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 25,
+            "startVerse": 29,
+            "endChapter": 25,
+            "endVerse": 30
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.25.31-34",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 25,
+            "startVerse": 31,
+            "endChapter": 25,
+            "endVerse": 34
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "GEN.26",
+      "number": 26,
+      "segments": [
+        {
+          "key": "GEN.26.1-1",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 26,
+            "startVerse": 1,
+            "endChapter": 26,
+            "endVerse": 1
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.26.2-3",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 26,
+            "startVerse": 2,
+            "endChapter": 26,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.26.4-5",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 26,
+            "startVerse": 4,
+            "endChapter": 26,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.26.6-8",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 26,
+            "startVerse": 6,
+            "endChapter": 26,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.26.9-11",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 26,
+            "startVerse": 9,
+            "endChapter": 26,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.26.12-14",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 26,
+            "startVerse": 12,
+            "endChapter": 26,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.26.15-17",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 26,
+            "startVerse": 15,
+            "endChapter": 26,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.26.18-18",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 26,
+            "startVerse": 18,
+            "endChapter": 26,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.26.19-20",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 26,
+            "startVerse": 19,
+            "endChapter": 26,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.26.21-22",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 26,
+            "startVerse": 21,
+            "endChapter": 26,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.26.23-25",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 26,
+            "startVerse": 23,
+            "endChapter": 26,
+            "endVerse": 25
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.26.26-27",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 26,
+            "startVerse": 26,
+            "endChapter": 26,
+            "endVerse": 27
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.26.28-29",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 26,
+            "startVerse": 28,
+            "endChapter": 26,
+            "endVerse": 29
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.26.30-31",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 26,
+            "startVerse": 30,
+            "endChapter": 26,
+            "endVerse": 31
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.26.32-33",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 26,
+            "startVerse": 32,
+            "endChapter": 26,
+            "endVerse": 33
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.26.34-35",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 26,
+            "startVerse": 34,
+            "endChapter": 26,
+            "endVerse": 35
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "GEN.27",
+      "number": 27,
+      "segments": [
+        {
+          "key": "GEN.27.1-2",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 27,
+            "startVerse": 1,
+            "endChapter": 27,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.27.3-4",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 27,
+            "startVerse": 3,
+            "endChapter": 27,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.27.5-7",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 27,
+            "startVerse": 5,
+            "endChapter": 27,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.27.8-10",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 27,
+            "startVerse": 8,
+            "endChapter": 27,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.27.11-12",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 27,
+            "startVerse": 11,
+            "endChapter": 27,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.27.13-14",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 27,
+            "startVerse": 13,
+            "endChapter": 27,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.27.15-17",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 27,
+            "startVerse": 15,
+            "endChapter": 27,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.27.18-19",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 27,
+            "startVerse": 18,
+            "endChapter": 27,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.27.20-21",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 27,
+            "startVerse": 20,
+            "endChapter": 27,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.27.22-23",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 27,
+            "startVerse": 22,
+            "endChapter": 27,
+            "endVerse": 23
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.27.24-25",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 27,
+            "startVerse": 24,
+            "endChapter": 27,
+            "endVerse": 25
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.27.26-27",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 27,
+            "startVerse": 26,
+            "endChapter": 27,
+            "endVerse": 27
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.27.28-28",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 27,
+            "startVerse": 28,
+            "endChapter": 27,
+            "endVerse": 28
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.27.29-29",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 27,
+            "startVerse": 29,
+            "endChapter": 27,
+            "endVerse": 29
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.27.30-31",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 27,
+            "startVerse": 30,
+            "endChapter": 27,
+            "endVerse": 31
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.27.32-33",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 27,
+            "startVerse": 32,
+            "endChapter": 27,
+            "endVerse": 33
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.27.34-35",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 27,
+            "startVerse": 34,
+            "endChapter": 27,
+            "endVerse": 35
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.27.36-37",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 27,
+            "startVerse": 36,
+            "endChapter": 27,
+            "endVerse": 37
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.27.38-38",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 27,
+            "startVerse": 38,
+            "endChapter": 27,
+            "endVerse": 38
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.27.39-40",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 27,
+            "startVerse": 39,
+            "endChapter": 27,
+            "endVerse": 40
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.27.41-42",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 27,
+            "startVerse": 41,
+            "endChapter": 27,
+            "endVerse": 42
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.27.43-45",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 27,
+            "startVerse": 43,
+            "endChapter": 27,
+            "endVerse": 45
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.27.46-46",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 27,
+            "startVerse": 46,
+            "endChapter": 27,
+            "endVerse": 46
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "GEN.28",
+      "number": 28,
+      "segments": [
+        {
+          "key": "GEN.28.1-2",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 28,
+            "startVerse": 1,
+            "endChapter": 28,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.28.3-4",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 28,
+            "startVerse": 3,
+            "endChapter": 28,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.28.5-5",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 28,
+            "startVerse": 5,
+            "endChapter": 28,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.28.6-7",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 28,
+            "startVerse": 6,
+            "endChapter": 28,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.28.8-9",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 28,
+            "startVerse": 8,
+            "endChapter": 28,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.28.10-11",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 28,
+            "startVerse": 10,
+            "endChapter": 28,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.28.12-13",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 28,
+            "startVerse": 12,
+            "endChapter": 28,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.28.14-15",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 28,
+            "startVerse": 14,
+            "endChapter": 28,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.28.16-17",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 28,
+            "startVerse": 16,
+            "endChapter": 28,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.28.18-19",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 28,
+            "startVerse": 18,
+            "endChapter": 28,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.28.20-22",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 28,
+            "startVerse": 20,
+            "endChapter": 28,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "GEN.29",
+      "number": 29,
+      "segments": [
+        {
+          "key": "GEN.29.1-3",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 29,
+            "startVerse": 1,
+            "endChapter": 29,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.29.4-6",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 29,
+            "startVerse": 4,
+            "endChapter": 29,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.29.7-8",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 29,
+            "startVerse": 7,
+            "endChapter": 29,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.29.9-10",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 29,
+            "startVerse": 9,
+            "endChapter": 29,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.29.11-12",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 29,
+            "startVerse": 11,
+            "endChapter": 29,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.29.13-13",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 29,
+            "startVerse": 13,
+            "endChapter": 29,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.29.14-14",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 29,
+            "startVerse": 14,
+            "endChapter": 29,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.29.15-18",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 29,
+            "startVerse": 15,
+            "endChapter": 29,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.29.19-20",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 29,
+            "startVerse": 19,
+            "endChapter": 29,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.29.21-22",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 29,
+            "startVerse": 21,
+            "endChapter": 29,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.29.23-25",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 29,
+            "startVerse": 23,
+            "endChapter": 29,
+            "endVerse": 25
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.29.26-27",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 29,
+            "startVerse": 26,
+            "endChapter": 29,
+            "endVerse": 27
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.29.28-30",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 29,
+            "startVerse": 28,
+            "endChapter": 29,
+            "endVerse": 30
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.29.31-32",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 29,
+            "startVerse": 31,
+            "endChapter": 29,
+            "endVerse": 32
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.29.33-34",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 29,
+            "startVerse": 33,
+            "endChapter": 29,
+            "endVerse": 34
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.29.35-35",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 29,
+            "startVerse": 35,
+            "endChapter": 29,
+            "endVerse": 35
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "GEN.30",
+      "number": 30,
+      "segments": [
+        {
+          "key": "GEN.30.1-2",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 30,
+            "startVerse": 1,
+            "endChapter": 30,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.30.3-4",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 30,
+            "startVerse": 3,
+            "endChapter": 30,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.30.5-6",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 30,
+            "startVerse": 5,
+            "endChapter": 30,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.30.7-8",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 30,
+            "startVerse": 7,
+            "endChapter": 30,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.30.9-11",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 30,
+            "startVerse": 9,
+            "endChapter": 30,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.30.12-13",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 30,
+            "startVerse": 12,
+            "endChapter": 30,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.30.14-15",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 30,
+            "startVerse": 14,
+            "endChapter": 30,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.30.16-16",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 30,
+            "startVerse": 16,
+            "endChapter": 30,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.30.17-18",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 30,
+            "startVerse": 17,
+            "endChapter": 30,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.30.19-21",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 30,
+            "startVerse": 19,
+            "endChapter": 30,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.30.22-24",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 30,
+            "startVerse": 22,
+            "endChapter": 30,
+            "endVerse": 24
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.30.25-26",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 30,
+            "startVerse": 25,
+            "endChapter": 30,
+            "endVerse": 26
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.30.27-28",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 30,
+            "startVerse": 27,
+            "endChapter": 30,
+            "endVerse": 28
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.30.29-30",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 30,
+            "startVerse": 29,
+            "endChapter": 30,
+            "endVerse": 30
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.30.31-32",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 30,
+            "startVerse": 31,
+            "endChapter": 30,
+            "endVerse": 32
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.30.33-34",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 30,
+            "startVerse": 33,
+            "endChapter": 30,
+            "endVerse": 34
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.30.35-36",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 30,
+            "startVerse": 35,
+            "endChapter": 30,
+            "endVerse": 36
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.30.37-38",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 30,
+            "startVerse": 37,
+            "endChapter": 30,
+            "endVerse": 38
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.30.39-40",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 30,
+            "startVerse": 39,
+            "endChapter": 30,
+            "endVerse": 40
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.30.41-42",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 30,
+            "startVerse": 41,
+            "endChapter": 30,
+            "endVerse": 42
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.30.43-43",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 30,
+            "startVerse": 43,
+            "endChapter": 30,
+            "endVerse": 43
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "GEN.31",
+      "number": 31,
+      "segments": [
+        {
+          "key": "GEN.31.1-3",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 31,
+            "startVerse": 1,
+            "endChapter": 31,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.31.4-6",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 31,
+            "startVerse": 4,
+            "endChapter": 31,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.31.7-9",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 31,
+            "startVerse": 7,
+            "endChapter": 31,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.31.10-11",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 31,
+            "startVerse": 10,
+            "endChapter": 31,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.31.12-13",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 31,
+            "startVerse": 12,
+            "endChapter": 31,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.31.14-16",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 31,
+            "startVerse": 14,
+            "endChapter": 31,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.31.17-18",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 31,
+            "startVerse": 17,
+            "endChapter": 31,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.31.19-21",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 31,
+            "startVerse": 19,
+            "endChapter": 31,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.31.22-23",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 31,
+            "startVerse": 22,
+            "endChapter": 31,
+            "endVerse": 23
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.31.24-25",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 31,
+            "startVerse": 24,
+            "endChapter": 31,
+            "endVerse": 25
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.31.26-28",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 31,
+            "startVerse": 26,
+            "endChapter": 31,
+            "endVerse": 28
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.31.29-30",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 31,
+            "startVerse": 29,
+            "endChapter": 31,
+            "endVerse": 30
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.31.31-32",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 31,
+            "startVerse": 31,
+            "endChapter": 31,
+            "endVerse": 32
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.31.33-33",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 31,
+            "startVerse": 33,
+            "endChapter": 31,
+            "endVerse": 33
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.31.34-35",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 31,
+            "startVerse": 34,
+            "endChapter": 31,
+            "endVerse": 35
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.31.36-37",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 31,
+            "startVerse": 36,
+            "endChapter": 31,
+            "endVerse": 37
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.31.38-40",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 31,
+            "startVerse": 38,
+            "endChapter": 31,
+            "endVerse": 40
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.31.41-42",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 31,
+            "startVerse": 41,
+            "endChapter": 31,
+            "endVerse": 42
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.31.43-44",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 31,
+            "startVerse": 43,
+            "endChapter": 31,
+            "endVerse": 44
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.31.45-47",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 31,
+            "startVerse": 45,
+            "endChapter": 31,
+            "endVerse": 47
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.31.48-50",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 31,
+            "startVerse": 48,
+            "endChapter": 31,
+            "endVerse": 50
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.31.51-53",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 31,
+            "startVerse": 51,
+            "endChapter": 31,
+            "endVerse": 53
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.31.54-55",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 31,
+            "startVerse": 54,
+            "endChapter": 31,
+            "endVerse": 55
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "GEN.32",
+      "number": 32,
+      "segments": [
+        {
+          "key": "GEN.32.1-2",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 32,
+            "startVerse": 1,
+            "endChapter": 32,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.32.3-5",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 32,
+            "startVerse": 3,
+            "endChapter": 32,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.32.6-8",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 32,
+            "startVerse": 6,
+            "endChapter": 32,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.32.9-10",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 32,
+            "startVerse": 9,
+            "endChapter": 32,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.32.11-12",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 32,
+            "startVerse": 11,
+            "endChapter": 32,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.32.13-16",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 32,
+            "startVerse": 13,
+            "endChapter": 32,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.32.17-18",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 32,
+            "startVerse": 17,
+            "endChapter": 32,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.32.19-21",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 32,
+            "startVerse": 19,
+            "endChapter": 32,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.32.22-23",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 32,
+            "startVerse": 22,
+            "endChapter": 32,
+            "endVerse": 23
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.32.24-26",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 32,
+            "startVerse": 24,
+            "endChapter": 32,
+            "endVerse": 26
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.32.27-28",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 32,
+            "startVerse": 27,
+            "endChapter": 32,
+            "endVerse": 28
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.32.29-30",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 32,
+            "startVerse": 29,
+            "endChapter": 32,
+            "endVerse": 30
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.32.31-32",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 32,
+            "startVerse": 31,
+            "endChapter": 32,
+            "endVerse": 32
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "GEN.33",
+      "number": 33,
+      "segments": [
+        {
+          "key": "GEN.33.1-3",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 33,
+            "startVerse": 1,
+            "endChapter": 33,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.33.4-5",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 33,
+            "startVerse": 4,
+            "endChapter": 33,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.33.6-8",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 33,
+            "startVerse": 6,
+            "endChapter": 33,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.33.9-11",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 33,
+            "startVerse": 9,
+            "endChapter": 33,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.33.12-14",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 33,
+            "startVerse": 12,
+            "endChapter": 33,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.33.15-17",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 33,
+            "startVerse": 15,
+            "endChapter": 33,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.33.18-20",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 33,
+            "startVerse": 18,
+            "endChapter": 33,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "GEN.34",
+      "number": 34,
+      "segments": [
+        {
+          "key": "GEN.34.1-3",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 34,
+            "startVerse": 1,
+            "endChapter": 34,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.34.4-5",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 34,
+            "startVerse": 4,
+            "endChapter": 34,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.34.6-7",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 34,
+            "startVerse": 6,
+            "endChapter": 34,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.34.8-10",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 34,
+            "startVerse": 8,
+            "endChapter": 34,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.34.11-12",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 34,
+            "startVerse": 11,
+            "endChapter": 34,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.34.13-13",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 34,
+            "startVerse": 13,
+            "endChapter": 34,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.34.14-17",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 34,
+            "startVerse": 14,
+            "endChapter": 34,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.34.18-19",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 34,
+            "startVerse": 18,
+            "endChapter": 34,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.34.20-21",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 34,
+            "startVerse": 20,
+            "endChapter": 34,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.34.22-23",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 34,
+            "startVerse": 22,
+            "endChapter": 34,
+            "endVerse": 23
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.34.24-26",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 34,
+            "startVerse": 24,
+            "endChapter": 34,
+            "endVerse": 26
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.34.27-29",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 34,
+            "startVerse": 27,
+            "endChapter": 34,
+            "endVerse": 29
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.34.30-31",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 34,
+            "startVerse": 30,
+            "endChapter": 34,
+            "endVerse": 31
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "GEN.35",
+      "number": 35,
+      "segments": [
+        {
+          "key": "GEN.35.1-3",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 35,
+            "startVerse": 1,
+            "endChapter": 35,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.35.4-5",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 35,
+            "startVerse": 4,
+            "endChapter": 35,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.35.6-8",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 35,
+            "startVerse": 6,
+            "endChapter": 35,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.35.9-10",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 35,
+            "startVerse": 9,
+            "endChapter": 35,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.35.11-13",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 35,
+            "startVerse": 11,
+            "endChapter": 35,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.35.14-15",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 35,
+            "startVerse": 14,
+            "endChapter": 35,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.35.16-20",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 35,
+            "startVerse": 16,
+            "endChapter": 35,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.35.21-22",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 35,
+            "startVerse": 21,
+            "endChapter": 35,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.35.23-25",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 35,
+            "startVerse": 23,
+            "endChapter": 35,
+            "endVerse": 25
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.35.26-26",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 35,
+            "startVerse": 26,
+            "endChapter": 35,
+            "endVerse": 26
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.35.27-27",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 35,
+            "startVerse": 27,
+            "endChapter": 35,
+            "endVerse": 27
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.35.28-29",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 35,
+            "startVerse": 28,
+            "endChapter": 35,
+            "endVerse": 29
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "GEN.36",
+      "number": 36,
+      "segments": [
+        {
+          "key": "GEN.36.1-3",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 36,
+            "startVerse": 1,
+            "endChapter": 36,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.36.4-5",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 36,
+            "startVerse": 4,
+            "endChapter": 36,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.36.6-8",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 36,
+            "startVerse": 6,
+            "endChapter": 36,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.36.9-12",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 36,
+            "startVerse": 9,
+            "endChapter": 36,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.36.13-14",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 36,
+            "startVerse": 13,
+            "endChapter": 36,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.36.15-16",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 36,
+            "startVerse": 15,
+            "endChapter": 36,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.36.17-19",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 36,
+            "startVerse": 17,
+            "endChapter": 36,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.36.20-22",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 36,
+            "startVerse": 20,
+            "endChapter": 36,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.36.23-24",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 36,
+            "startVerse": 23,
+            "endChapter": 36,
+            "endVerse": 24
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.36.25-28",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 36,
+            "startVerse": 25,
+            "endChapter": 36,
+            "endVerse": 28
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.36.29-30",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 36,
+            "startVerse": 29,
+            "endChapter": 36,
+            "endVerse": 30
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.36.31-33",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 36,
+            "startVerse": 31,
+            "endChapter": 36,
+            "endVerse": 33
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.36.34-36",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 36,
+            "startVerse": 34,
+            "endChapter": 36,
+            "endVerse": 36
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.36.37-39",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 36,
+            "startVerse": 37,
+            "endChapter": 36,
+            "endVerse": 39
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.36.40-43",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 36,
+            "startVerse": 40,
+            "endChapter": 36,
+            "endVerse": 43
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "GEN.37",
+      "number": 37,
+      "segments": [
+        {
+          "key": "GEN.37.1-2",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 37,
+            "startVerse": 1,
+            "endChapter": 37,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.37.3-4",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 37,
+            "startVerse": 3,
+            "endChapter": 37,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.37.5-6",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 37,
+            "startVerse": 5,
+            "endChapter": 37,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.37.7-8",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 37,
+            "startVerse": 7,
+            "endChapter": 37,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.37.9-11",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 37,
+            "startVerse": 9,
+            "endChapter": 37,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.37.12-14",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 37,
+            "startVerse": 12,
+            "endChapter": 37,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.37.15-17",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 37,
+            "startVerse": 15,
+            "endChapter": 37,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.37.18-20",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 37,
+            "startVerse": 18,
+            "endChapter": 37,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.37.21-22",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 37,
+            "startVerse": 21,
+            "endChapter": 37,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.37.23-24",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 37,
+            "startVerse": 23,
+            "endChapter": 37,
+            "endVerse": 24
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.37.25-26",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 37,
+            "startVerse": 25,
+            "endChapter": 37,
+            "endVerse": 26
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.37.27-28",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 37,
+            "startVerse": 27,
+            "endChapter": 37,
+            "endVerse": 28
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.37.29-30",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 37,
+            "startVerse": 29,
+            "endChapter": 37,
+            "endVerse": 30
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.37.31-33",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 37,
+            "startVerse": 31,
+            "endChapter": 37,
+            "endVerse": 33
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.37.34-36",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 37,
+            "startVerse": 34,
+            "endChapter": 37,
+            "endVerse": 36
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "GEN.38",
+      "number": 38,
+      "segments": [
+        {
+          "key": "GEN.38.1-2",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 38,
+            "startVerse": 1,
+            "endChapter": 38,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.38.3-5",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 38,
+            "startVerse": 3,
+            "endChapter": 38,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.38.6-7",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 38,
+            "startVerse": 6,
+            "endChapter": 38,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.38.8-10",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 38,
+            "startVerse": 8,
+            "endChapter": 38,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.38.11-11",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 38,
+            "startVerse": 11,
+            "endChapter": 38,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.38.12-14",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 38,
+            "startVerse": 12,
+            "endChapter": 38,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.38.15-16",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 38,
+            "startVerse": 15,
+            "endChapter": 38,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.38.17-18",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 38,
+            "startVerse": 17,
+            "endChapter": 38,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.38.19-20",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 38,
+            "startVerse": 19,
+            "endChapter": 38,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.38.21-23",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 38,
+            "startVerse": 21,
+            "endChapter": 38,
+            "endVerse": 23
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.38.24-26",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 38,
+            "startVerse": 24,
+            "endChapter": 38,
+            "endVerse": 26
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.38.27-28",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 38,
+            "startVerse": 27,
+            "endChapter": 38,
+            "endVerse": 28
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.38.29-30",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 38,
+            "startVerse": 29,
+            "endChapter": 38,
+            "endVerse": 30
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "GEN.39",
+      "number": 39,
+      "segments": [
+        {
+          "key": "GEN.39.1-2",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 39,
+            "startVerse": 1,
+            "endChapter": 39,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.39.3-4",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 39,
+            "startVerse": 3,
+            "endChapter": 39,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.39.5-6",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 39,
+            "startVerse": 5,
+            "endChapter": 39,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.39.7-9",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 39,
+            "startVerse": 7,
+            "endChapter": 39,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.39.10-12",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 39,
+            "startVerse": 10,
+            "endChapter": 39,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.39.13-15",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 39,
+            "startVerse": 13,
+            "endChapter": 39,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.39.16-18",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 39,
+            "startVerse": 16,
+            "endChapter": 39,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.39.19-20",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 39,
+            "startVerse": 19,
+            "endChapter": 39,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.39.21-23",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 39,
+            "startVerse": 21,
+            "endChapter": 39,
+            "endVerse": 23
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "GEN.40",
+      "number": 40,
+      "segments": [
+        {
+          "key": "GEN.40.1-3",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 40,
+            "startVerse": 1,
+            "endChapter": 40,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.40.4-5",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 40,
+            "startVerse": 4,
+            "endChapter": 40,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.40.6-8",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 40,
+            "startVerse": 6,
+            "endChapter": 40,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.40.9-11",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 40,
+            "startVerse": 9,
+            "endChapter": 40,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.40.12-13",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 40,
+            "startVerse": 12,
+            "endChapter": 40,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.40.14-15",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 40,
+            "startVerse": 14,
+            "endChapter": 40,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.40.16-17",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 40,
+            "startVerse": 16,
+            "endChapter": 40,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.40.18-19",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 40,
+            "startVerse": 18,
+            "endChapter": 40,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.40.20-23",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 40,
+            "startVerse": 20,
+            "endChapter": 40,
+            "endVerse": 23
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "GEN.41",
+      "number": 41,
+      "segments": [
+        {
+          "key": "GEN.41.1-3",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 41,
+            "startVerse": 1,
+            "endChapter": 41,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.41.4-6",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 41,
+            "startVerse": 4,
+            "endChapter": 41,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.41.7-8",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 41,
+            "startVerse": 7,
+            "endChapter": 41,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.41.9-11",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 41,
+            "startVerse": 9,
+            "endChapter": 41,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.41.12-13",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 41,
+            "startVerse": 12,
+            "endChapter": 41,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.41.14-16",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 41,
+            "startVerse": 14,
+            "endChapter": 41,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.41.17-18",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 41,
+            "startVerse": 17,
+            "endChapter": 41,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.41.19-21",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 41,
+            "startVerse": 19,
+            "endChapter": 41,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.41.22-24",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 41,
+            "startVerse": 22,
+            "endChapter": 41,
+            "endVerse": 24
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.41.25-26",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 41,
+            "startVerse": 25,
+            "endChapter": 41,
+            "endVerse": 26
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.41.27-29",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 41,
+            "startVerse": 27,
+            "endChapter": 41,
+            "endVerse": 29
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.41.30-32",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 41,
+            "startVerse": 30,
+            "endChapter": 41,
+            "endVerse": 32
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.41.33-34",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 41,
+            "startVerse": 33,
+            "endChapter": 41,
+            "endVerse": 34
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.41.35-36",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 41,
+            "startVerse": 35,
+            "endChapter": 41,
+            "endVerse": 36
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.41.37-38",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 41,
+            "startVerse": 37,
+            "endChapter": 41,
+            "endVerse": 38
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.41.39-41",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 41,
+            "startVerse": 39,
+            "endChapter": 41,
+            "endVerse": 41
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.41.42-43",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 41,
+            "startVerse": 42,
+            "endChapter": 41,
+            "endVerse": 43
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.41.44-45",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 41,
+            "startVerse": 44,
+            "endChapter": 41,
+            "endVerse": 45
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.41.46-47",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 41,
+            "startVerse": 46,
+            "endChapter": 41,
+            "endVerse": 47
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.41.48-49",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 41,
+            "startVerse": 48,
+            "endChapter": 41,
+            "endVerse": 49
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.41.50-52",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 41,
+            "startVerse": 50,
+            "endChapter": 41,
+            "endVerse": 52
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.41.53-54",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 41,
+            "startVerse": 53,
+            "endChapter": 41,
+            "endVerse": 54
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.41.55-57",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 41,
+            "startVerse": 55,
+            "endChapter": 41,
+            "endVerse": 57
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "GEN.42",
+      "number": 42,
+      "segments": [
+        {
+          "key": "GEN.42.1-4",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 42,
+            "startVerse": 1,
+            "endChapter": 42,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.42.5-6",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 42,
+            "startVerse": 5,
+            "endChapter": 42,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.42.7-8",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 42,
+            "startVerse": 7,
+            "endChapter": 42,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.42.9-11",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 42,
+            "startVerse": 9,
+            "endChapter": 42,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.42.12-13",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 42,
+            "startVerse": 12,
+            "endChapter": 42,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.42.14-17",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 42,
+            "startVerse": 14,
+            "endChapter": 42,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.42.18-20",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 42,
+            "startVerse": 18,
+            "endChapter": 42,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.42.21-22",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 42,
+            "startVerse": 21,
+            "endChapter": 42,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.42.23-24",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 42,
+            "startVerse": 23,
+            "endChapter": 42,
+            "endVerse": 24
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.42.25-25",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 42,
+            "startVerse": 25,
+            "endChapter": 42,
+            "endVerse": 25
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.42.26-28",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 42,
+            "startVerse": 26,
+            "endChapter": 42,
+            "endVerse": 28
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.42.29-32",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 42,
+            "startVerse": 29,
+            "endChapter": 42,
+            "endVerse": 32
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.42.33-34",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 42,
+            "startVerse": 33,
+            "endChapter": 42,
+            "endVerse": 34
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.42.35-36",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 42,
+            "startVerse": 35,
+            "endChapter": 42,
+            "endVerse": 36
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.42.37-38",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 42,
+            "startVerse": 37,
+            "endChapter": 42,
+            "endVerse": 38
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "GEN.43",
+      "number": 43,
+      "segments": [
+        {
+          "key": "GEN.43.1-2",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 43,
+            "startVerse": 1,
+            "endChapter": 43,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.43.3-5",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 43,
+            "startVerse": 3,
+            "endChapter": 43,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.43.6-7",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 43,
+            "startVerse": 6,
+            "endChapter": 43,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.43.8-10",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 43,
+            "startVerse": 8,
+            "endChapter": 43,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.43.11-12",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 43,
+            "startVerse": 11,
+            "endChapter": 43,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.43.13-15",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 43,
+            "startVerse": 13,
+            "endChapter": 43,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.43.16-17",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 43,
+            "startVerse": 16,
+            "endChapter": 43,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.43.18-20",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 43,
+            "startVerse": 18,
+            "endChapter": 43,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.43.21-23",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 43,
+            "startVerse": 21,
+            "endChapter": 43,
+            "endVerse": 23
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.43.24-25",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 43,
+            "startVerse": 24,
+            "endChapter": 43,
+            "endVerse": 25
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.43.26-27",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 43,
+            "startVerse": 26,
+            "endChapter": 43,
+            "endVerse": 27
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.43.28-29",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 43,
+            "startVerse": 28,
+            "endChapter": 43,
+            "endVerse": 29
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.43.30-31",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 43,
+            "startVerse": 30,
+            "endChapter": 43,
+            "endVerse": 31
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.43.32-34",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 43,
+            "startVerse": 32,
+            "endChapter": 43,
+            "endVerse": 34
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "GEN.44",
+      "number": 44,
+      "segments": [
+        {
+          "key": "GEN.44.1-2",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 44,
+            "startVerse": 1,
+            "endChapter": 44,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.44.3-5",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 44,
+            "startVerse": 3,
+            "endChapter": 44,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.44.6-7",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 44,
+            "startVerse": 6,
+            "endChapter": 44,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.44.8-10",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 44,
+            "startVerse": 8,
+            "endChapter": 44,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.44.11-13",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 44,
+            "startVerse": 11,
+            "endChapter": 44,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.44.14-15",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 44,
+            "startVerse": 14,
+            "endChapter": 44,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.44.16-17",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 44,
+            "startVerse": 16,
+            "endChapter": 44,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.44.18-19",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 44,
+            "startVerse": 18,
+            "endChapter": 44,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.44.20-22",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 44,
+            "startVerse": 20,
+            "endChapter": 44,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.44.23-26",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 44,
+            "startVerse": 23,
+            "endChapter": 44,
+            "endVerse": 26
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.44.27-29",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 44,
+            "startVerse": 27,
+            "endChapter": 44,
+            "endVerse": 29
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.44.30-32",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 44,
+            "startVerse": 30,
+            "endChapter": 44,
+            "endVerse": 32
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.44.33-34",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 44,
+            "startVerse": 33,
+            "endChapter": 44,
+            "endVerse": 34
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "GEN.45",
+      "number": 45,
+      "segments": [
+        {
+          "key": "GEN.45.1-3",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 45,
+            "startVerse": 1,
+            "endChapter": 45,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.45.4-6",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 45,
+            "startVerse": 4,
+            "endChapter": 45,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.45.7-8",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 45,
+            "startVerse": 7,
+            "endChapter": 45,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.45.9-11",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 45,
+            "startVerse": 9,
+            "endChapter": 45,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.45.12-13",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 45,
+            "startVerse": 12,
+            "endChapter": 45,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.45.14-15",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 45,
+            "startVerse": 14,
+            "endChapter": 45,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.45.16-18",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 45,
+            "startVerse": 16,
+            "endChapter": 45,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.45.19-20",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 45,
+            "startVerse": 19,
+            "endChapter": 45,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.45.21-23",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 45,
+            "startVerse": 21,
+            "endChapter": 45,
+            "endVerse": 23
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.45.24-24",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 45,
+            "startVerse": 24,
+            "endChapter": 45,
+            "endVerse": 24
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.45.25-26",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 45,
+            "startVerse": 25,
+            "endChapter": 45,
+            "endVerse": 26
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.45.27-28",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 45,
+            "startVerse": 27,
+            "endChapter": 45,
+            "endVerse": 28
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "GEN.46",
+      "number": 46,
+      "segments": [
+        {
+          "key": "GEN.46.1-4",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 46,
+            "startVerse": 1,
+            "endChapter": 46,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.46.5-6",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 46,
+            "startVerse": 5,
+            "endChapter": 46,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.46.7-7",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 46,
+            "startVerse": 7,
+            "endChapter": 46,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.46.8-11",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 46,
+            "startVerse": 8,
+            "endChapter": 46,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.46.12-15",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 46,
+            "startVerse": 12,
+            "endChapter": 46,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.46.16-18",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 46,
+            "startVerse": 16,
+            "endChapter": 46,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.46.19-22",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 46,
+            "startVerse": 19,
+            "endChapter": 46,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.46.23-25",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 46,
+            "startVerse": 23,
+            "endChapter": 46,
+            "endVerse": 25
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.46.26-27",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 46,
+            "startVerse": 26,
+            "endChapter": 46,
+            "endVerse": 27
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.46.28-30",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 46,
+            "startVerse": 28,
+            "endChapter": 46,
+            "endVerse": 30
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.46.31-32",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 46,
+            "startVerse": 31,
+            "endChapter": 46,
+            "endVerse": 32
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.46.33-34",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 46,
+            "startVerse": 33,
+            "endChapter": 46,
+            "endVerse": 34
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "GEN.47",
+      "number": 47,
+      "segments": [
+        {
+          "key": "GEN.47.1-2",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 47,
+            "startVerse": 1,
+            "endChapter": 47,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.47.3-4",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 47,
+            "startVerse": 3,
+            "endChapter": 47,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.47.5-6",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 47,
+            "startVerse": 5,
+            "endChapter": 47,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.47.7-10",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 47,
+            "startVerse": 7,
+            "endChapter": 47,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.47.11-12",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 47,
+            "startVerse": 11,
+            "endChapter": 47,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.47.13-14",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 47,
+            "startVerse": 13,
+            "endChapter": 47,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.47.15-17",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 47,
+            "startVerse": 15,
+            "endChapter": 47,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.47.18-19",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 47,
+            "startVerse": 18,
+            "endChapter": 47,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.47.20-22",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 47,
+            "startVerse": 20,
+            "endChapter": 47,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.47.23-24",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 47,
+            "startVerse": 23,
+            "endChapter": 47,
+            "endVerse": 24
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.47.25-26",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 47,
+            "startVerse": 25,
+            "endChapter": 47,
+            "endVerse": 26
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.47.27-28",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 47,
+            "startVerse": 27,
+            "endChapter": 47,
+            "endVerse": 28
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.47.29-31",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 47,
+            "startVerse": 29,
+            "endChapter": 47,
+            "endVerse": 31
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "GEN.48",
+      "number": 48,
+      "segments": [
+        {
+          "key": "GEN.48.1-2",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 48,
+            "startVerse": 1,
+            "endChapter": 48,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.48.3-4",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 48,
+            "startVerse": 3,
+            "endChapter": 48,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.48.5-7",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 48,
+            "startVerse": 5,
+            "endChapter": 48,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.48.8-10",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 48,
+            "startVerse": 8,
+            "endChapter": 48,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.48.11-13",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 48,
+            "startVerse": 11,
+            "endChapter": 48,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.48.14-16",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 48,
+            "startVerse": 14,
+            "endChapter": 48,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.48.17-18",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 48,
+            "startVerse": 17,
+            "endChapter": 48,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.48.19-20",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 48,
+            "startVerse": 19,
+            "endChapter": 48,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.48.21-22",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 48,
+            "startVerse": 21,
+            "endChapter": 48,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "GEN.49",
+      "number": 49,
+      "segments": [
+        {
+          "key": "GEN.49.1-2",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 49,
+            "startVerse": 1,
+            "endChapter": 49,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.49.3-4",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 49,
+            "startVerse": 3,
+            "endChapter": 49,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.49.5-6",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 49,
+            "startVerse": 5,
+            "endChapter": 49,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.49.7-7",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 49,
+            "startVerse": 7,
+            "endChapter": 49,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.49.8-8",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 49,
+            "startVerse": 8,
+            "endChapter": 49,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.49.9-9",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 49,
+            "startVerse": 9,
+            "endChapter": 49,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.49.10-10",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 49,
+            "startVerse": 10,
+            "endChapter": 49,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.49.11-12",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 49,
+            "startVerse": 11,
+            "endChapter": 49,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.49.13-13",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 49,
+            "startVerse": 13,
+            "endChapter": 49,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.49.14-15",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 49,
+            "startVerse": 14,
+            "endChapter": 49,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.49.16-18",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 49,
+            "startVerse": 16,
+            "endChapter": 49,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.49.19-21",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 49,
+            "startVerse": 19,
+            "endChapter": 49,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.49.22-23",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 49,
+            "startVerse": 22,
+            "endChapter": 49,
+            "endVerse": 23
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.49.24-24",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 49,
+            "startVerse": 24,
+            "endChapter": 49,
+            "endVerse": 24
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.49.25-25",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 49,
+            "startVerse": 25,
+            "endChapter": 49,
+            "endVerse": 25
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.49.26-26",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 49,
+            "startVerse": 26,
+            "endChapter": 49,
+            "endVerse": 26
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.49.27-27",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 49,
+            "startVerse": 27,
+            "endChapter": 49,
+            "endVerse": 27
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.49.28-28",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 49,
+            "startVerse": 28,
+            "endChapter": 49,
+            "endVerse": 28
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.49.29-30",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 49,
+            "startVerse": 29,
+            "endChapter": 49,
+            "endVerse": 30
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.49.31-33",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 49,
+            "startVerse": 31,
+            "endChapter": 49,
+            "endVerse": 33
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "GEN.50",
+      "number": 50,
+      "segments": [
+        {
+          "key": "GEN.50.1-3",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 50,
+            "startVerse": 1,
+            "endChapter": 50,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.50.4-6",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 50,
+            "startVerse": 4,
+            "endChapter": 50,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.50.7-9",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 50,
+            "startVerse": 7,
+            "endChapter": 50,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.50.10-11",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 50,
+            "startVerse": 10,
+            "endChapter": 50,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.50.12-14",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 50,
+            "startVerse": 12,
+            "endChapter": 50,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.50.15-17",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 50,
+            "startVerse": 15,
+            "endChapter": 50,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.50.18-21",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 50,
+            "startVerse": 18,
+            "endChapter": 50,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.50.22-23",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 50,
+            "startVerse": 22,
+            "endChapter": 50,
+            "endVerse": 23
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "GEN.50.24-26",
+          "reference": {
+            "book": "GEN",
+            "startChapter": 50,
+            "startVerse": 24,
+            "endChapter": 50,
+            "endVerse": 26
+          },
+          "thumbnail": null
+        }
+      ]
+    }
+  ]
+}

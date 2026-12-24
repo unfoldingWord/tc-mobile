@@ -1,0 +1,5056 @@
+{
+  "format": "tc-mobile-template",
+  "formatVersion": 0,
+  "id": "bible-passages:JOB",
+  "version": "0.1.0",
+  "kind": "bible-book",
+  "bookCode": "JOB",
+  "title": { "en": "Job" },
+  "titleLanguages": ["en"],
+  "dataLicence": "CC-BY-SA-4.0",
+  "recordingLicence": "CC-BY-SA-4.0",
+  "attribution": "Berean Standard Bible (BSB), section headings, public domain; unfoldingWord versification, CC BY-SA 4.0. Original work available at https://door43.org/; unfoldingWord chunk divisions, CC BY-SA 4.0. Original work available at https://door43.org/",
+  "source": {
+    "url": "https://github.com/unfoldingWord/bible-passages",
+    "revision": "v0.1.0"
+  },
+  "chapters": [
+    {
+      "key": "JOB.1",
+      "number": 1,
+      "segments": [
+        {
+          "key": "JOB.1.1-3",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 1,
+            "startVerse": 1,
+            "endChapter": 1,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.1.4-5",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 1,
+            "startVerse": 4,
+            "endChapter": 1,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.1.6-8",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 1,
+            "startVerse": 6,
+            "endChapter": 1,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.1.9-12",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 1,
+            "startVerse": 9,
+            "endChapter": 1,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.1.13-15",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 1,
+            "startVerse": 13,
+            "endChapter": 1,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.1.16-17",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 1,
+            "startVerse": 16,
+            "endChapter": 1,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.1.18-19",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 1,
+            "startVerse": 18,
+            "endChapter": 1,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.1.20-22",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 1,
+            "startVerse": 20,
+            "endChapter": 1,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "JOB.2",
+      "number": 2,
+      "segments": [
+        {
+          "key": "JOB.2.1-2",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 2,
+            "startVerse": 1,
+            "endChapter": 2,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.2.3-3",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 2,
+            "startVerse": 3,
+            "endChapter": 2,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.2.4-6",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 2,
+            "startVerse": 4,
+            "endChapter": 2,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.2.7-8",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 2,
+            "startVerse": 7,
+            "endChapter": 2,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.2.9-10",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 2,
+            "startVerse": 9,
+            "endChapter": 2,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.2.11-11",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 2,
+            "startVerse": 11,
+            "endChapter": 2,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.2.12-13",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 2,
+            "startVerse": 12,
+            "endChapter": 2,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "JOB.3",
+      "number": 3,
+      "segments": [
+        {
+          "key": "JOB.3.1-3",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 3,
+            "startVerse": 1,
+            "endChapter": 3,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.3.4-5",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 3,
+            "startVerse": 4,
+            "endChapter": 3,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.3.6-7",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 3,
+            "startVerse": 6,
+            "endChapter": 3,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.3.8-10",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 3,
+            "startVerse": 8,
+            "endChapter": 3,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.3.11-12",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 3,
+            "startVerse": 11,
+            "endChapter": 3,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.3.13-14",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 3,
+            "startVerse": 13,
+            "endChapter": 3,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.3.15-16",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 3,
+            "startVerse": 15,
+            "endChapter": 3,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.3.17-19",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 3,
+            "startVerse": 17,
+            "endChapter": 3,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.3.20-22",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 3,
+            "startVerse": 20,
+            "endChapter": 3,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.3.23-24",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 3,
+            "startVerse": 23,
+            "endChapter": 3,
+            "endVerse": 24
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.3.25-26",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 3,
+            "startVerse": 25,
+            "endChapter": 3,
+            "endVerse": 26
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "JOB.4",
+      "number": 4,
+      "segments": [
+        {
+          "key": "JOB.4.1-3",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 4,
+            "startVerse": 1,
+            "endChapter": 4,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.4.4-6",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 4,
+            "startVerse": 4,
+            "endChapter": 4,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.4.7-9",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 4,
+            "startVerse": 7,
+            "endChapter": 4,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.4.10-11",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 4,
+            "startVerse": 10,
+            "endChapter": 4,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.4.12-13",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 4,
+            "startVerse": 12,
+            "endChapter": 4,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.4.14-15",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 4,
+            "startVerse": 14,
+            "endChapter": 4,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.4.16-17",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 4,
+            "startVerse": 16,
+            "endChapter": 4,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.4.18-19",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 4,
+            "startVerse": 18,
+            "endChapter": 4,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.4.20-21",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 4,
+            "startVerse": 20,
+            "endChapter": 4,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "JOB.5",
+      "number": 5,
+      "segments": [
+        {
+          "key": "JOB.5.1-3",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 5,
+            "startVerse": 1,
+            "endChapter": 5,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.5.4-5",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 5,
+            "startVerse": 4,
+            "endChapter": 5,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.5.6-7",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 5,
+            "startVerse": 6,
+            "endChapter": 5,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.5.8-10",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 5,
+            "startVerse": 8,
+            "endChapter": 5,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.5.11-13",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 5,
+            "startVerse": 11,
+            "endChapter": 5,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.5.14-16",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 5,
+            "startVerse": 14,
+            "endChapter": 5,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.5.17-19",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 5,
+            "startVerse": 17,
+            "endChapter": 5,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.5.20-22",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 5,
+            "startVerse": 20,
+            "endChapter": 5,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.5.23-25",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 5,
+            "startVerse": 23,
+            "endChapter": 5,
+            "endVerse": 25
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.5.26-27",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 5,
+            "startVerse": 26,
+            "endChapter": 5,
+            "endVerse": 27
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "JOB.6",
+      "number": 6,
+      "segments": [
+        {
+          "key": "JOB.6.1-3",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 6,
+            "startVerse": 1,
+            "endChapter": 6,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.6.4-6",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 6,
+            "startVerse": 4,
+            "endChapter": 6,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.6.7-9",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 6,
+            "startVerse": 7,
+            "endChapter": 6,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.6.10-11",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 6,
+            "startVerse": 10,
+            "endChapter": 6,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.6.12-13",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 6,
+            "startVerse": 12,
+            "endChapter": 6,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.6.14-17",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 6,
+            "startVerse": 14,
+            "endChapter": 6,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.6.18-20",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 6,
+            "startVerse": 18,
+            "endChapter": 6,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.6.21-23",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 6,
+            "startVerse": 21,
+            "endChapter": 6,
+            "endVerse": 23
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.6.24-25",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 6,
+            "startVerse": 24,
+            "endChapter": 6,
+            "endVerse": 25
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.6.26-27",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 6,
+            "startVerse": 26,
+            "endChapter": 6,
+            "endVerse": 27
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.6.28-30",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 6,
+            "startVerse": 28,
+            "endChapter": 6,
+            "endVerse": 30
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "JOB.7",
+      "number": 7,
+      "segments": [
+        {
+          "key": "JOB.7.1-3",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 7,
+            "startVerse": 1,
+            "endChapter": 7,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.7.4-5",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 7,
+            "startVerse": 4,
+            "endChapter": 7,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.7.6-7",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 7,
+            "startVerse": 6,
+            "endChapter": 7,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.7.8-10",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 7,
+            "startVerse": 8,
+            "endChapter": 7,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.7.11-12",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 7,
+            "startVerse": 11,
+            "endChapter": 7,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.7.13-15",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 7,
+            "startVerse": 13,
+            "endChapter": 7,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.7.16-18",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 7,
+            "startVerse": 16,
+            "endChapter": 7,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.7.19-20",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 7,
+            "startVerse": 19,
+            "endChapter": 7,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.7.21-21",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 7,
+            "startVerse": 21,
+            "endChapter": 7,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "JOB.8",
+      "number": 8,
+      "segments": [
+        {
+          "key": "JOB.8.1-3",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 8,
+            "startVerse": 1,
+            "endChapter": 8,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.8.4-5",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 8,
+            "startVerse": 4,
+            "endChapter": 8,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.8.6-7",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 8,
+            "startVerse": 6,
+            "endChapter": 8,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.8.8-10",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 8,
+            "startVerse": 8,
+            "endChapter": 8,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.8.11-12",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 8,
+            "startVerse": 11,
+            "endChapter": 8,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.8.13-15",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 8,
+            "startVerse": 13,
+            "endChapter": 8,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.8.16-18",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 8,
+            "startVerse": 16,
+            "endChapter": 8,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.8.19-20",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 8,
+            "startVerse": 19,
+            "endChapter": 8,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.8.21-22",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 8,
+            "startVerse": 21,
+            "endChapter": 8,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "JOB.9",
+      "number": 9,
+      "segments": [
+        {
+          "key": "JOB.9.1-3",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 9,
+            "startVerse": 1,
+            "endChapter": 9,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.9.4-6",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 9,
+            "startVerse": 4,
+            "endChapter": 9,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.9.7-9",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 9,
+            "startVerse": 7,
+            "endChapter": 9,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.9.10-12",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 9,
+            "startVerse": 10,
+            "endChapter": 9,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.9.13-15",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 9,
+            "startVerse": 13,
+            "endChapter": 9,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.9.16-18",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 9,
+            "startVerse": 16,
+            "endChapter": 9,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.9.19-20",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 9,
+            "startVerse": 19,
+            "endChapter": 9,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.9.21-24",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 9,
+            "startVerse": 21,
+            "endChapter": 9,
+            "endVerse": 24
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.9.25-26",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 9,
+            "startVerse": 25,
+            "endChapter": 9,
+            "endVerse": 26
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.9.27-29",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 9,
+            "startVerse": 27,
+            "endChapter": 9,
+            "endVerse": 29
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.9.30-31",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 9,
+            "startVerse": 30,
+            "endChapter": 9,
+            "endVerse": 31
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.9.32-33",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 9,
+            "startVerse": 32,
+            "endChapter": 9,
+            "endVerse": 33
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.9.34-35",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 9,
+            "startVerse": 34,
+            "endChapter": 9,
+            "endVerse": 35
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "JOB.10",
+      "number": 10,
+      "segments": [
+        {
+          "key": "JOB.10.1-3",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 10,
+            "startVerse": 1,
+            "endChapter": 10,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.10.4-7",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 10,
+            "startVerse": 4,
+            "endChapter": 10,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.10.8-9",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 10,
+            "startVerse": 8,
+            "endChapter": 10,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.10.10-11",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 10,
+            "startVerse": 10,
+            "endChapter": 10,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.10.12-14",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 10,
+            "startVerse": 12,
+            "endChapter": 10,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.10.15-16",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 10,
+            "startVerse": 15,
+            "endChapter": 10,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.10.17-17",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 10,
+            "startVerse": 17,
+            "endChapter": 10,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.10.18-19",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 10,
+            "startVerse": 18,
+            "endChapter": 10,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.10.20-22",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 10,
+            "startVerse": 20,
+            "endChapter": 10,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "JOB.11",
+      "number": 11,
+      "segments": [
+        {
+          "key": "JOB.11.1-3",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 11,
+            "startVerse": 1,
+            "endChapter": 11,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.11.4-6",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 11,
+            "startVerse": 4,
+            "endChapter": 11,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.11.7-9",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 11,
+            "startVerse": 7,
+            "endChapter": 11,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.11.10-12",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 11,
+            "startVerse": 10,
+            "endChapter": 11,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.11.13-14",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 11,
+            "startVerse": 13,
+            "endChapter": 11,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.11.15-17",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 11,
+            "startVerse": 15,
+            "endChapter": 11,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.11.18-19",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 11,
+            "startVerse": 18,
+            "endChapter": 11,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.11.20-20",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 11,
+            "startVerse": 20,
+            "endChapter": 11,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "JOB.12",
+      "number": 12,
+      "segments": [
+        {
+          "key": "JOB.12.1-3",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 12,
+            "startVerse": 1,
+            "endChapter": 12,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.12.4-6",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 12,
+            "startVerse": 4,
+            "endChapter": 12,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.12.7-8",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 12,
+            "startVerse": 7,
+            "endChapter": 12,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.12.9-10",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 12,
+            "startVerse": 9,
+            "endChapter": 12,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.12.11-12",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 12,
+            "startVerse": 11,
+            "endChapter": 12,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.12.13-15",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 12,
+            "startVerse": 13,
+            "endChapter": 12,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.12.16-18",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 12,
+            "startVerse": 16,
+            "endChapter": 12,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.12.19-21",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 12,
+            "startVerse": 19,
+            "endChapter": 12,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.12.22-23",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 12,
+            "startVerse": 22,
+            "endChapter": 12,
+            "endVerse": 23
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.12.24-25",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 12,
+            "startVerse": 24,
+            "endChapter": 12,
+            "endVerse": 25
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "JOB.13",
+      "number": 13,
+      "segments": [
+        {
+          "key": "JOB.13.1-2",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 13,
+            "startVerse": 1,
+            "endChapter": 13,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.13.3-5",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 13,
+            "startVerse": 3,
+            "endChapter": 13,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.13.6-8",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 13,
+            "startVerse": 6,
+            "endChapter": 13,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.13.9-10",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 13,
+            "startVerse": 9,
+            "endChapter": 13,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.13.11-12",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 13,
+            "startVerse": 11,
+            "endChapter": 13,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.13.13-15",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 13,
+            "startVerse": 13,
+            "endChapter": 13,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.13.16-17",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 13,
+            "startVerse": 16,
+            "endChapter": 13,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.13.18-19",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 13,
+            "startVerse": 18,
+            "endChapter": 13,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.13.20-22",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 13,
+            "startVerse": 20,
+            "endChapter": 13,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.13.23-25",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 13,
+            "startVerse": 23,
+            "endChapter": 13,
+            "endVerse": 25
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.13.26-28",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 13,
+            "startVerse": 26,
+            "endChapter": 13,
+            "endVerse": 28
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "JOB.14",
+      "number": 14,
+      "segments": [
+        {
+          "key": "JOB.14.1-3",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 14,
+            "startVerse": 1,
+            "endChapter": 14,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.14.4-6",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 14,
+            "startVerse": 4,
+            "endChapter": 14,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.14.7-9",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 14,
+            "startVerse": 7,
+            "endChapter": 14,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.14.10-12",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 14,
+            "startVerse": 10,
+            "endChapter": 14,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.14.13-14",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 14,
+            "startVerse": 13,
+            "endChapter": 14,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.14.15-17",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 14,
+            "startVerse": 15,
+            "endChapter": 14,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.14.18-19",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 14,
+            "startVerse": 18,
+            "endChapter": 14,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.14.20-22",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 14,
+            "startVerse": 20,
+            "endChapter": 14,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "JOB.15",
+      "number": 15,
+      "segments": [
+        {
+          "key": "JOB.15.1-3",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 15,
+            "startVerse": 1,
+            "endChapter": 15,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.15.4-6",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 15,
+            "startVerse": 4,
+            "endChapter": 15,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.15.7-9",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 15,
+            "startVerse": 7,
+            "endChapter": 15,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.15.10-11",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 15,
+            "startVerse": 10,
+            "endChapter": 15,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.15.12-14",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 15,
+            "startVerse": 12,
+            "endChapter": 15,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.15.15-16",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 15,
+            "startVerse": 15,
+            "endChapter": 15,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.15.17-18",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 15,
+            "startVerse": 17,
+            "endChapter": 15,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.15.19-21",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 15,
+            "startVerse": 19,
+            "endChapter": 15,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.15.22-24",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 15,
+            "startVerse": 22,
+            "endChapter": 15,
+            "endVerse": 24
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.15.25-26",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 15,
+            "startVerse": 25,
+            "endChapter": 15,
+            "endVerse": 26
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.15.27-28",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 15,
+            "startVerse": 27,
+            "endChapter": 15,
+            "endVerse": 28
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.15.29-30",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 15,
+            "startVerse": 29,
+            "endChapter": 15,
+            "endVerse": 30
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.15.31-33",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 15,
+            "startVerse": 31,
+            "endChapter": 15,
+            "endVerse": 33
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.15.34-35",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 15,
+            "startVerse": 34,
+            "endChapter": 15,
+            "endVerse": 35
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "JOB.16",
+      "number": 16,
+      "segments": [
+        {
+          "key": "JOB.16.1-3",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 16,
+            "startVerse": 1,
+            "endChapter": 16,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.16.4-5",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 16,
+            "startVerse": 4,
+            "endChapter": 16,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.16.6-8",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 16,
+            "startVerse": 6,
+            "endChapter": 16,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.16.9-10",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 16,
+            "startVerse": 9,
+            "endChapter": 16,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.16.11-12",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 16,
+            "startVerse": 11,
+            "endChapter": 16,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.16.13-14",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 16,
+            "startVerse": 13,
+            "endChapter": 16,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.16.15-17",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 16,
+            "startVerse": 15,
+            "endChapter": 16,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.16.18-19",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 16,
+            "startVerse": 18,
+            "endChapter": 16,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.16.20-22",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 16,
+            "startVerse": 20,
+            "endChapter": 16,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "JOB.17",
+      "number": 17,
+      "segments": [
+        {
+          "key": "JOB.17.1-3",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 17,
+            "startVerse": 1,
+            "endChapter": 17,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.17.4-5",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 17,
+            "startVerse": 4,
+            "endChapter": 17,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.17.6-8",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 17,
+            "startVerse": 6,
+            "endChapter": 17,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.17.9-10",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 17,
+            "startVerse": 9,
+            "endChapter": 17,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.17.11-12",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 17,
+            "startVerse": 11,
+            "endChapter": 17,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.17.13-16",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 17,
+            "startVerse": 13,
+            "endChapter": 17,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "JOB.18",
+      "number": 18,
+      "segments": [
+        {
+          "key": "JOB.18.1-2",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 18,
+            "startVerse": 1,
+            "endChapter": 18,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.18.3-4",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 18,
+            "startVerse": 3,
+            "endChapter": 18,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.18.5-6",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 18,
+            "startVerse": 5,
+            "endChapter": 18,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.18.7-8",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 18,
+            "startVerse": 7,
+            "endChapter": 18,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.18.9-11",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 18,
+            "startVerse": 9,
+            "endChapter": 18,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.18.12-13",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 18,
+            "startVerse": 12,
+            "endChapter": 18,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.18.14-15",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 18,
+            "startVerse": 14,
+            "endChapter": 18,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.18.16-17",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 18,
+            "startVerse": 16,
+            "endChapter": 18,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.18.18-20",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 18,
+            "startVerse": 18,
+            "endChapter": 18,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.18.21-21",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 18,
+            "startVerse": 21,
+            "endChapter": 18,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "JOB.19",
+      "number": 19,
+      "segments": [
+        {
+          "key": "JOB.19.1-2",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 19,
+            "startVerse": 1,
+            "endChapter": 19,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.19.3-4",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 19,
+            "startVerse": 3,
+            "endChapter": 19,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.19.5-6",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 19,
+            "startVerse": 5,
+            "endChapter": 19,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.19.7-9",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 19,
+            "startVerse": 7,
+            "endChapter": 19,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.19.10-12",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 19,
+            "startVerse": 10,
+            "endChapter": 19,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.19.13-14",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 19,
+            "startVerse": 13,
+            "endChapter": 19,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.19.15-16",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 19,
+            "startVerse": 15,
+            "endChapter": 19,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.19.17-19",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 19,
+            "startVerse": 17,
+            "endChapter": 19,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.19.20-22",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 19,
+            "startVerse": 20,
+            "endChapter": 19,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.19.23-24",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 19,
+            "startVerse": 23,
+            "endChapter": 19,
+            "endVerse": 24
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.19.25-27",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 19,
+            "startVerse": 25,
+            "endChapter": 19,
+            "endVerse": 27
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.19.28-29",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 19,
+            "startVerse": 28,
+            "endChapter": 19,
+            "endVerse": 29
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "JOB.20",
+      "number": 20,
+      "segments": [
+        {
+          "key": "JOB.20.1-3",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 20,
+            "startVerse": 1,
+            "endChapter": 20,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.20.4-5",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 20,
+            "startVerse": 4,
+            "endChapter": 20,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.20.6-7",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 20,
+            "startVerse": 6,
+            "endChapter": 20,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.20.8-9",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 20,
+            "startVerse": 8,
+            "endChapter": 20,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.20.10-11",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 20,
+            "startVerse": 10,
+            "endChapter": 20,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.20.12-14",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 20,
+            "startVerse": 12,
+            "endChapter": 20,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.20.15-16",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 20,
+            "startVerse": 15,
+            "endChapter": 20,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.20.17-19",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 20,
+            "startVerse": 17,
+            "endChapter": 20,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.20.20-22",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 20,
+            "startVerse": 20,
+            "endChapter": 20,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.20.23-25",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 20,
+            "startVerse": 23,
+            "endChapter": 20,
+            "endVerse": 25
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.20.26-27",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 20,
+            "startVerse": 26,
+            "endChapter": 20,
+            "endVerse": 27
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.20.28-29",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 20,
+            "startVerse": 28,
+            "endChapter": 20,
+            "endVerse": 29
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "JOB.21",
+      "number": 21,
+      "segments": [
+        {
+          "key": "JOB.21.1-3",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 21,
+            "startVerse": 1,
+            "endChapter": 21,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.21.4-6",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 21,
+            "startVerse": 4,
+            "endChapter": 21,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.21.7-9",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 21,
+            "startVerse": 7,
+            "endChapter": 21,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.21.10-12",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 21,
+            "startVerse": 10,
+            "endChapter": 21,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.21.13-15",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 21,
+            "startVerse": 13,
+            "endChapter": 21,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.21.16-18",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 21,
+            "startVerse": 16,
+            "endChapter": 21,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.21.19-21",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 21,
+            "startVerse": 19,
+            "endChapter": 21,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.21.22-24",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 21,
+            "startVerse": 22,
+            "endChapter": 21,
+            "endVerse": 24
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.21.25-26",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 21,
+            "startVerse": 25,
+            "endChapter": 21,
+            "endVerse": 26
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.21.27-28",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 21,
+            "startVerse": 27,
+            "endChapter": 21,
+            "endVerse": 28
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.21.29-30",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 21,
+            "startVerse": 29,
+            "endChapter": 21,
+            "endVerse": 30
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.21.31-33",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 21,
+            "startVerse": 31,
+            "endChapter": 21,
+            "endVerse": 33
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.21.34-34",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 21,
+            "startVerse": 34,
+            "endChapter": 21,
+            "endVerse": 34
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "JOB.22",
+      "number": 22,
+      "segments": [
+        {
+          "key": "JOB.22.1-3",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 22,
+            "startVerse": 1,
+            "endChapter": 22,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.22.4-5",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 22,
+            "startVerse": 4,
+            "endChapter": 22,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.22.6-8",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 22,
+            "startVerse": 6,
+            "endChapter": 22,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.22.9-11",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 22,
+            "startVerse": 9,
+            "endChapter": 22,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.22.12-14",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 22,
+            "startVerse": 12,
+            "endChapter": 22,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.22.15-17",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 22,
+            "startVerse": 15,
+            "endChapter": 22,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.22.18-20",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 22,
+            "startVerse": 18,
+            "endChapter": 22,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.22.21-22",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 22,
+            "startVerse": 21,
+            "endChapter": 22,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.22.23-25",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 22,
+            "startVerse": 23,
+            "endChapter": 22,
+            "endVerse": 25
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.22.26-28",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 22,
+            "startVerse": 26,
+            "endChapter": 22,
+            "endVerse": 28
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.22.29-30",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 22,
+            "startVerse": 29,
+            "endChapter": 22,
+            "endVerse": 30
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "JOB.23",
+      "number": 23,
+      "segments": [
+        {
+          "key": "JOB.23.1-2",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 23,
+            "startVerse": 1,
+            "endChapter": 23,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.23.3-5",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 23,
+            "startVerse": 3,
+            "endChapter": 23,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.23.6-7",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 23,
+            "startVerse": 6,
+            "endChapter": 23,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.23.8-9",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 23,
+            "startVerse": 8,
+            "endChapter": 23,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.23.10-12",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 23,
+            "startVerse": 10,
+            "endChapter": 23,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.23.13-14",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 23,
+            "startVerse": 13,
+            "endChapter": 23,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.23.15-17",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 23,
+            "startVerse": 15,
+            "endChapter": 23,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "JOB.24",
+      "number": 24,
+      "segments": [
+        {
+          "key": "JOB.24.1-1",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 24,
+            "startVerse": 1,
+            "endChapter": 24,
+            "endVerse": 1
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.24.2-4",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 24,
+            "startVerse": 2,
+            "endChapter": 24,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.24.5-7",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 24,
+            "startVerse": 5,
+            "endChapter": 24,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.24.8-10",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 24,
+            "startVerse": 8,
+            "endChapter": 24,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.24.11-12",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 24,
+            "startVerse": 11,
+            "endChapter": 24,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.24.13-14",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 24,
+            "startVerse": 13,
+            "endChapter": 24,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.24.15-17",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 24,
+            "startVerse": 15,
+            "endChapter": 24,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.24.18-19",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 24,
+            "startVerse": 18,
+            "endChapter": 24,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.24.20-21",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 24,
+            "startVerse": 20,
+            "endChapter": 24,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.24.22-23",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 24,
+            "startVerse": 22,
+            "endChapter": 24,
+            "endVerse": 23
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.24.24-25",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 24,
+            "startVerse": 24,
+            "endChapter": 24,
+            "endVerse": 25
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "JOB.25",
+      "number": 25,
+      "segments": [
+        {
+          "key": "JOB.25.1-3",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 25,
+            "startVerse": 1,
+            "endChapter": 25,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.25.4-6",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 25,
+            "startVerse": 4,
+            "endChapter": 25,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "JOB.26",
+      "number": 26,
+      "segments": [
+        {
+          "key": "JOB.26.1-4",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 26,
+            "startVerse": 1,
+            "endChapter": 26,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.26.5-6",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 26,
+            "startVerse": 5,
+            "endChapter": 26,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.26.7-8",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 26,
+            "startVerse": 7,
+            "endChapter": 26,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.26.9-10",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 26,
+            "startVerse": 9,
+            "endChapter": 26,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.26.11-12",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 26,
+            "startVerse": 11,
+            "endChapter": 26,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.26.13-14",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 26,
+            "startVerse": 13,
+            "endChapter": 26,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "JOB.27",
+      "number": 27,
+      "segments": [
+        {
+          "key": "JOB.27.1-3",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 27,
+            "startVerse": 1,
+            "endChapter": 27,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.27.4-5",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 27,
+            "startVerse": 4,
+            "endChapter": 27,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.27.6-6",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 27,
+            "startVerse": 6,
+            "endChapter": 27,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.27.7-7",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 27,
+            "startVerse": 7,
+            "endChapter": 27,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.27.8-10",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 27,
+            "startVerse": 8,
+            "endChapter": 27,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.27.11-12",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 27,
+            "startVerse": 11,
+            "endChapter": 27,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.27.13-14",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 27,
+            "startVerse": 13,
+            "endChapter": 27,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.27.15-17",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 27,
+            "startVerse": 15,
+            "endChapter": 27,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.27.18-19",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 27,
+            "startVerse": 18,
+            "endChapter": 27,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.27.20-21",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 27,
+            "startVerse": 20,
+            "endChapter": 27,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.27.22-23",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 27,
+            "startVerse": 22,
+            "endChapter": 27,
+            "endVerse": 23
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "JOB.28",
+      "number": 28,
+      "segments": [
+        {
+          "key": "JOB.28.1-2",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 28,
+            "startVerse": 1,
+            "endChapter": 28,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.28.3-4",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 28,
+            "startVerse": 3,
+            "endChapter": 28,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.28.5-6",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 28,
+            "startVerse": 5,
+            "endChapter": 28,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.28.7-8",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 28,
+            "startVerse": 7,
+            "endChapter": 28,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.28.9-11",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 28,
+            "startVerse": 9,
+            "endChapter": 28,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.28.12-14",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 28,
+            "startVerse": 12,
+            "endChapter": 28,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.28.15-17",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 28,
+            "startVerse": 15,
+            "endChapter": 28,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.28.18-19",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 28,
+            "startVerse": 18,
+            "endChapter": 28,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.28.20-22",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 28,
+            "startVerse": 20,
+            "endChapter": 28,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.28.23-25",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 28,
+            "startVerse": 23,
+            "endChapter": 28,
+            "endVerse": 25
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.28.26-28",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 28,
+            "startVerse": 26,
+            "endChapter": 28,
+            "endVerse": 28
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "JOB.29",
+      "number": 29,
+      "segments": [
+        {
+          "key": "JOB.29.1-3",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 29,
+            "startVerse": 1,
+            "endChapter": 29,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.29.4-6",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 29,
+            "startVerse": 4,
+            "endChapter": 29,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.29.7-8",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 29,
+            "startVerse": 7,
+            "endChapter": 29,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.29.9-10",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 29,
+            "startVerse": 9,
+            "endChapter": 29,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.29.11-13",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 29,
+            "startVerse": 11,
+            "endChapter": 29,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.29.14-16",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 29,
+            "startVerse": 14,
+            "endChapter": 29,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.29.17-19",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 29,
+            "startVerse": 17,
+            "endChapter": 29,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.29.20-22",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 29,
+            "startVerse": 20,
+            "endChapter": 29,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.29.23-24",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 29,
+            "startVerse": 23,
+            "endChapter": 29,
+            "endVerse": 24
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.29.25-25",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 29,
+            "startVerse": 25,
+            "endChapter": 29,
+            "endVerse": 25
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "JOB.30",
+      "number": 30,
+      "segments": [
+        {
+          "key": "JOB.30.1-3",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 30,
+            "startVerse": 1,
+            "endChapter": 30,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.30.4-6",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 30,
+            "startVerse": 4,
+            "endChapter": 30,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.30.7-8",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 30,
+            "startVerse": 7,
+            "endChapter": 30,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.30.9-11",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 30,
+            "startVerse": 9,
+            "endChapter": 30,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.30.12-13",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 30,
+            "startVerse": 12,
+            "endChapter": 30,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.30.14-14",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 30,
+            "startVerse": 14,
+            "endChapter": 30,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.30.15-15",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 30,
+            "startVerse": 15,
+            "endChapter": 30,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.30.16-17",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 30,
+            "startVerse": 16,
+            "endChapter": 30,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.30.18-19",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 30,
+            "startVerse": 18,
+            "endChapter": 30,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.30.20-21",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 30,
+            "startVerse": 20,
+            "endChapter": 30,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.30.22-23",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 30,
+            "startVerse": 22,
+            "endChapter": 30,
+            "endVerse": 23
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.30.24-26",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 30,
+            "startVerse": 24,
+            "endChapter": 30,
+            "endVerse": 26
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.30.27-29",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 30,
+            "startVerse": 27,
+            "endChapter": 30,
+            "endVerse": 29
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.30.30-31",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 30,
+            "startVerse": 30,
+            "endChapter": 30,
+            "endVerse": 31
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "JOB.31",
+      "number": 31,
+      "segments": [
+        {
+          "key": "JOB.31.1-2",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 31,
+            "startVerse": 1,
+            "endChapter": 31,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.31.3-4",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 31,
+            "startVerse": 3,
+            "endChapter": 31,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.31.5-6",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 31,
+            "startVerse": 5,
+            "endChapter": 31,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.31.7-8",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 31,
+            "startVerse": 7,
+            "endChapter": 31,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.31.9-10",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 31,
+            "startVerse": 9,
+            "endChapter": 31,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.31.11-12",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 31,
+            "startVerse": 11,
+            "endChapter": 31,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.31.13-15",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 31,
+            "startVerse": 13,
+            "endChapter": 31,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.31.16-18",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 31,
+            "startVerse": 16,
+            "endChapter": 31,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.31.19-21",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 31,
+            "startVerse": 19,
+            "endChapter": 31,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.31.22-23",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 31,
+            "startVerse": 22,
+            "endChapter": 31,
+            "endVerse": 23
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.31.24-25",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 31,
+            "startVerse": 24,
+            "endChapter": 31,
+            "endVerse": 25
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.31.26-28",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 31,
+            "startVerse": 26,
+            "endChapter": 31,
+            "endVerse": 28
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.31.29-30",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 31,
+            "startVerse": 29,
+            "endChapter": 31,
+            "endVerse": 30
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.31.31-32",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 31,
+            "startVerse": 31,
+            "endChapter": 31,
+            "endVerse": 32
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.31.33-34",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 31,
+            "startVerse": 33,
+            "endChapter": 31,
+            "endVerse": 34
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.31.35-37",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 31,
+            "startVerse": 35,
+            "endChapter": 31,
+            "endVerse": 37
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.31.38-40",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 31,
+            "startVerse": 38,
+            "endChapter": 31,
+            "endVerse": 40
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "JOB.32",
+      "number": 32,
+      "segments": [
+        {
+          "key": "JOB.32.1-2",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 32,
+            "startVerse": 1,
+            "endChapter": 32,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.32.3-5",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 32,
+            "startVerse": 3,
+            "endChapter": 32,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.32.6-7",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 32,
+            "startVerse": 6,
+            "endChapter": 32,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.32.8-10",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 32,
+            "startVerse": 8,
+            "endChapter": 32,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.32.11-12",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 32,
+            "startVerse": 11,
+            "endChapter": 32,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.32.13-14",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 32,
+            "startVerse": 13,
+            "endChapter": 32,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.32.15-16",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 32,
+            "startVerse": 15,
+            "endChapter": 32,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.32.17-19",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 32,
+            "startVerse": 17,
+            "endChapter": 32,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.32.20-22",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 32,
+            "startVerse": 20,
+            "endChapter": 32,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "JOB.33",
+      "number": 33,
+      "segments": [
+        {
+          "key": "JOB.33.1-3",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 33,
+            "startVerse": 1,
+            "endChapter": 33,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.33.4-5",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 33,
+            "startVerse": 4,
+            "endChapter": 33,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.33.6-7",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 33,
+            "startVerse": 6,
+            "endChapter": 33,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.33.8-9",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 33,
+            "startVerse": 8,
+            "endChapter": 33,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.33.10-12",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 33,
+            "startVerse": 10,
+            "endChapter": 33,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.33.13-15",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 33,
+            "startVerse": 13,
+            "endChapter": 33,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.33.16-18",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 33,
+            "startVerse": 16,
+            "endChapter": 33,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.33.19-20",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 33,
+            "startVerse": 19,
+            "endChapter": 33,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.33.21-22",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 33,
+            "startVerse": 21,
+            "endChapter": 33,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.33.23-24",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 33,
+            "startVerse": 23,
+            "endChapter": 33,
+            "endVerse": 24
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.33.25-26",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 33,
+            "startVerse": 25,
+            "endChapter": 33,
+            "endVerse": 26
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.33.27-28",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 33,
+            "startVerse": 27,
+            "endChapter": 33,
+            "endVerse": 28
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.33.29-30",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 33,
+            "startVerse": 29,
+            "endChapter": 33,
+            "endVerse": 30
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.33.31-33",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 33,
+            "startVerse": 31,
+            "endChapter": 33,
+            "endVerse": 33
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "JOB.34",
+      "number": 34,
+      "segments": [
+        {
+          "key": "JOB.34.1-3",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 34,
+            "startVerse": 1,
+            "endChapter": 34,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.34.4-6",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 34,
+            "startVerse": 4,
+            "endChapter": 34,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.34.7-9",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 34,
+            "startVerse": 7,
+            "endChapter": 34,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.34.10-12",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 34,
+            "startVerse": 10,
+            "endChapter": 34,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.34.13-15",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 34,
+            "startVerse": 13,
+            "endChapter": 34,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.34.16-17",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 34,
+            "startVerse": 16,
+            "endChapter": 34,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.34.18-20",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 34,
+            "startVerse": 18,
+            "endChapter": 34,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.34.21-23",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 34,
+            "startVerse": 21,
+            "endChapter": 34,
+            "endVerse": 23
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.34.24-25",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 34,
+            "startVerse": 24,
+            "endChapter": 34,
+            "endVerse": 25
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.34.26-28",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 34,
+            "startVerse": 26,
+            "endChapter": 34,
+            "endVerse": 28
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.34.29-30",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 34,
+            "startVerse": 29,
+            "endChapter": 34,
+            "endVerse": 30
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.34.31-33",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 34,
+            "startVerse": 31,
+            "endChapter": 34,
+            "endVerse": 33
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.34.34-35",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 34,
+            "startVerse": 34,
+            "endChapter": 34,
+            "endVerse": 35
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.34.36-37",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 34,
+            "startVerse": 36,
+            "endChapter": 34,
+            "endVerse": 37
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "JOB.35",
+      "number": 35,
+      "segments": [
+        {
+          "key": "JOB.35.1-3",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 35,
+            "startVerse": 1,
+            "endChapter": 35,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.35.4-5",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 35,
+            "startVerse": 4,
+            "endChapter": 35,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.35.6-8",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 35,
+            "startVerse": 6,
+            "endChapter": 35,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.35.9-11",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 35,
+            "startVerse": 9,
+            "endChapter": 35,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.35.12-14",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 35,
+            "startVerse": 12,
+            "endChapter": 35,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.35.15-16",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 35,
+            "startVerse": 15,
+            "endChapter": 35,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "JOB.36",
+      "number": 36,
+      "segments": [
+        {
+          "key": "JOB.36.1-3",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 36,
+            "startVerse": 1,
+            "endChapter": 36,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.36.4-5",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 36,
+            "startVerse": 4,
+            "endChapter": 36,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.36.6-7",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 36,
+            "startVerse": 6,
+            "endChapter": 36,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.36.8-9",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 36,
+            "startVerse": 8,
+            "endChapter": 36,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.36.10-12",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 36,
+            "startVerse": 10,
+            "endChapter": 36,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.36.13-14",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 36,
+            "startVerse": 13,
+            "endChapter": 36,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.36.15-16",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 36,
+            "startVerse": 15,
+            "endChapter": 36,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.36.17-18",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 36,
+            "startVerse": 17,
+            "endChapter": 36,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.36.19-21",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 36,
+            "startVerse": 19,
+            "endChapter": 36,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.36.22-24",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 36,
+            "startVerse": 22,
+            "endChapter": 36,
+            "endVerse": 24
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.36.25-26",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 36,
+            "startVerse": 25,
+            "endChapter": 36,
+            "endVerse": 26
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.36.27-29",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 36,
+            "startVerse": 27,
+            "endChapter": 36,
+            "endVerse": 29
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.36.30-31",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 36,
+            "startVerse": 30,
+            "endChapter": 36,
+            "endVerse": 31
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.36.32-33",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 36,
+            "startVerse": 32,
+            "endChapter": 36,
+            "endVerse": 33
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "JOB.37",
+      "number": 37,
+      "segments": [
+        {
+          "key": "JOB.37.1-3",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 37,
+            "startVerse": 1,
+            "endChapter": 37,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.37.4-6",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 37,
+            "startVerse": 4,
+            "endChapter": 37,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.37.7-9",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 37,
+            "startVerse": 7,
+            "endChapter": 37,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.37.10-11",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 37,
+            "startVerse": 10,
+            "endChapter": 37,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.37.12-13",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 37,
+            "startVerse": 12,
+            "endChapter": 37,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.37.14-15",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 37,
+            "startVerse": 14,
+            "endChapter": 37,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.37.16-17",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 37,
+            "startVerse": 16,
+            "endChapter": 37,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.37.18-20",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 37,
+            "startVerse": 18,
+            "endChapter": 37,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.37.21-22",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 37,
+            "startVerse": 21,
+            "endChapter": 37,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.37.23-24",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 37,
+            "startVerse": 23,
+            "endChapter": 37,
+            "endVerse": 24
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "JOB.38",
+      "number": 38,
+      "segments": [
+        {
+          "key": "JOB.38.1-3",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 38,
+            "startVerse": 1,
+            "endChapter": 38,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.38.4-5",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 38,
+            "startVerse": 4,
+            "endChapter": 38,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.38.6-7",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 38,
+            "startVerse": 6,
+            "endChapter": 38,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.38.8-9",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 38,
+            "startVerse": 8,
+            "endChapter": 38,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.38.10-11",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 38,
+            "startVerse": 10,
+            "endChapter": 38,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.38.12-13",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 38,
+            "startVerse": 12,
+            "endChapter": 38,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.38.14-15",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 38,
+            "startVerse": 14,
+            "endChapter": 38,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.38.16-18",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 38,
+            "startVerse": 16,
+            "endChapter": 38,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.38.19-21",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 38,
+            "startVerse": 19,
+            "endChapter": 38,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.38.22-24",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 38,
+            "startVerse": 22,
+            "endChapter": 38,
+            "endVerse": 24
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.38.25-27",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 38,
+            "startVerse": 25,
+            "endChapter": 38,
+            "endVerse": 27
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.38.28-30",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 38,
+            "startVerse": 28,
+            "endChapter": 38,
+            "endVerse": 30
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.38.31-33",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 38,
+            "startVerse": 31,
+            "endChapter": 38,
+            "endVerse": 33
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.38.34-35",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 38,
+            "startVerse": 34,
+            "endChapter": 38,
+            "endVerse": 35
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.38.36-38",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 38,
+            "startVerse": 36,
+            "endChapter": 38,
+            "endVerse": 38
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.38.39-40",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 38,
+            "startVerse": 39,
+            "endChapter": 38,
+            "endVerse": 40
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.38.41-41",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 38,
+            "startVerse": 41,
+            "endChapter": 38,
+            "endVerse": 41
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "JOB.39",
+      "number": 39,
+      "segments": [
+        {
+          "key": "JOB.39.1-2",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 39,
+            "startVerse": 1,
+            "endChapter": 39,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.39.3-4",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 39,
+            "startVerse": 3,
+            "endChapter": 39,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.39.5-6",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 39,
+            "startVerse": 5,
+            "endChapter": 39,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.39.7-8",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 39,
+            "startVerse": 7,
+            "endChapter": 39,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.39.9-10",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 39,
+            "startVerse": 9,
+            "endChapter": 39,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.39.11-12",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 39,
+            "startVerse": 11,
+            "endChapter": 39,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.39.13-15",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 39,
+            "startVerse": 13,
+            "endChapter": 39,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.39.16-18",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 39,
+            "startVerse": 16,
+            "endChapter": 39,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.39.19-20",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 39,
+            "startVerse": 19,
+            "endChapter": 39,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.39.21-23",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 39,
+            "startVerse": 21,
+            "endChapter": 39,
+            "endVerse": 23
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.39.24-25",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 39,
+            "startVerse": 24,
+            "endChapter": 39,
+            "endVerse": 25
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.39.26-26",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 39,
+            "startVerse": 26,
+            "endChapter": 39,
+            "endVerse": 26
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.39.27-28",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 39,
+            "startVerse": 27,
+            "endChapter": 39,
+            "endVerse": 28
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.39.29-30",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 39,
+            "startVerse": 29,
+            "endChapter": 39,
+            "endVerse": 30
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "JOB.40",
+      "number": 40,
+      "segments": [
+        {
+          "key": "JOB.40.1-2",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 40,
+            "startVerse": 1,
+            "endChapter": 40,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.40.3-5",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 40,
+            "startVerse": 3,
+            "endChapter": 40,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.40.6-7",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 40,
+            "startVerse": 6,
+            "endChapter": 40,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.40.8-9",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 40,
+            "startVerse": 8,
+            "endChapter": 40,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.40.10-11",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 40,
+            "startVerse": 10,
+            "endChapter": 40,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.40.12-14",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 40,
+            "startVerse": 12,
+            "endChapter": 40,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.40.15-16",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 40,
+            "startVerse": 15,
+            "endChapter": 40,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.40.17-18",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 40,
+            "startVerse": 17,
+            "endChapter": 40,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.40.19-21",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 40,
+            "startVerse": 19,
+            "endChapter": 40,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.40.22-24",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 40,
+            "startVerse": 22,
+            "endChapter": 40,
+            "endVerse": 24
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "JOB.41",
+      "number": 41,
+      "segments": [
+        {
+          "key": "JOB.41.1-3",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 41,
+            "startVerse": 1,
+            "endChapter": 41,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.41.4-6",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 41,
+            "startVerse": 4,
+            "endChapter": 41,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.41.7-9",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 41,
+            "startVerse": 7,
+            "endChapter": 41,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.41.10-12",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 41,
+            "startVerse": 10,
+            "endChapter": 41,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.41.13-15",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 41,
+            "startVerse": 13,
+            "endChapter": 41,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.41.16-18",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 41,
+            "startVerse": 16,
+            "endChapter": 41,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.41.19-21",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 41,
+            "startVerse": 19,
+            "endChapter": 41,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.41.22-24",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 41,
+            "startVerse": 22,
+            "endChapter": 41,
+            "endVerse": 24
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.41.25-27",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 41,
+            "startVerse": 25,
+            "endChapter": 41,
+            "endVerse": 27
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.41.28-30",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 41,
+            "startVerse": 28,
+            "endChapter": 41,
+            "endVerse": 30
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.41.31-32",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 41,
+            "startVerse": 31,
+            "endChapter": 41,
+            "endVerse": 32
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.41.33-34",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 41,
+            "startVerse": 33,
+            "endChapter": 41,
+            "endVerse": 34
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "JOB.42",
+      "number": 42,
+      "segments": [
+        {
+          "key": "JOB.42.1-3",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 42,
+            "startVerse": 1,
+            "endChapter": 42,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.42.4-6",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 42,
+            "startVerse": 4,
+            "endChapter": 42,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.42.7-9",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 42,
+            "startVerse": 7,
+            "endChapter": 42,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.42.10-11",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 42,
+            "startVerse": 10,
+            "endChapter": 42,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.42.12-14",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 42,
+            "startVerse": 12,
+            "endChapter": 42,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JOB.42.15-17",
+          "reference": {
+            "book": "JOB",
+            "startChapter": 42,
+            "startVerse": 15,
+            "endChapter": 42,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        }
+      ]
+    }
+  ]
+}
