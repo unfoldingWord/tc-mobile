@@ -114,6 +114,76 @@ function releasedTitus(tag: string, revision = tag, version = tag.slice(1)) {
   });
 }
 
+// The 66 books in canonical order, the order the Template Library lists them.
+const CANON = [
+  "GEN",
+  "EXO",
+  "LEV",
+  "NUM",
+  "DEU",
+  "JOS",
+  "JDG",
+  "RUT",
+  "1SA",
+  "2SA",
+  "1KI",
+  "2KI",
+  "1CH",
+  "2CH",
+  "EZR",
+  "NEH",
+  "EST",
+  "JOB",
+  "PSA",
+  "PRO",
+  "ECC",
+  "SNG",
+  "ISA",
+  "JER",
+  "LAM",
+  "EZK",
+  "DAN",
+  "HOS",
+  "JOL",
+  "AMO",
+  "OBA",
+  "JON",
+  "MIC",
+  "NAM",
+  "HAB",
+  "ZEP",
+  "HAG",
+  "ZEC",
+  "MAL",
+  "MAT",
+  "MRK",
+  "LUK",
+  "JHN",
+  "ACT",
+  "ROM",
+  "1CO",
+  "2CO",
+  "GAL",
+  "EPH",
+  "PHP",
+  "COL",
+  "1TH",
+  "2TH",
+  "1TI",
+  "2TI",
+  "TIT",
+  "PHM",
+  "HEB",
+  "JAS",
+  "1PE",
+  "2PE",
+  "1JN",
+  "2JN",
+  "3JN",
+  "JUD",
+  "REV",
+];
+
 describe("the pinned manifest, at the script's default path (#1797)", () => {
   const manifest = () =>
     JSON.parse(
@@ -135,20 +205,34 @@ describe("the pinned manifest, at the script's default path (#1797)", () => {
     expect([...run.out.matchAll(BAKED)]).toHaveLength(66);
   });
 
-  it("pins every entry to a v0.1.0 release asset, none provisional", () => {
+  it("pins every entry to a v0.1.0 release asset, none provisional, in canonical order", () => {
     const { packages } = manifest();
-    expect(new Set(packages.map((p) => p.id)).size).toBe(66);
+    expect(packages.map((p) => p.id.replace("bible-passages:", ""))).toEqual(
+      CANON
+    );
     for (const p of packages) {
       const book = p.id.replace("bible-passages:", "");
       expect(p).toMatchObject({
         revision: "v0.1.0",
         asset: `${book}.json`,
+        file: `bible-passages/${book}.json`,
+        sha256: expect.stringMatching(/^[0-9a-f]{64}$/),
         provisional: false,
       });
       expect(p.path).toBeUndefined();
       expect(p.titles).toEqual([
-        expect.objectContaining({ asset: `titles.en.${book}.json` }),
+        expect.objectContaining({
+          asset: `titles.en.${book}.json`,
+          file: `bible-passages/titles/en/${book}.json`,
+          sha256: expect.stringMatching(/^[0-9a-f]{64}$/),
+        }),
       ]);
+      // The package inside the file is the book its entry names.
+      const pkg = JSON.parse(
+        readFileSync(path.join(ROOT, "templates", p.file), "utf8")
+      ) as { id: string; bookCode: string };
+      expect(pkg.id, p.id).toBe(p.id);
+      expect(pkg.bookCode, p.id).toBe(book);
     }
   });
 
@@ -183,17 +267,17 @@ describe("the pinned manifest, at the script's default path (#1797)", () => {
     );
     const released = JSON.parse(
       readFileSync(path.join(ROOT, "templates", entry!.file), "utf8")
-    ) as Record<string, unknown>;
-    expect(released).toMatchObject({
-      version: "0.1.0",
-      source: { revision: "v0.1.0" },
-    });
+    ) as ReturnType<typeof titus>;
+    expect(released.version).toBe("0.1.0");
+    expect(released.source.revision).toBe("v0.1.0");
+    // Only the two stamp fields are put back; `source.url` and the rest are
+    // compared as shipped.
     const fixture = titus();
-    expect({ ...released, version: "", source: null }).toEqual({
-      ...fixture,
-      version: "",
-      source: null,
-    });
+    expect({
+      ...released,
+      version: fixture.version,
+      source: { ...released.source, revision: fixture.source.revision },
+    }).toEqual(fixture);
   });
 });
 
