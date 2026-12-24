@@ -24,6 +24,13 @@
  * Every `file` in the manifest, a package's or a title table's, must be a
  * relative path that stays inside the manifest's directory (#1797).
  *
+ * Each package and each title table also names where its bytes came from,
+ * with exactly one of `path` (a file in the dataset repo at `revision`) or
+ * `asset` (a release asset of the tag `revision`). Only a release has assets,
+ * so an `asset` needs a tag. A published dataset can stamp the tag into its
+ * release assets but not into its tree, which is why both exist (#1797). The
+ * bake reads neither; they are provenance, checked for shape only.
+ *
  * A provisional entry is test data: it may pin a commit, and its package may
  * say `source.revision: "unreleased"` and `version: "0.0.0"`. It is baked only
  * when the build opts in with TC_BAKE_PROVISIONAL_TEMPLATES=1 AND the build
@@ -162,6 +169,20 @@ function readPinned(dir, file, sha256, where) {
   }
 }
 
+/** Exactly one of `path` or `asset`, and an asset only on a release tag. */
+function checkOrigin(item, revision, where) {
+  const hasPath = typeof item.path === "string" && item.path !== "";
+  const hasAsset = typeof item.asset === "string" && item.asset !== "";
+  if (hasPath && hasAsset) refuse(where, `names both "path" and "asset"`);
+  if (!hasPath && !hasAsset) refuse(where, `names neither "path" nor "asset"`);
+  if (hasAsset && !TAG.test(revision)) {
+    refuse(
+      where,
+      `asset ${item.asset} needs a release tag vX.Y.Z, not ${revision}`
+    );
+  }
+}
+
 /** The release rule: a package says the tag it is pinned to. */
 function checkRelease(entry, pkg, where) {
   const tag = TAG.exec(entry.revision);
@@ -217,6 +238,10 @@ export function bakeTemplatePackages({
     }
     if (ids.has(entry.id)) refuse(where, "is listed twice");
     ids.add(entry.id);
+    checkOrigin(entry, entry.revision, where);
+    for (const t of entry.titles ?? []) {
+      checkOrigin(t, entry.revision, `${where} ${t.file}`);
+    }
     const raw = readPinned(dir, entry.file, entry.sha256, where);
     let pkg;
     try {

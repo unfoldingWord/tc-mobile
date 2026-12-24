@@ -7,16 +7,26 @@ build and refuses the build on a mismatch (#1450, a child of #1451).
 
 Each entry gives:
 
-| Field         | Meaning                                                          |
-| ------------- | ---------------------------------------------------------------- |
-| `id`          | the package's own `id`                                           |
-| `source`      | the dataset repo                                                 |
-| `revision`    | a release tag `vX.Y.Z`, or a full commit for a provisional entry |
-| `path`        | the file's path in the dataset repo at that revision             |
-| `file`        | the vendored copy, relative to this directory                    |
-| `sha256`      | the SHA-256 of those bytes                                       |
-| `provisional` | `true` for test data that must never reach production            |
-| `titles`      | title tables, each with its own `path`, `file` and `sha256`      |
+| Field         | Meaning                                                                |
+| ------------- | ---------------------------------------------------------------------- |
+| `id`          | the package's own `id`                                                 |
+| `source`      | the dataset repo                                                       |
+| `revision`    | a release tag `vX.Y.Z`, or a full commit for a provisional entry       |
+| `path`        | the file's path in the dataset repo at that revision                   |
+| `asset`       | or: the release asset's name, at the release tag `revision`            |
+| `file`        | the vendored copy, relative to this directory                          |
+| `sha256`      | the SHA-256 of those bytes                                             |
+| `provisional` | `true` for test data that must never reach production                  |
+| `titles`      | title tables, each with its own `path` or `asset`, `file` and `sha256` |
+
+An entry, and each of its title tables, names exactly one of `path` or
+`asset`. The bake refuses both or neither, and an `asset` on a `revision`
+that is not a release tag `vX.Y.Z`, since only a release has assets. Use
+`asset` when the dataset publishes its packages as release assets: the
+Bible Passages dataset stamps the tag into `source.revision` when it builds
+them, while its tree keeps `"unreleased"`, which a non-provisional entry
+cannot bake. The bake reads neither field; they record where the vendored
+bytes came from, and the `sha256` is what it checks (#1797).
 
 ## Provisional packages
 

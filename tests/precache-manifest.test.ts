@@ -1,5 +1,5 @@
 import { createHash } from "node:crypto";
-import { existsSync, readFileSync, readdirSync } from "node:fs";
+import { existsSync, readFileSync, readdirSync, statSync } from "node:fs";
 import path from "node:path";
 import { pathToFileURL } from "node:url";
 
@@ -282,6 +282,33 @@ function obsThumbnailReaders(): string[] {
     .map((file) => path.relative(ROOT, file));
 }
 
+// Workbox's per-asset limit (#1797). It was the 2 MiB default until the 66
+// baked Bible books made the bake chunk larger than that, and over the limit
+// vite-plugin-pwa stops the build. Raising it is global, so the dist case below also
+// pins that the bake chunk is the ONLY precached file over the old 2 MiB.
+const MIB = 1024 * 1024;
+const PRECACHE_FILE_LIMIT = 4 * MIB;
+
+function maximumFileSize(): number {
+  const match = configSource().match(
+    /maximumFileSizeToCacheInBytes:\s*([\d\s*]+),/
+  );
+  if (!match?.[1])
+    throw new Error(
+      "could not find maximumFileSizeToCacheInBytes in vite.config.ts"
+    );
+  return match[1]
+    .split("*")
+    .map((n) => Number(n.trim()))
+    .reduce((a, b) => a * b, 1);
+}
+
+describe("workbox's per-asset precache limit (#1797)", () => {
+  it("is 4 MiB, set explicitly", () => {
+    expect(maximumFileSize()).toBe(PRECACHE_FILE_LIMIT);
+  });
+});
+
 describe("workbox precache globPatterns", () => {
   it("matches the intended allowlist exactly", () => {
     // Exact-set, not a token scan: a broader glob (`**/*`) or an added
@@ -506,6 +533,23 @@ describe.skipIf(GATE === "skip")(
       expect(readFileSync(file, "utf8").includes("tc-mobile-template")).toBe(
         bake.packages.length > 0
       );
+    });
+
+    // A file over the limit stops the build, and the case above checks the
+    // chunk IS precached. This one catches the other way the global raise can
+    // go wrong: another large file slipping in under it.
+    it("precaches nothing over 2 MiB but the bake chunk (#1797)", () => {
+      const bake = JSON.parse(
+        readFileSync(path.join(ROOT, "dist", "template-bake.json"), "utf8")
+      ) as { chunk: string | null };
+      const sizes = precachedUrls().map((url) => ({
+        url,
+        bytes: statSync(path.join(ROOT, "dist", url)).size,
+      }));
+      expect(sizes.length).toBeGreaterThan(0);
+      expect(
+        sizes.filter((f) => f.bytes > 2 * MIB && f.url !== bake.chunk)
+      ).toEqual([]);
     });
   }
 );

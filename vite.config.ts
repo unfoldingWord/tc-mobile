@@ -612,9 +612,13 @@ export default defineConfig(({ mode }) => {
           // — small files (the largest is the ~42 KB LGPL text), unrelated to the
           // thumbnail exclusion above.
           globPatterns: ["**/*.{js,css,html,svg,png,jpg,woff2,txt}"],
-          // The 2 MiB default per-asset limit is kept; the former 4 MiB override
-          // existed only for the now-excluded thumbnails, which were
-          // individually tiny anyway.
+          // 4 MiB per asset, up from Workbox's 2 MiB default (#1797): the baked
+          // template packages are one lazy chunk, and the 66 Bible books make
+          // it larger than 2 MiB. Over the limit, vite-plugin-pwa stops the
+          // build ("Assets exceeding the limit"). The limit is global; tests/precache-manifest.test.ts
+          // pins it and checks that the bake chunk is the only precached file
+          // over 2 MiB. One chunk per book is the follow-up.
+          maximumFileSizeToCacheInBytes: 4 * 1024 * 1024,
           navigateFallback: "index.html",
           // `version.json` is deliberately outside globPatterns (comment above
           // `versionJsonPlugin`) so a `fetch()` always reaches the origin, never
