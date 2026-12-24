@@ -1,6 +1,6 @@
-# Installing tC Mobile for testing
+# Installing translationCore Mobile for testing
 
-Thank you for helping test tC Mobile. This guide walks you through installing
+Thank you for helping test translationCore Mobile. This guide walks you through installing
 the app on your phone. You do not need to be a developer — just follow the
 steps for the kind of phone you have. The current tester build is **1.3.2**; after
 installing, the small build stamp in Menu (≡) → About
@@ -20,7 +20,7 @@ The app is built for **iPhone**, running **iOS 15.4 or later**. It is not
 offered for iPad: as of 1.0.1 the iOS app is iPhone-only, and it has not been
 tried on an iPad. <!-- source: ios/App/App.xcodeproj/project.pbxproj TARGETED_DEVICE_FAMILY = 1 (both app-target configurations, #1289, DRI pick 2026-10-01 "iPhone only for now") and IPHONEOS_DEPLOYMENT_TARGET = 15.4; docs/native/system-requirements.md "Platform floors"; PR #1289 "Not verified": iPad compatibility mode was not tried -->
 
-1. **Check your email** for an invitation to test tC Mobile. If you do not see
+1. **Check your email** for an invitation to test translationCore Mobile. If you do not see
    it, check your spam folder, or let us know and we will re-send it.
 2. **Install TestFlight** (free) from the App Store if you do not already have
    it. Search for "TestFlight", made by Apple.
@@ -42,7 +42,7 @@ tried on an iPad. <!-- source: ios/App/App.xcodeproj/project.pbxproj TARGETED_DE
 
 ## Android (download link)
 
-On Android you install tC Mobile from a download link we send you, rather than
+On Android you install translationCore Mobile from a download link we send you, rather than
 from the Play Store. Your phone will ask you to confirm this is okay — that is
 normal. The steps below describe the usual path; button names and settings
 vary by phone and language. Where a word cannot be relied on, look for the
@@ -59,8 +59,8 @@ phone cannot install it. <!-- source: android/variables.gradle minSdkVersion = 2
    an older full release (1.0.1) and is not the build to install. If you have
    no link, open <https://github.com/unfoldingWord/tc-mobile/releases>, pick
    the newest release whose **tag** starts `tester-build-` (its title reads
-   like "tC Mobile 1.2.2 (tester build)"), and tap `app-release.apk`. <!-- source: gh release list --repo unfoldingWord/tc-mobile shows tester-build-v1.2.2 as Pre-release and v1.0.1 as Latest; /releases/latest resolving to the newest non-pre-release is GitHub's behaviour, not this repo's; gh release view tester-build-v1.2.2 shows name "tC Mobile 1.2.2 (tester build)" and tag tester-build-v1.2.2; tester builds are tagged tester-build-vX.Y.Z (docs/native/README.md "Tester announcement template", #629); the older android-release-vX.Y.Z tags stay up so shared links work; the repo is public so the asset link needs no login; same wording as the facilitator runbook (PR #1834) -->
-   **Stay with one install route.** If you installed tC Mobile from one of
+   like "translationCore Mobile 1.3.2 (tester build)"), and tap `app-release.apk`. <!-- source: tester builds are published as Pre-release and v1.0.1 is the Latest full release; /releases/latest resolving to the newest non-pre-release is GitHub's behaviour, not this repo's; tester releases are titled "translationCore Mobile X.Y.Z (tester build)" since 1.3.1 (the app name, #1998), "tC Mobile X.Y.Z (tester build)" before; tester builds are tagged tester-build-vX.Y.Z (docs/native/README.md "Tester announcement template", #629); the older android-release-vX.Y.Z tags stay up so shared links work; the repo is public so the asset link needs no login; same wording as the facilitator runbook (PR #1834) -->
+   **Stay with one install route.** If you installed translationCore Mobile from one of
    these APKs, keep updating from them; do not switch to Google Play, or the
    other way round, without asking us first — switching may need an
    uninstall, and uninstalling deletes your recordings. <!-- source: GitHub release v1.0.1 body ("Stay with one install route"); docs/progress_tracker.md 2026-10-02 (Play Closed testing 1.0.1 exists alongside the APK) -->
@@ -70,7 +70,7 @@ phone cannot install it. <!-- source: android/variables.gradle minSdkVersion = 2
    more caution than most files. You may see a small warning banner or a
    shield-shaped icon in the notification area, asking whether to keep a file
    that "can harm your device." That warning is the browser being cautious
-   about any app file; it is not specific to tC Mobile. Look for the button
+   about any app file; it is not specific to translationCore Mobile. Look for the button
    that lets the download continue or keeps the file — it is usually not the
    first or most prominent one. **Before you choose it, read the file the
    warning names. Choose it only if that file is `app-release.apk`, or the
