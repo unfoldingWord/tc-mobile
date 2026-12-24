@@ -408,8 +408,7 @@ export const table: Partial<Strings> & ThisType<Strings> = {
     // chapter for each gap (`lib/export/book.ts`), so 0 is only the `?? 0`
     // fallback; the clamp reads it as one chapter, as English does.
     const scope = Math.max(partialChapters, 1);
-    const where =
-      scope === 1 ? "في فصل مُدرَج" : `في ${scope} من الفصول المُدرَجة`;
+    const where = scope === 1 ? "في فصل مُدرَج" : `في ${scope} من الفصول المُدرَجة`;
     const partial = plural(
       segments,
       counted(SEGMENT, (x) => `تعذّر تضمين {n} ${x} ${where}.`)
