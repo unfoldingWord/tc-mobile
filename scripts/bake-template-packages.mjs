@@ -170,11 +170,23 @@ function readPinned(dir, file, sha256, where) {
 }
 
 /** Exactly one of `path` or `asset`, and an asset only on a release tag. */
+/** A release asset's name: one file name, as #2048 asks. */
+const ASSET_NAME = /^(?!\.{1,2}$)[^\s/\\]+$/;
+
 function checkOrigin(item, revision, where) {
   const hasPath = typeof item.path === "string" && item.path !== "";
   const hasAsset = typeof item.asset === "string" && item.asset !== "";
   if (hasPath && hasAsset) refuse(where, `names both "path" and "asset"`);
   if (!hasPath && !hasAsset) refuse(where, `names neither "path" nor "asset"`);
+  // A release asset is one file's name (#2048): no path separator, no
+  // whitespace, and not "." or "..", so nothing that later reads the name
+  // can be pointed outside the release.
+  if (hasAsset && !ASSET_NAME.test(item.asset)) {
+    refuse(
+      where,
+      `asset ${JSON.stringify(item.asset)} must be a plain file name, with no "/", "\\" or whitespace`
+    );
+  }
   if (hasAsset && !TAG.test(revision)) {
     refuse(
       where,

@@ -571,6 +571,24 @@ describe("where a file came from: a path at the revision, or a release asset (#1
     );
   });
 
+  // #2048: an asset is a release file's name, so a path separator, whitespace
+  // or a bare "." / ".." in it is refused before anything could read it.
+  it.each([
+    ["a parent path", "../TIT.json"],
+    ["a subdirectory", "a/TIT.json"],
+    ["a backslash", "a\\TIT.json"],
+    ["a space", "TIT .json"],
+    ["only whitespace", " "],
+    ["a newline", "TIT\n.json"],
+    ["a bare dot-dot", ".."],
+  ])("refuses an asset name with %s", (_what, asset) => {
+    const { entry, text } = fromAsset({ asset });
+    const { manifest } = workspace([entry], { "TIT.json": text });
+    const run = bake(["--manifest", manifest], { WORKERS_CI_BRANCH: "main" });
+    expect(run.status).toBe(1);
+    expect(run.err).toMatch(/bible-passages:TIT.*must be a plain file name/);
+  });
+
   it("refuses an asset on an entry pinned to a commit: only a release has assets", () => {
     const text = readFileSync(TITUS_FIXTURE, "utf8");
     const entry: Entry = { ...titusEntry(text), asset: "TIT.json" };
@@ -602,8 +620,11 @@ describe("where a file came from: a path at the revision, or a release asset (#1
       ],
       { "TIT.json": text, "t.json": releasedTable() }
     );
-    const good = bake(["--manifest", ok.manifest]);
+    const good = bake(["--manifest", ok.manifest], {
+      WORKERS_CI_BRANCH: "main",
+    });
     expect(good.err).toBe("");
+    expect(good.status).toBe(0);
     expect(good.out).toMatch(
       /^baked bible-passages:TIT 0\.1\.0, 1 title table$/m
     );
