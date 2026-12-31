@@ -39,6 +39,10 @@ describe("#2054: the pre-push hook caps vitest's workers", () => {
   it("caps the workers in that script and in no other", () => {
     expect(scripts["test:prepush"]).toBe("vitest run --maxWorkers=6");
     expect(scripts["test"]).toBe("vitest run");
+    const capped = Object.entries(scripts)
+      .filter(([, command]) => command.includes("--maxWorkers"))
+      .map(([name]) => name);
+    expect(capped).toEqual(["test:prepush"]);
   });
 
   it("keeps the hook's other steps", () => {

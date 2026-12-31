@@ -67,7 +67,7 @@ npm run typecheck      # tsc -b (project references)
 npm run typecheck:lib  # lib/ + types/ compiled with NO DOM lib — see below
 npm run knip           # unused files, deps, exports and exported types
 npm test               # vitest run — the build-artifact suites always skip here
-npm run test:prepush   # the same suite with --maxWorkers=6; what .husky/pre-push runs (#2054)
+npm run test:prepush   # what .husky/pre-push runs: the suite with --maxWorkers=6 (#2054); verify does not run it
 npm run test:dist      # the build-artifact suites, run for real; needs a prior build
 npm run format         # prettier --write
 npm run verify         # everything above, in one command (test:dist last, after the build)
