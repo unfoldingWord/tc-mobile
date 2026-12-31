@@ -29,6 +29,7 @@
     "cap:ios": "npx cap open ios",
     "cap:android": "npx cap open android",
     "test": "vitest run",
+    "test:prepush": "vitest run --maxWorkers=6",
     "test:coverage": "vitest run --coverage --testTimeout=120000 --hookTimeout=120000",
     "test:dist": "node scripts/test-dist.mjs",
     "test:dist:native": "npm run build:native && node scripts/test-dist-native.mjs",
