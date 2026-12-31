@@ -139,6 +139,66 @@ function readPng(path: string): Png {
   };
 }
 
+type Face = "ink" | "teal" | "blue" | "orange";
+
+/** Which of the logo's colours a pixel is, if any. */
+function faceOf([r, g, b]: [number, number, number]): Face | null {
+  if (Math.max(r, g, b) < 64) return "ink";
+  if (
+    r < 120 &&
+    g >= 150 &&
+    g <= 210 &&
+    b >= 150 &&
+    b <= 215 &&
+    Math.abs(g - b) < 30
+  )
+    return "teal";
+  if (b > 200 && r < 120 && g >= 130 && g <= 190) return "blue";
+  if (r > 210 && g >= 150 && g <= 210 && b < 120) return "orange";
+  return null;
+}
+
+/** A 41 × 41 grid over the middle of the picture (a box 0.4 of its short
+ *  side across): for each face, the share of samples and their mean place. */
+function sampleLogo(
+  png: Png
+): Record<Face, { share: number; meanX: number; meanY: number }> {
+  const n = 41;
+  const half = Math.min(png.width, png.height) * 0.2;
+  const cx = png.width / 2;
+  const cy = png.height / 2;
+  const acc = {
+    ink: [0, 0, 0],
+    teal: [0, 0, 0],
+    blue: [0, 0, 0],
+    orange: [0, 0, 0],
+  };
+  for (let i = 0; i < n; i++)
+    for (let j = 0; j < n; j++) {
+      const x = Math.round(cx - half + (2 * half * i) / (n - 1));
+      const y = Math.round(cy - half + (2 * half * j) / (n - 1));
+      const face = faceOf(png.pixel(x, y));
+      if (!face) continue;
+      const a = acc[face];
+      a[0] = (a[0] ?? 0) + 1;
+      a[1] = (a[1] ?? 0) + x;
+      a[2] = (a[2] ?? 0) + y;
+    }
+  const out = {} as Record<
+    Face,
+    { share: number; meanX: number; meanY: number }
+  >;
+  for (const face of Object.keys(acc) as Face[]) {
+    const [count = 0, sx = 0, sy = 0] = acc[face];
+    out[face] = {
+      share: count / (n * n),
+      meanX: count ? sx / count : NaN,
+      meanY: count ? sy / count : NaN,
+    };
+  }
+  return out;
+}
+
 describe("#1975: the native splash screen is always light", () => {
   it("gives Android 12+'s system splash the light floor colour", () => {
     const styles = stripHtmlComments(
@@ -157,6 +217,9 @@ describe("#1975: the native splash screen is always light", () => {
       "windowSplashScreenBackground",
       "@color/tc_floor_light",
     ]);
+    // Android 11 and older show this picture; without it the 11 PNGs below
+    // would ship unused (#2055).
+    expect(items).toContainEqual(["android:background", "@drawable/splash"]);
   });
 
   it.each(SPLASH)(
@@ -174,10 +237,17 @@ describe("#1975: the native splash screen is always light", () => {
       ];
       for (const [x, y] of corners)
         expect(png.pixel(x, y)).toEqual([...FLOOR_LIGHT]);
-      // The middle of the logo is the microphone, drawn in near-black: a
-      // picture with nothing in the middle fails here.
-      const [r, g, b] = png.pixel(width >> 1, height >> 1);
-      expect(Math.max(r, g, b)).toBeLessThan(64);
+      // The logo is a hexagon with a teal top face, a blue left face, an
+      // orange right face and a near-black microphone in a white disc (#2055:
+      // one dark centre pixel let any dark-centred mark pass). Sample a grid
+      // over the middle of the picture: each colour must cover part of it,
+      // and the faces must sit where the logo has them.
+      const logo = sampleLogo(png);
+      for (const face of ["ink", "teal", "blue", "orange"] as const)
+        expect(logo[face].share, face).toBeGreaterThanOrEqual(0.02);
+      expect(logo.blue.meanX).toBeLessThan(width / 2);
+      expect(logo.orange.meanX).toBeGreaterThan(width / 2);
+      expect(logo.teal.meanY).toBeLessThan(height / 2);
     }
   );
 
