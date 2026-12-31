@@ -1,0 +1,6656 @@
+{
+  "format": "tc-mobile-template",
+  "formatVersion": 0,
+  "id": "bible-passages:JER",
+  "version": "0.1.0",
+  "kind": "bible-book",
+  "bookCode": "JER",
+  "title": { "en": "Jeremiah" },
+  "titleLanguages": ["en"],
+  "dataLicence": "CC-BY-SA-4.0",
+  "recordingLicence": "CC-BY-SA-4.0",
+  "attribution": "Berean Standard Bible (BSB), section headings, public domain; unfoldingWord versification, CC BY-SA 4.0. Original work available at https://door43.org/; unfoldingWord chunk divisions, CC BY-SA 4.0. Original work available at https://door43.org/",
+  "source": {
+    "url": "https://github.com/unfoldingWord/bible-passages",
+    "revision": "v0.1.0"
+  },
+  "chapters": [
+    {
+      "key": "JER.1",
+      "number": 1,
+      "segments": [
+        {
+          "key": "JER.1.1-3",
+          "reference": {
+            "book": "JER",
+            "startChapter": 1,
+            "startVerse": 1,
+            "endChapter": 1,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.1.4-6",
+          "reference": {
+            "book": "JER",
+            "startChapter": 1,
+            "startVerse": 4,
+            "endChapter": 1,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.1.7-8",
+          "reference": {
+            "book": "JER",
+            "startChapter": 1,
+            "startVerse": 7,
+            "endChapter": 1,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.1.9-10",
+          "reference": {
+            "book": "JER",
+            "startChapter": 1,
+            "startVerse": 9,
+            "endChapter": 1,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.1.11-12",
+          "reference": {
+            "book": "JER",
+            "startChapter": 1,
+            "startVerse": 11,
+            "endChapter": 1,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.1.13-14",
+          "reference": {
+            "book": "JER",
+            "startChapter": 1,
+            "startVerse": 13,
+            "endChapter": 1,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.1.15-16",
+          "reference": {
+            "book": "JER",
+            "startChapter": 1,
+            "startVerse": 15,
+            "endChapter": 1,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.1.17-19",
+          "reference": {
+            "book": "JER",
+            "startChapter": 1,
+            "startVerse": 17,
+            "endChapter": 1,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "JER.2",
+      "number": 2,
+      "segments": [
+        {
+          "key": "JER.2.1-3",
+          "reference": {
+            "book": "JER",
+            "startChapter": 2,
+            "startVerse": 1,
+            "endChapter": 2,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.2.4-6",
+          "reference": {
+            "book": "JER",
+            "startChapter": 2,
+            "startVerse": 4,
+            "endChapter": 2,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.2.7-8",
+          "reference": {
+            "book": "JER",
+            "startChapter": 2,
+            "startVerse": 7,
+            "endChapter": 2,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.2.9-11",
+          "reference": {
+            "book": "JER",
+            "startChapter": 2,
+            "startVerse": 9,
+            "endChapter": 2,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.2.12-13",
+          "reference": {
+            "book": "JER",
+            "startChapter": 2,
+            "startVerse": 12,
+            "endChapter": 2,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.2.14-17",
+          "reference": {
+            "book": "JER",
+            "startChapter": 2,
+            "startVerse": 14,
+            "endChapter": 2,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.2.18-19",
+          "reference": {
+            "book": "JER",
+            "startChapter": 2,
+            "startVerse": 18,
+            "endChapter": 2,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.2.20-22",
+          "reference": {
+            "book": "JER",
+            "startChapter": 2,
+            "startVerse": 20,
+            "endChapter": 2,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.2.23-25",
+          "reference": {
+            "book": "JER",
+            "startChapter": 2,
+            "startVerse": 23,
+            "endChapter": 2,
+            "endVerse": 25
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.2.26-28",
+          "reference": {
+            "book": "JER",
+            "startChapter": 2,
+            "startVerse": 26,
+            "endChapter": 2,
+            "endVerse": 28
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.2.29-31",
+          "reference": {
+            "book": "JER",
+            "startChapter": 2,
+            "startVerse": 29,
+            "endChapter": 2,
+            "endVerse": 31
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.2.32-34",
+          "reference": {
+            "book": "JER",
+            "startChapter": 2,
+            "startVerse": 32,
+            "endChapter": 2,
+            "endVerse": 34
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.2.35-37",
+          "reference": {
+            "book": "JER",
+            "startChapter": 2,
+            "startVerse": 35,
+            "endChapter": 2,
+            "endVerse": 37
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "JER.3",
+      "number": 3,
+      "segments": [
+        {
+          "key": "JER.3.1-2",
+          "reference": {
+            "book": "JER",
+            "startChapter": 3,
+            "startVerse": 1,
+            "endChapter": 3,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.3.3-5",
+          "reference": {
+            "book": "JER",
+            "startChapter": 3,
+            "startVerse": 3,
+            "endChapter": 3,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.3.6-7",
+          "reference": {
+            "book": "JER",
+            "startChapter": 3,
+            "startVerse": 6,
+            "endChapter": 3,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.3.8-10",
+          "reference": {
+            "book": "JER",
+            "startChapter": 3,
+            "startVerse": 8,
+            "endChapter": 3,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.3.11-12",
+          "reference": {
+            "book": "JER",
+            "startChapter": 3,
+            "startVerse": 11,
+            "endChapter": 3,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.3.13-15",
+          "reference": {
+            "book": "JER",
+            "startChapter": 3,
+            "startVerse": 13,
+            "endChapter": 3,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.3.16-16",
+          "reference": {
+            "book": "JER",
+            "startChapter": 3,
+            "startVerse": 16,
+            "endChapter": 3,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.3.17-18",
+          "reference": {
+            "book": "JER",
+            "startChapter": 3,
+            "startVerse": 17,
+            "endChapter": 3,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.3.19-20",
+          "reference": {
+            "book": "JER",
+            "startChapter": 3,
+            "startVerse": 19,
+            "endChapter": 3,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.3.21-22",
+          "reference": {
+            "book": "JER",
+            "startChapter": 3,
+            "startVerse": 21,
+            "endChapter": 3,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.3.23-25",
+          "reference": {
+            "book": "JER",
+            "startChapter": 3,
+            "startVerse": 23,
+            "endChapter": 3,
+            "endVerse": 25
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "JER.4",
+      "number": 4,
+      "segments": [
+        {
+          "key": "JER.4.1-3",
+          "reference": {
+            "book": "JER",
+            "startChapter": 4,
+            "startVerse": 1,
+            "endChapter": 4,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.4.4-4",
+          "reference": {
+            "book": "JER",
+            "startChapter": 4,
+            "startVerse": 4,
+            "endChapter": 4,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.4.5-6",
+          "reference": {
+            "book": "JER",
+            "startChapter": 4,
+            "startVerse": 5,
+            "endChapter": 4,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.4.7-8",
+          "reference": {
+            "book": "JER",
+            "startChapter": 4,
+            "startVerse": 7,
+            "endChapter": 4,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.4.9-10",
+          "reference": {
+            "book": "JER",
+            "startChapter": 4,
+            "startVerse": 9,
+            "endChapter": 4,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.4.11-12",
+          "reference": {
+            "book": "JER",
+            "startChapter": 4,
+            "startVerse": 11,
+            "endChapter": 4,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.4.13-15",
+          "reference": {
+            "book": "JER",
+            "startChapter": 4,
+            "startVerse": 13,
+            "endChapter": 4,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.4.16-18",
+          "reference": {
+            "book": "JER",
+            "startChapter": 4,
+            "startVerse": 16,
+            "endChapter": 4,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.4.19-20",
+          "reference": {
+            "book": "JER",
+            "startChapter": 4,
+            "startVerse": 19,
+            "endChapter": 4,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.4.21-22",
+          "reference": {
+            "book": "JER",
+            "startChapter": 4,
+            "startVerse": 21,
+            "endChapter": 4,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.4.23-26",
+          "reference": {
+            "book": "JER",
+            "startChapter": 4,
+            "startVerse": 23,
+            "endChapter": 4,
+            "endVerse": 26
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.4.27-29",
+          "reference": {
+            "book": "JER",
+            "startChapter": 4,
+            "startVerse": 27,
+            "endChapter": 4,
+            "endVerse": 29
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.4.30-31",
+          "reference": {
+            "book": "JER",
+            "startChapter": 4,
+            "startVerse": 30,
+            "endChapter": 4,
+            "endVerse": 31
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "JER.5",
+      "number": 5,
+      "segments": [
+        {
+          "key": "JER.5.1-3",
+          "reference": {
+            "book": "JER",
+            "startChapter": 5,
+            "startVerse": 1,
+            "endChapter": 5,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.5.4-6",
+          "reference": {
+            "book": "JER",
+            "startChapter": 5,
+            "startVerse": 4,
+            "endChapter": 5,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.5.7-9",
+          "reference": {
+            "book": "JER",
+            "startChapter": 5,
+            "startVerse": 7,
+            "endChapter": 5,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.5.10-13",
+          "reference": {
+            "book": "JER",
+            "startChapter": 5,
+            "startVerse": 10,
+            "endChapter": 5,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.5.14-15",
+          "reference": {
+            "book": "JER",
+            "startChapter": 5,
+            "startVerse": 14,
+            "endChapter": 5,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.5.16-17",
+          "reference": {
+            "book": "JER",
+            "startChapter": 5,
+            "startVerse": 16,
+            "endChapter": 5,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.5.18-19",
+          "reference": {
+            "book": "JER",
+            "startChapter": 5,
+            "startVerse": 18,
+            "endChapter": 5,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.5.20-22",
+          "reference": {
+            "book": "JER",
+            "startChapter": 5,
+            "startVerse": 20,
+            "endChapter": 5,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.5.23-25",
+          "reference": {
+            "book": "JER",
+            "startChapter": 5,
+            "startVerse": 23,
+            "endChapter": 5,
+            "endVerse": 25
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.5.26-29",
+          "reference": {
+            "book": "JER",
+            "startChapter": 5,
+            "startVerse": 26,
+            "endChapter": 5,
+            "endVerse": 29
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.5.30-31",
+          "reference": {
+            "book": "JER",
+            "startChapter": 5,
+            "startVerse": 30,
+            "endChapter": 5,
+            "endVerse": 31
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "JER.6",
+      "number": 6,
+      "segments": [
+        {
+          "key": "JER.6.1-3",
+          "reference": {
+            "book": "JER",
+            "startChapter": 6,
+            "startVerse": 1,
+            "endChapter": 6,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.6.4-5",
+          "reference": {
+            "book": "JER",
+            "startChapter": 6,
+            "startVerse": 4,
+            "endChapter": 6,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.6.6-8",
+          "reference": {
+            "book": "JER",
+            "startChapter": 6,
+            "startVerse": 6,
+            "endChapter": 6,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.6.9-10",
+          "reference": {
+            "book": "JER",
+            "startChapter": 6,
+            "startVerse": 9,
+            "endChapter": 6,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.6.11-12",
+          "reference": {
+            "book": "JER",
+            "startChapter": 6,
+            "startVerse": 11,
+            "endChapter": 6,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.6.13-15",
+          "reference": {
+            "book": "JER",
+            "startChapter": 6,
+            "startVerse": 13,
+            "endChapter": 6,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.6.16-19",
+          "reference": {
+            "book": "JER",
+            "startChapter": 6,
+            "startVerse": 16,
+            "endChapter": 6,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.6.20-21",
+          "reference": {
+            "book": "JER",
+            "startChapter": 6,
+            "startVerse": 20,
+            "endChapter": 6,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.6.22-22",
+          "reference": {
+            "book": "JER",
+            "startChapter": 6,
+            "startVerse": 22,
+            "endChapter": 6,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.6.23-24",
+          "reference": {
+            "book": "JER",
+            "startChapter": 6,
+            "startVerse": 23,
+            "endChapter": 6,
+            "endVerse": 24
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.6.25-26",
+          "reference": {
+            "book": "JER",
+            "startChapter": 6,
+            "startVerse": 25,
+            "endChapter": 6,
+            "endVerse": 26
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.6.27-30",
+          "reference": {
+            "book": "JER",
+            "startChapter": 6,
+            "startVerse": 27,
+            "endChapter": 6,
+            "endVerse": 30
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "JER.7",
+      "number": 7,
+      "segments": [
+        {
+          "key": "JER.7.1-2",
+          "reference": {
+            "book": "JER",
+            "startChapter": 7,
+            "startVerse": 1,
+            "endChapter": 7,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.7.3-4",
+          "reference": {
+            "book": "JER",
+            "startChapter": 7,
+            "startVerse": 3,
+            "endChapter": 7,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.7.5-7",
+          "reference": {
+            "book": "JER",
+            "startChapter": 7,
+            "startVerse": 5,
+            "endChapter": 7,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.7.8-11",
+          "reference": {
+            "book": "JER",
+            "startChapter": 7,
+            "startVerse": 8,
+            "endChapter": 7,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.7.12-15",
+          "reference": {
+            "book": "JER",
+            "startChapter": 7,
+            "startVerse": 12,
+            "endChapter": 7,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.7.16-18",
+          "reference": {
+            "book": "JER",
+            "startChapter": 7,
+            "startVerse": 16,
+            "endChapter": 7,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.7.19-20",
+          "reference": {
+            "book": "JER",
+            "startChapter": 7,
+            "startVerse": 19,
+            "endChapter": 7,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.7.21-23",
+          "reference": {
+            "book": "JER",
+            "startChapter": 7,
+            "startVerse": 21,
+            "endChapter": 7,
+            "endVerse": 23
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.7.24-26",
+          "reference": {
+            "book": "JER",
+            "startChapter": 7,
+            "startVerse": 24,
+            "endChapter": 7,
+            "endVerse": 26
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.7.27-28",
+          "reference": {
+            "book": "JER",
+            "startChapter": 7,
+            "startVerse": 27,
+            "endChapter": 7,
+            "endVerse": 28
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.7.29-29",
+          "reference": {
+            "book": "JER",
+            "startChapter": 7,
+            "startVerse": 29,
+            "endChapter": 7,
+            "endVerse": 29
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.7.30-30",
+          "reference": {
+            "book": "JER",
+            "startChapter": 7,
+            "startVerse": 30,
+            "endChapter": 7,
+            "endVerse": 30
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.7.31-32",
+          "reference": {
+            "book": "JER",
+            "startChapter": 7,
+            "startVerse": 31,
+            "endChapter": 7,
+            "endVerse": 32
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.7.33-34",
+          "reference": {
+            "book": "JER",
+            "startChapter": 7,
+            "startVerse": 33,
+            "endChapter": 7,
+            "endVerse": 34
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "JER.8",
+      "number": 8,
+      "segments": [
+        {
+          "key": "JER.8.1-3",
+          "reference": {
+            "book": "JER",
+            "startChapter": 8,
+            "startVerse": 1,
+            "endChapter": 8,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.8.4-5",
+          "reference": {
+            "book": "JER",
+            "startChapter": 8,
+            "startVerse": 4,
+            "endChapter": 8,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.8.6-7",
+          "reference": {
+            "book": "JER",
+            "startChapter": 8,
+            "startVerse": 6,
+            "endChapter": 8,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.8.8-10",
+          "reference": {
+            "book": "JER",
+            "startChapter": 8,
+            "startVerse": 8,
+            "endChapter": 8,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.8.11-13",
+          "reference": {
+            "book": "JER",
+            "startChapter": 8,
+            "startVerse": 11,
+            "endChapter": 8,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.8.14-15",
+          "reference": {
+            "book": "JER",
+            "startChapter": 8,
+            "startVerse": 14,
+            "endChapter": 8,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.8.16-17",
+          "reference": {
+            "book": "JER",
+            "startChapter": 8,
+            "startVerse": 16,
+            "endChapter": 8,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.8.18-19",
+          "reference": {
+            "book": "JER",
+            "startChapter": 8,
+            "startVerse": 18,
+            "endChapter": 8,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.8.20-22",
+          "reference": {
+            "book": "JER",
+            "startChapter": 8,
+            "startVerse": 20,
+            "endChapter": 8,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "JER.9",
+      "number": 9,
+      "segments": [
+        {
+          "key": "JER.9.1-3",
+          "reference": {
+            "book": "JER",
+            "startChapter": 9,
+            "startVerse": 1,
+            "endChapter": 9,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.9.4-6",
+          "reference": {
+            "book": "JER",
+            "startChapter": 9,
+            "startVerse": 4,
+            "endChapter": 9,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.9.7-9",
+          "reference": {
+            "book": "JER",
+            "startChapter": 9,
+            "startVerse": 7,
+            "endChapter": 9,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.9.10-12",
+          "reference": {
+            "book": "JER",
+            "startChapter": 9,
+            "startVerse": 10,
+            "endChapter": 9,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.9.13-14",
+          "reference": {
+            "book": "JER",
+            "startChapter": 9,
+            "startVerse": 13,
+            "endChapter": 9,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.9.15-16",
+          "reference": {
+            "book": "JER",
+            "startChapter": 9,
+            "startVerse": 15,
+            "endChapter": 9,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.9.17-18",
+          "reference": {
+            "book": "JER",
+            "startChapter": 9,
+            "startVerse": 17,
+            "endChapter": 9,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.9.19-20",
+          "reference": {
+            "book": "JER",
+            "startChapter": 9,
+            "startVerse": 19,
+            "endChapter": 9,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.9.21-22",
+          "reference": {
+            "book": "JER",
+            "startChapter": 9,
+            "startVerse": 21,
+            "endChapter": 9,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.9.23-24",
+          "reference": {
+            "book": "JER",
+            "startChapter": 9,
+            "startVerse": 23,
+            "endChapter": 9,
+            "endVerse": 24
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.9.25-26",
+          "reference": {
+            "book": "JER",
+            "startChapter": 9,
+            "startVerse": 25,
+            "endChapter": 9,
+            "endVerse": 26
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "JER.10",
+      "number": 10,
+      "segments": [
+        {
+          "key": "JER.10.1-2",
+          "reference": {
+            "book": "JER",
+            "startChapter": 10,
+            "startVerse": 1,
+            "endChapter": 10,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.10.3-5",
+          "reference": {
+            "book": "JER",
+            "startChapter": 10,
+            "startVerse": 3,
+            "endChapter": 10,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.10.6-7",
+          "reference": {
+            "book": "JER",
+            "startChapter": 10,
+            "startVerse": 6,
+            "endChapter": 10,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.10.8-10",
+          "reference": {
+            "book": "JER",
+            "startChapter": 10,
+            "startVerse": 8,
+            "endChapter": 10,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.10.11-13",
+          "reference": {
+            "book": "JER",
+            "startChapter": 10,
+            "startVerse": 11,
+            "endChapter": 10,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.10.14-16",
+          "reference": {
+            "book": "JER",
+            "startChapter": 10,
+            "startVerse": 14,
+            "endChapter": 10,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.10.17-18",
+          "reference": {
+            "book": "JER",
+            "startChapter": 10,
+            "startVerse": 17,
+            "endChapter": 10,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.10.19-20",
+          "reference": {
+            "book": "JER",
+            "startChapter": 10,
+            "startVerse": 19,
+            "endChapter": 10,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.10.21-22",
+          "reference": {
+            "book": "JER",
+            "startChapter": 10,
+            "startVerse": 21,
+            "endChapter": 10,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.10.23-25",
+          "reference": {
+            "book": "JER",
+            "startChapter": 10,
+            "startVerse": 23,
+            "endChapter": 10,
+            "endVerse": 25
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "JER.11",
+      "number": 11,
+      "segments": [
+        {
+          "key": "JER.11.1-2",
+          "reference": {
+            "book": "JER",
+            "startChapter": 11,
+            "startVerse": 1,
+            "endChapter": 11,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.11.3-5",
+          "reference": {
+            "book": "JER",
+            "startChapter": 11,
+            "startVerse": 3,
+            "endChapter": 11,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.11.6-8",
+          "reference": {
+            "book": "JER",
+            "startChapter": 11,
+            "startVerse": 6,
+            "endChapter": 11,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.11.9-10",
+          "reference": {
+            "book": "JER",
+            "startChapter": 11,
+            "startVerse": 9,
+            "endChapter": 11,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.11.11-13",
+          "reference": {
+            "book": "JER",
+            "startChapter": 11,
+            "startVerse": 11,
+            "endChapter": 11,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.11.14-16",
+          "reference": {
+            "book": "JER",
+            "startChapter": 11,
+            "startVerse": 14,
+            "endChapter": 11,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.11.17-17",
+          "reference": {
+            "book": "JER",
+            "startChapter": 11,
+            "startVerse": 17,
+            "endChapter": 11,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.11.18-20",
+          "reference": {
+            "book": "JER",
+            "startChapter": 11,
+            "startVerse": 18,
+            "endChapter": 11,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.11.21-23",
+          "reference": {
+            "book": "JER",
+            "startChapter": 11,
+            "startVerse": 21,
+            "endChapter": 11,
+            "endVerse": 23
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "JER.12",
+      "number": 12,
+      "segments": [
+        {
+          "key": "JER.12.1-2",
+          "reference": {
+            "book": "JER",
+            "startChapter": 12,
+            "startVerse": 1,
+            "endChapter": 12,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.12.3-4",
+          "reference": {
+            "book": "JER",
+            "startChapter": 12,
+            "startVerse": 3,
+            "endChapter": 12,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.12.5-6",
+          "reference": {
+            "book": "JER",
+            "startChapter": 12,
+            "startVerse": 5,
+            "endChapter": 12,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.12.7-9",
+          "reference": {
+            "book": "JER",
+            "startChapter": 12,
+            "startVerse": 7,
+            "endChapter": 12,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.12.10-11",
+          "reference": {
+            "book": "JER",
+            "startChapter": 12,
+            "startVerse": 10,
+            "endChapter": 12,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.12.12-13",
+          "reference": {
+            "book": "JER",
+            "startChapter": 12,
+            "startVerse": 12,
+            "endChapter": 12,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.12.14-15",
+          "reference": {
+            "book": "JER",
+            "startChapter": 12,
+            "startVerse": 14,
+            "endChapter": 12,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.12.16-17",
+          "reference": {
+            "book": "JER",
+            "startChapter": 12,
+            "startVerse": 16,
+            "endChapter": 12,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "JER.13",
+      "number": 13,
+      "segments": [
+        {
+          "key": "JER.13.1-4",
+          "reference": {
+            "book": "JER",
+            "startChapter": 13,
+            "startVerse": 1,
+            "endChapter": 13,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.13.5-7",
+          "reference": {
+            "book": "JER",
+            "startChapter": 13,
+            "startVerse": 5,
+            "endChapter": 13,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.13.8-11",
+          "reference": {
+            "book": "JER",
+            "startChapter": 13,
+            "startVerse": 8,
+            "endChapter": 13,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.13.12-14",
+          "reference": {
+            "book": "JER",
+            "startChapter": 13,
+            "startVerse": 12,
+            "endChapter": 13,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.13.15-17",
+          "reference": {
+            "book": "JER",
+            "startChapter": 13,
+            "startVerse": 15,
+            "endChapter": 13,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.13.18-19",
+          "reference": {
+            "book": "JER",
+            "startChapter": 13,
+            "startVerse": 18,
+            "endChapter": 13,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.13.20-21",
+          "reference": {
+            "book": "JER",
+            "startChapter": 13,
+            "startVerse": 20,
+            "endChapter": 13,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.13.22-24",
+          "reference": {
+            "book": "JER",
+            "startChapter": 13,
+            "startVerse": 22,
+            "endChapter": 13,
+            "endVerse": 24
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.13.25-27",
+          "reference": {
+            "book": "JER",
+            "startChapter": 13,
+            "startVerse": 25,
+            "endChapter": 13,
+            "endVerse": 27
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "JER.14",
+      "number": 14,
+      "segments": [
+        {
+          "key": "JER.14.1-3",
+          "reference": {
+            "book": "JER",
+            "startChapter": 14,
+            "startVerse": 1,
+            "endChapter": 14,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.14.4-6",
+          "reference": {
+            "book": "JER",
+            "startChapter": 14,
+            "startVerse": 4,
+            "endChapter": 14,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.14.7-9",
+          "reference": {
+            "book": "JER",
+            "startChapter": 14,
+            "startVerse": 7,
+            "endChapter": 14,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.14.10-12",
+          "reference": {
+            "book": "JER",
+            "startChapter": 14,
+            "startVerse": 10,
+            "endChapter": 14,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.14.13-14",
+          "reference": {
+            "book": "JER",
+            "startChapter": 14,
+            "startVerse": 13,
+            "endChapter": 14,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.14.15-16",
+          "reference": {
+            "book": "JER",
+            "startChapter": 14,
+            "startVerse": 15,
+            "endChapter": 14,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.14.17-18",
+          "reference": {
+            "book": "JER",
+            "startChapter": 14,
+            "startVerse": 17,
+            "endChapter": 14,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.14.19-20",
+          "reference": {
+            "book": "JER",
+            "startChapter": 14,
+            "startVerse": 19,
+            "endChapter": 14,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.14.21-22",
+          "reference": {
+            "book": "JER",
+            "startChapter": 14,
+            "startVerse": 21,
+            "endChapter": 14,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "JER.15",
+      "number": 15,
+      "segments": [
+        {
+          "key": "JER.15.1-2",
+          "reference": {
+            "book": "JER",
+            "startChapter": 15,
+            "startVerse": 1,
+            "endChapter": 15,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.15.3-4",
+          "reference": {
+            "book": "JER",
+            "startChapter": 15,
+            "startVerse": 3,
+            "endChapter": 15,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.15.5-7",
+          "reference": {
+            "book": "JER",
+            "startChapter": 15,
+            "startVerse": 5,
+            "endChapter": 15,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.15.8-9",
+          "reference": {
+            "book": "JER",
+            "startChapter": 15,
+            "startVerse": 8,
+            "endChapter": 15,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.15.10-12",
+          "reference": {
+            "book": "JER",
+            "startChapter": 15,
+            "startVerse": 10,
+            "endChapter": 15,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.15.13-14",
+          "reference": {
+            "book": "JER",
+            "startChapter": 15,
+            "startVerse": 13,
+            "endChapter": 15,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.15.15-16",
+          "reference": {
+            "book": "JER",
+            "startChapter": 15,
+            "startVerse": 15,
+            "endChapter": 15,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.15.17-18",
+          "reference": {
+            "book": "JER",
+            "startChapter": 15,
+            "startVerse": 17,
+            "endChapter": 15,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.15.19-21",
+          "reference": {
+            "book": "JER",
+            "startChapter": 15,
+            "startVerse": 19,
+            "endChapter": 15,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "JER.16",
+      "number": 16,
+      "segments": [
+        {
+          "key": "JER.16.1-4",
+          "reference": {
+            "book": "JER",
+            "startChapter": 16,
+            "startVerse": 1,
+            "endChapter": 16,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.16.5-6",
+          "reference": {
+            "book": "JER",
+            "startChapter": 16,
+            "startVerse": 5,
+            "endChapter": 16,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.16.7-9",
+          "reference": {
+            "book": "JER",
+            "startChapter": 16,
+            "startVerse": 7,
+            "endChapter": 16,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.16.10-11",
+          "reference": {
+            "book": "JER",
+            "startChapter": 16,
+            "startVerse": 10,
+            "endChapter": 16,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.16.12-13",
+          "reference": {
+            "book": "JER",
+            "startChapter": 16,
+            "startVerse": 12,
+            "endChapter": 16,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.16.14-15",
+          "reference": {
+            "book": "JER",
+            "startChapter": 16,
+            "startVerse": 14,
+            "endChapter": 16,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.16.16-18",
+          "reference": {
+            "book": "JER",
+            "startChapter": 16,
+            "startVerse": 16,
+            "endChapter": 16,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.16.19-21",
+          "reference": {
+            "book": "JER",
+            "startChapter": 16,
+            "startVerse": 19,
+            "endChapter": 16,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "JER.17",
+      "number": 17,
+      "segments": [
+        {
+          "key": "JER.17.1-2",
+          "reference": {
+            "book": "JER",
+            "startChapter": 17,
+            "startVerse": 1,
+            "endChapter": 17,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.17.3-4",
+          "reference": {
+            "book": "JER",
+            "startChapter": 17,
+            "startVerse": 3,
+            "endChapter": 17,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.17.5-6",
+          "reference": {
+            "book": "JER",
+            "startChapter": 17,
+            "startVerse": 5,
+            "endChapter": 17,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.17.7-8",
+          "reference": {
+            "book": "JER",
+            "startChapter": 17,
+            "startVerse": 7,
+            "endChapter": 17,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.17.9-11",
+          "reference": {
+            "book": "JER",
+            "startChapter": 17,
+            "startVerse": 9,
+            "endChapter": 17,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.17.12-14",
+          "reference": {
+            "book": "JER",
+            "startChapter": 17,
+            "startVerse": 12,
+            "endChapter": 17,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.17.15-16",
+          "reference": {
+            "book": "JER",
+            "startChapter": 17,
+            "startVerse": 15,
+            "endChapter": 17,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.17.17-18",
+          "reference": {
+            "book": "JER",
+            "startChapter": 17,
+            "startVerse": 17,
+            "endChapter": 17,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.17.19-20",
+          "reference": {
+            "book": "JER",
+            "startChapter": 17,
+            "startVerse": 19,
+            "endChapter": 17,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.17.21-23",
+          "reference": {
+            "book": "JER",
+            "startChapter": 17,
+            "startVerse": 21,
+            "endChapter": 17,
+            "endVerse": 23
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.17.24-25",
+          "reference": {
+            "book": "JER",
+            "startChapter": 17,
+            "startVerse": 24,
+            "endChapter": 17,
+            "endVerse": 25
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.17.26-27",
+          "reference": {
+            "book": "JER",
+            "startChapter": 17,
+            "startVerse": 26,
+            "endChapter": 17,
+            "endVerse": 27
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "JER.18",
+      "number": 18,
+      "segments": [
+        {
+          "key": "JER.18.1-4",
+          "reference": {
+            "book": "JER",
+            "startChapter": 18,
+            "startVerse": 1,
+            "endChapter": 18,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.18.5-8",
+          "reference": {
+            "book": "JER",
+            "startChapter": 18,
+            "startVerse": 5,
+            "endChapter": 18,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.18.9-10",
+          "reference": {
+            "book": "JER",
+            "startChapter": 18,
+            "startVerse": 9,
+            "endChapter": 18,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.18.11-12",
+          "reference": {
+            "book": "JER",
+            "startChapter": 18,
+            "startVerse": 11,
+            "endChapter": 18,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.18.13-14",
+          "reference": {
+            "book": "JER",
+            "startChapter": 18,
+            "startVerse": 13,
+            "endChapter": 18,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.18.15-17",
+          "reference": {
+            "book": "JER",
+            "startChapter": 18,
+            "startVerse": 15,
+            "endChapter": 18,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.18.18-20",
+          "reference": {
+            "book": "JER",
+            "startChapter": 18,
+            "startVerse": 18,
+            "endChapter": 18,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.18.21-23",
+          "reference": {
+            "book": "JER",
+            "startChapter": 18,
+            "startVerse": 21,
+            "endChapter": 18,
+            "endVerse": 23
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "JER.19",
+      "number": 19,
+      "segments": [
+        {
+          "key": "JER.19.1-3",
+          "reference": {
+            "book": "JER",
+            "startChapter": 19,
+            "startVerse": 1,
+            "endChapter": 19,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.19.4-5",
+          "reference": {
+            "book": "JER",
+            "startChapter": 19,
+            "startVerse": 4,
+            "endChapter": 19,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.19.6-9",
+          "reference": {
+            "book": "JER",
+            "startChapter": 19,
+            "startVerse": 6,
+            "endChapter": 19,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.19.10-11",
+          "reference": {
+            "book": "JER",
+            "startChapter": 19,
+            "startVerse": 10,
+            "endChapter": 19,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.19.12-13",
+          "reference": {
+            "book": "JER",
+            "startChapter": 19,
+            "startVerse": 12,
+            "endChapter": 19,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.19.14-15",
+          "reference": {
+            "book": "JER",
+            "startChapter": 19,
+            "startVerse": 14,
+            "endChapter": 19,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "JER.20",
+      "number": 20,
+      "segments": [
+        {
+          "key": "JER.20.1-2",
+          "reference": {
+            "book": "JER",
+            "startChapter": 20,
+            "startVerse": 1,
+            "endChapter": 20,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.20.3-4",
+          "reference": {
+            "book": "JER",
+            "startChapter": 20,
+            "startVerse": 3,
+            "endChapter": 20,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.20.5-6",
+          "reference": {
+            "book": "JER",
+            "startChapter": 20,
+            "startVerse": 5,
+            "endChapter": 20,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.20.7-9",
+          "reference": {
+            "book": "JER",
+            "startChapter": 20,
+            "startVerse": 7,
+            "endChapter": 20,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.20.10-11",
+          "reference": {
+            "book": "JER",
+            "startChapter": 20,
+            "startVerse": 10,
+            "endChapter": 20,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.20.12-13",
+          "reference": {
+            "book": "JER",
+            "startChapter": 20,
+            "startVerse": 12,
+            "endChapter": 20,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.20.14-15",
+          "reference": {
+            "book": "JER",
+            "startChapter": 20,
+            "startVerse": 14,
+            "endChapter": 20,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.20.16-18",
+          "reference": {
+            "book": "JER",
+            "startChapter": 20,
+            "startVerse": 16,
+            "endChapter": 20,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "JER.21",
+      "number": 21,
+      "segments": [
+        {
+          "key": "JER.21.1-2",
+          "reference": {
+            "book": "JER",
+            "startChapter": 21,
+            "startVerse": 1,
+            "endChapter": 21,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.21.3-5",
+          "reference": {
+            "book": "JER",
+            "startChapter": 21,
+            "startVerse": 3,
+            "endChapter": 21,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.21.6-7",
+          "reference": {
+            "book": "JER",
+            "startChapter": 21,
+            "startVerse": 6,
+            "endChapter": 21,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.21.8-10",
+          "reference": {
+            "book": "JER",
+            "startChapter": 21,
+            "startVerse": 8,
+            "endChapter": 21,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.21.11-12",
+          "reference": {
+            "book": "JER",
+            "startChapter": 21,
+            "startVerse": 11,
+            "endChapter": 21,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.21.13-14",
+          "reference": {
+            "book": "JER",
+            "startChapter": 21,
+            "startVerse": 13,
+            "endChapter": 21,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "JER.22",
+      "number": 22,
+      "segments": [
+        {
+          "key": "JER.22.1-3",
+          "reference": {
+            "book": "JER",
+            "startChapter": 22,
+            "startVerse": 1,
+            "endChapter": 22,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.22.4-5",
+          "reference": {
+            "book": "JER",
+            "startChapter": 22,
+            "startVerse": 4,
+            "endChapter": 22,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.22.6-7",
+          "reference": {
+            "book": "JER",
+            "startChapter": 22,
+            "startVerse": 6,
+            "endChapter": 22,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.22.8-9",
+          "reference": {
+            "book": "JER",
+            "startChapter": 22,
+            "startVerse": 8,
+            "endChapter": 22,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.22.10-10",
+          "reference": {
+            "book": "JER",
+            "startChapter": 22,
+            "startVerse": 10,
+            "endChapter": 22,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.22.11-12",
+          "reference": {
+            "book": "JER",
+            "startChapter": 22,
+            "startVerse": 11,
+            "endChapter": 22,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.22.13-14",
+          "reference": {
+            "book": "JER",
+            "startChapter": 22,
+            "startVerse": 13,
+            "endChapter": 22,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.22.15-16",
+          "reference": {
+            "book": "JER",
+            "startChapter": 22,
+            "startVerse": 15,
+            "endChapter": 22,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.22.17-19",
+          "reference": {
+            "book": "JER",
+            "startChapter": 22,
+            "startVerse": 17,
+            "endChapter": 22,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.22.20-21",
+          "reference": {
+            "book": "JER",
+            "startChapter": 22,
+            "startVerse": 20,
+            "endChapter": 22,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.22.22-23",
+          "reference": {
+            "book": "JER",
+            "startChapter": 22,
+            "startVerse": 22,
+            "endChapter": 22,
+            "endVerse": 23
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.22.24-26",
+          "reference": {
+            "book": "JER",
+            "startChapter": 22,
+            "startVerse": 24,
+            "endChapter": 22,
+            "endVerse": 26
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.22.27-28",
+          "reference": {
+            "book": "JER",
+            "startChapter": 22,
+            "startVerse": 27,
+            "endChapter": 22,
+            "endVerse": 28
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.22.29-30",
+          "reference": {
+            "book": "JER",
+            "startChapter": 22,
+            "startVerse": 29,
+            "endChapter": 22,
+            "endVerse": 30
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "JER.23",
+      "number": 23,
+      "segments": [
+        {
+          "key": "JER.23.1-2",
+          "reference": {
+            "book": "JER",
+            "startChapter": 23,
+            "startVerse": 1,
+            "endChapter": 23,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.23.3-4",
+          "reference": {
+            "book": "JER",
+            "startChapter": 23,
+            "startVerse": 3,
+            "endChapter": 23,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.23.5-6",
+          "reference": {
+            "book": "JER",
+            "startChapter": 23,
+            "startVerse": 5,
+            "endChapter": 23,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.23.7-8",
+          "reference": {
+            "book": "JER",
+            "startChapter": 23,
+            "startVerse": 7,
+            "endChapter": 23,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.23.9-10",
+          "reference": {
+            "book": "JER",
+            "startChapter": 23,
+            "startVerse": 9,
+            "endChapter": 23,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.23.11-12",
+          "reference": {
+            "book": "JER",
+            "startChapter": 23,
+            "startVerse": 11,
+            "endChapter": 23,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.23.13-15",
+          "reference": {
+            "book": "JER",
+            "startChapter": 23,
+            "startVerse": 13,
+            "endChapter": 23,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.23.16-18",
+          "reference": {
+            "book": "JER",
+            "startChapter": 23,
+            "startVerse": 16,
+            "endChapter": 23,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.23.19-20",
+          "reference": {
+            "book": "JER",
+            "startChapter": 23,
+            "startVerse": 19,
+            "endChapter": 23,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.23.21-22",
+          "reference": {
+            "book": "JER",
+            "startChapter": 23,
+            "startVerse": 21,
+            "endChapter": 23,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.23.23-24",
+          "reference": {
+            "book": "JER",
+            "startChapter": 23,
+            "startVerse": 23,
+            "endChapter": 23,
+            "endVerse": 24
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.23.25-27",
+          "reference": {
+            "book": "JER",
+            "startChapter": 23,
+            "startVerse": 25,
+            "endChapter": 23,
+            "endVerse": 27
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.23.28-30",
+          "reference": {
+            "book": "JER",
+            "startChapter": 23,
+            "startVerse": 28,
+            "endChapter": 23,
+            "endVerse": 30
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.23.31-32",
+          "reference": {
+            "book": "JER",
+            "startChapter": 23,
+            "startVerse": 31,
+            "endChapter": 23,
+            "endVerse": 32
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.23.33-34",
+          "reference": {
+            "book": "JER",
+            "startChapter": 23,
+            "startVerse": 33,
+            "endChapter": 23,
+            "endVerse": 34
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.23.35-36",
+          "reference": {
+            "book": "JER",
+            "startChapter": 23,
+            "startVerse": 35,
+            "endChapter": 23,
+            "endVerse": 36
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.23.37-40",
+          "reference": {
+            "book": "JER",
+            "startChapter": 23,
+            "startVerse": 37,
+            "endChapter": 23,
+            "endVerse": 40
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "JER.24",
+      "number": 24,
+      "segments": [
+        {
+          "key": "JER.24.1-3",
+          "reference": {
+            "book": "JER",
+            "startChapter": 24,
+            "startVerse": 1,
+            "endChapter": 24,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.24.4-7",
+          "reference": {
+            "book": "JER",
+            "startChapter": 24,
+            "startVerse": 4,
+            "endChapter": 24,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.24.8-10",
+          "reference": {
+            "book": "JER",
+            "startChapter": 24,
+            "startVerse": 8,
+            "endChapter": 24,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "JER.25",
+      "number": 25,
+      "segments": [
+        {
+          "key": "JER.25.1-2",
+          "reference": {
+            "book": "JER",
+            "startChapter": 25,
+            "startVerse": 1,
+            "endChapter": 25,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.25.3-4",
+          "reference": {
+            "book": "JER",
+            "startChapter": 25,
+            "startVerse": 3,
+            "endChapter": 25,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.25.5-6",
+          "reference": {
+            "book": "JER",
+            "startChapter": 25,
+            "startVerse": 5,
+            "endChapter": 25,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.25.7-9",
+          "reference": {
+            "book": "JER",
+            "startChapter": 25,
+            "startVerse": 7,
+            "endChapter": 25,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.25.10-11",
+          "reference": {
+            "book": "JER",
+            "startChapter": 25,
+            "startVerse": 10,
+            "endChapter": 25,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.25.12-14",
+          "reference": {
+            "book": "JER",
+            "startChapter": 25,
+            "startVerse": 12,
+            "endChapter": 25,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.25.15-16",
+          "reference": {
+            "book": "JER",
+            "startChapter": 25,
+            "startVerse": 15,
+            "endChapter": 25,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.25.17-18",
+          "reference": {
+            "book": "JER",
+            "startChapter": 25,
+            "startVerse": 17,
+            "endChapter": 25,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.25.19-21",
+          "reference": {
+            "book": "JER",
+            "startChapter": 25,
+            "startVerse": 19,
+            "endChapter": 25,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.25.22-23",
+          "reference": {
+            "book": "JER",
+            "startChapter": 25,
+            "startVerse": 22,
+            "endChapter": 25,
+            "endVerse": 23
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.25.24-26",
+          "reference": {
+            "book": "JER",
+            "startChapter": 25,
+            "startVerse": 24,
+            "endChapter": 25,
+            "endVerse": 26
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.25.27-29",
+          "reference": {
+            "book": "JER",
+            "startChapter": 25,
+            "startVerse": 27,
+            "endChapter": 25,
+            "endVerse": 29
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.25.30-31",
+          "reference": {
+            "book": "JER",
+            "startChapter": 25,
+            "startVerse": 30,
+            "endChapter": 25,
+            "endVerse": 31
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.25.32-33",
+          "reference": {
+            "book": "JER",
+            "startChapter": 25,
+            "startVerse": 32,
+            "endChapter": 25,
+            "endVerse": 33
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.25.34-36",
+          "reference": {
+            "book": "JER",
+            "startChapter": 25,
+            "startVerse": 34,
+            "endChapter": 25,
+            "endVerse": 36
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.25.37-38",
+          "reference": {
+            "book": "JER",
+            "startChapter": 25,
+            "startVerse": 37,
+            "endChapter": 25,
+            "endVerse": 38
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "JER.26",
+      "number": 26,
+      "segments": [
+        {
+          "key": "JER.26.1-3",
+          "reference": {
+            "book": "JER",
+            "startChapter": 26,
+            "startVerse": 1,
+            "endChapter": 26,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.26.4-6",
+          "reference": {
+            "book": "JER",
+            "startChapter": 26,
+            "startVerse": 4,
+            "endChapter": 26,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.26.7-9",
+          "reference": {
+            "book": "JER",
+            "startChapter": 26,
+            "startVerse": 7,
+            "endChapter": 26,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.26.10-12",
+          "reference": {
+            "book": "JER",
+            "startChapter": 26,
+            "startVerse": 10,
+            "endChapter": 26,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.26.13-15",
+          "reference": {
+            "book": "JER",
+            "startChapter": 26,
+            "startVerse": 13,
+            "endChapter": 26,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.26.16-17",
+          "reference": {
+            "book": "JER",
+            "startChapter": 26,
+            "startVerse": 16,
+            "endChapter": 26,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.26.18-19",
+          "reference": {
+            "book": "JER",
+            "startChapter": 26,
+            "startVerse": 18,
+            "endChapter": 26,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.26.20-21",
+          "reference": {
+            "book": "JER",
+            "startChapter": 26,
+            "startVerse": 20,
+            "endChapter": 26,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.26.22-24",
+          "reference": {
+            "book": "JER",
+            "startChapter": 26,
+            "startVerse": 22,
+            "endChapter": 26,
+            "endVerse": 24
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "JER.27",
+      "number": 27,
+      "segments": [
+        {
+          "key": "JER.27.1-4",
+          "reference": {
+            "book": "JER",
+            "startChapter": 27,
+            "startVerse": 1,
+            "endChapter": 27,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.27.5-7",
+          "reference": {
+            "book": "JER",
+            "startChapter": 27,
+            "startVerse": 5,
+            "endChapter": 27,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.27.8-8",
+          "reference": {
+            "book": "JER",
+            "startChapter": 27,
+            "startVerse": 8,
+            "endChapter": 27,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.27.9-11",
+          "reference": {
+            "book": "JER",
+            "startChapter": 27,
+            "startVerse": 9,
+            "endChapter": 27,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.27.12-13",
+          "reference": {
+            "book": "JER",
+            "startChapter": 27,
+            "startVerse": 12,
+            "endChapter": 27,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.27.14-15",
+          "reference": {
+            "book": "JER",
+            "startChapter": 27,
+            "startVerse": 14,
+            "endChapter": 27,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.27.16-18",
+          "reference": {
+            "book": "JER",
+            "startChapter": 27,
+            "startVerse": 16,
+            "endChapter": 27,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.27.19-20",
+          "reference": {
+            "book": "JER",
+            "startChapter": 27,
+            "startVerse": 19,
+            "endChapter": 27,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.27.21-22",
+          "reference": {
+            "book": "JER",
+            "startChapter": 27,
+            "startVerse": 21,
+            "endChapter": 27,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "JER.28",
+      "number": 28,
+      "segments": [
+        {
+          "key": "JER.28.1-2",
+          "reference": {
+            "book": "JER",
+            "startChapter": 28,
+            "startVerse": 1,
+            "endChapter": 28,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.28.3-4",
+          "reference": {
+            "book": "JER",
+            "startChapter": 28,
+            "startVerse": 3,
+            "endChapter": 28,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.28.5-7",
+          "reference": {
+            "book": "JER",
+            "startChapter": 28,
+            "startVerse": 5,
+            "endChapter": 28,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.28.8-9",
+          "reference": {
+            "book": "JER",
+            "startChapter": 28,
+            "startVerse": 8,
+            "endChapter": 28,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.28.10-11",
+          "reference": {
+            "book": "JER",
+            "startChapter": 28,
+            "startVerse": 10,
+            "endChapter": 28,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.28.12-14",
+          "reference": {
+            "book": "JER",
+            "startChapter": 28,
+            "startVerse": 12,
+            "endChapter": 28,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.28.15-17",
+          "reference": {
+            "book": "JER",
+            "startChapter": 28,
+            "startVerse": 15,
+            "endChapter": 28,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "JER.29",
+      "number": 29,
+      "segments": [
+        {
+          "key": "JER.29.1-3",
+          "reference": {
+            "book": "JER",
+            "startChapter": 29,
+            "startVerse": 1,
+            "endChapter": 29,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.29.4-5",
+          "reference": {
+            "book": "JER",
+            "startChapter": 29,
+            "startVerse": 4,
+            "endChapter": 29,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.29.6-7",
+          "reference": {
+            "book": "JER",
+            "startChapter": 29,
+            "startVerse": 6,
+            "endChapter": 29,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.29.8-9",
+          "reference": {
+            "book": "JER",
+            "startChapter": 29,
+            "startVerse": 8,
+            "endChapter": 29,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.29.10-11",
+          "reference": {
+            "book": "JER",
+            "startChapter": 29,
+            "startVerse": 10,
+            "endChapter": 29,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.29.12-14",
+          "reference": {
+            "book": "JER",
+            "startChapter": 29,
+            "startVerse": 12,
+            "endChapter": 29,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.29.15-17",
+          "reference": {
+            "book": "JER",
+            "startChapter": 29,
+            "startVerse": 15,
+            "endChapter": 29,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.29.18-19",
+          "reference": {
+            "book": "JER",
+            "startChapter": 29,
+            "startVerse": 18,
+            "endChapter": 29,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.29.20-21",
+          "reference": {
+            "book": "JER",
+            "startChapter": 29,
+            "startVerse": 20,
+            "endChapter": 29,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.29.22-23",
+          "reference": {
+            "book": "JER",
+            "startChapter": 29,
+            "startVerse": 22,
+            "endChapter": 29,
+            "endVerse": 23
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.29.24-26",
+          "reference": {
+            "book": "JER",
+            "startChapter": 29,
+            "startVerse": 24,
+            "endChapter": 29,
+            "endVerse": 26
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.29.27-29",
+          "reference": {
+            "book": "JER",
+            "startChapter": 29,
+            "startVerse": 27,
+            "endChapter": 29,
+            "endVerse": 29
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.29.30-32",
+          "reference": {
+            "book": "JER",
+            "startChapter": 29,
+            "startVerse": 30,
+            "endChapter": 29,
+            "endVerse": 32
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "JER.30",
+      "number": 30,
+      "segments": [
+        {
+          "key": "JER.30.1-3",
+          "reference": {
+            "book": "JER",
+            "startChapter": 30,
+            "startVerse": 1,
+            "endChapter": 30,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.30.4-5",
+          "reference": {
+            "book": "JER",
+            "startChapter": 30,
+            "startVerse": 4,
+            "endChapter": 30,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.30.6-7",
+          "reference": {
+            "book": "JER",
+            "startChapter": 30,
+            "startVerse": 6,
+            "endChapter": 30,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.30.8-9",
+          "reference": {
+            "book": "JER",
+            "startChapter": 30,
+            "startVerse": 8,
+            "endChapter": 30,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.30.10-11",
+          "reference": {
+            "book": "JER",
+            "startChapter": 30,
+            "startVerse": 10,
+            "endChapter": 30,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.30.12-13",
+          "reference": {
+            "book": "JER",
+            "startChapter": 30,
+            "startVerse": 12,
+            "endChapter": 30,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.30.14-15",
+          "reference": {
+            "book": "JER",
+            "startChapter": 30,
+            "startVerse": 14,
+            "endChapter": 30,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.30.16-17",
+          "reference": {
+            "book": "JER",
+            "startChapter": 30,
+            "startVerse": 16,
+            "endChapter": 30,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.30.18-19",
+          "reference": {
+            "book": "JER",
+            "startChapter": 30,
+            "startVerse": 18,
+            "endChapter": 30,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.30.20-22",
+          "reference": {
+            "book": "JER",
+            "startChapter": 30,
+            "startVerse": 20,
+            "endChapter": 30,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.30.23-24",
+          "reference": {
+            "book": "JER",
+            "startChapter": 30,
+            "startVerse": 23,
+            "endChapter": 30,
+            "endVerse": 24
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "JER.31",
+      "number": 31,
+      "segments": [
+        {
+          "key": "JER.31.1-3",
+          "reference": {
+            "book": "JER",
+            "startChapter": 31,
+            "startVerse": 1,
+            "endChapter": 31,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.31.4-6",
+          "reference": {
+            "book": "JER",
+            "startChapter": 31,
+            "startVerse": 4,
+            "endChapter": 31,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.31.7-7",
+          "reference": {
+            "book": "JER",
+            "startChapter": 31,
+            "startVerse": 7,
+            "endChapter": 31,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.31.8-9",
+          "reference": {
+            "book": "JER",
+            "startChapter": 31,
+            "startVerse": 8,
+            "endChapter": 31,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.31.10-11",
+          "reference": {
+            "book": "JER",
+            "startChapter": 31,
+            "startVerse": 10,
+            "endChapter": 31,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.31.12-12",
+          "reference": {
+            "book": "JER",
+            "startChapter": 31,
+            "startVerse": 12,
+            "endChapter": 31,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.31.13-14",
+          "reference": {
+            "book": "JER",
+            "startChapter": 31,
+            "startVerse": 13,
+            "endChapter": 31,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.31.15-15",
+          "reference": {
+            "book": "JER",
+            "startChapter": 31,
+            "startVerse": 15,
+            "endChapter": 31,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.31.16-17",
+          "reference": {
+            "book": "JER",
+            "startChapter": 31,
+            "startVerse": 16,
+            "endChapter": 31,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.31.18-20",
+          "reference": {
+            "book": "JER",
+            "startChapter": 31,
+            "startVerse": 18,
+            "endChapter": 31,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.31.21-22",
+          "reference": {
+            "book": "JER",
+            "startChapter": 31,
+            "startVerse": 21,
+            "endChapter": 31,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.31.23-25",
+          "reference": {
+            "book": "JER",
+            "startChapter": 31,
+            "startVerse": 23,
+            "endChapter": 31,
+            "endVerse": 25
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.31.26-26",
+          "reference": {
+            "book": "JER",
+            "startChapter": 31,
+            "startVerse": 26,
+            "endChapter": 31,
+            "endVerse": 26
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.31.27-28",
+          "reference": {
+            "book": "JER",
+            "startChapter": 31,
+            "startVerse": 27,
+            "endChapter": 31,
+            "endVerse": 28
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.31.29-30",
+          "reference": {
+            "book": "JER",
+            "startChapter": 31,
+            "startVerse": 29,
+            "endChapter": 31,
+            "endVerse": 30
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.31.31-32",
+          "reference": {
+            "book": "JER",
+            "startChapter": 31,
+            "startVerse": 31,
+            "endChapter": 31,
+            "endVerse": 32
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.31.33-34",
+          "reference": {
+            "book": "JER",
+            "startChapter": 31,
+            "startVerse": 33,
+            "endChapter": 31,
+            "endVerse": 34
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.31.35-36",
+          "reference": {
+            "book": "JER",
+            "startChapter": 31,
+            "startVerse": 35,
+            "endChapter": 31,
+            "endVerse": 36
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.31.37-37",
+          "reference": {
+            "book": "JER",
+            "startChapter": 31,
+            "startVerse": 37,
+            "endChapter": 31,
+            "endVerse": 37
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.31.38-40",
+          "reference": {
+            "book": "JER",
+            "startChapter": 31,
+            "startVerse": 38,
+            "endChapter": 31,
+            "endVerse": 40
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "JER.32",
+      "number": 32,
+      "segments": [
+        {
+          "key": "JER.32.1-2",
+          "reference": {
+            "book": "JER",
+            "startChapter": 32,
+            "startVerse": 1,
+            "endChapter": 32,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.32.3-5",
+          "reference": {
+            "book": "JER",
+            "startChapter": 32,
+            "startVerse": 3,
+            "endChapter": 32,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.32.6-7",
+          "reference": {
+            "book": "JER",
+            "startChapter": 32,
+            "startVerse": 6,
+            "endChapter": 32,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.32.8-9",
+          "reference": {
+            "book": "JER",
+            "startChapter": 32,
+            "startVerse": 8,
+            "endChapter": 32,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.32.10-12",
+          "reference": {
+            "book": "JER",
+            "startChapter": 32,
+            "startVerse": 10,
+            "endChapter": 32,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.32.13-15",
+          "reference": {
+            "book": "JER",
+            "startChapter": 32,
+            "startVerse": 13,
+            "endChapter": 32,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.32.16-18",
+          "reference": {
+            "book": "JER",
+            "startChapter": 32,
+            "startVerse": 16,
+            "endChapter": 32,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.32.19-21",
+          "reference": {
+            "book": "JER",
+            "startChapter": 32,
+            "startVerse": 19,
+            "endChapter": 32,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.32.22-23",
+          "reference": {
+            "book": "JER",
+            "startChapter": 32,
+            "startVerse": 22,
+            "endChapter": 32,
+            "endVerse": 23
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.32.24-25",
+          "reference": {
+            "book": "JER",
+            "startChapter": 32,
+            "startVerse": 24,
+            "endChapter": 32,
+            "endVerse": 25
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.32.26-28",
+          "reference": {
+            "book": "JER",
+            "startChapter": 32,
+            "startVerse": 26,
+            "endChapter": 32,
+            "endVerse": 28
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.32.29-30",
+          "reference": {
+            "book": "JER",
+            "startChapter": 32,
+            "startVerse": 29,
+            "endChapter": 32,
+            "endVerse": 30
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.32.31-32",
+          "reference": {
+            "book": "JER",
+            "startChapter": 32,
+            "startVerse": 31,
+            "endChapter": 32,
+            "endVerse": 32
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.32.33-35",
+          "reference": {
+            "book": "JER",
+            "startChapter": 32,
+            "startVerse": 33,
+            "endChapter": 32,
+            "endVerse": 35
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.32.36-37",
+          "reference": {
+            "book": "JER",
+            "startChapter": 32,
+            "startVerse": 36,
+            "endChapter": 32,
+            "endVerse": 37
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.32.38-40",
+          "reference": {
+            "book": "JER",
+            "startChapter": 32,
+            "startVerse": 38,
+            "endChapter": 32,
+            "endVerse": 40
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.32.41-42",
+          "reference": {
+            "book": "JER",
+            "startChapter": 32,
+            "startVerse": 41,
+            "endChapter": 32,
+            "endVerse": 42
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.32.43-44",
+          "reference": {
+            "book": "JER",
+            "startChapter": 32,
+            "startVerse": 43,
+            "endChapter": 32,
+            "endVerse": 44
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "JER.33",
+      "number": 33,
+      "segments": [
+        {
+          "key": "JER.33.1-3",
+          "reference": {
+            "book": "JER",
+            "startChapter": 33,
+            "startVerse": 1,
+            "endChapter": 33,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.33.4-5",
+          "reference": {
+            "book": "JER",
+            "startChapter": 33,
+            "startVerse": 4,
+            "endChapter": 33,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.33.6-9",
+          "reference": {
+            "book": "JER",
+            "startChapter": 33,
+            "startVerse": 6,
+            "endChapter": 33,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.33.10-11",
+          "reference": {
+            "book": "JER",
+            "startChapter": 33,
+            "startVerse": 10,
+            "endChapter": 33,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.33.12-13",
+          "reference": {
+            "book": "JER",
+            "startChapter": 33,
+            "startVerse": 12,
+            "endChapter": 33,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.33.14-16",
+          "reference": {
+            "book": "JER",
+            "startChapter": 33,
+            "startVerse": 14,
+            "endChapter": 33,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.33.17-18",
+          "reference": {
+            "book": "JER",
+            "startChapter": 33,
+            "startVerse": 17,
+            "endChapter": 33,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.33.19-22",
+          "reference": {
+            "book": "JER",
+            "startChapter": 33,
+            "startVerse": 19,
+            "endChapter": 33,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.33.23-24",
+          "reference": {
+            "book": "JER",
+            "startChapter": 33,
+            "startVerse": 23,
+            "endChapter": 33,
+            "endVerse": 24
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.33.25-26",
+          "reference": {
+            "book": "JER",
+            "startChapter": 33,
+            "startVerse": 25,
+            "endChapter": 33,
+            "endVerse": 26
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "JER.34",
+      "number": 34,
+      "segments": [
+        {
+          "key": "JER.34.1-3",
+          "reference": {
+            "book": "JER",
+            "startChapter": 34,
+            "startVerse": 1,
+            "endChapter": 34,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.34.4-5",
+          "reference": {
+            "book": "JER",
+            "startChapter": 34,
+            "startVerse": 4,
+            "endChapter": 34,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.34.6-7",
+          "reference": {
+            "book": "JER",
+            "startChapter": 34,
+            "startVerse": 6,
+            "endChapter": 34,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.34.8-9",
+          "reference": {
+            "book": "JER",
+            "startChapter": 34,
+            "startVerse": 8,
+            "endChapter": 34,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.34.10-11",
+          "reference": {
+            "book": "JER",
+            "startChapter": 34,
+            "startVerse": 10,
+            "endChapter": 34,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.34.12-14",
+          "reference": {
+            "book": "JER",
+            "startChapter": 34,
+            "startVerse": 12,
+            "endChapter": 34,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.34.15-16",
+          "reference": {
+            "book": "JER",
+            "startChapter": 34,
+            "startVerse": 15,
+            "endChapter": 34,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.34.17-19",
+          "reference": {
+            "book": "JER",
+            "startChapter": 34,
+            "startVerse": 17,
+            "endChapter": 34,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.34.20-22",
+          "reference": {
+            "book": "JER",
+            "startChapter": 34,
+            "startVerse": 20,
+            "endChapter": 34,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "JER.35",
+      "number": 35,
+      "segments": [
+        {
+          "key": "JER.35.1-2",
+          "reference": {
+            "book": "JER",
+            "startChapter": 35,
+            "startVerse": 1,
+            "endChapter": 35,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.35.3-4",
+          "reference": {
+            "book": "JER",
+            "startChapter": 35,
+            "startVerse": 3,
+            "endChapter": 35,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.35.5-7",
+          "reference": {
+            "book": "JER",
+            "startChapter": 35,
+            "startVerse": 5,
+            "endChapter": 35,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.35.8-11",
+          "reference": {
+            "book": "JER",
+            "startChapter": 35,
+            "startVerse": 8,
+            "endChapter": 35,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.35.12-14",
+          "reference": {
+            "book": "JER",
+            "startChapter": 35,
+            "startVerse": 12,
+            "endChapter": 35,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.35.15-16",
+          "reference": {
+            "book": "JER",
+            "startChapter": 35,
+            "startVerse": 15,
+            "endChapter": 35,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.35.17-17",
+          "reference": {
+            "book": "JER",
+            "startChapter": 35,
+            "startVerse": 17,
+            "endChapter": 35,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.35.18-19",
+          "reference": {
+            "book": "JER",
+            "startChapter": 35,
+            "startVerse": 18,
+            "endChapter": 35,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "JER.36",
+      "number": 36,
+      "segments": [
+        {
+          "key": "JER.36.1-3",
+          "reference": {
+            "book": "JER",
+            "startChapter": 36,
+            "startVerse": 1,
+            "endChapter": 36,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.36.4-6",
+          "reference": {
+            "book": "JER",
+            "startChapter": 36,
+            "startVerse": 4,
+            "endChapter": 36,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.36.7-8",
+          "reference": {
+            "book": "JER",
+            "startChapter": 36,
+            "startVerse": 7,
+            "endChapter": 36,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.36.9-10",
+          "reference": {
+            "book": "JER",
+            "startChapter": 36,
+            "startVerse": 9,
+            "endChapter": 36,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.36.11-12",
+          "reference": {
+            "book": "JER",
+            "startChapter": 36,
+            "startVerse": 11,
+            "endChapter": 36,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.36.13-15",
+          "reference": {
+            "book": "JER",
+            "startChapter": 36,
+            "startVerse": 13,
+            "endChapter": 36,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.36.16-19",
+          "reference": {
+            "book": "JER",
+            "startChapter": 36,
+            "startVerse": 16,
+            "endChapter": 36,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.36.20-22",
+          "reference": {
+            "book": "JER",
+            "startChapter": 36,
+            "startVerse": 20,
+            "endChapter": 36,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.36.23-24",
+          "reference": {
+            "book": "JER",
+            "startChapter": 36,
+            "startVerse": 23,
+            "endChapter": 36,
+            "endVerse": 24
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.36.25-26",
+          "reference": {
+            "book": "JER",
+            "startChapter": 36,
+            "startVerse": 25,
+            "endChapter": 36,
+            "endVerse": 26
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.36.27-29",
+          "reference": {
+            "book": "JER",
+            "startChapter": 36,
+            "startVerse": 27,
+            "endChapter": 36,
+            "endVerse": 29
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.36.30-31",
+          "reference": {
+            "book": "JER",
+            "startChapter": 36,
+            "startVerse": 30,
+            "endChapter": 36,
+            "endVerse": 31
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.36.32-32",
+          "reference": {
+            "book": "JER",
+            "startChapter": 36,
+            "startVerse": 32,
+            "endChapter": 36,
+            "endVerse": 32
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "JER.37",
+      "number": 37,
+      "segments": [
+        {
+          "key": "JER.37.1-2",
+          "reference": {
+            "book": "JER",
+            "startChapter": 37,
+            "startVerse": 1,
+            "endChapter": 37,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.37.3-5",
+          "reference": {
+            "book": "JER",
+            "startChapter": 37,
+            "startVerse": 3,
+            "endChapter": 37,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.37.6-8",
+          "reference": {
+            "book": "JER",
+            "startChapter": 37,
+            "startVerse": 6,
+            "endChapter": 37,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.37.9-10",
+          "reference": {
+            "book": "JER",
+            "startChapter": 37,
+            "startVerse": 9,
+            "endChapter": 37,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.37.11-13",
+          "reference": {
+            "book": "JER",
+            "startChapter": 37,
+            "startVerse": 11,
+            "endChapter": 37,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.37.14-15",
+          "reference": {
+            "book": "JER",
+            "startChapter": 37,
+            "startVerse": 14,
+            "endChapter": 37,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.37.16-17",
+          "reference": {
+            "book": "JER",
+            "startChapter": 37,
+            "startVerse": 16,
+            "endChapter": 37,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.37.18-20",
+          "reference": {
+            "book": "JER",
+            "startChapter": 37,
+            "startVerse": 18,
+            "endChapter": 37,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.37.21-21",
+          "reference": {
+            "book": "JER",
+            "startChapter": 37,
+            "startVerse": 21,
+            "endChapter": 37,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "JER.38",
+      "number": 38,
+      "segments": [
+        {
+          "key": "JER.38.1-3",
+          "reference": {
+            "book": "JER",
+            "startChapter": 38,
+            "startVerse": 1,
+            "endChapter": 38,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.38.4-5",
+          "reference": {
+            "book": "JER",
+            "startChapter": 38,
+            "startVerse": 4,
+            "endChapter": 38,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.38.6-6",
+          "reference": {
+            "book": "JER",
+            "startChapter": 38,
+            "startVerse": 6,
+            "endChapter": 38,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.38.7-9",
+          "reference": {
+            "book": "JER",
+            "startChapter": 38,
+            "startVerse": 7,
+            "endChapter": 38,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.38.10-11",
+          "reference": {
+            "book": "JER",
+            "startChapter": 38,
+            "startVerse": 10,
+            "endChapter": 38,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.38.12-13",
+          "reference": {
+            "book": "JER",
+            "startChapter": 38,
+            "startVerse": 12,
+            "endChapter": 38,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.38.14-16",
+          "reference": {
+            "book": "JER",
+            "startChapter": 38,
+            "startVerse": 14,
+            "endChapter": 38,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.38.17-18",
+          "reference": {
+            "book": "JER",
+            "startChapter": 38,
+            "startVerse": 17,
+            "endChapter": 38,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.38.19-19",
+          "reference": {
+            "book": "JER",
+            "startChapter": 38,
+            "startVerse": 19,
+            "endChapter": 38,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.38.20-21",
+          "reference": {
+            "book": "JER",
+            "startChapter": 38,
+            "startVerse": 20,
+            "endChapter": 38,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.38.22-23",
+          "reference": {
+            "book": "JER",
+            "startChapter": 38,
+            "startVerse": 22,
+            "endChapter": 38,
+            "endVerse": 23
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.38.24-26",
+          "reference": {
+            "book": "JER",
+            "startChapter": 38,
+            "startVerse": 24,
+            "endChapter": 38,
+            "endVerse": 26
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.38.27-28",
+          "reference": {
+            "book": "JER",
+            "startChapter": 38,
+            "startVerse": 27,
+            "endChapter": 38,
+            "endVerse": 28
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "JER.39",
+      "number": 39,
+      "segments": [
+        {
+          "key": "JER.39.1-3",
+          "reference": {
+            "book": "JER",
+            "startChapter": 39,
+            "startVerse": 1,
+            "endChapter": 39,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.39.4-5",
+          "reference": {
+            "book": "JER",
+            "startChapter": 39,
+            "startVerse": 4,
+            "endChapter": 39,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.39.6-7",
+          "reference": {
+            "book": "JER",
+            "startChapter": 39,
+            "startVerse": 6,
+            "endChapter": 39,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.39.8-10",
+          "reference": {
+            "book": "JER",
+            "startChapter": 39,
+            "startVerse": 8,
+            "endChapter": 39,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.39.11-14",
+          "reference": {
+            "book": "JER",
+            "startChapter": 39,
+            "startVerse": 11,
+            "endChapter": 39,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.39.15-16",
+          "reference": {
+            "book": "JER",
+            "startChapter": 39,
+            "startVerse": 15,
+            "endChapter": 39,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.39.17-18",
+          "reference": {
+            "book": "JER",
+            "startChapter": 39,
+            "startVerse": 17,
+            "endChapter": 39,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "JER.40",
+      "number": 40,
+      "segments": [
+        {
+          "key": "JER.40.1-2",
+          "reference": {
+            "book": "JER",
+            "startChapter": 40,
+            "startVerse": 1,
+            "endChapter": 40,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.40.3-4",
+          "reference": {
+            "book": "JER",
+            "startChapter": 40,
+            "startVerse": 3,
+            "endChapter": 40,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.40.5-6",
+          "reference": {
+            "book": "JER",
+            "startChapter": 40,
+            "startVerse": 5,
+            "endChapter": 40,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.40.7-8",
+          "reference": {
+            "book": "JER",
+            "startChapter": 40,
+            "startVerse": 7,
+            "endChapter": 40,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.40.9-10",
+          "reference": {
+            "book": "JER",
+            "startChapter": 40,
+            "startVerse": 9,
+            "endChapter": 40,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.40.11-12",
+          "reference": {
+            "book": "JER",
+            "startChapter": 40,
+            "startVerse": 11,
+            "endChapter": 40,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.40.13-14",
+          "reference": {
+            "book": "JER",
+            "startChapter": 40,
+            "startVerse": 13,
+            "endChapter": 40,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.40.15-16",
+          "reference": {
+            "book": "JER",
+            "startChapter": 40,
+            "startVerse": 15,
+            "endChapter": 40,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "JER.41",
+      "number": 41,
+      "segments": [
+        {
+          "key": "JER.41.1-3",
+          "reference": {
+            "book": "JER",
+            "startChapter": 41,
+            "startVerse": 1,
+            "endChapter": 41,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.41.4-5",
+          "reference": {
+            "book": "JER",
+            "startChapter": 41,
+            "startVerse": 4,
+            "endChapter": 41,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.41.6-7",
+          "reference": {
+            "book": "JER",
+            "startChapter": 41,
+            "startVerse": 6,
+            "endChapter": 41,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.41.8-9",
+          "reference": {
+            "book": "JER",
+            "startChapter": 41,
+            "startVerse": 8,
+            "endChapter": 41,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.41.10-10",
+          "reference": {
+            "book": "JER",
+            "startChapter": 41,
+            "startVerse": 10,
+            "endChapter": 41,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.41.11-12",
+          "reference": {
+            "book": "JER",
+            "startChapter": 41,
+            "startVerse": 11,
+            "endChapter": 41,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.41.13-14",
+          "reference": {
+            "book": "JER",
+            "startChapter": 41,
+            "startVerse": 13,
+            "endChapter": 41,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.41.15-16",
+          "reference": {
+            "book": "JER",
+            "startChapter": 41,
+            "startVerse": 15,
+            "endChapter": 41,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.41.17-18",
+          "reference": {
+            "book": "JER",
+            "startChapter": 41,
+            "startVerse": 17,
+            "endChapter": 41,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "JER.42",
+      "number": 42,
+      "segments": [
+        {
+          "key": "JER.42.1-3",
+          "reference": {
+            "book": "JER",
+            "startChapter": 42,
+            "startVerse": 1,
+            "endChapter": 42,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.42.4-6",
+          "reference": {
+            "book": "JER",
+            "startChapter": 42,
+            "startVerse": 4,
+            "endChapter": 42,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.42.7-10",
+          "reference": {
+            "book": "JER",
+            "startChapter": 42,
+            "startVerse": 7,
+            "endChapter": 42,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.42.11-12",
+          "reference": {
+            "book": "JER",
+            "startChapter": 42,
+            "startVerse": 11,
+            "endChapter": 42,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.42.13-14",
+          "reference": {
+            "book": "JER",
+            "startChapter": 42,
+            "startVerse": 13,
+            "endChapter": 42,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.42.15-17",
+          "reference": {
+            "book": "JER",
+            "startChapter": 42,
+            "startVerse": 15,
+            "endChapter": 42,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.42.18-19",
+          "reference": {
+            "book": "JER",
+            "startChapter": 42,
+            "startVerse": 18,
+            "endChapter": 42,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.42.20-22",
+          "reference": {
+            "book": "JER",
+            "startChapter": 42,
+            "startVerse": 20,
+            "endChapter": 42,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "JER.43",
+      "number": 43,
+      "segments": [
+        {
+          "key": "JER.43.1-3",
+          "reference": {
+            "book": "JER",
+            "startChapter": 43,
+            "startVerse": 1,
+            "endChapter": 43,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.43.4-7",
+          "reference": {
+            "book": "JER",
+            "startChapter": 43,
+            "startVerse": 4,
+            "endChapter": 43,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.43.8-10",
+          "reference": {
+            "book": "JER",
+            "startChapter": 43,
+            "startVerse": 8,
+            "endChapter": 43,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.43.11-13",
+          "reference": {
+            "book": "JER",
+            "startChapter": 43,
+            "startVerse": 11,
+            "endChapter": 43,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "JER.44",
+      "number": 44,
+      "segments": [
+        {
+          "key": "JER.44.1-3",
+          "reference": {
+            "book": "JER",
+            "startChapter": 44,
+            "startVerse": 1,
+            "endChapter": 44,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.44.4-6",
+          "reference": {
+            "book": "JER",
+            "startChapter": 44,
+            "startVerse": 4,
+            "endChapter": 44,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.44.7-8",
+          "reference": {
+            "book": "JER",
+            "startChapter": 44,
+            "startVerse": 7,
+            "endChapter": 44,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.44.9-10",
+          "reference": {
+            "book": "JER",
+            "startChapter": 44,
+            "startVerse": 9,
+            "endChapter": 44,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.44.11-12",
+          "reference": {
+            "book": "JER",
+            "startChapter": 44,
+            "startVerse": 11,
+            "endChapter": 44,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.44.13-14",
+          "reference": {
+            "book": "JER",
+            "startChapter": 44,
+            "startVerse": 13,
+            "endChapter": 44,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.44.15-17",
+          "reference": {
+            "book": "JER",
+            "startChapter": 44,
+            "startVerse": 15,
+            "endChapter": 44,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.44.18-19",
+          "reference": {
+            "book": "JER",
+            "startChapter": 44,
+            "startVerse": 18,
+            "endChapter": 44,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.44.20-21",
+          "reference": {
+            "book": "JER",
+            "startChapter": 44,
+            "startVerse": 20,
+            "endChapter": 44,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.44.22-23",
+          "reference": {
+            "book": "JER",
+            "startChapter": 44,
+            "startVerse": 22,
+            "endChapter": 44,
+            "endVerse": 23
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.44.24-25",
+          "reference": {
+            "book": "JER",
+            "startChapter": 44,
+            "startVerse": 24,
+            "endChapter": 44,
+            "endVerse": 25
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.44.26-28",
+          "reference": {
+            "book": "JER",
+            "startChapter": 44,
+            "startVerse": 26,
+            "endChapter": 44,
+            "endVerse": 28
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.44.29-30",
+          "reference": {
+            "book": "JER",
+            "startChapter": 44,
+            "startVerse": 29,
+            "endChapter": 44,
+            "endVerse": 30
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "JER.45",
+      "number": 45,
+      "segments": [
+        {
+          "key": "JER.45.1-3",
+          "reference": {
+            "book": "JER",
+            "startChapter": 45,
+            "startVerse": 1,
+            "endChapter": 45,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.45.4-5",
+          "reference": {
+            "book": "JER",
+            "startChapter": 45,
+            "startVerse": 4,
+            "endChapter": 45,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "JER.46",
+      "number": 46,
+      "segments": [
+        {
+          "key": "JER.46.1-4",
+          "reference": {
+            "book": "JER",
+            "startChapter": 46,
+            "startVerse": 1,
+            "endChapter": 46,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.46.5-6",
+          "reference": {
+            "book": "JER",
+            "startChapter": 46,
+            "startVerse": 5,
+            "endChapter": 46,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.46.7-9",
+          "reference": {
+            "book": "JER",
+            "startChapter": 46,
+            "startVerse": 7,
+            "endChapter": 46,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.46.10-10",
+          "reference": {
+            "book": "JER",
+            "startChapter": 46,
+            "startVerse": 10,
+            "endChapter": 46,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.46.11-12",
+          "reference": {
+            "book": "JER",
+            "startChapter": 46,
+            "startVerse": 11,
+            "endChapter": 46,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.46.13-14",
+          "reference": {
+            "book": "JER",
+            "startChapter": 46,
+            "startVerse": 13,
+            "endChapter": 46,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.46.15-17",
+          "reference": {
+            "book": "JER",
+            "startChapter": 46,
+            "startVerse": 15,
+            "endChapter": 46,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.46.18-19",
+          "reference": {
+            "book": "JER",
+            "startChapter": 46,
+            "startVerse": 18,
+            "endChapter": 46,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.46.20-22",
+          "reference": {
+            "book": "JER",
+            "startChapter": 46,
+            "startVerse": 20,
+            "endChapter": 46,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.46.23-24",
+          "reference": {
+            "book": "JER",
+            "startChapter": 46,
+            "startVerse": 23,
+            "endChapter": 46,
+            "endVerse": 24
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.46.25-26",
+          "reference": {
+            "book": "JER",
+            "startChapter": 46,
+            "startVerse": 25,
+            "endChapter": 46,
+            "endVerse": 26
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.46.27-28",
+          "reference": {
+            "book": "JER",
+            "startChapter": 46,
+            "startVerse": 27,
+            "endChapter": 46,
+            "endVerse": 28
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "JER.47",
+      "number": 47,
+      "segments": [
+        {
+          "key": "JER.47.1-2",
+          "reference": {
+            "book": "JER",
+            "startChapter": 47,
+            "startVerse": 1,
+            "endChapter": 47,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.47.3-4",
+          "reference": {
+            "book": "JER",
+            "startChapter": 47,
+            "startVerse": 3,
+            "endChapter": 47,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.47.5-7",
+          "reference": {
+            "book": "JER",
+            "startChapter": 47,
+            "startVerse": 5,
+            "endChapter": 47,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "JER.48",
+      "number": 48,
+      "segments": [
+        {
+          "key": "JER.48.1-2",
+          "reference": {
+            "book": "JER",
+            "startChapter": 48,
+            "startVerse": 1,
+            "endChapter": 48,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.48.3-5",
+          "reference": {
+            "book": "JER",
+            "startChapter": 48,
+            "startVerse": 3,
+            "endChapter": 48,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.48.6-7",
+          "reference": {
+            "book": "JER",
+            "startChapter": 48,
+            "startVerse": 6,
+            "endChapter": 48,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.48.8-10",
+          "reference": {
+            "book": "JER",
+            "startChapter": 48,
+            "startVerse": 8,
+            "endChapter": 48,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.48.11-12",
+          "reference": {
+            "book": "JER",
+            "startChapter": 48,
+            "startVerse": 11,
+            "endChapter": 48,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.48.13-14",
+          "reference": {
+            "book": "JER",
+            "startChapter": 48,
+            "startVerse": 13,
+            "endChapter": 48,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.48.15-17",
+          "reference": {
+            "book": "JER",
+            "startChapter": 48,
+            "startVerse": 15,
+            "endChapter": 48,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.48.18-20",
+          "reference": {
+            "book": "JER",
+            "startChapter": 48,
+            "startVerse": 18,
+            "endChapter": 48,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.48.21-25",
+          "reference": {
+            "book": "JER",
+            "startChapter": 48,
+            "startVerse": 21,
+            "endChapter": 48,
+            "endVerse": 25
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.48.26-27",
+          "reference": {
+            "book": "JER",
+            "startChapter": 48,
+            "startVerse": 26,
+            "endChapter": 48,
+            "endVerse": 27
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.48.28-29",
+          "reference": {
+            "book": "JER",
+            "startChapter": 48,
+            "startVerse": 28,
+            "endChapter": 48,
+            "endVerse": 29
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.48.30-32",
+          "reference": {
+            "book": "JER",
+            "startChapter": 48,
+            "startVerse": 30,
+            "endChapter": 48,
+            "endVerse": 32
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.48.33-33",
+          "reference": {
+            "book": "JER",
+            "startChapter": 48,
+            "startVerse": 33,
+            "endChapter": 48,
+            "endVerse": 33
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.48.34-35",
+          "reference": {
+            "book": "JER",
+            "startChapter": 48,
+            "startVerse": 34,
+            "endChapter": 48,
+            "endVerse": 35
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.48.36-37",
+          "reference": {
+            "book": "JER",
+            "startChapter": 48,
+            "startVerse": 36,
+            "endChapter": 48,
+            "endVerse": 37
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.48.38-39",
+          "reference": {
+            "book": "JER",
+            "startChapter": 48,
+            "startVerse": 38,
+            "endChapter": 48,
+            "endVerse": 39
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.48.40-41",
+          "reference": {
+            "book": "JER",
+            "startChapter": 48,
+            "startVerse": 40,
+            "endChapter": 48,
+            "endVerse": 41
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.48.42-44",
+          "reference": {
+            "book": "JER",
+            "startChapter": 48,
+            "startVerse": 42,
+            "endChapter": 48,
+            "endVerse": 44
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.48.45-45",
+          "reference": {
+            "book": "JER",
+            "startChapter": 48,
+            "startVerse": 45,
+            "endChapter": 48,
+            "endVerse": 45
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.48.46-47",
+          "reference": {
+            "book": "JER",
+            "startChapter": 48,
+            "startVerse": 46,
+            "endChapter": 48,
+            "endVerse": 47
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "JER.49",
+      "number": 49,
+      "segments": [
+        {
+          "key": "JER.49.1-2",
+          "reference": {
+            "book": "JER",
+            "startChapter": 49,
+            "startVerse": 1,
+            "endChapter": 49,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.49.3-4",
+          "reference": {
+            "book": "JER",
+            "startChapter": 49,
+            "startVerse": 3,
+            "endChapter": 49,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.49.5-6",
+          "reference": {
+            "book": "JER",
+            "startChapter": 49,
+            "startVerse": 5,
+            "endChapter": 49,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.49.7-8",
+          "reference": {
+            "book": "JER",
+            "startChapter": 49,
+            "startVerse": 7,
+            "endChapter": 49,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.49.9-11",
+          "reference": {
+            "book": "JER",
+            "startChapter": 49,
+            "startVerse": 9,
+            "endChapter": 49,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.49.12-13",
+          "reference": {
+            "book": "JER",
+            "startChapter": 49,
+            "startVerse": 12,
+            "endChapter": 49,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.49.14-15",
+          "reference": {
+            "book": "JER",
+            "startChapter": 49,
+            "startVerse": 14,
+            "endChapter": 49,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.49.16-16",
+          "reference": {
+            "book": "JER",
+            "startChapter": 49,
+            "startVerse": 16,
+            "endChapter": 49,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.49.17-18",
+          "reference": {
+            "book": "JER",
+            "startChapter": 49,
+            "startVerse": 17,
+            "endChapter": 49,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.49.19-19",
+          "reference": {
+            "book": "JER",
+            "startChapter": 49,
+            "startVerse": 19,
+            "endChapter": 49,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.49.20-20",
+          "reference": {
+            "book": "JER",
+            "startChapter": 49,
+            "startVerse": 20,
+            "endChapter": 49,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.49.21-22",
+          "reference": {
+            "book": "JER",
+            "startChapter": 49,
+            "startVerse": 21,
+            "endChapter": 49,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.49.23-25",
+          "reference": {
+            "book": "JER",
+            "startChapter": 49,
+            "startVerse": 23,
+            "endChapter": 49,
+            "endVerse": 25
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.49.26-27",
+          "reference": {
+            "book": "JER",
+            "startChapter": 49,
+            "startVerse": 26,
+            "endChapter": 49,
+            "endVerse": 27
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.49.28-29",
+          "reference": {
+            "book": "JER",
+            "startChapter": 49,
+            "startVerse": 28,
+            "endChapter": 49,
+            "endVerse": 29
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.49.30-31",
+          "reference": {
+            "book": "JER",
+            "startChapter": 49,
+            "startVerse": 30,
+            "endChapter": 49,
+            "endVerse": 31
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.49.32-33",
+          "reference": {
+            "book": "JER",
+            "startChapter": 49,
+            "startVerse": 32,
+            "endChapter": 49,
+            "endVerse": 33
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.49.34-36",
+          "reference": {
+            "book": "JER",
+            "startChapter": 49,
+            "startVerse": 34,
+            "endChapter": 49,
+            "endVerse": 36
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.49.37-39",
+          "reference": {
+            "book": "JER",
+            "startChapter": 49,
+            "startVerse": 37,
+            "endChapter": 49,
+            "endVerse": 39
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "JER.50",
+      "number": 50,
+      "segments": [
+        {
+          "key": "JER.50.1-2",
+          "reference": {
+            "book": "JER",
+            "startChapter": 50,
+            "startVerse": 1,
+            "endChapter": 50,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.50.3-3",
+          "reference": {
+            "book": "JER",
+            "startChapter": 50,
+            "startVerse": 3,
+            "endChapter": 50,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.50.4-5",
+          "reference": {
+            "book": "JER",
+            "startChapter": 50,
+            "startVerse": 4,
+            "endChapter": 50,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.50.6-7",
+          "reference": {
+            "book": "JER",
+            "startChapter": 50,
+            "startVerse": 6,
+            "endChapter": 50,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.50.8-10",
+          "reference": {
+            "book": "JER",
+            "startChapter": 50,
+            "startVerse": 8,
+            "endChapter": 50,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.50.11-13",
+          "reference": {
+            "book": "JER",
+            "startChapter": 50,
+            "startVerse": 11,
+            "endChapter": 50,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.50.14-15",
+          "reference": {
+            "book": "JER",
+            "startChapter": 50,
+            "startVerse": 14,
+            "endChapter": 50,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.50.16-16",
+          "reference": {
+            "book": "JER",
+            "startChapter": 50,
+            "startVerse": 16,
+            "endChapter": 50,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.50.17-18",
+          "reference": {
+            "book": "JER",
+            "startChapter": 50,
+            "startVerse": 17,
+            "endChapter": 50,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.50.19-20",
+          "reference": {
+            "book": "JER",
+            "startChapter": 50,
+            "startVerse": 19,
+            "endChapter": 50,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.50.21-22",
+          "reference": {
+            "book": "JER",
+            "startChapter": 50,
+            "startVerse": 21,
+            "endChapter": 50,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.50.23-24",
+          "reference": {
+            "book": "JER",
+            "startChapter": 50,
+            "startVerse": 23,
+            "endChapter": 50,
+            "endVerse": 24
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.50.25-26",
+          "reference": {
+            "book": "JER",
+            "startChapter": 50,
+            "startVerse": 25,
+            "endChapter": 50,
+            "endVerse": 26
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.50.27-28",
+          "reference": {
+            "book": "JER",
+            "startChapter": 50,
+            "startVerse": 27,
+            "endChapter": 50,
+            "endVerse": 28
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.50.29-30",
+          "reference": {
+            "book": "JER",
+            "startChapter": 50,
+            "startVerse": 29,
+            "endChapter": 50,
+            "endVerse": 30
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.50.31-32",
+          "reference": {
+            "book": "JER",
+            "startChapter": 50,
+            "startVerse": 31,
+            "endChapter": 50,
+            "endVerse": 32
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.50.33-34",
+          "reference": {
+            "book": "JER",
+            "startChapter": 50,
+            "startVerse": 33,
+            "endChapter": 50,
+            "endVerse": 34
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.50.35-37",
+          "reference": {
+            "book": "JER",
+            "startChapter": 50,
+            "startVerse": 35,
+            "endChapter": 50,
+            "endVerse": 37
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.50.38-40",
+          "reference": {
+            "book": "JER",
+            "startChapter": 50,
+            "startVerse": 38,
+            "endChapter": 50,
+            "endVerse": 40
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.50.41-43",
+          "reference": {
+            "book": "JER",
+            "startChapter": 50,
+            "startVerse": 41,
+            "endChapter": 50,
+            "endVerse": 43
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.50.44-44",
+          "reference": {
+            "book": "JER",
+            "startChapter": 50,
+            "startVerse": 44,
+            "endChapter": 50,
+            "endVerse": 44
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.50.45-46",
+          "reference": {
+            "book": "JER",
+            "startChapter": 50,
+            "startVerse": 45,
+            "endChapter": 50,
+            "endVerse": 46
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "JER.51",
+      "number": 51,
+      "segments": [
+        {
+          "key": "JER.51.1-2",
+          "reference": {
+            "book": "JER",
+            "startChapter": 51,
+            "startVerse": 1,
+            "endChapter": 51,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.51.3-4",
+          "reference": {
+            "book": "JER",
+            "startChapter": 51,
+            "startVerse": 3,
+            "endChapter": 51,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.51.5-6",
+          "reference": {
+            "book": "JER",
+            "startChapter": 51,
+            "startVerse": 5,
+            "endChapter": 51,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.51.7-8",
+          "reference": {
+            "book": "JER",
+            "startChapter": 51,
+            "startVerse": 7,
+            "endChapter": 51,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.51.9-10",
+          "reference": {
+            "book": "JER",
+            "startChapter": 51,
+            "startVerse": 9,
+            "endChapter": 51,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.51.11-12",
+          "reference": {
+            "book": "JER",
+            "startChapter": 51,
+            "startVerse": 11,
+            "endChapter": 51,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.51.13-14",
+          "reference": {
+            "book": "JER",
+            "startChapter": 51,
+            "startVerse": 13,
+            "endChapter": 51,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.51.15-16",
+          "reference": {
+            "book": "JER",
+            "startChapter": 51,
+            "startVerse": 15,
+            "endChapter": 51,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.51.17-19",
+          "reference": {
+            "book": "JER",
+            "startChapter": 51,
+            "startVerse": 17,
+            "endChapter": 51,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.51.20-21",
+          "reference": {
+            "book": "JER",
+            "startChapter": 51,
+            "startVerse": 20,
+            "endChapter": 51,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.51.22-23",
+          "reference": {
+            "book": "JER",
+            "startChapter": 51,
+            "startVerse": 22,
+            "endChapter": 51,
+            "endVerse": 23
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.51.24-24",
+          "reference": {
+            "book": "JER",
+            "startChapter": 51,
+            "startVerse": 24,
+            "endChapter": 51,
+            "endVerse": 24
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.51.25-26",
+          "reference": {
+            "book": "JER",
+            "startChapter": 51,
+            "startVerse": 25,
+            "endChapter": 51,
+            "endVerse": 26
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.51.27-28",
+          "reference": {
+            "book": "JER",
+            "startChapter": 51,
+            "startVerse": 27,
+            "endChapter": 51,
+            "endVerse": 28
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.51.29-29",
+          "reference": {
+            "book": "JER",
+            "startChapter": 51,
+            "startVerse": 29,
+            "endChapter": 51,
+            "endVerse": 29
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.51.30-32",
+          "reference": {
+            "book": "JER",
+            "startChapter": 51,
+            "startVerse": 30,
+            "endChapter": 51,
+            "endVerse": 32
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.51.33-33",
+          "reference": {
+            "book": "JER",
+            "startChapter": 51,
+            "startVerse": 33,
+            "endChapter": 51,
+            "endVerse": 33
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.51.34-35",
+          "reference": {
+            "book": "JER",
+            "startChapter": 51,
+            "startVerse": 34,
+            "endChapter": 51,
+            "endVerse": 35
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.51.36-37",
+          "reference": {
+            "book": "JER",
+            "startChapter": 51,
+            "startVerse": 36,
+            "endChapter": 51,
+            "endVerse": 37
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.51.38-40",
+          "reference": {
+            "book": "JER",
+            "startChapter": 51,
+            "startVerse": 38,
+            "endChapter": 51,
+            "endVerse": 40
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.51.41-42",
+          "reference": {
+            "book": "JER",
+            "startChapter": 51,
+            "startVerse": 41,
+            "endChapter": 51,
+            "endVerse": 42
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.51.43-44",
+          "reference": {
+            "book": "JER",
+            "startChapter": 51,
+            "startVerse": 43,
+            "endChapter": 51,
+            "endVerse": 44
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.51.45-46",
+          "reference": {
+            "book": "JER",
+            "startChapter": 51,
+            "startVerse": 45,
+            "endChapter": 51,
+            "endVerse": 46
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.51.47-49",
+          "reference": {
+            "book": "JER",
+            "startChapter": 51,
+            "startVerse": 47,
+            "endChapter": 51,
+            "endVerse": 49
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.51.50-51",
+          "reference": {
+            "book": "JER",
+            "startChapter": 51,
+            "startVerse": 50,
+            "endChapter": 51,
+            "endVerse": 51
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.51.52-53",
+          "reference": {
+            "book": "JER",
+            "startChapter": 51,
+            "startVerse": 52,
+            "endChapter": 51,
+            "endVerse": 53
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.51.54-56",
+          "reference": {
+            "book": "JER",
+            "startChapter": 51,
+            "startVerse": 54,
+            "endChapter": 51,
+            "endVerse": 56
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.51.57-58",
+          "reference": {
+            "book": "JER",
+            "startChapter": 51,
+            "startVerse": 57,
+            "endChapter": 51,
+            "endVerse": 58
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.51.59-60",
+          "reference": {
+            "book": "JER",
+            "startChapter": 51,
+            "startVerse": 59,
+            "endChapter": 51,
+            "endVerse": 60
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.51.61-62",
+          "reference": {
+            "book": "JER",
+            "startChapter": 51,
+            "startVerse": 61,
+            "endChapter": 51,
+            "endVerse": 62
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.51.63-64",
+          "reference": {
+            "book": "JER",
+            "startChapter": 51,
+            "startVerse": 63,
+            "endChapter": 51,
+            "endVerse": 64
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "JER.52",
+      "number": 52,
+      "segments": [
+        {
+          "key": "JER.52.1-3",
+          "reference": {
+            "book": "JER",
+            "startChapter": 52,
+            "startVerse": 1,
+            "endChapter": 52,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.52.4-5",
+          "reference": {
+            "book": "JER",
+            "startChapter": 52,
+            "startVerse": 4,
+            "endChapter": 52,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.52.6-8",
+          "reference": {
+            "book": "JER",
+            "startChapter": 52,
+            "startVerse": 6,
+            "endChapter": 52,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.52.9-11",
+          "reference": {
+            "book": "JER",
+            "startChapter": 52,
+            "startVerse": 9,
+            "endChapter": 52,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.52.12-14",
+          "reference": {
+            "book": "JER",
+            "startChapter": 52,
+            "startVerse": 12,
+            "endChapter": 52,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.52.15-16",
+          "reference": {
+            "book": "JER",
+            "startChapter": 52,
+            "startVerse": 15,
+            "endChapter": 52,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.52.17-19",
+          "reference": {
+            "book": "JER",
+            "startChapter": 52,
+            "startVerse": 17,
+            "endChapter": 52,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.52.20-21",
+          "reference": {
+            "book": "JER",
+            "startChapter": 52,
+            "startVerse": 20,
+            "endChapter": 52,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.52.22-23",
+          "reference": {
+            "book": "JER",
+            "startChapter": 52,
+            "startVerse": 22,
+            "endChapter": 52,
+            "endVerse": 23
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.52.24-25",
+          "reference": {
+            "book": "JER",
+            "startChapter": 52,
+            "startVerse": 24,
+            "endChapter": 52,
+            "endVerse": 25
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.52.26-27",
+          "reference": {
+            "book": "JER",
+            "startChapter": 52,
+            "startVerse": 26,
+            "endChapter": 52,
+            "endVerse": 27
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.52.28-30",
+          "reference": {
+            "book": "JER",
+            "startChapter": 52,
+            "startVerse": 28,
+            "endChapter": 52,
+            "endVerse": 30
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.52.31-31",
+          "reference": {
+            "book": "JER",
+            "startChapter": 52,
+            "startVerse": 31,
+            "endChapter": 52,
+            "endVerse": 31
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "JER.52.32-34",
+          "reference": {
+            "book": "JER",
+            "startChapter": 52,
+            "startVerse": 32,
+            "endChapter": 52,
+            "endVerse": 34
+          },
+          "thumbnail": null
+        }
+      ]
+    }
+  ]
+}

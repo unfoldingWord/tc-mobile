@@ -1,0 +1,4605 @@
+{
+  "format": "tc-mobile-template",
+  "formatVersion": 0,
+  "id": "bible-passages:1SA",
+  "version": "0.1.0",
+  "kind": "bible-book",
+  "bookCode": "1SA",
+  "title": { "en": "1 Samuel" },
+  "titleLanguages": ["en"],
+  "dataLicence": "CC-BY-SA-4.0",
+  "recordingLicence": "CC-BY-SA-4.0",
+  "attribution": "Berean Standard Bible (BSB), section headings, public domain; unfoldingWord versification, CC BY-SA 4.0. Original work available at https://door43.org/; unfoldingWord chunk divisions, CC BY-SA 4.0. Original work available at https://door43.org/",
+  "source": {
+    "url": "https://github.com/unfoldingWord/bible-passages",
+    "revision": "v0.1.0"
+  },
+  "chapters": [
+    {
+      "key": "1SA.1",
+      "number": 1,
+      "segments": [
+        {
+          "key": "1SA.1.1-2",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 1,
+            "startVerse": 1,
+            "endChapter": 1,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.1.3-4",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 1,
+            "startVerse": 3,
+            "endChapter": 1,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.1.5-6",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 1,
+            "startVerse": 5,
+            "endChapter": 1,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.1.7-8",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 1,
+            "startVerse": 7,
+            "endChapter": 1,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.1.9-10",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 1,
+            "startVerse": 9,
+            "endChapter": 1,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.1.11-11",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 1,
+            "startVerse": 11,
+            "endChapter": 1,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.1.12-14",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 1,
+            "startVerse": 12,
+            "endChapter": 1,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.1.15-16",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 1,
+            "startVerse": 15,
+            "endChapter": 1,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.1.17-18",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 1,
+            "startVerse": 17,
+            "endChapter": 1,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.1.19-20",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 1,
+            "startVerse": 19,
+            "endChapter": 1,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.1.21-23",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 1,
+            "startVerse": 21,
+            "endChapter": 1,
+            "endVerse": 23
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.1.24-25",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 1,
+            "startVerse": 24,
+            "endChapter": 1,
+            "endVerse": 25
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.1.26-28",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 1,
+            "startVerse": 26,
+            "endChapter": 1,
+            "endVerse": 28
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "1SA.2",
+      "number": 2,
+      "segments": [
+        {
+          "key": "1SA.2.1-1",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 2,
+            "startVerse": 1,
+            "endChapter": 2,
+            "endVerse": 1
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.2.2-2",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 2,
+            "startVerse": 2,
+            "endChapter": 2,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.2.3-4",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 2,
+            "startVerse": 3,
+            "endChapter": 2,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.2.5-5",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 2,
+            "startVerse": 5,
+            "endChapter": 2,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.2.6-7",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 2,
+            "startVerse": 6,
+            "endChapter": 2,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.2.8-8",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 2,
+            "startVerse": 8,
+            "endChapter": 2,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.2.9-9",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 2,
+            "startVerse": 9,
+            "endChapter": 2,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.2.10-10",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 2,
+            "startVerse": 10,
+            "endChapter": 2,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.2.11-11",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 2,
+            "startVerse": 11,
+            "endChapter": 2,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.2.12-14",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 2,
+            "startVerse": 12,
+            "endChapter": 2,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.2.15-17",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 2,
+            "startVerse": 15,
+            "endChapter": 2,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.2.18-19",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 2,
+            "startVerse": 18,
+            "endChapter": 2,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.2.20-21",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 2,
+            "startVerse": 20,
+            "endChapter": 2,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.2.22-24",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 2,
+            "startVerse": 22,
+            "endChapter": 2,
+            "endVerse": 24
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.2.25-26",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 2,
+            "startVerse": 25,
+            "endChapter": 2,
+            "endVerse": 26
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.2.27-28",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 2,
+            "startVerse": 27,
+            "endChapter": 2,
+            "endVerse": 28
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.2.29-30",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 2,
+            "startVerse": 29,
+            "endChapter": 2,
+            "endVerse": 30
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.2.31-33",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 2,
+            "startVerse": 31,
+            "endChapter": 2,
+            "endVerse": 33
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.2.34-35",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 2,
+            "startVerse": 34,
+            "endChapter": 2,
+            "endVerse": 35
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.2.36-36",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 2,
+            "startVerse": 36,
+            "endChapter": 2,
+            "endVerse": 36
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "1SA.3",
+      "number": 3,
+      "segments": [
+        {
+          "key": "1SA.3.1-4",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 3,
+            "startVerse": 1,
+            "endChapter": 3,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.3.5-6",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 3,
+            "startVerse": 5,
+            "endChapter": 3,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.3.7-8",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 3,
+            "startVerse": 7,
+            "endChapter": 3,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.3.9-9",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 3,
+            "startVerse": 9,
+            "endChapter": 3,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.3.10-11",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 3,
+            "startVerse": 10,
+            "endChapter": 3,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.3.12-14",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 3,
+            "startVerse": 12,
+            "endChapter": 3,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.3.15-16",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 3,
+            "startVerse": 15,
+            "endChapter": 3,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.3.17-18",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 3,
+            "startVerse": 17,
+            "endChapter": 3,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.3.19-21",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 3,
+            "startVerse": 19,
+            "endChapter": 3,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "1SA.4",
+      "number": 4,
+      "segments": [
+        {
+          "key": "1SA.4.1-2",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 4,
+            "startVerse": 1,
+            "endChapter": 4,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.4.3-4",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 4,
+            "startVerse": 3,
+            "endChapter": 4,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.4.5-6",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 4,
+            "startVerse": 5,
+            "endChapter": 4,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.4.7-9",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 4,
+            "startVerse": 7,
+            "endChapter": 4,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.4.10-11",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 4,
+            "startVerse": 10,
+            "endChapter": 4,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.4.12-13",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 4,
+            "startVerse": 12,
+            "endChapter": 4,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.4.14-15",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 4,
+            "startVerse": 14,
+            "endChapter": 4,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.4.16-17",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 4,
+            "startVerse": 16,
+            "endChapter": 4,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.4.18-18",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 4,
+            "startVerse": 18,
+            "endChapter": 4,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.4.19-20",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 4,
+            "startVerse": 19,
+            "endChapter": 4,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.4.21-22",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 4,
+            "startVerse": 21,
+            "endChapter": 4,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "1SA.5",
+      "number": 5,
+      "segments": [
+        {
+          "key": "1SA.5.1-3",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 5,
+            "startVerse": 1,
+            "endChapter": 5,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.5.4-5",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 5,
+            "startVerse": 4,
+            "endChapter": 5,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.5.6-7",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 5,
+            "startVerse": 6,
+            "endChapter": 5,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.5.8-9",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 5,
+            "startVerse": 8,
+            "endChapter": 5,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.5.10-10",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 5,
+            "startVerse": 10,
+            "endChapter": 5,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.5.11-12",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 5,
+            "startVerse": 11,
+            "endChapter": 5,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "1SA.6",
+      "number": 6,
+      "segments": [
+        {
+          "key": "1SA.6.1-2",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 6,
+            "startVerse": 1,
+            "endChapter": 6,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.6.3-4",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 6,
+            "startVerse": 3,
+            "endChapter": 6,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.6.5-6",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 6,
+            "startVerse": 5,
+            "endChapter": 6,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.6.7-9",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 6,
+            "startVerse": 7,
+            "endChapter": 6,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.6.10-12",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 6,
+            "startVerse": 10,
+            "endChapter": 6,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.6.13-13",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 6,
+            "startVerse": 13,
+            "endChapter": 6,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.6.14-15",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 6,
+            "startVerse": 14,
+            "endChapter": 6,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.6.16-16",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 6,
+            "startVerse": 16,
+            "endChapter": 6,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.6.17-18",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 6,
+            "startVerse": 17,
+            "endChapter": 6,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.6.19-20",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 6,
+            "startVerse": 19,
+            "endChapter": 6,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.6.21-21",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 6,
+            "startVerse": 21,
+            "endChapter": 6,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "1SA.7",
+      "number": 7,
+      "segments": [
+        {
+          "key": "1SA.7.1-2",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 7,
+            "startVerse": 1,
+            "endChapter": 7,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.7.3-4",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 7,
+            "startVerse": 3,
+            "endChapter": 7,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.7.5-6",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 7,
+            "startVerse": 5,
+            "endChapter": 7,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.7.7-8",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 7,
+            "startVerse": 7,
+            "endChapter": 7,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.7.9-9",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 7,
+            "startVerse": 9,
+            "endChapter": 7,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.7.10-11",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 7,
+            "startVerse": 10,
+            "endChapter": 7,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.7.12-12",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 7,
+            "startVerse": 12,
+            "endChapter": 7,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.7.13-14",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 7,
+            "startVerse": 13,
+            "endChapter": 7,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.7.15-17",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 7,
+            "startVerse": 15,
+            "endChapter": 7,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "1SA.8",
+      "number": 8,
+      "segments": [
+        {
+          "key": "1SA.8.1-3",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 8,
+            "startVerse": 1,
+            "endChapter": 8,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.8.4-5",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 8,
+            "startVerse": 4,
+            "endChapter": 8,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.8.6-7",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 8,
+            "startVerse": 6,
+            "endChapter": 8,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.8.8-9",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 8,
+            "startVerse": 8,
+            "endChapter": 8,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.8.10-12",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 8,
+            "startVerse": 10,
+            "endChapter": 8,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.8.13-15",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 8,
+            "startVerse": 13,
+            "endChapter": 8,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.8.16-18",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 8,
+            "startVerse": 16,
+            "endChapter": 8,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.8.19-20",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 8,
+            "startVerse": 19,
+            "endChapter": 8,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.8.21-22",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 8,
+            "startVerse": 21,
+            "endChapter": 8,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "1SA.9",
+      "number": 9,
+      "segments": [
+        {
+          "key": "1SA.9.1-2",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 9,
+            "startVerse": 1,
+            "endChapter": 9,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.9.3-4",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 9,
+            "startVerse": 3,
+            "endChapter": 9,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.9.5-6",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 9,
+            "startVerse": 5,
+            "endChapter": 9,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.9.7-8",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 9,
+            "startVerse": 7,
+            "endChapter": 9,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.9.9-11",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 9,
+            "startVerse": 9,
+            "endChapter": 9,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.9.12-13",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 9,
+            "startVerse": 12,
+            "endChapter": 9,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.9.14-14",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 9,
+            "startVerse": 14,
+            "endChapter": 9,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.9.15-16",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 9,
+            "startVerse": 15,
+            "endChapter": 9,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.9.17-19",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 9,
+            "startVerse": 17,
+            "endChapter": 9,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.9.20-21",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 9,
+            "startVerse": 20,
+            "endChapter": 9,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.9.22-22",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 9,
+            "startVerse": 22,
+            "endChapter": 9,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.9.23-24",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 9,
+            "startVerse": 23,
+            "endChapter": 9,
+            "endVerse": 24
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.9.25-26",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 9,
+            "startVerse": 25,
+            "endChapter": 9,
+            "endVerse": 26
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.9.27-27",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 9,
+            "startVerse": 27,
+            "endChapter": 9,
+            "endVerse": 27
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "1SA.10",
+      "number": 10,
+      "segments": [
+        {
+          "key": "1SA.10.1-2",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 10,
+            "startVerse": 1,
+            "endChapter": 10,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.10.3-4",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 10,
+            "startVerse": 3,
+            "endChapter": 10,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.10.5-6",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 10,
+            "startVerse": 5,
+            "endChapter": 10,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.10.7-8",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 10,
+            "startVerse": 7,
+            "endChapter": 10,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.10.9-10",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 10,
+            "startVerse": 9,
+            "endChapter": 10,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.10.11-13",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 10,
+            "startVerse": 11,
+            "endChapter": 10,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.10.14-16",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 10,
+            "startVerse": 14,
+            "endChapter": 10,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.10.17-19",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 10,
+            "startVerse": 17,
+            "endChapter": 10,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.10.20-21",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 10,
+            "startVerse": 20,
+            "endChapter": 10,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.10.22-23",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 10,
+            "startVerse": 22,
+            "endChapter": 10,
+            "endVerse": 23
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.10.24-24",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 10,
+            "startVerse": 24,
+            "endChapter": 10,
+            "endVerse": 24
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.10.25-25",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 10,
+            "startVerse": 25,
+            "endChapter": 10,
+            "endVerse": 25
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.10.26-27",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 10,
+            "startVerse": 26,
+            "endChapter": 10,
+            "endVerse": 27
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "1SA.11",
+      "number": 11,
+      "segments": [
+        {
+          "key": "1SA.11.1-2",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 11,
+            "startVerse": 1,
+            "endChapter": 11,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.11.3-3",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 11,
+            "startVerse": 3,
+            "endChapter": 11,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.11.4-5",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 11,
+            "startVerse": 4,
+            "endChapter": 11,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.11.6-8",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 11,
+            "startVerse": 6,
+            "endChapter": 11,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.11.9-10",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 11,
+            "startVerse": 9,
+            "endChapter": 11,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.11.11-11",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 11,
+            "startVerse": 11,
+            "endChapter": 11,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.11.12-13",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 11,
+            "startVerse": 12,
+            "endChapter": 11,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.11.14-15",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 11,
+            "startVerse": 14,
+            "endChapter": 11,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "1SA.12",
+      "number": 12,
+      "segments": [
+        {
+          "key": "1SA.12.1-2",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 12,
+            "startVerse": 1,
+            "endChapter": 12,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.12.3-3",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 12,
+            "startVerse": 3,
+            "endChapter": 12,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.12.4-5",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 12,
+            "startVerse": 4,
+            "endChapter": 12,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.12.6-7",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 12,
+            "startVerse": 6,
+            "endChapter": 12,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.12.8-9",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 12,
+            "startVerse": 8,
+            "endChapter": 12,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.12.10-11",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 12,
+            "startVerse": 10,
+            "endChapter": 12,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.12.12-13",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 12,
+            "startVerse": 12,
+            "endChapter": 12,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.12.14-15",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 12,
+            "startVerse": 14,
+            "endChapter": 12,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.12.16-18",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 12,
+            "startVerse": 16,
+            "endChapter": 12,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.12.19-21",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 12,
+            "startVerse": 19,
+            "endChapter": 12,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.12.22-23",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 12,
+            "startVerse": 22,
+            "endChapter": 12,
+            "endVerse": 23
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.12.24-25",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 12,
+            "startVerse": 24,
+            "endChapter": 12,
+            "endVerse": 25
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "1SA.13",
+      "number": 13,
+      "segments": [
+        {
+          "key": "1SA.13.1-2",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 13,
+            "startVerse": 1,
+            "endChapter": 13,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.13.3-4",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 13,
+            "startVerse": 3,
+            "endChapter": 13,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.13.5-5",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 13,
+            "startVerse": 5,
+            "endChapter": 13,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.13.6-7",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 13,
+            "startVerse": 6,
+            "endChapter": 13,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.13.8-10",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 13,
+            "startVerse": 8,
+            "endChapter": 13,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.13.11-12",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 13,
+            "startVerse": 11,
+            "endChapter": 13,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.13.13-14",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 13,
+            "startVerse": 13,
+            "endChapter": 13,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.13.15-15",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 13,
+            "startVerse": 15,
+            "endChapter": 13,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.13.16-16",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 13,
+            "startVerse": 16,
+            "endChapter": 13,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.13.17-18",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 13,
+            "startVerse": 17,
+            "endChapter": 13,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.13.19-21",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 13,
+            "startVerse": 19,
+            "endChapter": 13,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.13.22-23",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 13,
+            "startVerse": 22,
+            "endChapter": 13,
+            "endVerse": 23
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "1SA.14",
+      "number": 14,
+      "segments": [
+        {
+          "key": "1SA.14.1-1",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 14,
+            "startVerse": 1,
+            "endChapter": 14,
+            "endVerse": 1
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.14.2-3",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 14,
+            "startVerse": 2,
+            "endChapter": 14,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.14.4-5",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 14,
+            "startVerse": 4,
+            "endChapter": 14,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.14.6-7",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 14,
+            "startVerse": 6,
+            "endChapter": 14,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.14.8-10",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 14,
+            "startVerse": 8,
+            "endChapter": 14,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.14.11-12",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 14,
+            "startVerse": 11,
+            "endChapter": 14,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.14.13-14",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 14,
+            "startVerse": 13,
+            "endChapter": 14,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.14.15-15",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 14,
+            "startVerse": 15,
+            "endChapter": 14,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.14.16-17",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 14,
+            "startVerse": 16,
+            "endChapter": 14,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.14.18-19",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 14,
+            "startVerse": 18,
+            "endChapter": 14,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.14.20-21",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 14,
+            "startVerse": 20,
+            "endChapter": 14,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.14.22-23",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 14,
+            "startVerse": 22,
+            "endChapter": 14,
+            "endVerse": 23
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.14.24-26",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 14,
+            "startVerse": 24,
+            "endChapter": 14,
+            "endVerse": 26
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.14.27-28",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 14,
+            "startVerse": 27,
+            "endChapter": 14,
+            "endVerse": 28
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.14.29-30",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 14,
+            "startVerse": 29,
+            "endChapter": 14,
+            "endVerse": 30
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.14.31-32",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 14,
+            "startVerse": 31,
+            "endChapter": 14,
+            "endVerse": 32
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.14.33-34",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 14,
+            "startVerse": 33,
+            "endChapter": 14,
+            "endVerse": 34
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.14.35-35",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 14,
+            "startVerse": 35,
+            "endChapter": 14,
+            "endVerse": 35
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.14.36-36",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 14,
+            "startVerse": 36,
+            "endChapter": 14,
+            "endVerse": 36
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.14.37-37",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 14,
+            "startVerse": 37,
+            "endChapter": 14,
+            "endVerse": 37
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.14.38-39",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 14,
+            "startVerse": 38,
+            "endChapter": 14,
+            "endVerse": 39
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.14.40-42",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 14,
+            "startVerse": 40,
+            "endChapter": 14,
+            "endVerse": 42
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.14.43-44",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 14,
+            "startVerse": 43,
+            "endChapter": 14,
+            "endVerse": 44
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.14.45-46",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 14,
+            "startVerse": 45,
+            "endChapter": 14,
+            "endVerse": 46
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.14.47-48",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 14,
+            "startVerse": 47,
+            "endChapter": 14,
+            "endVerse": 48
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.14.49-51",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 14,
+            "startVerse": 49,
+            "endChapter": 14,
+            "endVerse": 51
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.14.52-52",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 14,
+            "startVerse": 52,
+            "endChapter": 14,
+            "endVerse": 52
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "1SA.15",
+      "number": 15,
+      "segments": [
+        {
+          "key": "1SA.15.1-3",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 15,
+            "startVerse": 1,
+            "endChapter": 15,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.15.4-5",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 15,
+            "startVerse": 4,
+            "endChapter": 15,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.15.6-7",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 15,
+            "startVerse": 6,
+            "endChapter": 15,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.15.8-9",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 15,
+            "startVerse": 8,
+            "endChapter": 15,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.15.10-11",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 15,
+            "startVerse": 10,
+            "endChapter": 15,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.15.12-13",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 15,
+            "startVerse": 12,
+            "endChapter": 15,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.15.14-16",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 15,
+            "startVerse": 14,
+            "endChapter": 15,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.15.17-19",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 15,
+            "startVerse": 17,
+            "endChapter": 15,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.15.20-21",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 15,
+            "startVerse": 20,
+            "endChapter": 15,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.15.22-23",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 15,
+            "startVerse": 22,
+            "endChapter": 15,
+            "endVerse": 23
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.15.24-25",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 15,
+            "startVerse": 24,
+            "endChapter": 15,
+            "endVerse": 25
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.15.26-27",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 15,
+            "startVerse": 26,
+            "endChapter": 15,
+            "endVerse": 27
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.15.28-29",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 15,
+            "startVerse": 28,
+            "endChapter": 15,
+            "endVerse": 29
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.15.30-31",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 15,
+            "startVerse": 30,
+            "endChapter": 15,
+            "endVerse": 31
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.15.32-33",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 15,
+            "startVerse": 32,
+            "endChapter": 15,
+            "endVerse": 33
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.15.34-35",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 15,
+            "startVerse": 34,
+            "endChapter": 15,
+            "endVerse": 35
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "1SA.16",
+      "number": 16,
+      "segments": [
+        {
+          "key": "1SA.16.1-1",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 16,
+            "startVerse": 1,
+            "endChapter": 16,
+            "endVerse": 1
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.16.2-3",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 16,
+            "startVerse": 2,
+            "endChapter": 16,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.16.4-5",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 16,
+            "startVerse": 4,
+            "endChapter": 16,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.16.6-7",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 16,
+            "startVerse": 6,
+            "endChapter": 16,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.16.8-10",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 16,
+            "startVerse": 8,
+            "endChapter": 16,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.16.11-12",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 16,
+            "startVerse": 11,
+            "endChapter": 16,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.16.13-13",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 16,
+            "startVerse": 13,
+            "endChapter": 16,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.16.14-16",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 16,
+            "startVerse": 14,
+            "endChapter": 16,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.16.17-19",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 16,
+            "startVerse": 17,
+            "endChapter": 16,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.16.20-21",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 16,
+            "startVerse": 20,
+            "endChapter": 16,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.16.22-23",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 16,
+            "startVerse": 22,
+            "endChapter": 16,
+            "endVerse": 23
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "1SA.17",
+      "number": 17,
+      "segments": [
+        {
+          "key": "1SA.17.1-1",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 17,
+            "startVerse": 1,
+            "endChapter": 17,
+            "endVerse": 1
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.17.2-3",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 17,
+            "startVerse": 2,
+            "endChapter": 17,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.17.4-5",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 17,
+            "startVerse": 4,
+            "endChapter": 17,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.17.6-7",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 17,
+            "startVerse": 6,
+            "endChapter": 17,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.17.8-9",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 17,
+            "startVerse": 8,
+            "endChapter": 17,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.17.10-11",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 17,
+            "startVerse": 10,
+            "endChapter": 17,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.17.12-13",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 17,
+            "startVerse": 12,
+            "endChapter": 17,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.17.14-16",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 17,
+            "startVerse": 14,
+            "endChapter": 17,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.17.17-18",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 17,
+            "startVerse": 17,
+            "endChapter": 17,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.17.19-21",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 17,
+            "startVerse": 19,
+            "endChapter": 17,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.17.22-24",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 17,
+            "startVerse": 22,
+            "endChapter": 17,
+            "endVerse": 24
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.17.25-25",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 17,
+            "startVerse": 25,
+            "endChapter": 17,
+            "endVerse": 25
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.17.26-27",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 17,
+            "startVerse": 26,
+            "endChapter": 17,
+            "endVerse": 27
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.17.28-30",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 17,
+            "startVerse": 28,
+            "endChapter": 17,
+            "endVerse": 30
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.17.31-33",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 17,
+            "startVerse": 31,
+            "endChapter": 17,
+            "endVerse": 33
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.17.34-35",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 17,
+            "startVerse": 34,
+            "endChapter": 17,
+            "endVerse": 35
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.17.36-36",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 17,
+            "startVerse": 36,
+            "endChapter": 17,
+            "endVerse": 36
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.17.37-37",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 17,
+            "startVerse": 37,
+            "endChapter": 17,
+            "endVerse": 37
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.17.38-38",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 17,
+            "startVerse": 38,
+            "endChapter": 17,
+            "endVerse": 38
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.17.39-40",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 17,
+            "startVerse": 39,
+            "endChapter": 17,
+            "endVerse": 40
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.17.41-43",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 17,
+            "startVerse": 41,
+            "endChapter": 17,
+            "endVerse": 43
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.17.44-45",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 17,
+            "startVerse": 44,
+            "endChapter": 17,
+            "endVerse": 45
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.17.46-47",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 17,
+            "startVerse": 46,
+            "endChapter": 17,
+            "endVerse": 47
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.17.48-49",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 17,
+            "startVerse": 48,
+            "endChapter": 17,
+            "endVerse": 49
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.17.50-51",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 17,
+            "startVerse": 50,
+            "endChapter": 17,
+            "endVerse": 51
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.17.52-54",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 17,
+            "startVerse": 52,
+            "endChapter": 17,
+            "endVerse": 54
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.17.55-56",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 17,
+            "startVerse": 55,
+            "endChapter": 17,
+            "endVerse": 56
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.17.57-58",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 17,
+            "startVerse": 57,
+            "endChapter": 17,
+            "endVerse": 58
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "1SA.18",
+      "number": 18,
+      "segments": [
+        {
+          "key": "1SA.18.1-2",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 18,
+            "startVerse": 1,
+            "endChapter": 18,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.18.3-4",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 18,
+            "startVerse": 3,
+            "endChapter": 18,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.18.5-5",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 18,
+            "startVerse": 5,
+            "endChapter": 18,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.18.6-7",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 18,
+            "startVerse": 6,
+            "endChapter": 18,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.18.8-9",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 18,
+            "startVerse": 8,
+            "endChapter": 18,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.18.10-12",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 18,
+            "startVerse": 10,
+            "endChapter": 18,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.18.13-14",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 18,
+            "startVerse": 13,
+            "endChapter": 18,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.18.15-16",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 18,
+            "startVerse": 15,
+            "endChapter": 18,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.18.17-18",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 18,
+            "startVerse": 17,
+            "endChapter": 18,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.18.19-19",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 18,
+            "startVerse": 19,
+            "endChapter": 18,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.18.20-21",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 18,
+            "startVerse": 20,
+            "endChapter": 18,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.18.22-22",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 18,
+            "startVerse": 22,
+            "endChapter": 18,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.18.23-24",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 18,
+            "startVerse": 23,
+            "endChapter": 18,
+            "endVerse": 24
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.18.25-26",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 18,
+            "startVerse": 25,
+            "endChapter": 18,
+            "endVerse": 26
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.18.27-29",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 18,
+            "startVerse": 27,
+            "endChapter": 18,
+            "endVerse": 29
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.18.30-30",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 18,
+            "startVerse": 30,
+            "endChapter": 18,
+            "endVerse": 30
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "1SA.19",
+      "number": 19,
+      "segments": [
+        {
+          "key": "1SA.19.1-3",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 19,
+            "startVerse": 1,
+            "endChapter": 19,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.19.4-5",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 19,
+            "startVerse": 4,
+            "endChapter": 19,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.19.6-7",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 19,
+            "startVerse": 6,
+            "endChapter": 19,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.19.8-9",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 19,
+            "startVerse": 8,
+            "endChapter": 19,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.19.10-11",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 19,
+            "startVerse": 10,
+            "endChapter": 19,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.19.12-13",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 19,
+            "startVerse": 12,
+            "endChapter": 19,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.19.14-15",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 19,
+            "startVerse": 14,
+            "endChapter": 19,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.19.16-17",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 19,
+            "startVerse": 16,
+            "endChapter": 19,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.19.18-20",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 19,
+            "startVerse": 18,
+            "endChapter": 19,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.19.21-22",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 19,
+            "startVerse": 21,
+            "endChapter": 19,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.19.23-24",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 19,
+            "startVerse": 23,
+            "endChapter": 19,
+            "endVerse": 24
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "1SA.20",
+      "number": 20,
+      "segments": [
+        {
+          "key": "1SA.20.1-2",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 20,
+            "startVerse": 1,
+            "endChapter": 20,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.20.3-3",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 20,
+            "startVerse": 3,
+            "endChapter": 20,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.20.4-5",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 20,
+            "startVerse": 4,
+            "endChapter": 20,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.20.6-7",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 20,
+            "startVerse": 6,
+            "endChapter": 20,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.20.8-9",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 20,
+            "startVerse": 8,
+            "endChapter": 20,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.20.10-11",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 20,
+            "startVerse": 10,
+            "endChapter": 20,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.20.12-13",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 20,
+            "startVerse": 12,
+            "endChapter": 20,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.20.14-16",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 20,
+            "startVerse": 14,
+            "endChapter": 20,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.20.17-19",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 20,
+            "startVerse": 17,
+            "endChapter": 20,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.20.20-21",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 20,
+            "startVerse": 20,
+            "endChapter": 20,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.20.22-23",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 20,
+            "startVerse": 22,
+            "endChapter": 20,
+            "endVerse": 23
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.20.24-25",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 20,
+            "startVerse": 24,
+            "endChapter": 20,
+            "endVerse": 25
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.20.26-27",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 20,
+            "startVerse": 26,
+            "endChapter": 20,
+            "endVerse": 27
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.20.28-29",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 20,
+            "startVerse": 28,
+            "endChapter": 20,
+            "endVerse": 29
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.20.30-31",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 20,
+            "startVerse": 30,
+            "endChapter": 20,
+            "endVerse": 31
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.20.32-34",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 20,
+            "startVerse": 32,
+            "endChapter": 20,
+            "endVerse": 34
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.20.35-37",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 20,
+            "startVerse": 35,
+            "endChapter": 20,
+            "endVerse": 37
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.20.38-40",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 20,
+            "startVerse": 38,
+            "endChapter": 20,
+            "endVerse": 40
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.20.41-42",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 20,
+            "startVerse": 41,
+            "endChapter": 20,
+            "endVerse": 42
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "1SA.21",
+      "number": 21,
+      "segments": [
+        {
+          "key": "1SA.21.1-2",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 21,
+            "startVerse": 1,
+            "endChapter": 21,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.21.3-4",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 21,
+            "startVerse": 3,
+            "endChapter": 21,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.21.5-6",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 21,
+            "startVerse": 5,
+            "endChapter": 21,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.21.7-7",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 21,
+            "startVerse": 7,
+            "endChapter": 21,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.21.8-9",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 21,
+            "startVerse": 8,
+            "endChapter": 21,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.21.10-11",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 21,
+            "startVerse": 10,
+            "endChapter": 21,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.21.12-13",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 21,
+            "startVerse": 12,
+            "endChapter": 21,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.21.14-15",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 21,
+            "startVerse": 14,
+            "endChapter": 21,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "1SA.22",
+      "number": 22,
+      "segments": [
+        {
+          "key": "1SA.22.1-2",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 22,
+            "startVerse": 1,
+            "endChapter": 22,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.22.3-5",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 22,
+            "startVerse": 3,
+            "endChapter": 22,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.22.6-6",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 22,
+            "startVerse": 6,
+            "endChapter": 22,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.22.7-8",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 22,
+            "startVerse": 7,
+            "endChapter": 22,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.22.9-10",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 22,
+            "startVerse": 9,
+            "endChapter": 22,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.22.11-13",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 22,
+            "startVerse": 11,
+            "endChapter": 22,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.22.14-15",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 22,
+            "startVerse": 14,
+            "endChapter": 22,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.22.16-17",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 22,
+            "startVerse": 16,
+            "endChapter": 22,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.22.18-19",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 22,
+            "startVerse": 18,
+            "endChapter": 22,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.22.20-21",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 22,
+            "startVerse": 20,
+            "endChapter": 22,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.22.22-23",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 22,
+            "startVerse": 22,
+            "endChapter": 22,
+            "endVerse": 23
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "1SA.23",
+      "number": 23,
+      "segments": [
+        {
+          "key": "1SA.23.1-2",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 23,
+            "startVerse": 1,
+            "endChapter": 23,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.23.3-4",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 23,
+            "startVerse": 3,
+            "endChapter": 23,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.23.5-6",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 23,
+            "startVerse": 5,
+            "endChapter": 23,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.23.7-9",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 23,
+            "startVerse": 7,
+            "endChapter": 23,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.23.10-11",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 23,
+            "startVerse": 10,
+            "endChapter": 23,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.23.12-12",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 23,
+            "startVerse": 12,
+            "endChapter": 23,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.23.13-14",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 23,
+            "startVerse": 13,
+            "endChapter": 23,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.23.15-16",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 23,
+            "startVerse": 15,
+            "endChapter": 23,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.23.17-18",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 23,
+            "startVerse": 17,
+            "endChapter": 23,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.23.19-20",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 23,
+            "startVerse": 19,
+            "endChapter": 23,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.23.21-23",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 23,
+            "startVerse": 21,
+            "endChapter": 23,
+            "endVerse": 23
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.23.24-25",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 23,
+            "startVerse": 24,
+            "endChapter": 23,
+            "endVerse": 25
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.23.26-27",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 23,
+            "startVerse": 26,
+            "endChapter": 23,
+            "endVerse": 27
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.23.28-29",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 23,
+            "startVerse": 28,
+            "endChapter": 23,
+            "endVerse": 29
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "1SA.24",
+      "number": 24,
+      "segments": [
+        {
+          "key": "1SA.24.1-2",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 24,
+            "startVerse": 1,
+            "endChapter": 24,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.24.3-4",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 24,
+            "startVerse": 3,
+            "endChapter": 24,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.24.5-7",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 24,
+            "startVerse": 5,
+            "endChapter": 24,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.24.8-9",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 24,
+            "startVerse": 8,
+            "endChapter": 24,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.24.10-11",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 24,
+            "startVerse": 10,
+            "endChapter": 24,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.24.12-13",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 24,
+            "startVerse": 12,
+            "endChapter": 24,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.24.14-15",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 24,
+            "startVerse": 14,
+            "endChapter": 24,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.24.16-16",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 24,
+            "startVerse": 16,
+            "endChapter": 24,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.24.17-18",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 24,
+            "startVerse": 17,
+            "endChapter": 24,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.24.19-20",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 24,
+            "startVerse": 19,
+            "endChapter": 24,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.24.21-22",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 24,
+            "startVerse": 21,
+            "endChapter": 24,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "1SA.25",
+      "number": 25,
+      "segments": [
+        {
+          "key": "1SA.25.1-1",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 25,
+            "startVerse": 1,
+            "endChapter": 25,
+            "endVerse": 1
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.25.2-3",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 25,
+            "startVerse": 2,
+            "endChapter": 25,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.25.4-6",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 25,
+            "startVerse": 4,
+            "endChapter": 25,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.25.7-8",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 25,
+            "startVerse": 7,
+            "endChapter": 25,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.25.9-11",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 25,
+            "startVerse": 9,
+            "endChapter": 25,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.25.12-13",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 25,
+            "startVerse": 12,
+            "endChapter": 25,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.25.14-15",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 25,
+            "startVerse": 14,
+            "endChapter": 25,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.25.16-17",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 25,
+            "startVerse": 16,
+            "endChapter": 25,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.25.18-19",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 25,
+            "startVerse": 18,
+            "endChapter": 25,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.25.20-20",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 25,
+            "startVerse": 20,
+            "endChapter": 25,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.25.21-22",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 25,
+            "startVerse": 21,
+            "endChapter": 25,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.25.23-24",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 25,
+            "startVerse": 23,
+            "endChapter": 25,
+            "endVerse": 24
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.25.25-26",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 25,
+            "startVerse": 25,
+            "endChapter": 25,
+            "endVerse": 26
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.25.27-28",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 25,
+            "startVerse": 27,
+            "endChapter": 25,
+            "endVerse": 28
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.25.29-29",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 25,
+            "startVerse": 29,
+            "endChapter": 25,
+            "endVerse": 29
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.25.30-31",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 25,
+            "startVerse": 30,
+            "endChapter": 25,
+            "endVerse": 31
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.25.32-33",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 25,
+            "startVerse": 32,
+            "endChapter": 25,
+            "endVerse": 33
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.25.34-35",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 25,
+            "startVerse": 34,
+            "endChapter": 25,
+            "endVerse": 35
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.25.36-36",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 25,
+            "startVerse": 36,
+            "endChapter": 25,
+            "endVerse": 36
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.25.37-38",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 25,
+            "startVerse": 37,
+            "endChapter": 25,
+            "endVerse": 38
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.25.39-40",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 25,
+            "startVerse": 39,
+            "endChapter": 25,
+            "endVerse": 40
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.25.41-42",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 25,
+            "startVerse": 41,
+            "endChapter": 25,
+            "endVerse": 42
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.25.43-44",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 25,
+            "startVerse": 43,
+            "endChapter": 25,
+            "endVerse": 44
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "1SA.26",
+      "number": 26,
+      "segments": [
+        {
+          "key": "1SA.26.1-2",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 26,
+            "startVerse": 1,
+            "endChapter": 26,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.26.3-4",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 26,
+            "startVerse": 3,
+            "endChapter": 26,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.26.5-5",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 26,
+            "startVerse": 5,
+            "endChapter": 26,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.26.6-8",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 26,
+            "startVerse": 6,
+            "endChapter": 26,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.26.9-10",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 26,
+            "startVerse": 9,
+            "endChapter": 26,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.26.11-12",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 26,
+            "startVerse": 11,
+            "endChapter": 26,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.26.13-14",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 26,
+            "startVerse": 13,
+            "endChapter": 26,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.26.15-16",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 26,
+            "startVerse": 15,
+            "endChapter": 26,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.26.17-18",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 26,
+            "startVerse": 17,
+            "endChapter": 26,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.26.19-20",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 26,
+            "startVerse": 19,
+            "endChapter": 26,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.26.21-21",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 26,
+            "startVerse": 21,
+            "endChapter": 26,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.26.22-23",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 26,
+            "startVerse": 22,
+            "endChapter": 26,
+            "endVerse": 23
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.26.24-25",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 26,
+            "startVerse": 24,
+            "endChapter": 26,
+            "endVerse": 25
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "1SA.27",
+      "number": 27,
+      "segments": [
+        {
+          "key": "1SA.27.1-1",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 27,
+            "startVerse": 1,
+            "endChapter": 27,
+            "endVerse": 1
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.27.2-4",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 27,
+            "startVerse": 2,
+            "endChapter": 27,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.27.5-7",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 27,
+            "startVerse": 5,
+            "endChapter": 27,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.27.8-9",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 27,
+            "startVerse": 8,
+            "endChapter": 27,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.27.10-10",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 27,
+            "startVerse": 10,
+            "endChapter": 27,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.27.11-12",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 27,
+            "startVerse": 11,
+            "endChapter": 27,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "1SA.28",
+      "number": 28,
+      "segments": [
+        {
+          "key": "1SA.28.1-2",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 28,
+            "startVerse": 1,
+            "endChapter": 28,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.28.3-4",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 28,
+            "startVerse": 3,
+            "endChapter": 28,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.28.5-6",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 28,
+            "startVerse": 5,
+            "endChapter": 28,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.28.7-7",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 28,
+            "startVerse": 7,
+            "endChapter": 28,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.28.8-10",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 28,
+            "startVerse": 8,
+            "endChapter": 28,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.28.11-12",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 28,
+            "startVerse": 11,
+            "endChapter": 28,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.28.13-14",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 28,
+            "startVerse": 13,
+            "endChapter": 28,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.28.15-15",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 28,
+            "startVerse": 15,
+            "endChapter": 28,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.28.16-17",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 28,
+            "startVerse": 16,
+            "endChapter": 28,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.28.18-19",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 28,
+            "startVerse": 18,
+            "endChapter": 28,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.28.20-21",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 28,
+            "startVerse": 20,
+            "endChapter": 28,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.28.22-23",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 28,
+            "startVerse": 22,
+            "endChapter": 28,
+            "endVerse": 23
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.28.24-25",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 28,
+            "startVerse": 24,
+            "endChapter": 28,
+            "endVerse": 25
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "1SA.29",
+      "number": 29,
+      "segments": [
+        {
+          "key": "1SA.29.1-2",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 29,
+            "startVerse": 1,
+            "endChapter": 29,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.29.3-3",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 29,
+            "startVerse": 3,
+            "endChapter": 29,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.29.4-4",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 29,
+            "startVerse": 4,
+            "endChapter": 29,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.29.5-5",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 29,
+            "startVerse": 5,
+            "endChapter": 29,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.29.6-7",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 29,
+            "startVerse": 6,
+            "endChapter": 29,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.29.8-9",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 29,
+            "startVerse": 8,
+            "endChapter": 29,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.29.10-11",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 29,
+            "startVerse": 10,
+            "endChapter": 29,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "1SA.30",
+      "number": 30,
+      "segments": [
+        {
+          "key": "1SA.30.1-2",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 30,
+            "startVerse": 1,
+            "endChapter": 30,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.30.3-4",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 30,
+            "startVerse": 3,
+            "endChapter": 30,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.30.5-6",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 30,
+            "startVerse": 5,
+            "endChapter": 30,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.30.7-8",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 30,
+            "startVerse": 7,
+            "endChapter": 30,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.30.9-10",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 30,
+            "startVerse": 9,
+            "endChapter": 30,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.30.11-12",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 30,
+            "startVerse": 11,
+            "endChapter": 30,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.30.13-14",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 30,
+            "startVerse": 13,
+            "endChapter": 30,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.30.15-15",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 30,
+            "startVerse": 15,
+            "endChapter": 30,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.30.16-17",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 30,
+            "startVerse": 16,
+            "endChapter": 30,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.30.18-20",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 30,
+            "startVerse": 18,
+            "endChapter": 30,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.30.21-22",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 30,
+            "startVerse": 21,
+            "endChapter": 30,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.30.23-25",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 30,
+            "startVerse": 23,
+            "endChapter": 30,
+            "endVerse": 25
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.30.26-28",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 30,
+            "startVerse": 26,
+            "endChapter": 30,
+            "endVerse": 28
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.30.29-31",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 30,
+            "startVerse": 29,
+            "endChapter": 30,
+            "endVerse": 31
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "1SA.31",
+      "number": 31,
+      "segments": [
+        {
+          "key": "1SA.31.1-3",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 31,
+            "startVerse": 1,
+            "endChapter": 31,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.31.4-6",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 31,
+            "startVerse": 4,
+            "endChapter": 31,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.31.7-8",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 31,
+            "startVerse": 7,
+            "endChapter": 31,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.31.9-10",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 31,
+            "startVerse": 9,
+            "endChapter": 31,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "1SA.31.11-13",
+          "reference": {
+            "book": "1SA",
+            "startChapter": 31,
+            "startVerse": 11,
+            "endChapter": 31,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        }
+      ]
+    }
+  ]
+}

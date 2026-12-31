@@ -1,0 +1,1137 @@
+{
+  "format": "tc-mobile-template",
+  "formatVersion": 0,
+  "id": "bible-passages:ZEC",
+  "version": "0.1.0",
+  "kind": "bible-book",
+  "bookCode": "ZEC",
+  "title": { "en": "Zechariah" },
+  "titleLanguages": ["en"],
+  "dataLicence": "CC-BY-SA-4.0",
+  "recordingLicence": "CC-BY-SA-4.0",
+  "attribution": "Berean Standard Bible (BSB), section headings, public domain; unfoldingWord versification, CC BY-SA 4.0. Original work available at https://door43.org/; unfoldingWord chunk divisions, CC BY-SA 4.0. Original work available at https://door43.org/",
+  "source": {
+    "url": "https://github.com/unfoldingWord/bible-passages",
+    "revision": "v0.1.0"
+  },
+  "chapters": [
+    {
+      "key": "ZEC.1",
+      "number": 1,
+      "segments": [
+        {
+          "key": "ZEC.1.1-3",
+          "reference": {
+            "book": "ZEC",
+            "startChapter": 1,
+            "startVerse": 1,
+            "endChapter": 1,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ZEC.1.4-6",
+          "reference": {
+            "book": "ZEC",
+            "startChapter": 1,
+            "startVerse": 4,
+            "endChapter": 1,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ZEC.1.7-9",
+          "reference": {
+            "book": "ZEC",
+            "startChapter": 1,
+            "startVerse": 7,
+            "endChapter": 1,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ZEC.1.10-11",
+          "reference": {
+            "book": "ZEC",
+            "startChapter": 1,
+            "startVerse": 10,
+            "endChapter": 1,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ZEC.1.12-13",
+          "reference": {
+            "book": "ZEC",
+            "startChapter": 1,
+            "startVerse": 12,
+            "endChapter": 1,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ZEC.1.14-15",
+          "reference": {
+            "book": "ZEC",
+            "startChapter": 1,
+            "startVerse": 14,
+            "endChapter": 1,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ZEC.1.16-17",
+          "reference": {
+            "book": "ZEC",
+            "startChapter": 1,
+            "startVerse": 16,
+            "endChapter": 1,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ZEC.1.18-19",
+          "reference": {
+            "book": "ZEC",
+            "startChapter": 1,
+            "startVerse": 18,
+            "endChapter": 1,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ZEC.1.20-21",
+          "reference": {
+            "book": "ZEC",
+            "startChapter": 1,
+            "startVerse": 20,
+            "endChapter": 1,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "ZEC.2",
+      "number": 2,
+      "segments": [
+        {
+          "key": "ZEC.2.1-2",
+          "reference": {
+            "book": "ZEC",
+            "startChapter": 2,
+            "startVerse": 1,
+            "endChapter": 2,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ZEC.2.3-5",
+          "reference": {
+            "book": "ZEC",
+            "startChapter": 2,
+            "startVerse": 3,
+            "endChapter": 2,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ZEC.2.6-7",
+          "reference": {
+            "book": "ZEC",
+            "startChapter": 2,
+            "startVerse": 6,
+            "endChapter": 2,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ZEC.2.8-9",
+          "reference": {
+            "book": "ZEC",
+            "startChapter": 2,
+            "startVerse": 8,
+            "endChapter": 2,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ZEC.2.10-11",
+          "reference": {
+            "book": "ZEC",
+            "startChapter": 2,
+            "startVerse": 10,
+            "endChapter": 2,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ZEC.2.12-13",
+          "reference": {
+            "book": "ZEC",
+            "startChapter": 2,
+            "startVerse": 12,
+            "endChapter": 2,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "ZEC.3",
+      "number": 3,
+      "segments": [
+        {
+          "key": "ZEC.3.1-3",
+          "reference": {
+            "book": "ZEC",
+            "startChapter": 3,
+            "startVerse": 1,
+            "endChapter": 3,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ZEC.3.4-5",
+          "reference": {
+            "book": "ZEC",
+            "startChapter": 3,
+            "startVerse": 4,
+            "endChapter": 3,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ZEC.3.6-7",
+          "reference": {
+            "book": "ZEC",
+            "startChapter": 3,
+            "startVerse": 6,
+            "endChapter": 3,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ZEC.3.8-9",
+          "reference": {
+            "book": "ZEC",
+            "startChapter": 3,
+            "startVerse": 8,
+            "endChapter": 3,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ZEC.3.10-10",
+          "reference": {
+            "book": "ZEC",
+            "startChapter": 3,
+            "startVerse": 10,
+            "endChapter": 3,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "ZEC.4",
+      "number": 4,
+      "segments": [
+        {
+          "key": "ZEC.4.1-3",
+          "reference": {
+            "book": "ZEC",
+            "startChapter": 4,
+            "startVerse": 1,
+            "endChapter": 4,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ZEC.4.4-5",
+          "reference": {
+            "book": "ZEC",
+            "startChapter": 4,
+            "startVerse": 4,
+            "endChapter": 4,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ZEC.4.6-7",
+          "reference": {
+            "book": "ZEC",
+            "startChapter": 4,
+            "startVerse": 6,
+            "endChapter": 4,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ZEC.4.8-11",
+          "reference": {
+            "book": "ZEC",
+            "startChapter": 4,
+            "startVerse": 8,
+            "endChapter": 4,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ZEC.4.12-13",
+          "reference": {
+            "book": "ZEC",
+            "startChapter": 4,
+            "startVerse": 12,
+            "endChapter": 4,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ZEC.4.14-14",
+          "reference": {
+            "book": "ZEC",
+            "startChapter": 4,
+            "startVerse": 14,
+            "endChapter": 4,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "ZEC.5",
+      "number": 5,
+      "segments": [
+        {
+          "key": "ZEC.5.1-2",
+          "reference": {
+            "book": "ZEC",
+            "startChapter": 5,
+            "startVerse": 1,
+            "endChapter": 5,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ZEC.5.3-4",
+          "reference": {
+            "book": "ZEC",
+            "startChapter": 5,
+            "startVerse": 3,
+            "endChapter": 5,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ZEC.5.5-7",
+          "reference": {
+            "book": "ZEC",
+            "startChapter": 5,
+            "startVerse": 5,
+            "endChapter": 5,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ZEC.5.8-9",
+          "reference": {
+            "book": "ZEC",
+            "startChapter": 5,
+            "startVerse": 8,
+            "endChapter": 5,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ZEC.5.10-11",
+          "reference": {
+            "book": "ZEC",
+            "startChapter": 5,
+            "startVerse": 10,
+            "endChapter": 5,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "ZEC.6",
+      "number": 6,
+      "segments": [
+        {
+          "key": "ZEC.6.1-4",
+          "reference": {
+            "book": "ZEC",
+            "startChapter": 6,
+            "startVerse": 1,
+            "endChapter": 6,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ZEC.6.5-6",
+          "reference": {
+            "book": "ZEC",
+            "startChapter": 6,
+            "startVerse": 5,
+            "endChapter": 6,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ZEC.6.7-8",
+          "reference": {
+            "book": "ZEC",
+            "startChapter": 6,
+            "startVerse": 7,
+            "endChapter": 6,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ZEC.6.9-11",
+          "reference": {
+            "book": "ZEC",
+            "startChapter": 6,
+            "startVerse": 9,
+            "endChapter": 6,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ZEC.6.12-13",
+          "reference": {
+            "book": "ZEC",
+            "startChapter": 6,
+            "startVerse": 12,
+            "endChapter": 6,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ZEC.6.14-15",
+          "reference": {
+            "book": "ZEC",
+            "startChapter": 6,
+            "startVerse": 14,
+            "endChapter": 6,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "ZEC.7",
+      "number": 7,
+      "segments": [
+        {
+          "key": "ZEC.7.1-3",
+          "reference": {
+            "book": "ZEC",
+            "startChapter": 7,
+            "startVerse": 1,
+            "endChapter": 7,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ZEC.7.4-7",
+          "reference": {
+            "book": "ZEC",
+            "startChapter": 7,
+            "startVerse": 4,
+            "endChapter": 7,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ZEC.7.8-10",
+          "reference": {
+            "book": "ZEC",
+            "startChapter": 7,
+            "startVerse": 8,
+            "endChapter": 7,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ZEC.7.11-12",
+          "reference": {
+            "book": "ZEC",
+            "startChapter": 7,
+            "startVerse": 11,
+            "endChapter": 7,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ZEC.7.13-14",
+          "reference": {
+            "book": "ZEC",
+            "startChapter": 7,
+            "startVerse": 13,
+            "endChapter": 7,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "ZEC.8",
+      "number": 8,
+      "segments": [
+        {
+          "key": "ZEC.8.1-3",
+          "reference": {
+            "book": "ZEC",
+            "startChapter": 8,
+            "startVerse": 1,
+            "endChapter": 8,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ZEC.8.4-5",
+          "reference": {
+            "book": "ZEC",
+            "startChapter": 8,
+            "startVerse": 4,
+            "endChapter": 8,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ZEC.8.6-8",
+          "reference": {
+            "book": "ZEC",
+            "startChapter": 8,
+            "startVerse": 6,
+            "endChapter": 8,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ZEC.8.9-10",
+          "reference": {
+            "book": "ZEC",
+            "startChapter": 8,
+            "startVerse": 9,
+            "endChapter": 8,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ZEC.8.11-12",
+          "reference": {
+            "book": "ZEC",
+            "startChapter": 8,
+            "startVerse": 11,
+            "endChapter": 8,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ZEC.8.13-15",
+          "reference": {
+            "book": "ZEC",
+            "startChapter": 8,
+            "startVerse": 13,
+            "endChapter": 8,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ZEC.8.16-17",
+          "reference": {
+            "book": "ZEC",
+            "startChapter": 8,
+            "startVerse": 16,
+            "endChapter": 8,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ZEC.8.18-19",
+          "reference": {
+            "book": "ZEC",
+            "startChapter": 8,
+            "startVerse": 18,
+            "endChapter": 8,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ZEC.8.20-22",
+          "reference": {
+            "book": "ZEC",
+            "startChapter": 8,
+            "startVerse": 20,
+            "endChapter": 8,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ZEC.8.23-23",
+          "reference": {
+            "book": "ZEC",
+            "startChapter": 8,
+            "startVerse": 23,
+            "endChapter": 8,
+            "endVerse": 23
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "ZEC.9",
+      "number": 9,
+      "segments": [
+        {
+          "key": "ZEC.9.1-2",
+          "reference": {
+            "book": "ZEC",
+            "startChapter": 9,
+            "startVerse": 1,
+            "endChapter": 9,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ZEC.9.3-4",
+          "reference": {
+            "book": "ZEC",
+            "startChapter": 9,
+            "startVerse": 3,
+            "endChapter": 9,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ZEC.9.5-7",
+          "reference": {
+            "book": "ZEC",
+            "startChapter": 9,
+            "startVerse": 5,
+            "endChapter": 9,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ZEC.9.8-8",
+          "reference": {
+            "book": "ZEC",
+            "startChapter": 9,
+            "startVerse": 8,
+            "endChapter": 9,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ZEC.9.9-10",
+          "reference": {
+            "book": "ZEC",
+            "startChapter": 9,
+            "startVerse": 9,
+            "endChapter": 9,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ZEC.9.11-13",
+          "reference": {
+            "book": "ZEC",
+            "startChapter": 9,
+            "startVerse": 11,
+            "endChapter": 9,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ZEC.9.14-15",
+          "reference": {
+            "book": "ZEC",
+            "startChapter": 9,
+            "startVerse": 14,
+            "endChapter": 9,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ZEC.9.16-17",
+          "reference": {
+            "book": "ZEC",
+            "startChapter": 9,
+            "startVerse": 16,
+            "endChapter": 9,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "ZEC.10",
+      "number": 10,
+      "segments": [
+        {
+          "key": "ZEC.10.1-2",
+          "reference": {
+            "book": "ZEC",
+            "startChapter": 10,
+            "startVerse": 1,
+            "endChapter": 10,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ZEC.10.3-3",
+          "reference": {
+            "book": "ZEC",
+            "startChapter": 10,
+            "startVerse": 3,
+            "endChapter": 10,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ZEC.10.4-5",
+          "reference": {
+            "book": "ZEC",
+            "startChapter": 10,
+            "startVerse": 4,
+            "endChapter": 10,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ZEC.10.6-7",
+          "reference": {
+            "book": "ZEC",
+            "startChapter": 10,
+            "startVerse": 6,
+            "endChapter": 10,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ZEC.10.8-10",
+          "reference": {
+            "book": "ZEC",
+            "startChapter": 10,
+            "startVerse": 8,
+            "endChapter": 10,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ZEC.10.11-12",
+          "reference": {
+            "book": "ZEC",
+            "startChapter": 10,
+            "startVerse": 11,
+            "endChapter": 10,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "ZEC.11",
+      "number": 11,
+      "segments": [
+        {
+          "key": "ZEC.11.1-3",
+          "reference": {
+            "book": "ZEC",
+            "startChapter": 11,
+            "startVerse": 1,
+            "endChapter": 11,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ZEC.11.4-6",
+          "reference": {
+            "book": "ZEC",
+            "startChapter": 11,
+            "startVerse": 4,
+            "endChapter": 11,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ZEC.11.7-9",
+          "reference": {
+            "book": "ZEC",
+            "startChapter": 11,
+            "startVerse": 7,
+            "endChapter": 11,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ZEC.11.10-12",
+          "reference": {
+            "book": "ZEC",
+            "startChapter": 11,
+            "startVerse": 10,
+            "endChapter": 11,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ZEC.11.13-14",
+          "reference": {
+            "book": "ZEC",
+            "startChapter": 11,
+            "startVerse": 13,
+            "endChapter": 11,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ZEC.11.15-16",
+          "reference": {
+            "book": "ZEC",
+            "startChapter": 11,
+            "startVerse": 15,
+            "endChapter": 11,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ZEC.11.17-17",
+          "reference": {
+            "book": "ZEC",
+            "startChapter": 11,
+            "startVerse": 17,
+            "endChapter": 11,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "ZEC.12",
+      "number": 12,
+      "segments": [
+        {
+          "key": "ZEC.12.1-3",
+          "reference": {
+            "book": "ZEC",
+            "startChapter": 12,
+            "startVerse": 1,
+            "endChapter": 12,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ZEC.12.4-5",
+          "reference": {
+            "book": "ZEC",
+            "startChapter": 12,
+            "startVerse": 4,
+            "endChapter": 12,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ZEC.12.6-6",
+          "reference": {
+            "book": "ZEC",
+            "startChapter": 12,
+            "startVerse": 6,
+            "endChapter": 12,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ZEC.12.7-9",
+          "reference": {
+            "book": "ZEC",
+            "startChapter": 12,
+            "startVerse": 7,
+            "endChapter": 12,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ZEC.12.10-11",
+          "reference": {
+            "book": "ZEC",
+            "startChapter": 12,
+            "startVerse": 10,
+            "endChapter": 12,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ZEC.12.12-14",
+          "reference": {
+            "book": "ZEC",
+            "startChapter": 12,
+            "startVerse": 12,
+            "endChapter": 12,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "ZEC.13",
+      "number": 13,
+      "segments": [
+        {
+          "key": "ZEC.13.1-2",
+          "reference": {
+            "book": "ZEC",
+            "startChapter": 13,
+            "startVerse": 1,
+            "endChapter": 13,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ZEC.13.3-3",
+          "reference": {
+            "book": "ZEC",
+            "startChapter": 13,
+            "startVerse": 3,
+            "endChapter": 13,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ZEC.13.4-6",
+          "reference": {
+            "book": "ZEC",
+            "startChapter": 13,
+            "startVerse": 4,
+            "endChapter": 13,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ZEC.13.7-7",
+          "reference": {
+            "book": "ZEC",
+            "startChapter": 13,
+            "startVerse": 7,
+            "endChapter": 13,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ZEC.13.8-9",
+          "reference": {
+            "book": "ZEC",
+            "startChapter": 13,
+            "startVerse": 8,
+            "endChapter": 13,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "ZEC.14",
+      "number": 14,
+      "segments": [
+        {
+          "key": "ZEC.14.1-2",
+          "reference": {
+            "book": "ZEC",
+            "startChapter": 14,
+            "startVerse": 1,
+            "endChapter": 14,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ZEC.14.3-4",
+          "reference": {
+            "book": "ZEC",
+            "startChapter": 14,
+            "startVerse": 3,
+            "endChapter": 14,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ZEC.14.5-5",
+          "reference": {
+            "book": "ZEC",
+            "startChapter": 14,
+            "startVerse": 5,
+            "endChapter": 14,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ZEC.14.6-8",
+          "reference": {
+            "book": "ZEC",
+            "startChapter": 14,
+            "startVerse": 6,
+            "endChapter": 14,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ZEC.14.9-11",
+          "reference": {
+            "book": "ZEC",
+            "startChapter": 14,
+            "startVerse": 9,
+            "endChapter": 14,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ZEC.14.12-13",
+          "reference": {
+            "book": "ZEC",
+            "startChapter": 14,
+            "startVerse": 12,
+            "endChapter": 14,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ZEC.14.14-15",
+          "reference": {
+            "book": "ZEC",
+            "startChapter": 14,
+            "startVerse": 14,
+            "endChapter": 14,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ZEC.14.16-18",
+          "reference": {
+            "book": "ZEC",
+            "startChapter": 14,
+            "startVerse": 16,
+            "endChapter": 14,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ZEC.14.19-19",
+          "reference": {
+            "book": "ZEC",
+            "startChapter": 14,
+            "startVerse": 19,
+            "endChapter": 14,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ZEC.14.20-21",
+          "reference": {
+            "book": "ZEC",
+            "startChapter": 14,
+            "startVerse": 20,
+            "endChapter": 14,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        }
+      ]
+    }
+  ]
+}

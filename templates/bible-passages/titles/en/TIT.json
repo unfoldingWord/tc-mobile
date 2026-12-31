@@ -1,0 +1,33 @@
+{
+  "packageId": "bible-passages:TIT",
+  "version": "0.1.0",
+  "language": "en",
+  "chapters": {},
+  "segments": {
+    "TIT.1.1-3": "Paul introduces himself as God’s servant and apostle",
+    "TIT.1.4-4": "Paul greets Titus, his true child in the faith",
+    "TIT.1.5-5": "Paul left Titus in Crete to appoint elders",
+    "TIT.1.6-7": "Elders must be blameless in family and character",
+    "TIT.1.8-9": "Elders must live well and hold to the true message",
+    "TIT.1.10-11": "Rebellious people who mislead households must be silenced",
+    "TIT.1.12-13": "Titus must firmly correct false teachers",
+    "TIT.1.14-14": "Do not follow myths or commands of men",
+    "TIT.1.15-16": "Some say they know God but their actions deny him",
+    "TIT.2.1-2": "Titus teaches older men to live with self-control",
+    "TIT.2.3-5": "Older women are to teach the younger women",
+    "TIT.2.6-8": "Titus instructs younger men",
+    "TIT.2.9-10": "Slaves are to be respectful and honest to their masters",
+    "TIT.2.11-13": "God’s grace teaches us to live well as we wait for Christ",
+    "TIT.2.14-14": "Christ gave himself to make a people for himself",
+    "TIT.2.15-15": "Titus must speak with authority",
+    "TIT.3.1-2": "Believers should obey rulers and be gentle to everyone",
+    "TIT.3.3-3": "Before, we were foolish and slaves to our desires",
+    "TIT.3.4-5": "God saved us because of his mercy, not our deeds",
+    "TIT.3.6-7": "God poured out the Spirit so we have hope of eternal life",
+    "TIT.3.8-8": "Believers should be devoted to doing good",
+    "TIT.3.9-11": "Avoid foolish arguments and reject a divisive person",
+    "TIT.3.12-13": "Paul asks Titus to come and to help Zenas and Apollos",
+    "TIT.3.14-14": "Believers must work to meet urgent needs",
+    "TIT.3.15-15": "Final greetings and blessing"
+  }
+}

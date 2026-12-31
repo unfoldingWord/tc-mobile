@@ -1,0 +1,1934 @@
+{
+  "format": "tc-mobile-template",
+  "formatVersion": 0,
+  "id": "bible-passages:NEH",
+  "version": "0.1.0",
+  "kind": "bible-book",
+  "bookCode": "NEH",
+  "title": { "en": "Nehemiah" },
+  "titleLanguages": ["en"],
+  "dataLicence": "CC-BY-SA-4.0",
+  "recordingLicence": "CC-BY-SA-4.0",
+  "attribution": "Berean Standard Bible (BSB), section headings, public domain; unfoldingWord versification, CC BY-SA 4.0. Original work available at https://door43.org/; unfoldingWord chunk divisions, CC BY-SA 4.0. Original work available at https://door43.org/",
+  "source": {
+    "url": "https://github.com/unfoldingWord/bible-passages",
+    "revision": "v0.1.0"
+  },
+  "chapters": [
+    {
+      "key": "NEH.1",
+      "number": 1,
+      "segments": [
+        {
+          "key": "NEH.1.1-2",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 1,
+            "startVerse": 1,
+            "endChapter": 1,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NEH.1.3-3",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 1,
+            "startVerse": 3,
+            "endChapter": 1,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NEH.1.4-5",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 1,
+            "startVerse": 4,
+            "endChapter": 1,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NEH.1.6-7",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 1,
+            "startVerse": 6,
+            "endChapter": 1,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NEH.1.8-9",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 1,
+            "startVerse": 8,
+            "endChapter": 1,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NEH.1.10-11",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 1,
+            "startVerse": 10,
+            "endChapter": 1,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "NEH.2",
+      "number": 2,
+      "segments": [
+        {
+          "key": "NEH.2.1-2",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 2,
+            "startVerse": 1,
+            "endChapter": 2,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NEH.2.3-3",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 2,
+            "startVerse": 3,
+            "endChapter": 2,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NEH.2.4-6",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 2,
+            "startVerse": 4,
+            "endChapter": 2,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NEH.2.7-8",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 2,
+            "startVerse": 7,
+            "endChapter": 2,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NEH.2.9-10",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 2,
+            "startVerse": 9,
+            "endChapter": 2,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NEH.2.11-12",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 2,
+            "startVerse": 11,
+            "endChapter": 2,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NEH.2.13-14",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 2,
+            "startVerse": 13,
+            "endChapter": 2,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NEH.2.15-16",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 2,
+            "startVerse": 15,
+            "endChapter": 2,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NEH.2.17-18",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 2,
+            "startVerse": 17,
+            "endChapter": 2,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NEH.2.19-20",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 2,
+            "startVerse": 19,
+            "endChapter": 2,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "NEH.3",
+      "number": 3,
+      "segments": [
+        {
+          "key": "NEH.3.1-2",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 3,
+            "startVerse": 1,
+            "endChapter": 3,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NEH.3.3-5",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 3,
+            "startVerse": 3,
+            "endChapter": 3,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NEH.3.6-7",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 3,
+            "startVerse": 6,
+            "endChapter": 3,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NEH.3.8-10",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 3,
+            "startVerse": 8,
+            "endChapter": 3,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NEH.3.11-12",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 3,
+            "startVerse": 11,
+            "endChapter": 3,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NEH.3.13-13",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 3,
+            "startVerse": 13,
+            "endChapter": 3,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NEH.3.14-15",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 3,
+            "startVerse": 14,
+            "endChapter": 3,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NEH.3.16-17",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 3,
+            "startVerse": 16,
+            "endChapter": 3,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NEH.3.18-19",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 3,
+            "startVerse": 18,
+            "endChapter": 3,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NEH.3.20-21",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 3,
+            "startVerse": 20,
+            "endChapter": 3,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NEH.3.22-24",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 3,
+            "startVerse": 22,
+            "endChapter": 3,
+            "endVerse": 24
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NEH.3.25-27",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 3,
+            "startVerse": 25,
+            "endChapter": 3,
+            "endVerse": 27
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NEH.3.28-30",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 3,
+            "startVerse": 28,
+            "endChapter": 3,
+            "endVerse": 30
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NEH.3.31-32",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 3,
+            "startVerse": 31,
+            "endChapter": 3,
+            "endVerse": 32
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "NEH.4",
+      "number": 4,
+      "segments": [
+        {
+          "key": "NEH.4.1-3",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 4,
+            "startVerse": 1,
+            "endChapter": 4,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NEH.4.4-6",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 4,
+            "startVerse": 4,
+            "endChapter": 4,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NEH.4.7-8",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 4,
+            "startVerse": 7,
+            "endChapter": 4,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NEH.4.9-9",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 4,
+            "startVerse": 9,
+            "endChapter": 4,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NEH.4.10-11",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 4,
+            "startVerse": 10,
+            "endChapter": 4,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NEH.4.12-14",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 4,
+            "startVerse": 12,
+            "endChapter": 4,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NEH.4.15-16",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 4,
+            "startVerse": 15,
+            "endChapter": 4,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NEH.4.17-18",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 4,
+            "startVerse": 17,
+            "endChapter": 4,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NEH.4.19-20",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 4,
+            "startVerse": 19,
+            "endChapter": 4,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NEH.4.21-23",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 4,
+            "startVerse": 21,
+            "endChapter": 4,
+            "endVerse": 23
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "NEH.5",
+      "number": 5,
+      "segments": [
+        {
+          "key": "NEH.5.1-3",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 5,
+            "startVerse": 1,
+            "endChapter": 5,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NEH.5.4-5",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 5,
+            "startVerse": 4,
+            "endChapter": 5,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NEH.5.6-8",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 5,
+            "startVerse": 6,
+            "endChapter": 5,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NEH.5.9-11",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 5,
+            "startVerse": 9,
+            "endChapter": 5,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NEH.5.12-13",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 5,
+            "startVerse": 12,
+            "endChapter": 5,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NEH.5.14-15",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 5,
+            "startVerse": 14,
+            "endChapter": 5,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NEH.5.16-17",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 5,
+            "startVerse": 16,
+            "endChapter": 5,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NEH.5.18-19",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 5,
+            "startVerse": 18,
+            "endChapter": 5,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "NEH.6",
+      "number": 6,
+      "segments": [
+        {
+          "key": "NEH.6.1-2",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 6,
+            "startVerse": 1,
+            "endChapter": 6,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NEH.6.3-4",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 6,
+            "startVerse": 3,
+            "endChapter": 6,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NEH.6.5-6",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 6,
+            "startVerse": 5,
+            "endChapter": 6,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NEH.6.7-7",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 6,
+            "startVerse": 7,
+            "endChapter": 6,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NEH.6.8-9",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 6,
+            "startVerse": 8,
+            "endChapter": 6,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NEH.6.10-11",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 6,
+            "startVerse": 10,
+            "endChapter": 6,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NEH.6.12-14",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 6,
+            "startVerse": 12,
+            "endChapter": 6,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NEH.6.15-16",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 6,
+            "startVerse": 15,
+            "endChapter": 6,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NEH.6.17-19",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 6,
+            "startVerse": 17,
+            "endChapter": 6,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "NEH.7",
+      "number": 7,
+      "segments": [
+        {
+          "key": "NEH.7.1-2",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 7,
+            "startVerse": 1,
+            "endChapter": 7,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NEH.7.3-3",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 7,
+            "startVerse": 3,
+            "endChapter": 7,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NEH.7.4-4",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 7,
+            "startVerse": 4,
+            "endChapter": 7,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NEH.7.5-5",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 7,
+            "startVerse": 5,
+            "endChapter": 7,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NEH.7.6-7",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 7,
+            "startVerse": 6,
+            "endChapter": 7,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NEH.7.8-10",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 7,
+            "startVerse": 8,
+            "endChapter": 7,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NEH.7.11-14",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 7,
+            "startVerse": 11,
+            "endChapter": 7,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NEH.7.15-18",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 7,
+            "startVerse": 15,
+            "endChapter": 7,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NEH.7.19-22",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 7,
+            "startVerse": 19,
+            "endChapter": 7,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NEH.7.23-26",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 7,
+            "startVerse": 23,
+            "endChapter": 7,
+            "endVerse": 26
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NEH.7.27-30",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 7,
+            "startVerse": 27,
+            "endChapter": 7,
+            "endVerse": 30
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NEH.7.31-34",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 7,
+            "startVerse": 31,
+            "endChapter": 7,
+            "endVerse": 34
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NEH.7.35-38",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 7,
+            "startVerse": 35,
+            "endChapter": 7,
+            "endVerse": 38
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NEH.7.39-42",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 7,
+            "startVerse": 39,
+            "endChapter": 7,
+            "endVerse": 42
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NEH.7.43-45",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 7,
+            "startVerse": 43,
+            "endChapter": 7,
+            "endVerse": 45
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NEH.7.46-49",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 7,
+            "startVerse": 46,
+            "endChapter": 7,
+            "endVerse": 49
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NEH.7.50-52",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 7,
+            "startVerse": 50,
+            "endChapter": 7,
+            "endVerse": 52
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NEH.7.53-56",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 7,
+            "startVerse": 53,
+            "endChapter": 7,
+            "endVerse": 56
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NEH.7.57-60",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 7,
+            "startVerse": 57,
+            "endChapter": 7,
+            "endVerse": 60
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NEH.7.61-63",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 7,
+            "startVerse": 61,
+            "endChapter": 7,
+            "endVerse": 63
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NEH.7.64-65",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 7,
+            "startVerse": 64,
+            "endChapter": 7,
+            "endVerse": 65
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NEH.7.66-67",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 7,
+            "startVerse": 66,
+            "endChapter": 7,
+            "endVerse": 67
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NEH.7.68-69",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 7,
+            "startVerse": 68,
+            "endChapter": 7,
+            "endVerse": 69
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NEH.7.70-72",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 7,
+            "startVerse": 70,
+            "endChapter": 7,
+            "endVerse": 72
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NEH.7.73-73",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 7,
+            "startVerse": 73,
+            "endChapter": 7,
+            "endVerse": 73
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "NEH.8",
+      "number": 8,
+      "segments": [
+        {
+          "key": "NEH.8.1-3",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 8,
+            "startVerse": 1,
+            "endChapter": 8,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NEH.8.4-5",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 8,
+            "startVerse": 4,
+            "endChapter": 8,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NEH.8.6-8",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 8,
+            "startVerse": 6,
+            "endChapter": 8,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NEH.8.9-10",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 8,
+            "startVerse": 9,
+            "endChapter": 8,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NEH.8.11-12",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 8,
+            "startVerse": 11,
+            "endChapter": 8,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NEH.8.13-15",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 8,
+            "startVerse": 13,
+            "endChapter": 8,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NEH.8.16-17",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 8,
+            "startVerse": 16,
+            "endChapter": 8,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NEH.8.18-18",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 8,
+            "startVerse": 18,
+            "endChapter": 8,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "NEH.9",
+      "number": 9,
+      "segments": [
+        {
+          "key": "NEH.9.1-2",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 9,
+            "startVerse": 1,
+            "endChapter": 9,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NEH.9.3-4",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 9,
+            "startVerse": 3,
+            "endChapter": 9,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NEH.9.5-6",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 9,
+            "startVerse": 5,
+            "endChapter": 9,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NEH.9.7-8",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 9,
+            "startVerse": 7,
+            "endChapter": 9,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NEH.9.9-10",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 9,
+            "startVerse": 9,
+            "endChapter": 9,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NEH.9.11-11",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 9,
+            "startVerse": 11,
+            "endChapter": 9,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NEH.9.12-13",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 9,
+            "startVerse": 12,
+            "endChapter": 9,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NEH.9.14-15",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 9,
+            "startVerse": 14,
+            "endChapter": 9,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NEH.9.16-17",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 9,
+            "startVerse": 16,
+            "endChapter": 9,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NEH.9.18-19",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 9,
+            "startVerse": 18,
+            "endChapter": 9,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NEH.9.20-21",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 9,
+            "startVerse": 20,
+            "endChapter": 9,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NEH.9.22-22",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 9,
+            "startVerse": 22,
+            "endChapter": 9,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NEH.9.23-24",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 9,
+            "startVerse": 23,
+            "endChapter": 9,
+            "endVerse": 24
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NEH.9.25-25",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 9,
+            "startVerse": 25,
+            "endChapter": 9,
+            "endVerse": 25
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NEH.9.26-27",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 9,
+            "startVerse": 26,
+            "endChapter": 9,
+            "endVerse": 27
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NEH.9.28-29",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 9,
+            "startVerse": 28,
+            "endChapter": 9,
+            "endVerse": 29
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NEH.9.30-31",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 9,
+            "startVerse": 30,
+            "endChapter": 9,
+            "endVerse": 31
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NEH.9.32-34",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 9,
+            "startVerse": 32,
+            "endChapter": 9,
+            "endVerse": 34
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NEH.9.35-35",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 9,
+            "startVerse": 35,
+            "endChapter": 9,
+            "endVerse": 35
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NEH.9.36-37",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 9,
+            "startVerse": 36,
+            "endChapter": 9,
+            "endVerse": 37
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NEH.9.38-38",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 9,
+            "startVerse": 38,
+            "endChapter": 9,
+            "endVerse": 38
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "NEH.10",
+      "number": 10,
+      "segments": [
+        {
+          "key": "NEH.10.1-3",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 10,
+            "startVerse": 1,
+            "endChapter": 10,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NEH.10.4-8",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 10,
+            "startVerse": 4,
+            "endChapter": 10,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NEH.10.9-14",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 10,
+            "startVerse": 9,
+            "endChapter": 10,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NEH.10.15-21",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 10,
+            "startVerse": 15,
+            "endChapter": 10,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NEH.10.22-27",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 10,
+            "startVerse": 22,
+            "endChapter": 10,
+            "endVerse": 27
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NEH.10.28-29",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 10,
+            "startVerse": 28,
+            "endChapter": 10,
+            "endVerse": 29
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NEH.10.30-31",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 10,
+            "startVerse": 30,
+            "endChapter": 10,
+            "endVerse": 31
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NEH.10.32-33",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 10,
+            "startVerse": 32,
+            "endChapter": 10,
+            "endVerse": 33
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NEH.10.34-36",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 10,
+            "startVerse": 34,
+            "endChapter": 10,
+            "endVerse": 36
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NEH.10.37-38",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 10,
+            "startVerse": 37,
+            "endChapter": 10,
+            "endVerse": 38
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NEH.10.39-39",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 10,
+            "startVerse": 39,
+            "endChapter": 10,
+            "endVerse": 39
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "NEH.11",
+      "number": 11,
+      "segments": [
+        {
+          "key": "NEH.11.1-2",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 11,
+            "startVerse": 1,
+            "endChapter": 11,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NEH.11.3-4",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 11,
+            "startVerse": 3,
+            "endChapter": 11,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NEH.11.5-6",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 11,
+            "startVerse": 5,
+            "endChapter": 11,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NEH.11.7-9",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 11,
+            "startVerse": 7,
+            "endChapter": 11,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NEH.11.10-12",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 11,
+            "startVerse": 10,
+            "endChapter": 11,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NEH.11.13-14",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 11,
+            "startVerse": 13,
+            "endChapter": 11,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NEH.11.15-16",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 11,
+            "startVerse": 15,
+            "endChapter": 11,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NEH.11.17-18",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 11,
+            "startVerse": 17,
+            "endChapter": 11,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NEH.11.19-19",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 11,
+            "startVerse": 19,
+            "endChapter": 11,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NEH.11.20-21",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 11,
+            "startVerse": 20,
+            "endChapter": 11,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NEH.11.22-24",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 11,
+            "startVerse": 22,
+            "endChapter": 11,
+            "endVerse": 24
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NEH.11.25-27",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 11,
+            "startVerse": 25,
+            "endChapter": 11,
+            "endVerse": 27
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NEH.11.28-36",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 11,
+            "startVerse": 28,
+            "endChapter": 11,
+            "endVerse": 36
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "NEH.12",
+      "number": 12,
+      "segments": [
+        {
+          "key": "NEH.12.1-3",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 12,
+            "startVerse": 1,
+            "endChapter": 12,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NEH.12.4-7",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 12,
+            "startVerse": 4,
+            "endChapter": 12,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NEH.12.8-9",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 12,
+            "startVerse": 8,
+            "endChapter": 12,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NEH.12.10-11",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 12,
+            "startVerse": 10,
+            "endChapter": 12,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NEH.12.12-14",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 12,
+            "startVerse": 12,
+            "endChapter": 12,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NEH.12.15-21",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 12,
+            "startVerse": 15,
+            "endChapter": 12,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NEH.12.22-23",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 12,
+            "startVerse": 22,
+            "endChapter": 12,
+            "endVerse": 23
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NEH.12.24-26",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 12,
+            "startVerse": 24,
+            "endChapter": 12,
+            "endVerse": 26
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NEH.12.27-28",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 12,
+            "startVerse": 27,
+            "endChapter": 12,
+            "endVerse": 28
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NEH.12.29-30",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 12,
+            "startVerse": 29,
+            "endChapter": 12,
+            "endVerse": 30
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NEH.12.31-31",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 12,
+            "startVerse": 31,
+            "endChapter": 12,
+            "endVerse": 31
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NEH.12.32-35",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 12,
+            "startVerse": 32,
+            "endChapter": 12,
+            "endVerse": 35
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NEH.12.36-37",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 12,
+            "startVerse": 36,
+            "endChapter": 12,
+            "endVerse": 37
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NEH.12.38-39",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 12,
+            "startVerse": 38,
+            "endChapter": 12,
+            "endVerse": 39
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NEH.12.40-42",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 12,
+            "startVerse": 40,
+            "endChapter": 12,
+            "endVerse": 42
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NEH.12.43-43",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 12,
+            "startVerse": 43,
+            "endChapter": 12,
+            "endVerse": 43
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NEH.12.44-45",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 12,
+            "startVerse": 44,
+            "endChapter": 12,
+            "endVerse": 45
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NEH.12.46-47",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 12,
+            "startVerse": 46,
+            "endChapter": 12,
+            "endVerse": 47
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "NEH.13",
+      "number": 13,
+      "segments": [
+        {
+          "key": "NEH.13.1-3",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 13,
+            "startVerse": 1,
+            "endChapter": 13,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NEH.13.4-5",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 13,
+            "startVerse": 4,
+            "endChapter": 13,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NEH.13.6-7",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 13,
+            "startVerse": 6,
+            "endChapter": 13,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NEH.13.8-9",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 13,
+            "startVerse": 8,
+            "endChapter": 13,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NEH.13.10-11",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 13,
+            "startVerse": 10,
+            "endChapter": 13,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NEH.13.12-14",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 13,
+            "startVerse": 12,
+            "endChapter": 13,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NEH.13.15-15",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 13,
+            "startVerse": 15,
+            "endChapter": 13,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NEH.13.16-18",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 13,
+            "startVerse": 16,
+            "endChapter": 13,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NEH.13.19-20",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 13,
+            "startVerse": 19,
+            "endChapter": 13,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NEH.13.21-22",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 13,
+            "startVerse": 21,
+            "endChapter": 13,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NEH.13.23-24",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 13,
+            "startVerse": 23,
+            "endChapter": 13,
+            "endVerse": 24
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NEH.13.25-27",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 13,
+            "startVerse": 25,
+            "endChapter": 13,
+            "endVerse": 27
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NEH.13.28-29",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 13,
+            "startVerse": 28,
+            "endChapter": 13,
+            "endVerse": 29
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "NEH.13.30-31",
+          "reference": {
+            "book": "NEH",
+            "startChapter": 13,
+            "startVerse": 30,
+            "endChapter": 13,
+            "endVerse": 31
+          },
+          "thumbnail": null
+        }
+      ]
+    }
+  ]
+}

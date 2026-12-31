@@ -1,0 +1,1214 @@
+{
+  "format": "tc-mobile-template",
+  "formatVersion": 0,
+  "id": "bible-passages:HOS",
+  "version": "0.1.0",
+  "kind": "bible-book",
+  "bookCode": "HOS",
+  "title": { "en": "Hosea" },
+  "titleLanguages": ["en"],
+  "dataLicence": "CC-BY-SA-4.0",
+  "recordingLicence": "CC-BY-SA-4.0",
+  "attribution": "Berean Standard Bible (BSB), section headings, public domain; unfoldingWord versification, CC BY-SA 4.0. Original work available at https://door43.org/; unfoldingWord chunk divisions, CC BY-SA 4.0. Original work available at https://door43.org/",
+  "source": {
+    "url": "https://github.com/unfoldingWord/bible-passages",
+    "revision": "v0.1.0"
+  },
+  "chapters": [
+    {
+      "key": "HOS.1",
+      "number": 1,
+      "segments": [
+        {
+          "key": "HOS.1.1-2",
+          "reference": {
+            "book": "HOS",
+            "startChapter": 1,
+            "startVerse": 1,
+            "endChapter": 1,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "HOS.1.3-5",
+          "reference": {
+            "book": "HOS",
+            "startChapter": 1,
+            "startVerse": 3,
+            "endChapter": 1,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "HOS.1.6-7",
+          "reference": {
+            "book": "HOS",
+            "startChapter": 1,
+            "startVerse": 6,
+            "endChapter": 1,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "HOS.1.8-9",
+          "reference": {
+            "book": "HOS",
+            "startChapter": 1,
+            "startVerse": 8,
+            "endChapter": 1,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "HOS.1.10-11",
+          "reference": {
+            "book": "HOS",
+            "startChapter": 1,
+            "startVerse": 10,
+            "endChapter": 1,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "HOS.2",
+      "number": 2,
+      "segments": [
+        {
+          "key": "HOS.2.1-1",
+          "reference": {
+            "book": "HOS",
+            "startChapter": 2,
+            "startVerse": 1,
+            "endChapter": 2,
+            "endVerse": 1
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "HOS.2.2-3",
+          "reference": {
+            "book": "HOS",
+            "startChapter": 2,
+            "startVerse": 2,
+            "endChapter": 2,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "HOS.2.4-5",
+          "reference": {
+            "book": "HOS",
+            "startChapter": 2,
+            "startVerse": 4,
+            "endChapter": 2,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "HOS.2.6-7",
+          "reference": {
+            "book": "HOS",
+            "startChapter": 2,
+            "startVerse": 6,
+            "endChapter": 2,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "HOS.2.8-9",
+          "reference": {
+            "book": "HOS",
+            "startChapter": 2,
+            "startVerse": 8,
+            "endChapter": 2,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "HOS.2.10-11",
+          "reference": {
+            "book": "HOS",
+            "startChapter": 2,
+            "startVerse": 10,
+            "endChapter": 2,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "HOS.2.12-13",
+          "reference": {
+            "book": "HOS",
+            "startChapter": 2,
+            "startVerse": 12,
+            "endChapter": 2,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "HOS.2.14-15",
+          "reference": {
+            "book": "HOS",
+            "startChapter": 2,
+            "startVerse": 14,
+            "endChapter": 2,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "HOS.2.16-17",
+          "reference": {
+            "book": "HOS",
+            "startChapter": 2,
+            "startVerse": 16,
+            "endChapter": 2,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "HOS.2.18-18",
+          "reference": {
+            "book": "HOS",
+            "startChapter": 2,
+            "startVerse": 18,
+            "endChapter": 2,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "HOS.2.19-20",
+          "reference": {
+            "book": "HOS",
+            "startChapter": 2,
+            "startVerse": 19,
+            "endChapter": 2,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "HOS.2.21-22",
+          "reference": {
+            "book": "HOS",
+            "startChapter": 2,
+            "startVerse": 21,
+            "endChapter": 2,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "HOS.2.23-23",
+          "reference": {
+            "book": "HOS",
+            "startChapter": 2,
+            "startVerse": 23,
+            "endChapter": 2,
+            "endVerse": 23
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "HOS.3",
+      "number": 3,
+      "segments": [
+        {
+          "key": "HOS.3.1-3",
+          "reference": {
+            "book": "HOS",
+            "startChapter": 3,
+            "startVerse": 1,
+            "endChapter": 3,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "HOS.3.4-5",
+          "reference": {
+            "book": "HOS",
+            "startChapter": 3,
+            "startVerse": 4,
+            "endChapter": 3,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "HOS.4",
+      "number": 4,
+      "segments": [
+        {
+          "key": "HOS.4.1-2",
+          "reference": {
+            "book": "HOS",
+            "startChapter": 4,
+            "startVerse": 1,
+            "endChapter": 4,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "HOS.4.3-3",
+          "reference": {
+            "book": "HOS",
+            "startChapter": 4,
+            "startVerse": 3,
+            "endChapter": 4,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "HOS.4.4-5",
+          "reference": {
+            "book": "HOS",
+            "startChapter": 4,
+            "startVerse": 4,
+            "endChapter": 4,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "HOS.4.6-7",
+          "reference": {
+            "book": "HOS",
+            "startChapter": 4,
+            "startVerse": 6,
+            "endChapter": 4,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "HOS.4.8-9",
+          "reference": {
+            "book": "HOS",
+            "startChapter": 4,
+            "startVerse": 8,
+            "endChapter": 4,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "HOS.4.10-10",
+          "reference": {
+            "book": "HOS",
+            "startChapter": 4,
+            "startVerse": 10,
+            "endChapter": 4,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "HOS.4.11-12",
+          "reference": {
+            "book": "HOS",
+            "startChapter": 4,
+            "startVerse": 11,
+            "endChapter": 4,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "HOS.4.13-14",
+          "reference": {
+            "book": "HOS",
+            "startChapter": 4,
+            "startVerse": 13,
+            "endChapter": 4,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "HOS.4.15-16",
+          "reference": {
+            "book": "HOS",
+            "startChapter": 4,
+            "startVerse": 15,
+            "endChapter": 4,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "HOS.4.17-19",
+          "reference": {
+            "book": "HOS",
+            "startChapter": 4,
+            "startVerse": 17,
+            "endChapter": 4,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "HOS.5",
+      "number": 5,
+      "segments": [
+        {
+          "key": "HOS.5.1-2",
+          "reference": {
+            "book": "HOS",
+            "startChapter": 5,
+            "startVerse": 1,
+            "endChapter": 5,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "HOS.5.3-4",
+          "reference": {
+            "book": "HOS",
+            "startChapter": 5,
+            "startVerse": 3,
+            "endChapter": 5,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "HOS.5.5-7",
+          "reference": {
+            "book": "HOS",
+            "startChapter": 5,
+            "startVerse": 5,
+            "endChapter": 5,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "HOS.5.8-9",
+          "reference": {
+            "book": "HOS",
+            "startChapter": 5,
+            "startVerse": 8,
+            "endChapter": 5,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "HOS.5.10-11",
+          "reference": {
+            "book": "HOS",
+            "startChapter": 5,
+            "startVerse": 10,
+            "endChapter": 5,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "HOS.5.12-13",
+          "reference": {
+            "book": "HOS",
+            "startChapter": 5,
+            "startVerse": 12,
+            "endChapter": 5,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "HOS.5.14-15",
+          "reference": {
+            "book": "HOS",
+            "startChapter": 5,
+            "startVerse": 14,
+            "endChapter": 5,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "HOS.6",
+      "number": 6,
+      "segments": [
+        {
+          "key": "HOS.6.1-3",
+          "reference": {
+            "book": "HOS",
+            "startChapter": 6,
+            "startVerse": 1,
+            "endChapter": 6,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "HOS.6.4-5",
+          "reference": {
+            "book": "HOS",
+            "startChapter": 6,
+            "startVerse": 4,
+            "endChapter": 6,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "HOS.6.6-7",
+          "reference": {
+            "book": "HOS",
+            "startChapter": 6,
+            "startVerse": 6,
+            "endChapter": 6,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "HOS.6.8-9",
+          "reference": {
+            "book": "HOS",
+            "startChapter": 6,
+            "startVerse": 8,
+            "endChapter": 6,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "HOS.6.10-11",
+          "reference": {
+            "book": "HOS",
+            "startChapter": 6,
+            "startVerse": 10,
+            "endChapter": 6,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "HOS.7",
+      "number": 7,
+      "segments": [
+        {
+          "key": "HOS.7.1-2",
+          "reference": {
+            "book": "HOS",
+            "startChapter": 7,
+            "startVerse": 1,
+            "endChapter": 7,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "HOS.7.3-5",
+          "reference": {
+            "book": "HOS",
+            "startChapter": 7,
+            "startVerse": 3,
+            "endChapter": 7,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "HOS.7.6-7",
+          "reference": {
+            "book": "HOS",
+            "startChapter": 7,
+            "startVerse": 6,
+            "endChapter": 7,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "HOS.7.8-9",
+          "reference": {
+            "book": "HOS",
+            "startChapter": 7,
+            "startVerse": 8,
+            "endChapter": 7,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "HOS.7.10-11",
+          "reference": {
+            "book": "HOS",
+            "startChapter": 7,
+            "startVerse": 10,
+            "endChapter": 7,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "HOS.7.12-13",
+          "reference": {
+            "book": "HOS",
+            "startChapter": 7,
+            "startVerse": 12,
+            "endChapter": 7,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "HOS.7.14-15",
+          "reference": {
+            "book": "HOS",
+            "startChapter": 7,
+            "startVerse": 14,
+            "endChapter": 7,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "HOS.7.16-16",
+          "reference": {
+            "book": "HOS",
+            "startChapter": 7,
+            "startVerse": 16,
+            "endChapter": 7,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "HOS.8",
+      "number": 8,
+      "segments": [
+        {
+          "key": "HOS.8.1-3",
+          "reference": {
+            "book": "HOS",
+            "startChapter": 8,
+            "startVerse": 1,
+            "endChapter": 8,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "HOS.8.4-5",
+          "reference": {
+            "book": "HOS",
+            "startChapter": 8,
+            "startVerse": 4,
+            "endChapter": 8,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "HOS.8.6-7",
+          "reference": {
+            "book": "HOS",
+            "startChapter": 8,
+            "startVerse": 6,
+            "endChapter": 8,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "HOS.8.8-10",
+          "reference": {
+            "book": "HOS",
+            "startChapter": 8,
+            "startVerse": 8,
+            "endChapter": 8,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "HOS.8.11-12",
+          "reference": {
+            "book": "HOS",
+            "startChapter": 8,
+            "startVerse": 11,
+            "endChapter": 8,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "HOS.8.13-14",
+          "reference": {
+            "book": "HOS",
+            "startChapter": 8,
+            "startVerse": 13,
+            "endChapter": 8,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "HOS.9",
+      "number": 9,
+      "segments": [
+        {
+          "key": "HOS.9.1-2",
+          "reference": {
+            "book": "HOS",
+            "startChapter": 9,
+            "startVerse": 1,
+            "endChapter": 9,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "HOS.9.3-4",
+          "reference": {
+            "book": "HOS",
+            "startChapter": 9,
+            "startVerse": 3,
+            "endChapter": 9,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "HOS.9.5-6",
+          "reference": {
+            "book": "HOS",
+            "startChapter": 9,
+            "startVerse": 5,
+            "endChapter": 9,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "HOS.9.7-7",
+          "reference": {
+            "book": "HOS",
+            "startChapter": 9,
+            "startVerse": 7,
+            "endChapter": 9,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "HOS.9.8-9",
+          "reference": {
+            "book": "HOS",
+            "startChapter": 9,
+            "startVerse": 8,
+            "endChapter": 9,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "HOS.9.10-10",
+          "reference": {
+            "book": "HOS",
+            "startChapter": 9,
+            "startVerse": 10,
+            "endChapter": 9,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "HOS.9.11-12",
+          "reference": {
+            "book": "HOS",
+            "startChapter": 9,
+            "startVerse": 11,
+            "endChapter": 9,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "HOS.9.13-14",
+          "reference": {
+            "book": "HOS",
+            "startChapter": 9,
+            "startVerse": 13,
+            "endChapter": 9,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "HOS.9.15-15",
+          "reference": {
+            "book": "HOS",
+            "startChapter": 9,
+            "startVerse": 15,
+            "endChapter": 9,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "HOS.9.16-17",
+          "reference": {
+            "book": "HOS",
+            "startChapter": 9,
+            "startVerse": 16,
+            "endChapter": 9,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "HOS.10",
+      "number": 10,
+      "segments": [
+        {
+          "key": "HOS.10.1-2",
+          "reference": {
+            "book": "HOS",
+            "startChapter": 10,
+            "startVerse": 1,
+            "endChapter": 10,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "HOS.10.3-4",
+          "reference": {
+            "book": "HOS",
+            "startChapter": 10,
+            "startVerse": 3,
+            "endChapter": 10,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "HOS.10.5-6",
+          "reference": {
+            "book": "HOS",
+            "startChapter": 10,
+            "startVerse": 5,
+            "endChapter": 10,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "HOS.10.7-8",
+          "reference": {
+            "book": "HOS",
+            "startChapter": 10,
+            "startVerse": 7,
+            "endChapter": 10,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "HOS.10.9-9",
+          "reference": {
+            "book": "HOS",
+            "startChapter": 10,
+            "startVerse": 9,
+            "endChapter": 10,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "HOS.10.10-11",
+          "reference": {
+            "book": "HOS",
+            "startChapter": 10,
+            "startVerse": 10,
+            "endChapter": 10,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "HOS.10.12-13",
+          "reference": {
+            "book": "HOS",
+            "startChapter": 10,
+            "startVerse": 12,
+            "endChapter": 10,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "HOS.10.14-15",
+          "reference": {
+            "book": "HOS",
+            "startChapter": 10,
+            "startVerse": 14,
+            "endChapter": 10,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "HOS.11",
+      "number": 11,
+      "segments": [
+        {
+          "key": "HOS.11.1-2",
+          "reference": {
+            "book": "HOS",
+            "startChapter": 11,
+            "startVerse": 1,
+            "endChapter": 11,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "HOS.11.3-4",
+          "reference": {
+            "book": "HOS",
+            "startChapter": 11,
+            "startVerse": 3,
+            "endChapter": 11,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "HOS.11.5-7",
+          "reference": {
+            "book": "HOS",
+            "startChapter": 11,
+            "startVerse": 5,
+            "endChapter": 11,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "HOS.11.8-9",
+          "reference": {
+            "book": "HOS",
+            "startChapter": 11,
+            "startVerse": 8,
+            "endChapter": 11,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "HOS.11.10-11",
+          "reference": {
+            "book": "HOS",
+            "startChapter": 11,
+            "startVerse": 10,
+            "endChapter": 11,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "HOS.11.12-12",
+          "reference": {
+            "book": "HOS",
+            "startChapter": 11,
+            "startVerse": 12,
+            "endChapter": 11,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "HOS.12",
+      "number": 12,
+      "segments": [
+        {
+          "key": "HOS.12.1-2",
+          "reference": {
+            "book": "HOS",
+            "startChapter": 12,
+            "startVerse": 1,
+            "endChapter": 12,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "HOS.12.3-4",
+          "reference": {
+            "book": "HOS",
+            "startChapter": 12,
+            "startVerse": 3,
+            "endChapter": 12,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "HOS.12.5-6",
+          "reference": {
+            "book": "HOS",
+            "startChapter": 12,
+            "startVerse": 5,
+            "endChapter": 12,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "HOS.12.7-8",
+          "reference": {
+            "book": "HOS",
+            "startChapter": 12,
+            "startVerse": 7,
+            "endChapter": 12,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "HOS.12.9-10",
+          "reference": {
+            "book": "HOS",
+            "startChapter": 12,
+            "startVerse": 9,
+            "endChapter": 12,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "HOS.12.11-12",
+          "reference": {
+            "book": "HOS",
+            "startChapter": 12,
+            "startVerse": 11,
+            "endChapter": 12,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "HOS.12.13-14",
+          "reference": {
+            "book": "HOS",
+            "startChapter": 12,
+            "startVerse": 13,
+            "endChapter": 12,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "HOS.13",
+      "number": 13,
+      "segments": [
+        {
+          "key": "HOS.13.1-2",
+          "reference": {
+            "book": "HOS",
+            "startChapter": 13,
+            "startVerse": 1,
+            "endChapter": 13,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "HOS.13.3-3",
+          "reference": {
+            "book": "HOS",
+            "startChapter": 13,
+            "startVerse": 3,
+            "endChapter": 13,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "HOS.13.4-6",
+          "reference": {
+            "book": "HOS",
+            "startChapter": 13,
+            "startVerse": 4,
+            "endChapter": 13,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "HOS.13.7-8",
+          "reference": {
+            "book": "HOS",
+            "startChapter": 13,
+            "startVerse": 7,
+            "endChapter": 13,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "HOS.13.9-11",
+          "reference": {
+            "book": "HOS",
+            "startChapter": 13,
+            "startVerse": 9,
+            "endChapter": 13,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "HOS.13.12-13",
+          "reference": {
+            "book": "HOS",
+            "startChapter": 13,
+            "startVerse": 12,
+            "endChapter": 13,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "HOS.13.14-14",
+          "reference": {
+            "book": "HOS",
+            "startChapter": 13,
+            "startVerse": 14,
+            "endChapter": 13,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "HOS.13.15-15",
+          "reference": {
+            "book": "HOS",
+            "startChapter": 13,
+            "startVerse": 15,
+            "endChapter": 13,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "HOS.13.16-16",
+          "reference": {
+            "book": "HOS",
+            "startChapter": 13,
+            "startVerse": 16,
+            "endChapter": 13,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "HOS.14",
+      "number": 14,
+      "segments": [
+        {
+          "key": "HOS.14.1-2",
+          "reference": {
+            "book": "HOS",
+            "startChapter": 14,
+            "startVerse": 1,
+            "endChapter": 14,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "HOS.14.3-3",
+          "reference": {
+            "book": "HOS",
+            "startChapter": 14,
+            "startVerse": 3,
+            "endChapter": 14,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "HOS.14.4-6",
+          "reference": {
+            "book": "HOS",
+            "startChapter": 14,
+            "startVerse": 4,
+            "endChapter": 14,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "HOS.14.7-8",
+          "reference": {
+            "book": "HOS",
+            "startChapter": 14,
+            "startVerse": 7,
+            "endChapter": 14,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "HOS.14.9-9",
+          "reference": {
+            "book": "HOS",
+            "startChapter": 14,
+            "startVerse": 9,
+            "endChapter": 14,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        }
+      ]
+    }
+  ]
+}

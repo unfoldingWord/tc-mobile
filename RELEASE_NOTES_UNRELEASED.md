@@ -7,6 +7,17 @@ its body and empties it.
 
 ## Added
 
+- Templates: all 66 books of the Bible are now in the Template Library,
+  after Open Bible Stories. Starting a book from one lays out its chapters,
+  each divided into numbered segments where the dataset divides its
+  passages. The books come from the Bible Passages dataset's v0.1.0 release,
+  credited in Menu (≡) → About & licenses. Its English segment titles come
+  with them but are not shown yet (#2051). Cost: the app's first download grows by
+  about 0.4 MB (about 13%), and it keeps about 2.7 MB more on the phone for
+  working offline. Opening the Template Library reads all 66 the first time;
+  how long that takes on a slow Android phone has not been measured yet
+  (#1797).
+
 ## Changed
 
 - The version stamp moved from the bottom of the Books screen into Menu (≡) → About (#2001).

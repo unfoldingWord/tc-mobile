@@ -1,0 +1,135 @@
+{
+  "format": "tc-mobile-template",
+  "formatVersion": 0,
+  "id": "bible-passages:OBA",
+  "version": "0.1.0",
+  "kind": "bible-book",
+  "bookCode": "OBA",
+  "title": { "en": "Obadiah" },
+  "titleLanguages": ["en"],
+  "dataLicence": "CC-BY-SA-4.0",
+  "recordingLicence": "CC-BY-SA-4.0",
+  "attribution": "Berean Standard Bible (BSB), section headings, public domain; unfoldingWord versification, CC BY-SA 4.0. Original work available at https://door43.org/; unfoldingWord chunk divisions, CC BY-SA 4.0. Original work available at https://door43.org/",
+  "source": {
+    "url": "https://github.com/unfoldingWord/bible-passages",
+    "revision": "v0.1.0"
+  },
+  "chapters": [
+    {
+      "key": "OBA.1",
+      "number": 1,
+      "segments": [
+        {
+          "key": "OBA.1.1-2",
+          "reference": {
+            "book": "OBA",
+            "startChapter": 1,
+            "startVerse": 1,
+            "endChapter": 1,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "OBA.1.3-4",
+          "reference": {
+            "book": "OBA",
+            "startChapter": 1,
+            "startVerse": 3,
+            "endChapter": 1,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "OBA.1.5-6",
+          "reference": {
+            "book": "OBA",
+            "startChapter": 1,
+            "startVerse": 5,
+            "endChapter": 1,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "OBA.1.7-9",
+          "reference": {
+            "book": "OBA",
+            "startChapter": 1,
+            "startVerse": 7,
+            "endChapter": 1,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "OBA.1.10-11",
+          "reference": {
+            "book": "OBA",
+            "startChapter": 1,
+            "startVerse": 10,
+            "endChapter": 1,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "OBA.1.12-14",
+          "reference": {
+            "book": "OBA",
+            "startChapter": 1,
+            "startVerse": 12,
+            "endChapter": 1,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "OBA.1.15-16",
+          "reference": {
+            "book": "OBA",
+            "startChapter": 1,
+            "startVerse": 15,
+            "endChapter": 1,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "OBA.1.17-18",
+          "reference": {
+            "book": "OBA",
+            "startChapter": 1,
+            "startVerse": 17,
+            "endChapter": 1,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "OBA.1.19-19",
+          "reference": {
+            "book": "OBA",
+            "startChapter": 1,
+            "startVerse": 19,
+            "endChapter": 1,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "OBA.1.20-21",
+          "reference": {
+            "book": "OBA",
+            "startChapter": 1,
+            "startVerse": 20,
+            "endChapter": 1,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        }
+      ]
+    }
+  ]
+}

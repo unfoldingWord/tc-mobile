@@ -10,6 +10,8 @@ import {
 import { tmpdir } from "node:os";
 import path from "node:path";
 
+import { contentAttribution } from "../src/components/licenses";
+
 import { describe, expect, it } from "vitest";
 
 /**
@@ -112,42 +114,188 @@ function releasedTitus(tag: string, revision = tag, version = tag.slice(1)) {
   });
 }
 
-describe("the pinned manifest, at the script's default path", () => {
-  it("passes with nothing set and leaves the provisional Titus out", () => {
+// The 66 books in canonical order, the order the Template Library lists them.
+const CANON = [
+  "GEN",
+  "EXO",
+  "LEV",
+  "NUM",
+  "DEU",
+  "JOS",
+  "JDG",
+  "RUT",
+  "1SA",
+  "2SA",
+  "1KI",
+  "2KI",
+  "1CH",
+  "2CH",
+  "EZR",
+  "NEH",
+  "EST",
+  "JOB",
+  "PSA",
+  "PRO",
+  "ECC",
+  "SNG",
+  "ISA",
+  "JER",
+  "LAM",
+  "EZK",
+  "DAN",
+  "HOS",
+  "JOL",
+  "AMO",
+  "OBA",
+  "JON",
+  "MIC",
+  "NAM",
+  "HAB",
+  "ZEP",
+  "HAG",
+  "ZEC",
+  "MAL",
+  "MAT",
+  "MRK",
+  "LUK",
+  "JHN",
+  "ACT",
+  "ROM",
+  "1CO",
+  "2CO",
+  "GAL",
+  "EPH",
+  "PHP",
+  "COL",
+  "1TH",
+  "2TH",
+  "1TI",
+  "2TI",
+  "TIT",
+  "PHM",
+  "HEB",
+  "JAS",
+  "1PE",
+  "2PE",
+  "1JN",
+  "2JN",
+  "3JN",
+  "JUD",
+  "REV",
+];
+
+describe("the pinned manifest, at the script's default path (#1797)", () => {
+  const manifest = () =>
+    JSON.parse(
+      readFileSync(path.join(ROOT, "templates", "manifest.json"), "utf8")
+    ) as { packages: Entry[] };
+  const BAKED = /^baked bible-passages:([1-3A-Z]{3}) 0\.1\.0, 1 title table$/gm;
+
+  it("bakes all 66 released books, each with its English titles, with nothing set", () => {
     const run = bake();
     expect(run.err).toBe("");
     expect(run.status).toBe(0);
-    expect(run.out).toMatch(/left out bible-passages:TIT \(provisional/);
-    expect(run.out).not.toMatch(/^baked /m);
+    expect([...run.out.matchAll(BAKED)]).toHaveLength(66);
+    expect(run.out).not.toMatch(/^left out /m);
   });
 
-  it("bakes Titus when the build opts in on a named non-main branch", () => {
-    const run = bake([], OPTED_IN);
-    expect(run.err).toBe("");
+  it("bakes the same 66 on a production build of main", () => {
+    const run = bake([], { WORKERS_CI_BRANCH: "main" });
     expect(run.status).toBe(0);
-    expect(run.out).toMatch(/^baked bible-passages:TIT \(provisional\)/m);
+    expect([...run.out.matchAll(BAKED)]).toHaveLength(66);
   });
 
-  it("pins the same bytes as the #1791 fixture", () => {
-    const manifest = JSON.parse(
-      readFileSync(path.join(ROOT, "templates", "manifest.json"), "utf8")
-    ) as { packages: Entry[] };
-    const entry = manifest.packages.find((p) => p.id === "bible-passages:TIT");
-    expect(entry).toMatchObject({
-      revision: TITUS_COMMIT,
-      sha256: TITUS_SHA,
-      provisional: true,
-    });
-    const vendored = readFileSync(path.join(ROOT, "templates", entry!.file));
-    expect(sha256(vendored)).toBe(TITUS_SHA);
-    expect(vendored.equals(readFileSync(TITUS_FIXTURE))).toBe(true);
+  it("pins every entry to a v0.1.0 release asset, none provisional, in canonical order", () => {
+    const { packages } = manifest();
+    expect(packages.map((p) => p.id.replace("bible-passages:", ""))).toEqual(
+      CANON
+    );
+    for (const p of packages) {
+      const book = p.id.replace("bible-passages:", "");
+      expect(p).toMatchObject({
+        revision: "v0.1.0",
+        asset: `${book}.json`,
+        file: `bible-passages/${book}.json`,
+        sha256: expect.stringMatching(/^[0-9a-f]{64}$/),
+        provisional: false,
+      });
+      expect(p.path).toBeUndefined();
+      expect(p.titles).toEqual([
+        expect.objectContaining({
+          asset: `titles.en.${book}.json`,
+          file: `bible-passages/titles/en/${book}.json`,
+          sha256: expect.stringMatching(/^[0-9a-f]{64}$/),
+        }),
+      ]);
+      // The package inside the file is the book its entry names.
+      const pkg = JSON.parse(
+        readFileSync(path.join(ROOT, "templates", p.file), "utf8")
+      ) as { id: string; bookCode: string };
+      expect(pkg.id, p.id).toBe(p.id);
+      expect(pkg.bookCode, p.id).toBe(book);
+    }
+  });
+
+  it("credits what every baked package names, in About & licenses", () => {
+    const credit = contentAttribution.find(
+      (c) => c.what === "Bible Passages templates"
+    );
+    expect(credit).toMatchObject({ license: "CC BY-SA 4.0" });
+    for (const p of manifest().packages) {
+      const pkg = JSON.parse(
+        readFileSync(path.join(ROOT, "templates", p.file), "utf8")
+      ) as { dataLicence: string; attribution: string };
+      expect(pkg.dataLicence, p.id).toBe("CC-BY-SA-4.0");
+      // The sources the package names are the ones the credit names.
+      expect(pkg.attribution, p.id).toContain(
+        "Berean Standard Bible (BSB), section headings, public domain"
+      );
+      expect(pkg.attribution, p.id).toContain(
+        "unfoldingWord versification, CC BY-SA 4.0"
+      );
+      expect(pkg.attribution, p.id).toContain(
+        "unfoldingWord chunk divisions, CC BY-SA 4.0"
+      );
+    }
+    expect(credit!.holder).toContain("Berean Standard Bible, public domain");
+    expect(credit!.holder).toContain("versification and chunk divisions");
+  });
+
+  it("holds the #1791 Titus but for its release stamp, so the Titus counts still hold", () => {
+    const entry = manifest().packages.find(
+      (p) => p.id === "bible-passages:TIT"
+    );
+    const released = JSON.parse(
+      readFileSync(path.join(ROOT, "templates", entry!.file), "utf8")
+    ) as ReturnType<typeof titus>;
+    expect(released.version).toBe("0.1.0");
+    expect(released.source.revision).toBe("v0.1.0");
+    // Only the two stamp fields are put back; `source.url` and the rest are
+    // compared as shipped.
+    const fixture = titus();
+    expect({
+      ...released,
+      version: fixture.version,
+      source: { ...released.source, revision: fixture.source.revision },
+    }).toEqual(fixture);
   });
 });
+
+// The guard is about provisional entries, and the shipped manifest holds none
+// since the 66 released books replaced the provisional Titus (#1797). So these
+// cases run on a manifest of their own: the #1791 Titus, provisional.
+function provisionalTitus(): string {
+  const text = readFileSync(TITUS_FIXTURE, "utf8");
+  return workspace([titusEntry(text)], { "TIT.json": text }).manifest;
+}
 
 describe("the production guard: provisional bakes only on a named non-main branch", () => {
   for (const branchVar of ["WORKERS_CI_BRANCH", "GITHUB_REF_NAME"]) {
     it(`leaves Titus out of an opted-in build whose ${branchVar} is main, and says why`, () => {
-      const run = bake([], { [FLAG]: "1", [branchVar]: "main" });
+      const run = bake(["--manifest", provisionalTitus()], {
+        [FLAG]: "1",
+        [branchVar]: "main",
+      });
       expect(run.err).toBe("");
       expect(run.status).toBe(0);
       expect(run.out).toContain(
@@ -157,14 +305,19 @@ describe("the production guard: provisional bakes only on a named non-main branc
     });
 
     it(`leaves Titus out, and passes, on main with nothing opted in (${branchVar})`, () => {
-      const run = bake([], { [branchVar]: "main" });
+      const run = bake(["--manifest", provisionalTitus()], {
+        [branchVar]: "main",
+      });
       expect(run.status).toBe(0);
       expect(run.out).toMatch(/left out bible-passages:TIT/);
     });
 
     for (const branch of ["staging", "develop"]) {
       it(`bakes Titus when opted in and ${branchVar} is ${branch}`, () => {
-        const run = bake([], { [FLAG]: "1", [branchVar]: branch });
+        const run = bake(["--manifest", provisionalTitus()], {
+          [FLAG]: "1",
+          [branchVar]: branch,
+        });
         expect(run.err).toBe("");
         expect(run.status).toBe(0);
         expect(run.out).toMatch(/^baked bible-passages:TIT \(provisional\)$/m);
@@ -172,7 +325,10 @@ describe("the production guard: provisional bakes only on a named non-main branc
     }
 
     it(`leaves Titus out when opted in and ${branchVar} is empty`, () => {
-      const run = bake([], { [FLAG]: "1", [branchVar]: "" });
+      const run = bake(["--manifest", provisionalTitus()], {
+        [FLAG]: "1",
+        [branchVar]: "",
+      });
       expect(run.status).toBe(0);
       expect(run.out).toContain(
         "left out bible-passages:TIT (provisional, and no branch variable names a branch other than main"
@@ -182,7 +338,7 @@ describe("the production guard: provisional bakes only on a named non-main branc
   }
 
   it("leaves Titus out when the two branch variables disagree and one is main", () => {
-    const run = bake([], {
+    const run = bake(["--manifest", provisionalTitus()], {
       [FLAG]: "1",
       WORKERS_CI_BRANCH: "staging",
       GITHUB_REF_NAME: "main",
@@ -193,7 +349,7 @@ describe("the production guard: provisional bakes only on a named non-main branc
   });
 
   it("leaves Titus out of an opted-in build with no branch variable, and says why", () => {
-    const run = bake([], { [FLAG]: "1" });
+    const run = bake(["--manifest", provisionalTitus()], { [FLAG]: "1" });
     expect(run.err).toBe("");
     expect(run.status).toBe(0);
     expect(run.out).toContain(
@@ -203,7 +359,7 @@ describe("the production guard: provisional bakes only on a named non-main branc
   });
 
   it("leaves Titus out of an opted-in CI build with no branch variable", () => {
-    const run = bake([], {
+    const run = bake(["--manifest", provisionalTitus()], {
       [FLAG]: "1",
       CI: "true",
       WORKERS_CI: "1",
@@ -217,7 +373,7 @@ describe("the production guard: provisional bakes only on a named non-main branc
   });
 
   it("leaves Titus out of an opted-in tag build (GITHUB_REF_TYPE=tag), and says why", () => {
-    const run = bake([], {
+    const run = bake(["--manifest", provisionalTitus()], {
       [FLAG]: "1",
       GITHUB_REF_TYPE: "tag",
       GITHUB_REF_NAME: "v1.2.3",
@@ -232,7 +388,7 @@ describe("the production guard: provisional bakes only on a named non-main branc
   });
 
   it("leaves Titus out of an opted-in tag build that only GITHUB_REF shows", () => {
-    const run = bake([], {
+    const run = bake(["--manifest", provisionalTitus()], {
       [FLAG]: "1",
       GITHUB_REF_NAME: "v1.2.3",
       GITHUB_REF: "refs/tags/v1.2.3",
@@ -245,14 +401,20 @@ describe("the production guard: provisional bakes only on a named non-main branc
   });
 
   it(`bakes Titus with the local override, ${LOCAL_BRANCH}, outside CI`, () => {
-    const run = bake([], { [FLAG]: "1", [LOCAL_BRANCH]: "feat/my-work" });
+    const run = bake(["--manifest", provisionalTitus()], {
+      [FLAG]: "1",
+      [LOCAL_BRANCH]: "feat/my-work",
+    });
     expect(run.err).toBe("");
     expect(run.status).toBe(0);
     expect(run.out).toMatch(/^baked bible-passages:TIT \(provisional\)$/m);
   });
 
   it(`leaves Titus out when ${LOCAL_BRANCH} names main`, () => {
-    const run = bake([], { [FLAG]: "1", [LOCAL_BRANCH]: "main" });
+    const run = bake(["--manifest", provisionalTitus()], {
+      [FLAG]: "1",
+      [LOCAL_BRANCH]: "main",
+    });
     expect(run.status).toBe(0);
     expect(run.out).toContain(`${LOCAL_BRANCH}=main is a production build`);
     expect(run.out).not.toMatch(/^baked /m);
@@ -260,7 +422,7 @@ describe("the production guard: provisional bakes only on a named non-main branc
 
   for (const ci of ["CI", "WORKERS_CI", "GITHUB_ACTIONS"]) {
     it(`ignores ${LOCAL_BRANCH} in a CI build (${ci} set), so it cannot stand in for the CI branch`, () => {
-      const run = bake([], {
+      const run = bake(["--manifest", provisionalTitus()], {
         [FLAG]: "1",
         [LOCAL_BRANCH]: "staging",
         [ci]: "1",
@@ -274,7 +436,7 @@ describe("the production guard: provisional bakes only on a named non-main branc
   }
 
   it("refuses a flag value other than 1, rather than reading it as off", () => {
-    const run = bake([], { [FLAG]: "true" });
+    const run = bake(["--manifest", provisionalTitus()], { [FLAG]: "true" });
     expect(run.status).toBe(1);
     expect(run.err).toMatch(new RegExp(FLAG));
   });

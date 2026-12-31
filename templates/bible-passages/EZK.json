@@ -1,0 +1,6379 @@
+{
+  "format": "tc-mobile-template",
+  "formatVersion": 0,
+  "id": "bible-passages:EZK",
+  "version": "0.1.0",
+  "kind": "bible-book",
+  "bookCode": "EZK",
+  "title": { "en": "Ezekiel" },
+  "titleLanguages": ["en"],
+  "dataLicence": "CC-BY-SA-4.0",
+  "recordingLicence": "CC-BY-SA-4.0",
+  "attribution": "Berean Standard Bible (BSB), section headings, public domain; unfoldingWord versification, CC BY-SA 4.0. Original work available at https://door43.org/; unfoldingWord chunk divisions, CC BY-SA 4.0. Original work available at https://door43.org/",
+  "source": {
+    "url": "https://github.com/unfoldingWord/bible-passages",
+    "revision": "v0.1.0"
+  },
+  "chapters": [
+    {
+      "key": "EZK.1",
+      "number": 1,
+      "segments": [
+        {
+          "key": "EZK.1.1-3",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 1,
+            "startVerse": 1,
+            "endChapter": 1,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.1.4-6",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 1,
+            "startVerse": 4,
+            "endChapter": 1,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.1.7-9",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 1,
+            "startVerse": 7,
+            "endChapter": 1,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.1.10-12",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 1,
+            "startVerse": 10,
+            "endChapter": 1,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.1.13-14",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 1,
+            "startVerse": 13,
+            "endChapter": 1,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.1.15-16",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 1,
+            "startVerse": 15,
+            "endChapter": 1,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.1.17-18",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 1,
+            "startVerse": 17,
+            "endChapter": 1,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.1.19-21",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 1,
+            "startVerse": 19,
+            "endChapter": 1,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.1.22-23",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 1,
+            "startVerse": 22,
+            "endChapter": 1,
+            "endVerse": 23
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.1.24-25",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 1,
+            "startVerse": 24,
+            "endChapter": 1,
+            "endVerse": 25
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.1.26-26",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 1,
+            "startVerse": 26,
+            "endChapter": 1,
+            "endVerse": 26
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.1.27-28",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 1,
+            "startVerse": 27,
+            "endChapter": 1,
+            "endVerse": 28
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "EZK.2",
+      "number": 2,
+      "segments": [
+        {
+          "key": "EZK.2.1-3",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 2,
+            "startVerse": 1,
+            "endChapter": 2,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.2.4-5",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 2,
+            "startVerse": 4,
+            "endChapter": 2,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.2.6-6",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 2,
+            "startVerse": 6,
+            "endChapter": 2,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.2.7-8",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 2,
+            "startVerse": 7,
+            "endChapter": 2,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.2.9-10",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 2,
+            "startVerse": 9,
+            "endChapter": 2,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "EZK.3",
+      "number": 3,
+      "segments": [
+        {
+          "key": "EZK.3.1-3",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 3,
+            "startVerse": 1,
+            "endChapter": 3,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.3.4-7",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 3,
+            "startVerse": 4,
+            "endChapter": 3,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.3.8-9",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 3,
+            "startVerse": 8,
+            "endChapter": 3,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.3.10-11",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 3,
+            "startVerse": 10,
+            "endChapter": 3,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.3.12-13",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 3,
+            "startVerse": 12,
+            "endChapter": 3,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.3.14-15",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 3,
+            "startVerse": 14,
+            "endChapter": 3,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.3.16-19",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 3,
+            "startVerse": 16,
+            "endChapter": 3,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.3.20-21",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 3,
+            "startVerse": 20,
+            "endChapter": 3,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.3.22-23",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 3,
+            "startVerse": 22,
+            "endChapter": 3,
+            "endVerse": 23
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.3.24-25",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 3,
+            "startVerse": 24,
+            "endChapter": 3,
+            "endVerse": 25
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.3.26-27",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 3,
+            "startVerse": 26,
+            "endChapter": 3,
+            "endVerse": 27
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "EZK.4",
+      "number": 4,
+      "segments": [
+        {
+          "key": "EZK.4.1-3",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 4,
+            "startVerse": 1,
+            "endChapter": 4,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.4.4-5",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 4,
+            "startVerse": 4,
+            "endChapter": 4,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.4.6-8",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 4,
+            "startVerse": 6,
+            "endChapter": 4,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.4.9-11",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 4,
+            "startVerse": 9,
+            "endChapter": 4,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.4.12-13",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 4,
+            "startVerse": 12,
+            "endChapter": 4,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.4.14-15",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 4,
+            "startVerse": 14,
+            "endChapter": 4,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.4.16-17",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 4,
+            "startVerse": 16,
+            "endChapter": 4,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "EZK.5",
+      "number": 5,
+      "segments": [
+        {
+          "key": "EZK.5.1-2",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 5,
+            "startVerse": 1,
+            "endChapter": 5,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.5.3-4",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 5,
+            "startVerse": 3,
+            "endChapter": 5,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.5.5-6",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 5,
+            "startVerse": 5,
+            "endChapter": 5,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.5.7-8",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 5,
+            "startVerse": 7,
+            "endChapter": 5,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.5.9-10",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 5,
+            "startVerse": 9,
+            "endChapter": 5,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.5.11-12",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 5,
+            "startVerse": 11,
+            "endChapter": 5,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.5.13-14",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 5,
+            "startVerse": 13,
+            "endChapter": 5,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.5.15-17",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 5,
+            "startVerse": 15,
+            "endChapter": 5,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "EZK.6",
+      "number": 6,
+      "segments": [
+        {
+          "key": "EZK.6.1-3",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 6,
+            "startVerse": 1,
+            "endChapter": 6,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.6.4-5",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 6,
+            "startVerse": 4,
+            "endChapter": 6,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.6.6-7",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 6,
+            "startVerse": 6,
+            "endChapter": 6,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.6.8-10",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 6,
+            "startVerse": 8,
+            "endChapter": 6,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.6.11-12",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 6,
+            "startVerse": 11,
+            "endChapter": 6,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.6.13-14",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 6,
+            "startVerse": 13,
+            "endChapter": 6,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "EZK.7",
+      "number": 7,
+      "segments": [
+        {
+          "key": "EZK.7.1-2",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 7,
+            "startVerse": 1,
+            "endChapter": 7,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.7.3-4",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 7,
+            "startVerse": 3,
+            "endChapter": 7,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.7.5-7",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 7,
+            "startVerse": 5,
+            "endChapter": 7,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.7.8-9",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 7,
+            "startVerse": 8,
+            "endChapter": 7,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.7.10-11",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 7,
+            "startVerse": 10,
+            "endChapter": 7,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.7.12-13",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 7,
+            "startVerse": 12,
+            "endChapter": 7,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.7.14-16",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 7,
+            "startVerse": 14,
+            "endChapter": 7,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.7.17-19",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 7,
+            "startVerse": 17,
+            "endChapter": 7,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.7.20-22",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 7,
+            "startVerse": 20,
+            "endChapter": 7,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.7.23-25",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 7,
+            "startVerse": 23,
+            "endChapter": 7,
+            "endVerse": 25
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.7.26-27",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 7,
+            "startVerse": 26,
+            "endChapter": 7,
+            "endVerse": 27
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "EZK.8",
+      "number": 8,
+      "segments": [
+        {
+          "key": "EZK.8.1-2",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 8,
+            "startVerse": 1,
+            "endChapter": 8,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.8.3-4",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 8,
+            "startVerse": 3,
+            "endChapter": 8,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.8.5-6",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 8,
+            "startVerse": 5,
+            "endChapter": 8,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.8.7-9",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 8,
+            "startVerse": 7,
+            "endChapter": 8,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.8.10-11",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 8,
+            "startVerse": 10,
+            "endChapter": 8,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.8.12-13",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 8,
+            "startVerse": 12,
+            "endChapter": 8,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.8.14-15",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 8,
+            "startVerse": 14,
+            "endChapter": 8,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.8.16-16",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 8,
+            "startVerse": 16,
+            "endChapter": 8,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.8.17-18",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 8,
+            "startVerse": 17,
+            "endChapter": 8,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "EZK.9",
+      "number": 9,
+      "segments": [
+        {
+          "key": "EZK.9.1-2",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 9,
+            "startVerse": 1,
+            "endChapter": 9,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.9.3-4",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 9,
+            "startVerse": 3,
+            "endChapter": 9,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.9.5-6",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 9,
+            "startVerse": 5,
+            "endChapter": 9,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.9.7-8",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 9,
+            "startVerse": 7,
+            "endChapter": 9,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.9.9-11",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 9,
+            "startVerse": 9,
+            "endChapter": 9,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "EZK.10",
+      "number": 10,
+      "segments": [
+        {
+          "key": "EZK.10.1-2",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 10,
+            "startVerse": 1,
+            "endChapter": 10,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.10.3-5",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 10,
+            "startVerse": 3,
+            "endChapter": 10,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.10.6-8",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 10,
+            "startVerse": 6,
+            "endChapter": 10,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.10.9-11",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 10,
+            "startVerse": 9,
+            "endChapter": 10,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.10.12-14",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 10,
+            "startVerse": 12,
+            "endChapter": 10,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.10.15-17",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 10,
+            "startVerse": 15,
+            "endChapter": 10,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.10.18-19",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 10,
+            "startVerse": 18,
+            "endChapter": 10,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.10.20-22",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 10,
+            "startVerse": 20,
+            "endChapter": 10,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "EZK.11",
+      "number": 11,
+      "segments": [
+        {
+          "key": "EZK.11.1-1",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 11,
+            "startVerse": 1,
+            "endChapter": 11,
+            "endVerse": 1
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.11.2-4",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 11,
+            "startVerse": 2,
+            "endChapter": 11,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.11.5-7",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 11,
+            "startVerse": 5,
+            "endChapter": 11,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.11.8-10",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 11,
+            "startVerse": 8,
+            "endChapter": 11,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.11.11-12",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 11,
+            "startVerse": 11,
+            "endChapter": 11,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.11.13-13",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 11,
+            "startVerse": 13,
+            "endChapter": 11,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.11.14-15",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 11,
+            "startVerse": 14,
+            "endChapter": 11,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.11.16-18",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 11,
+            "startVerse": 16,
+            "endChapter": 11,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.11.19-21",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 11,
+            "startVerse": 19,
+            "endChapter": 11,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.11.22-23",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 11,
+            "startVerse": 22,
+            "endChapter": 11,
+            "endVerse": 23
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.11.24-25",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 11,
+            "startVerse": 24,
+            "endChapter": 11,
+            "endVerse": 25
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "EZK.12",
+      "number": 12,
+      "segments": [
+        {
+          "key": "EZK.12.1-2",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 12,
+            "startVerse": 1,
+            "endChapter": 12,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.12.3-3",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 12,
+            "startVerse": 3,
+            "endChapter": 12,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.12.4-6",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 12,
+            "startVerse": 4,
+            "endChapter": 12,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.12.7-7",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 12,
+            "startVerse": 7,
+            "endChapter": 12,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.12.8-10",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 12,
+            "startVerse": 8,
+            "endChapter": 12,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.12.11-13",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 12,
+            "startVerse": 11,
+            "endChapter": 12,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.12.14-16",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 12,
+            "startVerse": 14,
+            "endChapter": 12,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.12.17-18",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 12,
+            "startVerse": 17,
+            "endChapter": 12,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.12.19-20",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 12,
+            "startVerse": 19,
+            "endChapter": 12,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.12.21-23",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 12,
+            "startVerse": 21,
+            "endChapter": 12,
+            "endVerse": 23
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.12.24-25",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 12,
+            "startVerse": 24,
+            "endChapter": 12,
+            "endVerse": 25
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.12.26-28",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 12,
+            "startVerse": 26,
+            "endChapter": 12,
+            "endVerse": 28
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "EZK.13",
+      "number": 13,
+      "segments": [
+        {
+          "key": "EZK.13.1-4",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 13,
+            "startVerse": 1,
+            "endChapter": 13,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.13.5-7",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 13,
+            "startVerse": 5,
+            "endChapter": 13,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.13.8-9",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 13,
+            "startVerse": 8,
+            "endChapter": 13,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.13.10-12",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 13,
+            "startVerse": 10,
+            "endChapter": 13,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.13.13-14",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 13,
+            "startVerse": 13,
+            "endChapter": 13,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.13.15-16",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 13,
+            "startVerse": 15,
+            "endChapter": 13,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.13.17-18",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 13,
+            "startVerse": 17,
+            "endChapter": 13,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.13.19-19",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 13,
+            "startVerse": 19,
+            "endChapter": 13,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.13.20-21",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 13,
+            "startVerse": 20,
+            "endChapter": 13,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.13.22-23",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 13,
+            "startVerse": 22,
+            "endChapter": 13,
+            "endVerse": 23
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "EZK.14",
+      "number": 14,
+      "segments": [
+        {
+          "key": "EZK.14.1-3",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 14,
+            "startVerse": 1,
+            "endChapter": 14,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.14.4-5",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 14,
+            "startVerse": 4,
+            "endChapter": 14,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.14.6-6",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 14,
+            "startVerse": 6,
+            "endChapter": 14,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.14.7-8",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 14,
+            "startVerse": 7,
+            "endChapter": 14,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.14.9-11",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 14,
+            "startVerse": 9,
+            "endChapter": 14,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.14.12-14",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 14,
+            "startVerse": 12,
+            "endChapter": 14,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.14.15-16",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 14,
+            "startVerse": 15,
+            "endChapter": 14,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.14.17-18",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 14,
+            "startVerse": 17,
+            "endChapter": 14,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.14.19-20",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 14,
+            "startVerse": 19,
+            "endChapter": 14,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.14.21-21",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 14,
+            "startVerse": 21,
+            "endChapter": 14,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.14.22-23",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 14,
+            "startVerse": 22,
+            "endChapter": 14,
+            "endVerse": 23
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "EZK.15",
+      "number": 15,
+      "segments": [
+        {
+          "key": "EZK.15.1-4",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 15,
+            "startVerse": 1,
+            "endChapter": 15,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.15.5-6",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 15,
+            "startVerse": 5,
+            "endChapter": 15,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.15.7-8",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 15,
+            "startVerse": 7,
+            "endChapter": 15,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "EZK.16",
+      "number": 16,
+      "segments": [
+        {
+          "key": "EZK.16.1-3",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 16,
+            "startVerse": 1,
+            "endChapter": 16,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.16.4-5",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 16,
+            "startVerse": 4,
+            "endChapter": 16,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.16.6-7",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 16,
+            "startVerse": 6,
+            "endChapter": 16,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.16.8-8",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 16,
+            "startVerse": 8,
+            "endChapter": 16,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.16.9-12",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 16,
+            "startVerse": 9,
+            "endChapter": 16,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.16.13-14",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 16,
+            "startVerse": 13,
+            "endChapter": 16,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.16.15-16",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 16,
+            "startVerse": 15,
+            "endChapter": 16,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.16.17-19",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 16,
+            "startVerse": 17,
+            "endChapter": 16,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.16.20-22",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 16,
+            "startVerse": 20,
+            "endChapter": 16,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.16.23-24",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 16,
+            "startVerse": 23,
+            "endChapter": 16,
+            "endVerse": 24
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.16.25-26",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 16,
+            "startVerse": 25,
+            "endChapter": 16,
+            "endVerse": 26
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.16.27-29",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 16,
+            "startVerse": 27,
+            "endChapter": 16,
+            "endVerse": 29
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.16.30-31",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 16,
+            "startVerse": 30,
+            "endChapter": 16,
+            "endVerse": 31
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.16.32-34",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 16,
+            "startVerse": 32,
+            "endChapter": 16,
+            "endVerse": 34
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.16.35-37",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 16,
+            "startVerse": 35,
+            "endChapter": 16,
+            "endVerse": 37
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.16.38-39",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 16,
+            "startVerse": 38,
+            "endChapter": 16,
+            "endVerse": 39
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.16.40-42",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 16,
+            "startVerse": 40,
+            "endChapter": 16,
+            "endVerse": 42
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.16.43-43",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 16,
+            "startVerse": 43,
+            "endChapter": 16,
+            "endVerse": 43
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.16.44-45",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 16,
+            "startVerse": 44,
+            "endChapter": 16,
+            "endVerse": 45
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.16.46-46",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 16,
+            "startVerse": 46,
+            "endChapter": 16,
+            "endVerse": 46
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.16.47-48",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 16,
+            "startVerse": 47,
+            "endChapter": 16,
+            "endVerse": 48
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.16.49-50",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 16,
+            "startVerse": 49,
+            "endChapter": 16,
+            "endVerse": 50
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.16.51-52",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 16,
+            "startVerse": 51,
+            "endChapter": 16,
+            "endVerse": 52
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.16.53-55",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 16,
+            "startVerse": 53,
+            "endChapter": 16,
+            "endVerse": 55
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.16.56-58",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 16,
+            "startVerse": 56,
+            "endChapter": 16,
+            "endVerse": 58
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.16.59-59",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 16,
+            "startVerse": 59,
+            "endChapter": 16,
+            "endVerse": 59
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.16.60-61",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 16,
+            "startVerse": 60,
+            "endChapter": 16,
+            "endVerse": 61
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.16.62-63",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 16,
+            "startVerse": 62,
+            "endChapter": 16,
+            "endVerse": 63
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "EZK.17",
+      "number": 17,
+      "segments": [
+        {
+          "key": "EZK.17.1-4",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 17,
+            "startVerse": 1,
+            "endChapter": 17,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.17.5-6",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 17,
+            "startVerse": 5,
+            "endChapter": 17,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.17.7-8",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 17,
+            "startVerse": 7,
+            "endChapter": 17,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.17.9-10",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 17,
+            "startVerse": 9,
+            "endChapter": 17,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.17.11-12",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 17,
+            "startVerse": 11,
+            "endChapter": 17,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.17.13-14",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 17,
+            "startVerse": 13,
+            "endChapter": 17,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.17.15-16",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 17,
+            "startVerse": 15,
+            "endChapter": 17,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.17.17-18",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 17,
+            "startVerse": 17,
+            "endChapter": 17,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.17.19-21",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 17,
+            "startVerse": 19,
+            "endChapter": 17,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.17.22-23",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 17,
+            "startVerse": 22,
+            "endChapter": 17,
+            "endVerse": 23
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.17.24-24",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 17,
+            "startVerse": 24,
+            "endChapter": 17,
+            "endVerse": 24
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "EZK.18",
+      "number": 18,
+      "segments": [
+        {
+          "key": "EZK.18.1-2",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 18,
+            "startVerse": 1,
+            "endChapter": 18,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.18.3-4",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 18,
+            "startVerse": 3,
+            "endChapter": 18,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.18.5-6",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 18,
+            "startVerse": 5,
+            "endChapter": 18,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.18.7-9",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 18,
+            "startVerse": 7,
+            "endChapter": 18,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.18.10-11",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 18,
+            "startVerse": 10,
+            "endChapter": 18,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.18.12-13",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 18,
+            "startVerse": 12,
+            "endChapter": 18,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.18.14-15",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 18,
+            "startVerse": 14,
+            "endChapter": 18,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.18.16-17",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 18,
+            "startVerse": 16,
+            "endChapter": 18,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.18.18-18",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 18,
+            "startVerse": 18,
+            "endChapter": 18,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.18.19-20",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 18,
+            "startVerse": 19,
+            "endChapter": 18,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.18.21-22",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 18,
+            "startVerse": 21,
+            "endChapter": 18,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.18.23-23",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 18,
+            "startVerse": 23,
+            "endChapter": 18,
+            "endVerse": 23
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.18.24-24",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 18,
+            "startVerse": 24,
+            "endChapter": 18,
+            "endVerse": 24
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.18.25-26",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 18,
+            "startVerse": 25,
+            "endChapter": 18,
+            "endVerse": 26
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.18.27-28",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 18,
+            "startVerse": 27,
+            "endChapter": 18,
+            "endVerse": 28
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.18.29-30",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 18,
+            "startVerse": 29,
+            "endChapter": 18,
+            "endVerse": 30
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.18.31-32",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 18,
+            "startVerse": 31,
+            "endChapter": 18,
+            "endVerse": 32
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "EZK.19",
+      "number": 19,
+      "segments": [
+        {
+          "key": "EZK.19.1-4",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 19,
+            "startVerse": 1,
+            "endChapter": 19,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.19.5-7",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 19,
+            "startVerse": 5,
+            "endChapter": 19,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.19.8-9",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 19,
+            "startVerse": 8,
+            "endChapter": 19,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.19.10-11",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 19,
+            "startVerse": 10,
+            "endChapter": 19,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.19.12-13",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 19,
+            "startVerse": 12,
+            "endChapter": 19,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.19.14-14",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 19,
+            "startVerse": 14,
+            "endChapter": 19,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "EZK.20",
+      "number": 20,
+      "segments": [
+        {
+          "key": "EZK.20.1-1",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 20,
+            "startVerse": 1,
+            "endChapter": 20,
+            "endVerse": 1
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.20.2-3",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 20,
+            "startVerse": 2,
+            "endChapter": 20,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.20.4-6",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 20,
+            "startVerse": 4,
+            "endChapter": 20,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.20.7-7",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 20,
+            "startVerse": 7,
+            "endChapter": 20,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.20.8-9",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 20,
+            "startVerse": 8,
+            "endChapter": 20,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.20.10-12",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 20,
+            "startVerse": 10,
+            "endChapter": 20,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.20.13-14",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 20,
+            "startVerse": 13,
+            "endChapter": 20,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.20.15-17",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 20,
+            "startVerse": 15,
+            "endChapter": 20,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.20.18-20",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 20,
+            "startVerse": 18,
+            "endChapter": 20,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.20.21-22",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 20,
+            "startVerse": 21,
+            "endChapter": 20,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.20.23-24",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 20,
+            "startVerse": 23,
+            "endChapter": 20,
+            "endVerse": 24
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.20.25-26",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 20,
+            "startVerse": 25,
+            "endChapter": 20,
+            "endVerse": 26
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.20.27-29",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 20,
+            "startVerse": 27,
+            "endChapter": 20,
+            "endVerse": 29
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.20.30-32",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 20,
+            "startVerse": 30,
+            "endChapter": 20,
+            "endVerse": 32
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.20.33-35",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 20,
+            "startVerse": 33,
+            "endChapter": 20,
+            "endVerse": 35
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.20.36-38",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 20,
+            "startVerse": 36,
+            "endChapter": 20,
+            "endVerse": 38
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.20.39-39",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 20,
+            "startVerse": 39,
+            "endChapter": 20,
+            "endVerse": 39
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.20.40-41",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 20,
+            "startVerse": 40,
+            "endChapter": 20,
+            "endVerse": 41
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.20.42-44",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 20,
+            "startVerse": 42,
+            "endChapter": 20,
+            "endVerse": 44
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.20.45-47",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 20,
+            "startVerse": 45,
+            "endChapter": 20,
+            "endVerse": 47
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.20.48-49",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 20,
+            "startVerse": 48,
+            "endChapter": 20,
+            "endVerse": 49
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "EZK.21",
+      "number": 21,
+      "segments": [
+        {
+          "key": "EZK.21.1-3",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 21,
+            "startVerse": 1,
+            "endChapter": 21,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.21.4-5",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 21,
+            "startVerse": 4,
+            "endChapter": 21,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.21.6-7",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 21,
+            "startVerse": 6,
+            "endChapter": 21,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.21.8-9",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 21,
+            "startVerse": 8,
+            "endChapter": 21,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.21.10-11",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 21,
+            "startVerse": 10,
+            "endChapter": 21,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.21.12-13",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 21,
+            "startVerse": 12,
+            "endChapter": 21,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.21.14-14",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 21,
+            "startVerse": 14,
+            "endChapter": 21,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.21.15-17",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 21,
+            "startVerse": 15,
+            "endChapter": 21,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.21.18-20",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 21,
+            "startVerse": 18,
+            "endChapter": 21,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.21.21-23",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 21,
+            "startVerse": 21,
+            "endChapter": 21,
+            "endVerse": 23
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.21.24-24",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 21,
+            "startVerse": 24,
+            "endChapter": 21,
+            "endVerse": 24
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.21.25-27",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 21,
+            "startVerse": 25,
+            "endChapter": 21,
+            "endVerse": 27
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.21.28-29",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 21,
+            "startVerse": 28,
+            "endChapter": 21,
+            "endVerse": 29
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.21.30-31",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 21,
+            "startVerse": 30,
+            "endChapter": 21,
+            "endVerse": 31
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.21.32-32",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 21,
+            "startVerse": 32,
+            "endChapter": 21,
+            "endVerse": 32
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "EZK.22",
+      "number": 22,
+      "segments": [
+        {
+          "key": "EZK.22.1-3",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 22,
+            "startVerse": 1,
+            "endChapter": 22,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.22.4-5",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 22,
+            "startVerse": 4,
+            "endChapter": 22,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.22.6-9",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 22,
+            "startVerse": 6,
+            "endChapter": 22,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.22.10-12",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 22,
+            "startVerse": 10,
+            "endChapter": 22,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.22.13-16",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 22,
+            "startVerse": 13,
+            "endChapter": 22,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.22.17-19",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 22,
+            "startVerse": 17,
+            "endChapter": 22,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.22.20-22",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 22,
+            "startVerse": 20,
+            "endChapter": 22,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.22.23-25",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 22,
+            "startVerse": 23,
+            "endChapter": 22,
+            "endVerse": 25
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.22.26-28",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 22,
+            "startVerse": 26,
+            "endChapter": 22,
+            "endVerse": 28
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.22.29-29",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 22,
+            "startVerse": 29,
+            "endChapter": 22,
+            "endVerse": 29
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.22.30-31",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 22,
+            "startVerse": 30,
+            "endChapter": 22,
+            "endVerse": 31
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "EZK.23",
+      "number": 23,
+      "segments": [
+        {
+          "key": "EZK.23.1-4",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 23,
+            "startVerse": 1,
+            "endChapter": 23,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.23.5-7",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 23,
+            "startVerse": 5,
+            "endChapter": 23,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.23.8-10",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 23,
+            "startVerse": 8,
+            "endChapter": 23,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.23.11-13",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 23,
+            "startVerse": 11,
+            "endChapter": 23,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.23.14-15",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 23,
+            "startVerse": 14,
+            "endChapter": 23,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.23.16-17",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 23,
+            "startVerse": 16,
+            "endChapter": 23,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.23.18-19",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 23,
+            "startVerse": 18,
+            "endChapter": 23,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.23.20-21",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 23,
+            "startVerse": 20,
+            "endChapter": 23,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.23.22-23",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 23,
+            "startVerse": 22,
+            "endChapter": 23,
+            "endVerse": 23
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.23.24-25",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 23,
+            "startVerse": 24,
+            "endChapter": 23,
+            "endVerse": 25
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.23.26-27",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 23,
+            "startVerse": 26,
+            "endChapter": 23,
+            "endVerse": 27
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.23.28-29",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 23,
+            "startVerse": 28,
+            "endChapter": 23,
+            "endVerse": 29
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.23.30-31",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 23,
+            "startVerse": 30,
+            "endChapter": 23,
+            "endVerse": 31
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.23.32-32",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 23,
+            "startVerse": 32,
+            "endChapter": 23,
+            "endVerse": 32
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.23.33-34",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 23,
+            "startVerse": 33,
+            "endChapter": 23,
+            "endVerse": 34
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.23.35-35",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 23,
+            "startVerse": 35,
+            "endChapter": 23,
+            "endVerse": 35
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.23.36-37",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 23,
+            "startVerse": 36,
+            "endChapter": 23,
+            "endVerse": 37
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.23.38-39",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 23,
+            "startVerse": 38,
+            "endChapter": 23,
+            "endVerse": 39
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.23.40-41",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 23,
+            "startVerse": 40,
+            "endChapter": 23,
+            "endVerse": 41
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.23.42-42",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 23,
+            "startVerse": 42,
+            "endChapter": 23,
+            "endVerse": 42
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.23.43-45",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 23,
+            "startVerse": 43,
+            "endChapter": 23,
+            "endVerse": 45
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.23.46-47",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 23,
+            "startVerse": 46,
+            "endChapter": 23,
+            "endVerse": 47
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.23.48-49",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 23,
+            "startVerse": 48,
+            "endChapter": 23,
+            "endVerse": 49
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "EZK.24",
+      "number": 24,
+      "segments": [
+        {
+          "key": "EZK.24.1-2",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 24,
+            "startVerse": 1,
+            "endChapter": 24,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.24.3-5",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 24,
+            "startVerse": 3,
+            "endChapter": 24,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.24.6-6",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 24,
+            "startVerse": 6,
+            "endChapter": 24,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.24.7-8",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 24,
+            "startVerse": 7,
+            "endChapter": 24,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.24.9-10",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 24,
+            "startVerse": 9,
+            "endChapter": 24,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.24.11-12",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 24,
+            "startVerse": 11,
+            "endChapter": 24,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.24.13-13",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 24,
+            "startVerse": 13,
+            "endChapter": 24,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.24.14-14",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 24,
+            "startVerse": 14,
+            "endChapter": 24,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.24.15-17",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 24,
+            "startVerse": 15,
+            "endChapter": 24,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.24.18-18",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 24,
+            "startVerse": 18,
+            "endChapter": 24,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.24.19-21",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 24,
+            "startVerse": 19,
+            "endChapter": 24,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.24.22-24",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 24,
+            "startVerse": 22,
+            "endChapter": 24,
+            "endVerse": 24
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.24.25-27",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 24,
+            "startVerse": 25,
+            "endChapter": 24,
+            "endVerse": 27
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "EZK.25",
+      "number": 25,
+      "segments": [
+        {
+          "key": "EZK.25.1-2",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 25,
+            "startVerse": 1,
+            "endChapter": 25,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.25.3-5",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 25,
+            "startVerse": 3,
+            "endChapter": 25,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.25.6-7",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 25,
+            "startVerse": 6,
+            "endChapter": 25,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.25.8-11",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 25,
+            "startVerse": 8,
+            "endChapter": 25,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.25.12-13",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 25,
+            "startVerse": 12,
+            "endChapter": 25,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.25.14-14",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 25,
+            "startVerse": 14,
+            "endChapter": 25,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.25.15-17",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 25,
+            "startVerse": 15,
+            "endChapter": 25,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "EZK.26",
+      "number": 26,
+      "segments": [
+        {
+          "key": "EZK.26.1-2",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 26,
+            "startVerse": 1,
+            "endChapter": 26,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.26.3-4",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 26,
+            "startVerse": 3,
+            "endChapter": 26,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.26.5-6",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 26,
+            "startVerse": 5,
+            "endChapter": 26,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.26.7-8",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 26,
+            "startVerse": 7,
+            "endChapter": 26,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.26.9-11",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 26,
+            "startVerse": 9,
+            "endChapter": 26,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.26.12-14",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 26,
+            "startVerse": 12,
+            "endChapter": 26,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.26.15-16",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 26,
+            "startVerse": 15,
+            "endChapter": 26,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.26.17-18",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 26,
+            "startVerse": 17,
+            "endChapter": 26,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.26.19-21",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 26,
+            "startVerse": 19,
+            "endChapter": 26,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "EZK.27",
+      "number": 27,
+      "segments": [
+        {
+          "key": "EZK.27.1-3",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 27,
+            "startVerse": 1,
+            "endChapter": 27,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.27.4-5",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 27,
+            "startVerse": 4,
+            "endChapter": 27,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.27.6-7",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 27,
+            "startVerse": 6,
+            "endChapter": 27,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.27.8-9",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 27,
+            "startVerse": 8,
+            "endChapter": 27,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.27.10-11",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 27,
+            "startVerse": 10,
+            "endChapter": 27,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.27.12-13",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 27,
+            "startVerse": 12,
+            "endChapter": 27,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.27.14-15",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 27,
+            "startVerse": 14,
+            "endChapter": 27,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.27.16-18",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 27,
+            "startVerse": 16,
+            "endChapter": 27,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.27.19-21",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 27,
+            "startVerse": 19,
+            "endChapter": 27,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.27.22-23",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 27,
+            "startVerse": 22,
+            "endChapter": 27,
+            "endVerse": 23
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.27.24-25",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 27,
+            "startVerse": 24,
+            "endChapter": 27,
+            "endVerse": 25
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.27.26-27",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 27,
+            "startVerse": 26,
+            "endChapter": 27,
+            "endVerse": 27
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.27.28-30",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 27,
+            "startVerse": 28,
+            "endChapter": 27,
+            "endVerse": 30
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.27.31-33",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 27,
+            "startVerse": 31,
+            "endChapter": 27,
+            "endVerse": 33
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.27.34-36",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 27,
+            "startVerse": 34,
+            "endChapter": 27,
+            "endVerse": 36
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "EZK.28",
+      "number": 28,
+      "segments": [
+        {
+          "key": "EZK.28.1-3",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 28,
+            "startVerse": 1,
+            "endChapter": 28,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.28.4-5",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 28,
+            "startVerse": 4,
+            "endChapter": 28,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.28.6-7",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 28,
+            "startVerse": 6,
+            "endChapter": 28,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.28.8-10",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 28,
+            "startVerse": 8,
+            "endChapter": 28,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.28.11-13",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 28,
+            "startVerse": 11,
+            "endChapter": 28,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.28.14-15",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 28,
+            "startVerse": 14,
+            "endChapter": 28,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.28.16-17",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 28,
+            "startVerse": 16,
+            "endChapter": 28,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.28.18-19",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 28,
+            "startVerse": 18,
+            "endChapter": 28,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.28.20-22",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 28,
+            "startVerse": 20,
+            "endChapter": 28,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.28.23-24",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 28,
+            "startVerse": 23,
+            "endChapter": 28,
+            "endVerse": 24
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.28.25-26",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 28,
+            "startVerse": 25,
+            "endChapter": 28,
+            "endVerse": 26
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "EZK.29",
+      "number": 29,
+      "segments": [
+        {
+          "key": "EZK.29.1-3",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 29,
+            "startVerse": 1,
+            "endChapter": 29,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.29.4-5",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 29,
+            "startVerse": 4,
+            "endChapter": 29,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.29.6-7",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 29,
+            "startVerse": 6,
+            "endChapter": 29,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.29.8-10",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 29,
+            "startVerse": 8,
+            "endChapter": 29,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.29.11-12",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 29,
+            "startVerse": 11,
+            "endChapter": 29,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.29.13-14",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 29,
+            "startVerse": 13,
+            "endChapter": 29,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.29.15-16",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 29,
+            "startVerse": 15,
+            "endChapter": 29,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.29.17-18",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 29,
+            "startVerse": 17,
+            "endChapter": 29,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.29.19-20",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 29,
+            "startVerse": 19,
+            "endChapter": 29,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.29.21-21",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 29,
+            "startVerse": 21,
+            "endChapter": 29,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "EZK.30",
+      "number": 30,
+      "segments": [
+        {
+          "key": "EZK.30.1-3",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 30,
+            "startVerse": 1,
+            "endChapter": 30,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.30.4-5",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 30,
+            "startVerse": 4,
+            "endChapter": 30,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.30.6-7",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 30,
+            "startVerse": 6,
+            "endChapter": 30,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.30.8-9",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 30,
+            "startVerse": 8,
+            "endChapter": 30,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.30.10-11",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 30,
+            "startVerse": 10,
+            "endChapter": 30,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.30.12-12",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 30,
+            "startVerse": 12,
+            "endChapter": 30,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.30.13-14",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 30,
+            "startVerse": 13,
+            "endChapter": 30,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.30.15-16",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 30,
+            "startVerse": 15,
+            "endChapter": 30,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.30.17-19",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 30,
+            "startVerse": 17,
+            "endChapter": 30,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.30.20-21",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 30,
+            "startVerse": 20,
+            "endChapter": 30,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.30.22-24",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 30,
+            "startVerse": 22,
+            "endChapter": 30,
+            "endVerse": 24
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.30.25-26",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 30,
+            "startVerse": 25,
+            "endChapter": 30,
+            "endVerse": 26
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "EZK.31",
+      "number": 31,
+      "segments": [
+        {
+          "key": "EZK.31.1-2",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 31,
+            "startVerse": 1,
+            "endChapter": 31,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.31.3-4",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 31,
+            "startVerse": 3,
+            "endChapter": 31,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.31.5-7",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 31,
+            "startVerse": 5,
+            "endChapter": 31,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.31.8-9",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 31,
+            "startVerse": 8,
+            "endChapter": 31,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.31.10-11",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 31,
+            "startVerse": 10,
+            "endChapter": 31,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.31.12-12",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 31,
+            "startVerse": 12,
+            "endChapter": 31,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.31.13-14",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 31,
+            "startVerse": 13,
+            "endChapter": 31,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.31.15-15",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 31,
+            "startVerse": 15,
+            "endChapter": 31,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.31.16-16",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 31,
+            "startVerse": 16,
+            "endChapter": 31,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.31.17-18",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 31,
+            "startVerse": 17,
+            "endChapter": 31,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "EZK.32",
+      "number": 32,
+      "segments": [
+        {
+          "key": "EZK.32.1-2",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 32,
+            "startVerse": 1,
+            "endChapter": 32,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.32.3-4",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 32,
+            "startVerse": 3,
+            "endChapter": 32,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.32.5-6",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 32,
+            "startVerse": 5,
+            "endChapter": 32,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.32.7-8",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 32,
+            "startVerse": 7,
+            "endChapter": 32,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.32.9-10",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 32,
+            "startVerse": 9,
+            "endChapter": 32,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.32.11-12",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 32,
+            "startVerse": 11,
+            "endChapter": 32,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.32.13-14",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 32,
+            "startVerse": 13,
+            "endChapter": 32,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.32.15-16",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 32,
+            "startVerse": 15,
+            "endChapter": 32,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.32.17-18",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 32,
+            "startVerse": 17,
+            "endChapter": 32,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.32.19-21",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 32,
+            "startVerse": 19,
+            "endChapter": 32,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.32.22-23",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 32,
+            "startVerse": 22,
+            "endChapter": 32,
+            "endVerse": 23
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.32.24-25",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 32,
+            "startVerse": 24,
+            "endChapter": 32,
+            "endVerse": 25
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.32.26-27",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 32,
+            "startVerse": 26,
+            "endChapter": 32,
+            "endVerse": 27
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.32.28-29",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 32,
+            "startVerse": 28,
+            "endChapter": 32,
+            "endVerse": 29
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.32.30-30",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 32,
+            "startVerse": 30,
+            "endChapter": 32,
+            "endVerse": 30
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.32.31-32",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 32,
+            "startVerse": 31,
+            "endChapter": 32,
+            "endVerse": 32
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "EZK.33",
+      "number": 33,
+      "segments": [
+        {
+          "key": "EZK.33.1-4",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 33,
+            "startVerse": 1,
+            "endChapter": 33,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.33.5-6",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 33,
+            "startVerse": 5,
+            "endChapter": 33,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.33.7-9",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 33,
+            "startVerse": 7,
+            "endChapter": 33,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.33.10-11",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 33,
+            "startVerse": 10,
+            "endChapter": 33,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.33.12-13",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 33,
+            "startVerse": 12,
+            "endChapter": 33,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.33.14-16",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 33,
+            "startVerse": 14,
+            "endChapter": 33,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.33.17-20",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 33,
+            "startVerse": 17,
+            "endChapter": 33,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.33.21-22",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 33,
+            "startVerse": 21,
+            "endChapter": 33,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.33.23-24",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 33,
+            "startVerse": 23,
+            "endChapter": 33,
+            "endVerse": 24
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.33.25-26",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 33,
+            "startVerse": 25,
+            "endChapter": 33,
+            "endVerse": 26
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.33.27-29",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 33,
+            "startVerse": 27,
+            "endChapter": 33,
+            "endVerse": 29
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.33.30-31",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 33,
+            "startVerse": 30,
+            "endChapter": 33,
+            "endVerse": 31
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.33.32-33",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 33,
+            "startVerse": 32,
+            "endChapter": 33,
+            "endVerse": 33
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "EZK.34",
+      "number": 34,
+      "segments": [
+        {
+          "key": "EZK.34.1-3",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 34,
+            "startVerse": 1,
+            "endChapter": 34,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.34.4-6",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 34,
+            "startVerse": 4,
+            "endChapter": 34,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.34.7-8",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 34,
+            "startVerse": 7,
+            "endChapter": 34,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.34.9-10",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 34,
+            "startVerse": 9,
+            "endChapter": 34,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.34.11-13",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 34,
+            "startVerse": 11,
+            "endChapter": 34,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.34.14-16",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 34,
+            "startVerse": 14,
+            "endChapter": 34,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.34.17-19",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 34,
+            "startVerse": 17,
+            "endChapter": 34,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.34.20-21",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 34,
+            "startVerse": 20,
+            "endChapter": 34,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.34.22-24",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 34,
+            "startVerse": 22,
+            "endChapter": 34,
+            "endVerse": 24
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.34.25-27",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 34,
+            "startVerse": 25,
+            "endChapter": 34,
+            "endVerse": 27
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.34.28-29",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 34,
+            "startVerse": 28,
+            "endChapter": 34,
+            "endVerse": 29
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.34.30-31",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 34,
+            "startVerse": 30,
+            "endChapter": 34,
+            "endVerse": 31
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "EZK.35",
+      "number": 35,
+      "segments": [
+        {
+          "key": "EZK.35.1-3",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 35,
+            "startVerse": 1,
+            "endChapter": 35,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.35.4-6",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 35,
+            "startVerse": 4,
+            "endChapter": 35,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.35.7-9",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 35,
+            "startVerse": 7,
+            "endChapter": 35,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.35.10-11",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 35,
+            "startVerse": 10,
+            "endChapter": 35,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.35.12-13",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 35,
+            "startVerse": 12,
+            "endChapter": 35,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.35.14-15",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 35,
+            "startVerse": 14,
+            "endChapter": 35,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "EZK.36",
+      "number": 36,
+      "segments": [
+        {
+          "key": "EZK.36.1-3",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 36,
+            "startVerse": 1,
+            "endChapter": 36,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.36.4-6",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 36,
+            "startVerse": 4,
+            "endChapter": 36,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.36.7-7",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 36,
+            "startVerse": 7,
+            "endChapter": 36,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.36.8-9",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 36,
+            "startVerse": 8,
+            "endChapter": 36,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.36.10-12",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 36,
+            "startVerse": 10,
+            "endChapter": 36,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.36.13-15",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 36,
+            "startVerse": 13,
+            "endChapter": 36,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.36.16-18",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 36,
+            "startVerse": 16,
+            "endChapter": 36,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.36.19-21",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 36,
+            "startVerse": 19,
+            "endChapter": 36,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.36.22-23",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 36,
+            "startVerse": 22,
+            "endChapter": 36,
+            "endVerse": 23
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.36.24-25",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 36,
+            "startVerse": 24,
+            "endChapter": 36,
+            "endVerse": 25
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.36.26-28",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 36,
+            "startVerse": 26,
+            "endChapter": 36,
+            "endVerse": 28
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.36.29-31",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 36,
+            "startVerse": 29,
+            "endChapter": 36,
+            "endVerse": 31
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.36.32-34",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 36,
+            "startVerse": 32,
+            "endChapter": 36,
+            "endVerse": 34
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.36.35-36",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 36,
+            "startVerse": 35,
+            "endChapter": 36,
+            "endVerse": 36
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.36.37-38",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 36,
+            "startVerse": 37,
+            "endChapter": 36,
+            "endVerse": 38
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "EZK.37",
+      "number": 37,
+      "segments": [
+        {
+          "key": "EZK.37.1-3",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 37,
+            "startVerse": 1,
+            "endChapter": 37,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.37.4-6",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 37,
+            "startVerse": 4,
+            "endChapter": 37,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.37.7-8",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 37,
+            "startVerse": 7,
+            "endChapter": 37,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.37.9-10",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 37,
+            "startVerse": 9,
+            "endChapter": 37,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.37.11-12",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 37,
+            "startVerse": 11,
+            "endChapter": 37,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.37.13-14",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 37,
+            "startVerse": 13,
+            "endChapter": 37,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.37.15-17",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 37,
+            "startVerse": 15,
+            "endChapter": 37,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.37.18-20",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 37,
+            "startVerse": 18,
+            "endChapter": 37,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.37.21-23",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 37,
+            "startVerse": 21,
+            "endChapter": 37,
+            "endVerse": 23
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.37.24-25",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 37,
+            "startVerse": 24,
+            "endChapter": 37,
+            "endVerse": 25
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.37.26-28",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 37,
+            "startVerse": 26,
+            "endChapter": 37,
+            "endVerse": 28
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "EZK.38",
+      "number": 38,
+      "segments": [
+        {
+          "key": "EZK.38.1-3",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 38,
+            "startVerse": 1,
+            "endChapter": 38,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.38.4-6",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 38,
+            "startVerse": 4,
+            "endChapter": 38,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.38.7-9",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 38,
+            "startVerse": 7,
+            "endChapter": 38,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.38.10-12",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 38,
+            "startVerse": 10,
+            "endChapter": 38,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.38.13-13",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 38,
+            "startVerse": 13,
+            "endChapter": 38,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.38.14-16",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 38,
+            "startVerse": 14,
+            "endChapter": 38,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.38.17-18",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 38,
+            "startVerse": 17,
+            "endChapter": 38,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.38.19-20",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 38,
+            "startVerse": 19,
+            "endChapter": 38,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.38.21-23",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 38,
+            "startVerse": 21,
+            "endChapter": 38,
+            "endVerse": 23
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "EZK.39",
+      "number": 39,
+      "segments": [
+        {
+          "key": "EZK.39.1-3",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 39,
+            "startVerse": 1,
+            "endChapter": 39,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.39.4-6",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 39,
+            "startVerse": 4,
+            "endChapter": 39,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.39.7-8",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 39,
+            "startVerse": 7,
+            "endChapter": 39,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.39.9-10",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 39,
+            "startVerse": 9,
+            "endChapter": 39,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.39.11-11",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 39,
+            "startVerse": 11,
+            "endChapter": 39,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.39.12-13",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 39,
+            "startVerse": 12,
+            "endChapter": 39,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.39.14-16",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 39,
+            "startVerse": 14,
+            "endChapter": 39,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.39.17-18",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 39,
+            "startVerse": 17,
+            "endChapter": 39,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.39.19-20",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 39,
+            "startVerse": 19,
+            "endChapter": 39,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.39.21-22",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 39,
+            "startVerse": 21,
+            "endChapter": 39,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.39.23-24",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 39,
+            "startVerse": 23,
+            "endChapter": 39,
+            "endVerse": 24
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.39.25-27",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 39,
+            "startVerse": 25,
+            "endChapter": 39,
+            "endVerse": 27
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.39.28-29",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 39,
+            "startVerse": 28,
+            "endChapter": 39,
+            "endVerse": 29
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "EZK.40",
+      "number": 40,
+      "segments": [
+        {
+          "key": "EZK.40.1-2",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 40,
+            "startVerse": 1,
+            "endChapter": 40,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.40.3-4",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 40,
+            "startVerse": 3,
+            "endChapter": 40,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.40.5-7",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 40,
+            "startVerse": 5,
+            "endChapter": 40,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.40.8-10",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 40,
+            "startVerse": 8,
+            "endChapter": 40,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.40.11-13",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 40,
+            "startVerse": 11,
+            "endChapter": 40,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.40.14-16",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 40,
+            "startVerse": 14,
+            "endChapter": 40,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.40.17-19",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 40,
+            "startVerse": 17,
+            "endChapter": 40,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.40.20-21",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 40,
+            "startVerse": 20,
+            "endChapter": 40,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.40.22-23",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 40,
+            "startVerse": 22,
+            "endChapter": 40,
+            "endVerse": 23
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.40.24-25",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 40,
+            "startVerse": 24,
+            "endChapter": 40,
+            "endVerse": 25
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.40.26-27",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 40,
+            "startVerse": 26,
+            "endChapter": 40,
+            "endVerse": 27
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.40.28-31",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 40,
+            "startVerse": 28,
+            "endChapter": 40,
+            "endVerse": 31
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.40.32-34",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 40,
+            "startVerse": 32,
+            "endChapter": 40,
+            "endVerse": 34
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.40.35-37",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 40,
+            "startVerse": 35,
+            "endChapter": 40,
+            "endVerse": 37
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.40.38-39",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 40,
+            "startVerse": 38,
+            "endChapter": 40,
+            "endVerse": 39
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.40.40-41",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 40,
+            "startVerse": 40,
+            "endChapter": 40,
+            "endVerse": 41
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.40.42-43",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 40,
+            "startVerse": 42,
+            "endChapter": 40,
+            "endVerse": 43
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.40.44-45",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 40,
+            "startVerse": 44,
+            "endChapter": 40,
+            "endVerse": 45
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.40.46-46",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 40,
+            "startVerse": 46,
+            "endChapter": 40,
+            "endVerse": 46
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.40.47-47",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 40,
+            "startVerse": 47,
+            "endChapter": 40,
+            "endVerse": 47
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.40.48-49",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 40,
+            "startVerse": 48,
+            "endChapter": 40,
+            "endVerse": 49
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "EZK.41",
+      "number": 41,
+      "segments": [
+        {
+          "key": "EZK.41.1-2",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 41,
+            "startVerse": 1,
+            "endChapter": 41,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.41.3-4",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 41,
+            "startVerse": 3,
+            "endChapter": 41,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.41.5-7",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 41,
+            "startVerse": 5,
+            "endChapter": 41,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.41.8-9",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 41,
+            "startVerse": 8,
+            "endChapter": 41,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.41.10-11",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 41,
+            "startVerse": 10,
+            "endChapter": 41,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.41.12-14",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 41,
+            "startVerse": 12,
+            "endChapter": 41,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.41.15-17",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 41,
+            "startVerse": 15,
+            "endChapter": 41,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.41.18-20",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 41,
+            "startVerse": 18,
+            "endChapter": 41,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.41.21-24",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 41,
+            "startVerse": 21,
+            "endChapter": 41,
+            "endVerse": 24
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.41.25-26",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 41,
+            "startVerse": 25,
+            "endChapter": 41,
+            "endVerse": 26
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "EZK.42",
+      "number": 42,
+      "segments": [
+        {
+          "key": "EZK.42.1-3",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 42,
+            "startVerse": 1,
+            "endChapter": 42,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.42.4-6",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 42,
+            "startVerse": 4,
+            "endChapter": 42,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.42.7-9",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 42,
+            "startVerse": 7,
+            "endChapter": 42,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.42.10-12",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 42,
+            "startVerse": 10,
+            "endChapter": 42,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.42.13-14",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 42,
+            "startVerse": 13,
+            "endChapter": 42,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.42.15-15",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 42,
+            "startVerse": 15,
+            "endChapter": 42,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.42.16-19",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 42,
+            "startVerse": 16,
+            "endChapter": 42,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.42.20-20",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 42,
+            "startVerse": 20,
+            "endChapter": 42,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "EZK.43",
+      "number": 43,
+      "segments": [
+        {
+          "key": "EZK.43.1-2",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 43,
+            "startVerse": 1,
+            "endChapter": 43,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.43.3-5",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 43,
+            "startVerse": 3,
+            "endChapter": 43,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.43.6-8",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 43,
+            "startVerse": 6,
+            "endChapter": 43,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.43.9-9",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 43,
+            "startVerse": 9,
+            "endChapter": 43,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.43.10-11",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 43,
+            "startVerse": 10,
+            "endChapter": 43,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.43.12-12",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 43,
+            "startVerse": 12,
+            "endChapter": 43,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.43.13-14",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 43,
+            "startVerse": 13,
+            "endChapter": 43,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.43.15-17",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 43,
+            "startVerse": 15,
+            "endChapter": 43,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.43.18-19",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 43,
+            "startVerse": 18,
+            "endChapter": 43,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.43.20-21",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 43,
+            "startVerse": 20,
+            "endChapter": 43,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.43.22-24",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 43,
+            "startVerse": 22,
+            "endChapter": 43,
+            "endVerse": 24
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.43.25-27",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 43,
+            "startVerse": 25,
+            "endChapter": 43,
+            "endVerse": 27
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "EZK.44",
+      "number": 44,
+      "segments": [
+        {
+          "key": "EZK.44.1-3",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 44,
+            "startVerse": 1,
+            "endChapter": 44,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.44.4-5",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 44,
+            "startVerse": 4,
+            "endChapter": 44,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.44.6-7",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 44,
+            "startVerse": 6,
+            "endChapter": 44,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.44.8-9",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 44,
+            "startVerse": 8,
+            "endChapter": 44,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.44.10-12",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 44,
+            "startVerse": 10,
+            "endChapter": 44,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.44.13-14",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 44,
+            "startVerse": 13,
+            "endChapter": 44,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.44.15-16",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 44,
+            "startVerse": 15,
+            "endChapter": 44,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.44.17-18",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 44,
+            "startVerse": 17,
+            "endChapter": 44,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.44.19-19",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 44,
+            "startVerse": 19,
+            "endChapter": 44,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.44.20-22",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 44,
+            "startVerse": 20,
+            "endChapter": 44,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.44.23-24",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 44,
+            "startVerse": 23,
+            "endChapter": 44,
+            "endVerse": 24
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.44.25-27",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 44,
+            "startVerse": 25,
+            "endChapter": 44,
+            "endVerse": 27
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.44.28-29",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 44,
+            "startVerse": 28,
+            "endChapter": 44,
+            "endVerse": 29
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.44.30-31",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 44,
+            "startVerse": 30,
+            "endChapter": 44,
+            "endVerse": 31
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "EZK.45",
+      "number": 45,
+      "segments": [
+        {
+          "key": "EZK.45.1-2",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 45,
+            "startVerse": 1,
+            "endChapter": 45,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.45.3-5",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 45,
+            "startVerse": 3,
+            "endChapter": 45,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.45.6-6",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 45,
+            "startVerse": 6,
+            "endChapter": 45,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.45.7-7",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 45,
+            "startVerse": 7,
+            "endChapter": 45,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.45.8-8",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 45,
+            "startVerse": 8,
+            "endChapter": 45,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.45.9-9",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 45,
+            "startVerse": 9,
+            "endChapter": 45,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.45.10-12",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 45,
+            "startVerse": 10,
+            "endChapter": 45,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.45.13-15",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 45,
+            "startVerse": 13,
+            "endChapter": 45,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.45.16-17",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 45,
+            "startVerse": 16,
+            "endChapter": 45,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.45.18-20",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 45,
+            "startVerse": 18,
+            "endChapter": 45,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.45.21-22",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 45,
+            "startVerse": 21,
+            "endChapter": 45,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.45.23-24",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 45,
+            "startVerse": 23,
+            "endChapter": 45,
+            "endVerse": 24
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.45.25-25",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 45,
+            "startVerse": 25,
+            "endChapter": 45,
+            "endVerse": 25
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "EZK.46",
+      "number": 46,
+      "segments": [
+        {
+          "key": "EZK.46.1-2",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 46,
+            "startVerse": 1,
+            "endChapter": 46,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.46.3-5",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 46,
+            "startVerse": 3,
+            "endChapter": 46,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.46.6-8",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 46,
+            "startVerse": 6,
+            "endChapter": 46,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.46.9-10",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 46,
+            "startVerse": 9,
+            "endChapter": 46,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.46.11-12",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 46,
+            "startVerse": 11,
+            "endChapter": 46,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.46.13-15",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 46,
+            "startVerse": 13,
+            "endChapter": 46,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.46.16-18",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 46,
+            "startVerse": 16,
+            "endChapter": 46,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.46.19-20",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 46,
+            "startVerse": 19,
+            "endChapter": 46,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.46.21-24",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 46,
+            "startVerse": 21,
+            "endChapter": 46,
+            "endVerse": 24
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "EZK.47",
+      "number": 47,
+      "segments": [
+        {
+          "key": "EZK.47.1-2",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 47,
+            "startVerse": 1,
+            "endChapter": 47,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.47.3-5",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 47,
+            "startVerse": 3,
+            "endChapter": 47,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.47.6-8",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 47,
+            "startVerse": 6,
+            "endChapter": 47,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.47.9-10",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 47,
+            "startVerse": 9,
+            "endChapter": 47,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.47.11-12",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 47,
+            "startVerse": 11,
+            "endChapter": 47,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.47.13-14",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 47,
+            "startVerse": 13,
+            "endChapter": 47,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.47.15-17",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 47,
+            "startVerse": 15,
+            "endChapter": 47,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.47.18-20",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 47,
+            "startVerse": 18,
+            "endChapter": 47,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.47.21-23",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 47,
+            "startVerse": 21,
+            "endChapter": 47,
+            "endVerse": 23
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "EZK.48",
+      "number": 48,
+      "segments": [
+        {
+          "key": "EZK.48.1-3",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 48,
+            "startVerse": 1,
+            "endChapter": 48,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.48.4-7",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 48,
+            "startVerse": 4,
+            "endChapter": 48,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.48.8-9",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 48,
+            "startVerse": 8,
+            "endChapter": 48,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.48.10-12",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 48,
+            "startVerse": 10,
+            "endChapter": 48,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.48.13-14",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 48,
+            "startVerse": 13,
+            "endChapter": 48,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.48.15-16",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 48,
+            "startVerse": 15,
+            "endChapter": 48,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.48.17-18",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 48,
+            "startVerse": 17,
+            "endChapter": 48,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.48.19-20",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 48,
+            "startVerse": 19,
+            "endChapter": 48,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.48.21-22",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 48,
+            "startVerse": 21,
+            "endChapter": 48,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.48.23-26",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 48,
+            "startVerse": 23,
+            "endChapter": 48,
+            "endVerse": 26
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.48.27-29",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 48,
+            "startVerse": 27,
+            "endChapter": 48,
+            "endVerse": 29
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.48.30-32",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 48,
+            "startVerse": 30,
+            "endChapter": 48,
+            "endVerse": 32
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EZK.48.33-35",
+          "reference": {
+            "book": "EZK",
+            "startChapter": 48,
+            "startVerse": 33,
+            "endChapter": 48,
+            "endVerse": 35
+          },
+          "thumbnail": null
+        }
+      ]
+    }
+  ]
+}

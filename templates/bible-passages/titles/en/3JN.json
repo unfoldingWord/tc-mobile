@@ -1,0 +1,10 @@
+{
+  "packageId": "bible-passages:3JN",
+  "version": "0.1.0",
+  "language": "en",
+  "chapters": {},
+  "segments": {
+    "3JN.1.9-10": "Diotrephes refuses to accept John and rejects the brothers",
+    "3JN.1.11-12": "John urges Gaius to do good; everyone praises Demetrius"
+  }
+}

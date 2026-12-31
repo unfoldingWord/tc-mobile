@@ -1,14 +1,1060 @@
 {
   "packages": [
     {
+      "id": "bible-passages:GEN",
+      "source": "https://github.com/unfoldingWord/bible-passages",
+      "revision": "v0.1.0",
+      "asset": "GEN.json",
+      "file": "bible-passages/GEN.json",
+      "sha256": "4b2c7ae522f7cfc17d42bfd7c65fe17ea490684149ec6f31e000db171574dce4",
+      "provisional": false,
+      "titles": [
+        {
+          "asset": "titles.en.GEN.json",
+          "file": "bible-passages/titles/en/GEN.json",
+          "sha256": "394d39232487743c3e32637d8dfe30bfab58fa69fc7574e953eea72d56d8718b"
+        }
+      ]
+    },
+    {
+      "id": "bible-passages:EXO",
+      "source": "https://github.com/unfoldingWord/bible-passages",
+      "revision": "v0.1.0",
+      "asset": "EXO.json",
+      "file": "bible-passages/EXO.json",
+      "sha256": "27900a3705d13884ff372d904ad8ae6d696927aed8b14c858d1c4981c3357881",
+      "provisional": false,
+      "titles": [
+        {
+          "asset": "titles.en.EXO.json",
+          "file": "bible-passages/titles/en/EXO.json",
+          "sha256": "0db4af524d80161925805a587fcaa752032251a184a7c203bea8c2a3cd26c780"
+        }
+      ]
+    },
+    {
+      "id": "bible-passages:LEV",
+      "source": "https://github.com/unfoldingWord/bible-passages",
+      "revision": "v0.1.0",
+      "asset": "LEV.json",
+      "file": "bible-passages/LEV.json",
+      "sha256": "ea7e7a5aabbc97eb85534d4f56378bc5dc5cf593c8649c5c874f3363b800ab07",
+      "provisional": false,
+      "titles": [
+        {
+          "asset": "titles.en.LEV.json",
+          "file": "bible-passages/titles/en/LEV.json",
+          "sha256": "4ec0904487b869a52cf12ecc8ee3efc803a77a816d5a4599fd9e58e4ef139121"
+        }
+      ]
+    },
+    {
+      "id": "bible-passages:NUM",
+      "source": "https://github.com/unfoldingWord/bible-passages",
+      "revision": "v0.1.0",
+      "asset": "NUM.json",
+      "file": "bible-passages/NUM.json",
+      "sha256": "daaa7a68fd5ace1a90eb6b1f0766e39b4b95d97e8bc7174b27ed1491b44610aa",
+      "provisional": false,
+      "titles": [
+        {
+          "asset": "titles.en.NUM.json",
+          "file": "bible-passages/titles/en/NUM.json",
+          "sha256": "f7d72980430c76afb7b9ab5b77bf9e30d5073b99a7b4dc38de845df2126c2038"
+        }
+      ]
+    },
+    {
+      "id": "bible-passages:DEU",
+      "source": "https://github.com/unfoldingWord/bible-passages",
+      "revision": "v0.1.0",
+      "asset": "DEU.json",
+      "file": "bible-passages/DEU.json",
+      "sha256": "84d23c173b7f16867091cb14abfa298ede80d9c78be5ec0c3790296419ff75d3",
+      "provisional": false,
+      "titles": [
+        {
+          "asset": "titles.en.DEU.json",
+          "file": "bible-passages/titles/en/DEU.json",
+          "sha256": "d789f1c6ef49edb5fbab35c129741f7472431e76e0208776787e55091d43f1c4"
+        }
+      ]
+    },
+    {
+      "id": "bible-passages:JOS",
+      "source": "https://github.com/unfoldingWord/bible-passages",
+      "revision": "v0.1.0",
+      "asset": "JOS.json",
+      "file": "bible-passages/JOS.json",
+      "sha256": "3fb061673a9c2bb62808b5d4f52d508c5b9db0a0d1a1762009dc4ea5f0f85423",
+      "provisional": false,
+      "titles": [
+        {
+          "asset": "titles.en.JOS.json",
+          "file": "bible-passages/titles/en/JOS.json",
+          "sha256": "760f0683bbc7b0b35965c94101a56d41744008a281305d059ec031104eedad4b"
+        }
+      ]
+    },
+    {
+      "id": "bible-passages:JDG",
+      "source": "https://github.com/unfoldingWord/bible-passages",
+      "revision": "v0.1.0",
+      "asset": "JDG.json",
+      "file": "bible-passages/JDG.json",
+      "sha256": "d02258ea5598363ef203205949a6be425b0670650542740b52efc99d8a60472b",
+      "provisional": false,
+      "titles": [
+        {
+          "asset": "titles.en.JDG.json",
+          "file": "bible-passages/titles/en/JDG.json",
+          "sha256": "c5443d0fe02f29d9fa4634f66849901170b11fb3842dc8004b647c4ed30dbb1f"
+        }
+      ]
+    },
+    {
+      "id": "bible-passages:RUT",
+      "source": "https://github.com/unfoldingWord/bible-passages",
+      "revision": "v0.1.0",
+      "asset": "RUT.json",
+      "file": "bible-passages/RUT.json",
+      "sha256": "b36d22722894c8ff9033b74c8aebaa8e7686eab6745684d7ae5e8758c09818be",
+      "provisional": false,
+      "titles": [
+        {
+          "asset": "titles.en.RUT.json",
+          "file": "bible-passages/titles/en/RUT.json",
+          "sha256": "eebcdd1010df3c11e0b4b5e0ef925a348b624163d8ffa1892ea12f02f63a67f1"
+        }
+      ]
+    },
+    {
+      "id": "bible-passages:1SA",
+      "source": "https://github.com/unfoldingWord/bible-passages",
+      "revision": "v0.1.0",
+      "asset": "1SA.json",
+      "file": "bible-passages/1SA.json",
+      "sha256": "0cac091a270f886155924f3d3f5d87b599747ef5b6b672dc65662abb81deaf8a",
+      "provisional": false,
+      "titles": [
+        {
+          "asset": "titles.en.1SA.json",
+          "file": "bible-passages/titles/en/1SA.json",
+          "sha256": "04f3bac3234cec5c58d3887ba997ff68f3ed4273910d6657ab5ed06a988971b1"
+        }
+      ]
+    },
+    {
+      "id": "bible-passages:2SA",
+      "source": "https://github.com/unfoldingWord/bible-passages",
+      "revision": "v0.1.0",
+      "asset": "2SA.json",
+      "file": "bible-passages/2SA.json",
+      "sha256": "df0bedb635c605ab3b30392030c652c214b661cb20db94961244a55e8bf63b1b",
+      "provisional": false,
+      "titles": [
+        {
+          "asset": "titles.en.2SA.json",
+          "file": "bible-passages/titles/en/2SA.json",
+          "sha256": "3da75ff65bcde65b105d3a4edb0be2788d2af166544181272570f0cd30f49912"
+        }
+      ]
+    },
+    {
+      "id": "bible-passages:1KI",
+      "source": "https://github.com/unfoldingWord/bible-passages",
+      "revision": "v0.1.0",
+      "asset": "1KI.json",
+      "file": "bible-passages/1KI.json",
+      "sha256": "2a71f0386f8a97d0820d0cc3073110c7ebcee7e272e7f7651a461f2fc13aac88",
+      "provisional": false,
+      "titles": [
+        {
+          "asset": "titles.en.1KI.json",
+          "file": "bible-passages/titles/en/1KI.json",
+          "sha256": "811277f1f98b3702271e85e366596ecfa4eeed0f3c2136584ae2031bb2b1cc3a"
+        }
+      ]
+    },
+    {
+      "id": "bible-passages:2KI",
+      "source": "https://github.com/unfoldingWord/bible-passages",
+      "revision": "v0.1.0",
+      "asset": "2KI.json",
+      "file": "bible-passages/2KI.json",
+      "sha256": "a10db696c0fca3bc1458d157f19fd87fcae66e7b7125d584e3eaf9a627c02f66",
+      "provisional": false,
+      "titles": [
+        {
+          "asset": "titles.en.2KI.json",
+          "file": "bible-passages/titles/en/2KI.json",
+          "sha256": "c0861185c2f4724eef07f7c683a46091c0fb5d5103353cfba56e6882b6265504"
+        }
+      ]
+    },
+    {
+      "id": "bible-passages:1CH",
+      "source": "https://github.com/unfoldingWord/bible-passages",
+      "revision": "v0.1.0",
+      "asset": "1CH.json",
+      "file": "bible-passages/1CH.json",
+      "sha256": "dd99645e80c25ce05623777ed1c07faeefd34a8941d6c846c12ea007d324cb94",
+      "provisional": false,
+      "titles": [
+        {
+          "asset": "titles.en.1CH.json",
+          "file": "bible-passages/titles/en/1CH.json",
+          "sha256": "cdf48ffb339970e10155e13e5b0d0a95d272b2a317b3fbd9026a04ae9a8c5cd0"
+        }
+      ]
+    },
+    {
+      "id": "bible-passages:2CH",
+      "source": "https://github.com/unfoldingWord/bible-passages",
+      "revision": "v0.1.0",
+      "asset": "2CH.json",
+      "file": "bible-passages/2CH.json",
+      "sha256": "191c844b4bf7bfce4b760eb14b0d8b00cef8fd17621df7d1540dc916f28512fe",
+      "provisional": false,
+      "titles": [
+        {
+          "asset": "titles.en.2CH.json",
+          "file": "bible-passages/titles/en/2CH.json",
+          "sha256": "aa7fda309d2c4b27612031c0f6a89450f40db328b9eaec560e26bdffa840f000"
+        }
+      ]
+    },
+    {
+      "id": "bible-passages:EZR",
+      "source": "https://github.com/unfoldingWord/bible-passages",
+      "revision": "v0.1.0",
+      "asset": "EZR.json",
+      "file": "bible-passages/EZR.json",
+      "sha256": "0695f40286fad2233fe01144dc06af822fecd9ce10b06231516c0b30714f37ea",
+      "provisional": false,
+      "titles": [
+        {
+          "asset": "titles.en.EZR.json",
+          "file": "bible-passages/titles/en/EZR.json",
+          "sha256": "2b87ca86067057a7ba5c365669e9113a7eaf404bf1c7b794551c9cb911270c71"
+        }
+      ]
+    },
+    {
+      "id": "bible-passages:NEH",
+      "source": "https://github.com/unfoldingWord/bible-passages",
+      "revision": "v0.1.0",
+      "asset": "NEH.json",
+      "file": "bible-passages/NEH.json",
+      "sha256": "0dc0a8ca8aa28e281cbe22c048818172d16e39c7306dffa4181c359b2ce87bec",
+      "provisional": false,
+      "titles": [
+        {
+          "asset": "titles.en.NEH.json",
+          "file": "bible-passages/titles/en/NEH.json",
+          "sha256": "4235c296b5f8c1d58e6739b633a95a5a677faa82c02d84c7d21bc6878943f5fc"
+        }
+      ]
+    },
+    {
+      "id": "bible-passages:EST",
+      "source": "https://github.com/unfoldingWord/bible-passages",
+      "revision": "v0.1.0",
+      "asset": "EST.json",
+      "file": "bible-passages/EST.json",
+      "sha256": "2c885e0671e9a9b211f3e004b289b7ef6a3aeee2f76314eb94833e4202be9168",
+      "provisional": false,
+      "titles": [
+        {
+          "asset": "titles.en.EST.json",
+          "file": "bible-passages/titles/en/EST.json",
+          "sha256": "3537252b1ff2cf6d3d373dd16d80aa7c944f1c9ad4d3c8357516475315656d7a"
+        }
+      ]
+    },
+    {
+      "id": "bible-passages:JOB",
+      "source": "https://github.com/unfoldingWord/bible-passages",
+      "revision": "v0.1.0",
+      "asset": "JOB.json",
+      "file": "bible-passages/JOB.json",
+      "sha256": "14a001980ba9222285d7f0a71737396955817574e48d5b77d64d6262d6c6002e",
+      "provisional": false,
+      "titles": [
+        {
+          "asset": "titles.en.JOB.json",
+          "file": "bible-passages/titles/en/JOB.json",
+          "sha256": "174cd119b6fc5dfb21c7f157f5631116d7bb967fe1ce45c3f308c0efd4bf1909"
+        }
+      ]
+    },
+    {
+      "id": "bible-passages:PSA",
+      "source": "https://github.com/unfoldingWord/bible-passages",
+      "revision": "v0.1.0",
+      "asset": "PSA.json",
+      "file": "bible-passages/PSA.json",
+      "sha256": "ed0c1a362a53f343af6b34ed3110b990e4657ea6862a17dfb375c0d2fbe4a7cf",
+      "provisional": false,
+      "titles": [
+        {
+          "asset": "titles.en.PSA.json",
+          "file": "bible-passages/titles/en/PSA.json",
+          "sha256": "763e523e9d9ca0700cbd8e9c6b9ffc4b17c5e1888f0d5af65f2858fd3b9322c1"
+        }
+      ]
+    },
+    {
+      "id": "bible-passages:PRO",
+      "source": "https://github.com/unfoldingWord/bible-passages",
+      "revision": "v0.1.0",
+      "asset": "PRO.json",
+      "file": "bible-passages/PRO.json",
+      "sha256": "8d9f1d55cd55dc0012305ca0830832920b8a0b2a5555ae9aaf5715162a4d9b5d",
+      "provisional": false,
+      "titles": [
+        {
+          "asset": "titles.en.PRO.json",
+          "file": "bible-passages/titles/en/PRO.json",
+          "sha256": "4c0e609ade30acb670d6f7418bbbc722fc4b1469ec82ae0b8c7c44f1a4d2e72f"
+        }
+      ]
+    },
+    {
+      "id": "bible-passages:ECC",
+      "source": "https://github.com/unfoldingWord/bible-passages",
+      "revision": "v0.1.0",
+      "asset": "ECC.json",
+      "file": "bible-passages/ECC.json",
+      "sha256": "7e6974ff00731a06d2122b94a4b93263d743316556485203bfb488a8be7aa172",
+      "provisional": false,
+      "titles": [
+        {
+          "asset": "titles.en.ECC.json",
+          "file": "bible-passages/titles/en/ECC.json",
+          "sha256": "c9953912fbb99686fb686be60ec012993e439809d3da66e29089f0999058bad6"
+        }
+      ]
+    },
+    {
+      "id": "bible-passages:SNG",
+      "source": "https://github.com/unfoldingWord/bible-passages",
+      "revision": "v0.1.0",
+      "asset": "SNG.json",
+      "file": "bible-passages/SNG.json",
+      "sha256": "15e8aaa85e3a4fa700c6c3c5e1fc1844c6b2dc55d331aa25b1a517fc1bf69541",
+      "provisional": false,
+      "titles": [
+        {
+          "asset": "titles.en.SNG.json",
+          "file": "bible-passages/titles/en/SNG.json",
+          "sha256": "27ff39ec4dc304eb6ad39082f5e01e6627af8d38e7557d510444b0d911328a6e"
+        }
+      ]
+    },
+    {
+      "id": "bible-passages:ISA",
+      "source": "https://github.com/unfoldingWord/bible-passages",
+      "revision": "v0.1.0",
+      "asset": "ISA.json",
+      "file": "bible-passages/ISA.json",
+      "sha256": "530890359f80db16bb402af39ceb458873229aec55710039296ad369953b7884",
+      "provisional": false,
+      "titles": [
+        {
+          "asset": "titles.en.ISA.json",
+          "file": "bible-passages/titles/en/ISA.json",
+          "sha256": "811738cbcecaa62463c62639e400929ea469c6974e3c97e3448b7afb0a181765"
+        }
+      ]
+    },
+    {
+      "id": "bible-passages:JER",
+      "source": "https://github.com/unfoldingWord/bible-passages",
+      "revision": "v0.1.0",
+      "asset": "JER.json",
+      "file": "bible-passages/JER.json",
+      "sha256": "fab25276b10cb7a74edc2d972fae11a6b01c8b084721f2677bb7ef70f6091ad8",
+      "provisional": false,
+      "titles": [
+        {
+          "asset": "titles.en.JER.json",
+          "file": "bible-passages/titles/en/JER.json",
+          "sha256": "20a11cf3468d4eb8d6636b76030060fde764bce7f7685f35e2656a67788d6ee9"
+        }
+      ]
+    },
+    {
+      "id": "bible-passages:LAM",
+      "source": "https://github.com/unfoldingWord/bible-passages",
+      "revision": "v0.1.0",
+      "asset": "LAM.json",
+      "file": "bible-passages/LAM.json",
+      "sha256": "9a58a3a488a28ae4d54089b1b586ec6fd0cd434edc12d28b4b9a9074bdbf7982",
+      "provisional": false,
+      "titles": [
+        {
+          "asset": "titles.en.LAM.json",
+          "file": "bible-passages/titles/en/LAM.json",
+          "sha256": "aa94a0232a3e3120383ccba4e989c46d82af9253213053f7be29143f0147a15a"
+        }
+      ]
+    },
+    {
+      "id": "bible-passages:EZK",
+      "source": "https://github.com/unfoldingWord/bible-passages",
+      "revision": "v0.1.0",
+      "asset": "EZK.json",
+      "file": "bible-passages/EZK.json",
+      "sha256": "7c2af0077b75d5a8d2a0975010c1fbe63cbd966b54ac1b206fc16e60825f85ca",
+      "provisional": false,
+      "titles": [
+        {
+          "asset": "titles.en.EZK.json",
+          "file": "bible-passages/titles/en/EZK.json",
+          "sha256": "594033d984c484e7ab3ba55f738c883649a04560b63ce2a512151e4f629e4b66"
+        }
+      ]
+    },
+    {
+      "id": "bible-passages:DAN",
+      "source": "https://github.com/unfoldingWord/bible-passages",
+      "revision": "v0.1.0",
+      "asset": "DAN.json",
+      "file": "bible-passages/DAN.json",
+      "sha256": "3d5347292b73b9a5e868744ee9fa2c4fd840a6f3df2c0f828d46fce15b0fe1f8",
+      "provisional": false,
+      "titles": [
+        {
+          "asset": "titles.en.DAN.json",
+          "file": "bible-passages/titles/en/DAN.json",
+          "sha256": "071cd8adc899c27f147ff592b7d9a1722c3ca1de1eae465434f562a5dada8523"
+        }
+      ]
+    },
+    {
+      "id": "bible-passages:HOS",
+      "source": "https://github.com/unfoldingWord/bible-passages",
+      "revision": "v0.1.0",
+      "asset": "HOS.json",
+      "file": "bible-passages/HOS.json",
+      "sha256": "b37b8a070d7cf0cd01f75743a9a6673bfb5e3231afacff26d8354547ab4a0fe8",
+      "provisional": false,
+      "titles": [
+        {
+          "asset": "titles.en.HOS.json",
+          "file": "bible-passages/titles/en/HOS.json",
+          "sha256": "34ea5efd2f5d441ecafdf4aa6dc38085f278e0a594426c7c00bca6b1316b93a3"
+        }
+      ]
+    },
+    {
+      "id": "bible-passages:JOL",
+      "source": "https://github.com/unfoldingWord/bible-passages",
+      "revision": "v0.1.0",
+      "asset": "JOL.json",
+      "file": "bible-passages/JOL.json",
+      "sha256": "66e4e5b2d33e6d6c3154799ae3bc379172ca6932de4c3339057a1a0dbf6f95ad",
+      "provisional": false,
+      "titles": [
+        {
+          "asset": "titles.en.JOL.json",
+          "file": "bible-passages/titles/en/JOL.json",
+          "sha256": "c492e1c29c43a3b061971faf007bc1ad28bd19bc0500dc5ee9fc8650fc8b41cc"
+        }
+      ]
+    },
+    {
+      "id": "bible-passages:AMO",
+      "source": "https://github.com/unfoldingWord/bible-passages",
+      "revision": "v0.1.0",
+      "asset": "AMO.json",
+      "file": "bible-passages/AMO.json",
+      "sha256": "60e86af2c7b49a8fb08e1e2cb329e5b108b63e9815e346dc9d79c4b57a118002",
+      "provisional": false,
+      "titles": [
+        {
+          "asset": "titles.en.AMO.json",
+          "file": "bible-passages/titles/en/AMO.json",
+          "sha256": "88b8ef2e98ecd3ed5bd3980eeacbe06147af506355d91dda8faa5196f7e65230"
+        }
+      ]
+    },
+    {
+      "id": "bible-passages:OBA",
+      "source": "https://github.com/unfoldingWord/bible-passages",
+      "revision": "v0.1.0",
+      "asset": "OBA.json",
+      "file": "bible-passages/OBA.json",
+      "sha256": "60df6add09f1cc1cf2bd97c9484282189382bd7e74c9742ca295a0d1e95189b6",
+      "provisional": false,
+      "titles": [
+        {
+          "asset": "titles.en.OBA.json",
+          "file": "bible-passages/titles/en/OBA.json",
+          "sha256": "7479ff88e17e33029e0a8a9a139248f276a49d5d54d68eaf79145edfa2a3bf41"
+        }
+      ]
+    },
+    {
+      "id": "bible-passages:JON",
+      "source": "https://github.com/unfoldingWord/bible-passages",
+      "revision": "v0.1.0",
+      "asset": "JON.json",
+      "file": "bible-passages/JON.json",
+      "sha256": "9af8ca7506e249ffdd264dc1a8a8fd9462281b9a9e1dd75a335eae0673f8e9a6",
+      "provisional": false,
+      "titles": [
+        {
+          "asset": "titles.en.JON.json",
+          "file": "bible-passages/titles/en/JON.json",
+          "sha256": "4c2484d4e4e079cccc36c9352c2e8c15a5c1a4d3340051548a638ae09bef03ac"
+        }
+      ]
+    },
+    {
+      "id": "bible-passages:MIC",
+      "source": "https://github.com/unfoldingWord/bible-passages",
+      "revision": "v0.1.0",
+      "asset": "MIC.json",
+      "file": "bible-passages/MIC.json",
+      "sha256": "89e8c0d3344d4bdf0a24f10b54ecac0910cc80bb92c754ca2073bb7ae6ac96e9",
+      "provisional": false,
+      "titles": [
+        {
+          "asset": "titles.en.MIC.json",
+          "file": "bible-passages/titles/en/MIC.json",
+          "sha256": "6bc69c6947b314aa1db1b21af1b212e3567e0cc5803b2158fa89c6eebfde58a0"
+        }
+      ]
+    },
+    {
+      "id": "bible-passages:NAM",
+      "source": "https://github.com/unfoldingWord/bible-passages",
+      "revision": "v0.1.0",
+      "asset": "NAM.json",
+      "file": "bible-passages/NAM.json",
+      "sha256": "5c4455c39109523bdcb54c05e19a9bc64194c31251efdef462e263b166137ef3",
+      "provisional": false,
+      "titles": [
+        {
+          "asset": "titles.en.NAM.json",
+          "file": "bible-passages/titles/en/NAM.json",
+          "sha256": "08e3f2648cadca1437b34e77e27f592ce78eaecb9bf9d1f05a36714c606c0840"
+        }
+      ]
+    },
+    {
+      "id": "bible-passages:HAB",
+      "source": "https://github.com/unfoldingWord/bible-passages",
+      "revision": "v0.1.0",
+      "asset": "HAB.json",
+      "file": "bible-passages/HAB.json",
+      "sha256": "169810109ddc40e2a72c19ab82b3823f010593022f97d6083d0c5d061932309f",
+      "provisional": false,
+      "titles": [
+        {
+          "asset": "titles.en.HAB.json",
+          "file": "bible-passages/titles/en/HAB.json",
+          "sha256": "99d8e7007274e2f0f3b3d82eb9389d578d17e78dff8a13652bfcd2be2be33ddf"
+        }
+      ]
+    },
+    {
+      "id": "bible-passages:ZEP",
+      "source": "https://github.com/unfoldingWord/bible-passages",
+      "revision": "v0.1.0",
+      "asset": "ZEP.json",
+      "file": "bible-passages/ZEP.json",
+      "sha256": "1a9dab4a9973b483b36ec627b5f2a80ba71cad1cd23c434790006b1b8445542d",
+      "provisional": false,
+      "titles": [
+        {
+          "asset": "titles.en.ZEP.json",
+          "file": "bible-passages/titles/en/ZEP.json",
+          "sha256": "53bcc84ee7f46c21318e2416ffc0558db08c4b23c029377e83f2d370d5d66a4c"
+        }
+      ]
+    },
+    {
+      "id": "bible-passages:HAG",
+      "source": "https://github.com/unfoldingWord/bible-passages",
+      "revision": "v0.1.0",
+      "asset": "HAG.json",
+      "file": "bible-passages/HAG.json",
+      "sha256": "0445a8af4ca19bbad9dad2a37c72bcf66f595d314d04cebe9a2bffdc04355694",
+      "provisional": false,
+      "titles": [
+        {
+          "asset": "titles.en.HAG.json",
+          "file": "bible-passages/titles/en/HAG.json",
+          "sha256": "cb47ba64491d6d75ae501c5457afb3087a2c08cdfe35745de5547906c956dd1a"
+        }
+      ]
+    },
+    {
+      "id": "bible-passages:ZEC",
+      "source": "https://github.com/unfoldingWord/bible-passages",
+      "revision": "v0.1.0",
+      "asset": "ZEC.json",
+      "file": "bible-passages/ZEC.json",
+      "sha256": "8f8923282cf2cd2f0ec87f9ee4dc9fa1850c37774e9763bb088cb004d090bfa7",
+      "provisional": false,
+      "titles": [
+        {
+          "asset": "titles.en.ZEC.json",
+          "file": "bible-passages/titles/en/ZEC.json",
+          "sha256": "3f9b0d80e96cd8fba68c476337ba7b35fffeaee819d8befe28207c8f1ac6b228"
+        }
+      ]
+    },
+    {
+      "id": "bible-passages:MAL",
+      "source": "https://github.com/unfoldingWord/bible-passages",
+      "revision": "v0.1.0",
+      "asset": "MAL.json",
+      "file": "bible-passages/MAL.json",
+      "sha256": "a65a969d235bbbe9c1ace18c9b3ff2f97702586271c11a410b28fe5a1423bc88",
+      "provisional": false,
+      "titles": [
+        {
+          "asset": "titles.en.MAL.json",
+          "file": "bible-passages/titles/en/MAL.json",
+          "sha256": "f4936d9c0c503e5cc95e421fa88256669292d380418448bed5a165799625999a"
+        }
+      ]
+    },
+    {
+      "id": "bible-passages:MAT",
+      "source": "https://github.com/unfoldingWord/bible-passages",
+      "revision": "v0.1.0",
+      "asset": "MAT.json",
+      "file": "bible-passages/MAT.json",
+      "sha256": "291baa7b783a0ff3dc3398c0ad0a56b694be639ee9279e190a78a9e2242d10d7",
+      "provisional": false,
+      "titles": [
+        {
+          "asset": "titles.en.MAT.json",
+          "file": "bible-passages/titles/en/MAT.json",
+          "sha256": "12a63e1b7ff66dcb628d9675ea6fda195a26d75cf4a5390003212d1a95533fc3"
+        }
+      ]
+    },
+    {
+      "id": "bible-passages:MRK",
+      "source": "https://github.com/unfoldingWord/bible-passages",
+      "revision": "v0.1.0",
+      "asset": "MRK.json",
+      "file": "bible-passages/MRK.json",
+      "sha256": "0111b949eae4ebc09a874923c1f39d9b3e45b80e8dd9ddb31bedae38a3aa3992",
+      "provisional": false,
+      "titles": [
+        {
+          "asset": "titles.en.MRK.json",
+          "file": "bible-passages/titles/en/MRK.json",
+          "sha256": "1efef419330fa3d7a9f9871c0f1c506c0b2eb9deccef6ab8e76749a8b9a57ba5"
+        }
+      ]
+    },
+    {
+      "id": "bible-passages:LUK",
+      "source": "https://github.com/unfoldingWord/bible-passages",
+      "revision": "v0.1.0",
+      "asset": "LUK.json",
+      "file": "bible-passages/LUK.json",
+      "sha256": "08324fe646853cdfac79461a78e86182bc5907bc6456ba90e3c1f6850e255e21",
+      "provisional": false,
+      "titles": [
+        {
+          "asset": "titles.en.LUK.json",
+          "file": "bible-passages/titles/en/LUK.json",
+          "sha256": "332b9247f21b752e46f64a94368fea19c24c9f62f625ac83d457e59be0099ca7"
+        }
+      ]
+    },
+    {
+      "id": "bible-passages:JHN",
+      "source": "https://github.com/unfoldingWord/bible-passages",
+      "revision": "v0.1.0",
+      "asset": "JHN.json",
+      "file": "bible-passages/JHN.json",
+      "sha256": "c24b3e5f2ea30c0b4eab57c16024d601619c04ccabe7ff43ba557a6372d11b6d",
+      "provisional": false,
+      "titles": [
+        {
+          "asset": "titles.en.JHN.json",
+          "file": "bible-passages/titles/en/JHN.json",
+          "sha256": "3a147df3248c91c59ddc0cfabae5ea57512fdf7d90ab18192929ec2af920bc4f"
+        }
+      ]
+    },
+    {
+      "id": "bible-passages:ACT",
+      "source": "https://github.com/unfoldingWord/bible-passages",
+      "revision": "v0.1.0",
+      "asset": "ACT.json",
+      "file": "bible-passages/ACT.json",
+      "sha256": "eb80f38a2ffe666c4cad2640a2f5ef465fd95591da8400e7be8c88e025b2d9e9",
+      "provisional": false,
+      "titles": [
+        {
+          "asset": "titles.en.ACT.json",
+          "file": "bible-passages/titles/en/ACT.json",
+          "sha256": "5986f26cdb3a339fa2baad286760f26232445e5a7a08e425c40105ca9abd442a"
+        }
+      ]
+    },
+    {
+      "id": "bible-passages:ROM",
+      "source": "https://github.com/unfoldingWord/bible-passages",
+      "revision": "v0.1.0",
+      "asset": "ROM.json",
+      "file": "bible-passages/ROM.json",
+      "sha256": "1ba623bdda57d6c6398b33691c73d4b6b60f8554f7957b25803514634a138e2a",
+      "provisional": false,
+      "titles": [
+        {
+          "asset": "titles.en.ROM.json",
+          "file": "bible-passages/titles/en/ROM.json",
+          "sha256": "ad0cd9bcf165c564fbd69207f3bf4186f2281306a6f3b34d5f37fdbf69a71b51"
+        }
+      ]
+    },
+    {
+      "id": "bible-passages:1CO",
+      "source": "https://github.com/unfoldingWord/bible-passages",
+      "revision": "v0.1.0",
+      "asset": "1CO.json",
+      "file": "bible-passages/1CO.json",
+      "sha256": "5bd86aa45dd4d50aca73e3d33d919f8aa15754022abcd715f964701c626d1850",
+      "provisional": false,
+      "titles": [
+        {
+          "asset": "titles.en.1CO.json",
+          "file": "bible-passages/titles/en/1CO.json",
+          "sha256": "95c73ef8b87b33ec0963694a70d6c9f4c00369c6ee697006eaa61c8e5ef7f66e"
+        }
+      ]
+    },
+    {
+      "id": "bible-passages:2CO",
+      "source": "https://github.com/unfoldingWord/bible-passages",
+      "revision": "v0.1.0",
+      "asset": "2CO.json",
+      "file": "bible-passages/2CO.json",
+      "sha256": "3081cfb6d5c9e700e2b173bff228128657ff844aec9ada3b71f5dfe45aa15061",
+      "provisional": false,
+      "titles": [
+        {
+          "asset": "titles.en.2CO.json",
+          "file": "bible-passages/titles/en/2CO.json",
+          "sha256": "11020a7e8a6e1dfc285fa5188f642e4fefffe80b2967ac5327efa4e78514721d"
+        }
+      ]
+    },
+    {
+      "id": "bible-passages:GAL",
+      "source": "https://github.com/unfoldingWord/bible-passages",
+      "revision": "v0.1.0",
+      "asset": "GAL.json",
+      "file": "bible-passages/GAL.json",
+      "sha256": "9961101dab816df6227b6f95be5f07a36fdbd01b0af7757294df60956772cad0",
+      "provisional": false,
+      "titles": [
+        {
+          "asset": "titles.en.GAL.json",
+          "file": "bible-passages/titles/en/GAL.json",
+          "sha256": "632d7608d46fda0ad230e41c920be31b131cd650188edf53c7208eeb10ba4030"
+        }
+      ]
+    },
+    {
+      "id": "bible-passages:EPH",
+      "source": "https://github.com/unfoldingWord/bible-passages",
+      "revision": "v0.1.0",
+      "asset": "EPH.json",
+      "file": "bible-passages/EPH.json",
+      "sha256": "81d0fc75667e39e68b32b366c619440257f0a28a2980fb3136d040f325d6a4b7",
+      "provisional": false,
+      "titles": [
+        {
+          "asset": "titles.en.EPH.json",
+          "file": "bible-passages/titles/en/EPH.json",
+          "sha256": "f961425582587755199f13d31b27bb66032f6f52dbecf5ee07f467639a467612"
+        }
+      ]
+    },
+    {
+      "id": "bible-passages:PHP",
+      "source": "https://github.com/unfoldingWord/bible-passages",
+      "revision": "v0.1.0",
+      "asset": "PHP.json",
+      "file": "bible-passages/PHP.json",
+      "sha256": "86da5da843fa96bf7da81c8cb0f4b905334c1a2d6cf06ffb36a19a51e716eb33",
+      "provisional": false,
+      "titles": [
+        {
+          "asset": "titles.en.PHP.json",
+          "file": "bible-passages/titles/en/PHP.json",
+          "sha256": "ee760d6c6bfa48cee8000a45f6abc22a49f8883351f09b2e2b96bf9a41b07fc4"
+        }
+      ]
+    },
+    {
+      "id": "bible-passages:COL",
+      "source": "https://github.com/unfoldingWord/bible-passages",
+      "revision": "v0.1.0",
+      "asset": "COL.json",
+      "file": "bible-passages/COL.json",
+      "sha256": "fed6d5ccb38eb2f6c3dcceb8298b5159d831737f400f6d0b64ad00f258abf8b4",
+      "provisional": false,
+      "titles": [
+        {
+          "asset": "titles.en.COL.json",
+          "file": "bible-passages/titles/en/COL.json",
+          "sha256": "6f12d2bc70bff166154314c0b4791f0125db84a5a34059ad14fef9247a400456"
+        }
+      ]
+    },
+    {
+      "id": "bible-passages:1TH",
+      "source": "https://github.com/unfoldingWord/bible-passages",
+      "revision": "v0.1.0",
+      "asset": "1TH.json",
+      "file": "bible-passages/1TH.json",
+      "sha256": "3e7a725e2d3c0e648839ac849990d358a07bf4761154c40d35f431aa73e97184",
+      "provisional": false,
+      "titles": [
+        {
+          "asset": "titles.en.1TH.json",
+          "file": "bible-passages/titles/en/1TH.json",
+          "sha256": "a1c93f49363e743573a689f7c495f537767213f6018094c68e3821b7f8b583df"
+        }
+      ]
+    },
+    {
+      "id": "bible-passages:2TH",
+      "source": "https://github.com/unfoldingWord/bible-passages",
+      "revision": "v0.1.0",
+      "asset": "2TH.json",
+      "file": "bible-passages/2TH.json",
+      "sha256": "1fcd85464c888ec43ecd3394c6f14abe8c9b9a1053efaa811d19dbd53ee4e674",
+      "provisional": false,
+      "titles": [
+        {
+          "asset": "titles.en.2TH.json",
+          "file": "bible-passages/titles/en/2TH.json",
+          "sha256": "61bdfe8bf190bcab131b12d0b600a2a8ba90582897fb22f1b91cc46d628c7fce"
+        }
+      ]
+    },
+    {
+      "id": "bible-passages:1TI",
+      "source": "https://github.com/unfoldingWord/bible-passages",
+      "revision": "v0.1.0",
+      "asset": "1TI.json",
+      "file": "bible-passages/1TI.json",
+      "sha256": "dec1ffaeacd3c41416711909b06237ae5a67360ce844b2e737570be148af4e34",
+      "provisional": false,
+      "titles": [
+        {
+          "asset": "titles.en.1TI.json",
+          "file": "bible-passages/titles/en/1TI.json",
+          "sha256": "0950cc623786017b59603fa9eaebc9b281261a79ca431eca6fa696f4dc0058f4"
+        }
+      ]
+    },
+    {
+      "id": "bible-passages:2TI",
+      "source": "https://github.com/unfoldingWord/bible-passages",
+      "revision": "v0.1.0",
+      "asset": "2TI.json",
+      "file": "bible-passages/2TI.json",
+      "sha256": "220a962a18201074fe24481e50119f06ce116c6211a35510b2f3b54e03b62444",
+      "provisional": false,
+      "titles": [
+        {
+          "asset": "titles.en.2TI.json",
+          "file": "bible-passages/titles/en/2TI.json",
+          "sha256": "21a7a57dcd9da55df79534cffc89b06f18cd9b2dadf56dd9ee160a0083ef82ff"
+        }
+      ]
+    },
+    {
       "id": "bible-passages:TIT",
       "source": "https://github.com/unfoldingWord/bible-passages",
-      "revision": "ce92d4a1ffd6377cb5636c28c6b92328da5ed2b4",
-      "path": "dist/tc-mobile/TIT.json",
+      "revision": "v0.1.0",
+      "asset": "TIT.json",
       "file": "bible-passages/TIT.json",
-      "sha256": "4509c28951531b41e16b7c9ae08e523b050ab26e2570cc0e952eabc3d78feeb6",
-      "provisional": true,
-      "titles": []
+      "sha256": "d6db23d0626fb68fd1141273f03e196d0b268f9088da3566f63bf7dffc9aac9b",
+      "provisional": false,
+      "titles": [
+        {
+          "asset": "titles.en.TIT.json",
+          "file": "bible-passages/titles/en/TIT.json",
+          "sha256": "78d75f39b81aae22ef83d7c61f5d9d8f706b49ba59e6b2a773f6d927a16c022c"
+        }
+      ]
+    },
+    {
+      "id": "bible-passages:PHM",
+      "source": "https://github.com/unfoldingWord/bible-passages",
+      "revision": "v0.1.0",
+      "asset": "PHM.json",
+      "file": "bible-passages/PHM.json",
+      "sha256": "27e010d3b9293fbf5ffa7bb24ed712b0763d230bd15d20e79939e380be8c6922",
+      "provisional": false,
+      "titles": [
+        {
+          "asset": "titles.en.PHM.json",
+          "file": "bible-passages/titles/en/PHM.json",
+          "sha256": "830946d41250fc012c911216d3eff234d8353b15f4e4dae4475b3cb8ae0a9448"
+        }
+      ]
+    },
+    {
+      "id": "bible-passages:HEB",
+      "source": "https://github.com/unfoldingWord/bible-passages",
+      "revision": "v0.1.0",
+      "asset": "HEB.json",
+      "file": "bible-passages/HEB.json",
+      "sha256": "bf89ba87587becf53514d420a614fae2c789eacadf37dc5028793d7a3326a0fe",
+      "provisional": false,
+      "titles": [
+        {
+          "asset": "titles.en.HEB.json",
+          "file": "bible-passages/titles/en/HEB.json",
+          "sha256": "83c5c583384f56a4705923257bd4937a5a2fe7d4875c732c7039a331b51e232a"
+        }
+      ]
+    },
+    {
+      "id": "bible-passages:JAS",
+      "source": "https://github.com/unfoldingWord/bible-passages",
+      "revision": "v0.1.0",
+      "asset": "JAS.json",
+      "file": "bible-passages/JAS.json",
+      "sha256": "3dbac3a6baec6f7377e7fc0de5e30a353587bf716385d236c97a1688560d7683",
+      "provisional": false,
+      "titles": [
+        {
+          "asset": "titles.en.JAS.json",
+          "file": "bible-passages/titles/en/JAS.json",
+          "sha256": "9ed9142ff491e4a26d946b7be1c4deeaa0ec25a0ebc074bbe010378c830944de"
+        }
+      ]
+    },
+    {
+      "id": "bible-passages:1PE",
+      "source": "https://github.com/unfoldingWord/bible-passages",
+      "revision": "v0.1.0",
+      "asset": "1PE.json",
+      "file": "bible-passages/1PE.json",
+      "sha256": "c3c358e718245ef359b7ebabd9137b1df28fb3ce24e5ba5eeb034dcb2abd7089",
+      "provisional": false,
+      "titles": [
+        {
+          "asset": "titles.en.1PE.json",
+          "file": "bible-passages/titles/en/1PE.json",
+          "sha256": "3863dd2e5ac0822e07bf01f0bbdb2974e417f05a5edd321958b476739c7433af"
+        }
+      ]
+    },
+    {
+      "id": "bible-passages:2PE",
+      "source": "https://github.com/unfoldingWord/bible-passages",
+      "revision": "v0.1.0",
+      "asset": "2PE.json",
+      "file": "bible-passages/2PE.json",
+      "sha256": "1970a2f77ee78992b789ebd3eca083713ec547aaec9b20256493b720fbc08851",
+      "provisional": false,
+      "titles": [
+        {
+          "asset": "titles.en.2PE.json",
+          "file": "bible-passages/titles/en/2PE.json",
+          "sha256": "b41fc98077ab12a64436147848b38e7b552f37867e21eb314c538467519621bc"
+        }
+      ]
+    },
+    {
+      "id": "bible-passages:1JN",
+      "source": "https://github.com/unfoldingWord/bible-passages",
+      "revision": "v0.1.0",
+      "asset": "1JN.json",
+      "file": "bible-passages/1JN.json",
+      "sha256": "777ccafcabacefaaab8ca8c20501858436b4933dfb0e0ea3b6fba9922297f70f",
+      "provisional": false,
+      "titles": [
+        {
+          "asset": "titles.en.1JN.json",
+          "file": "bible-passages/titles/en/1JN.json",
+          "sha256": "542065a780653bea9d7f5b6cfb6f3475d8aa778eafbcb9f75dd906e90dbcc0a0"
+        }
+      ]
+    },
+    {
+      "id": "bible-passages:2JN",
+      "source": "https://github.com/unfoldingWord/bible-passages",
+      "revision": "v0.1.0",
+      "asset": "2JN.json",
+      "file": "bible-passages/2JN.json",
+      "sha256": "5cb20bbd0413bc5ea0718a3fa87366b7f01cec80c0a0bc594921740322660656",
+      "provisional": false,
+      "titles": [
+        {
+          "asset": "titles.en.2JN.json",
+          "file": "bible-passages/titles/en/2JN.json",
+          "sha256": "fefe5e69c107622fad89a502efe7e16ea6486445ddc00300f38bb84bb5787648"
+        }
+      ]
+    },
+    {
+      "id": "bible-passages:3JN",
+      "source": "https://github.com/unfoldingWord/bible-passages",
+      "revision": "v0.1.0",
+      "asset": "3JN.json",
+      "file": "bible-passages/3JN.json",
+      "sha256": "12999d346065cc1f3e1e842400da6d5d3426909649d7cb13f072ed18801211be",
+      "provisional": false,
+      "titles": [
+        {
+          "asset": "titles.en.3JN.json",
+          "file": "bible-passages/titles/en/3JN.json",
+          "sha256": "4ecaa387288bcd695d7961a69cf126544467d94ee9e30e287ed1128e964e5dbd"
+        }
+      ]
+    },
+    {
+      "id": "bible-passages:JUD",
+      "source": "https://github.com/unfoldingWord/bible-passages",
+      "revision": "v0.1.0",
+      "asset": "JUD.json",
+      "file": "bible-passages/JUD.json",
+      "sha256": "ee21ea6a86e3bd585edfad23041f8d85154d47042c949e1c8ee443910dd89006",
+      "provisional": false,
+      "titles": [
+        {
+          "asset": "titles.en.JUD.json",
+          "file": "bible-passages/titles/en/JUD.json",
+          "sha256": "ff4fb6ec94387b17d3109e43c63d1c5a8ed24fc6a1e1840e89e5c7bf8ab66697"
+        }
+      ]
+    },
+    {
+      "id": "bible-passages:REV",
+      "source": "https://github.com/unfoldingWord/bible-passages",
+      "revision": "v0.1.0",
+      "asset": "REV.json",
+      "file": "bible-passages/REV.json",
+      "sha256": "e879973e063f8c35443b0bd7cd577e10e6288015bf7b50e18efa2f803091d0e1",
+      "provisional": false,
+      "titles": [
+        {
+          "asset": "titles.en.REV.json",
+          "file": "bible-passages/titles/en/REV.json",
+          "sha256": "e31e83ac657feed74ee457bd4401b7aa128f1e6c02f736c85e6005ee10931dc0"
+        }
+      ]
     }
   ]
 }

@@ -1,0 +1,5514 @@
+{
+  "format": "tc-mobile-template",
+  "formatVersion": 0,
+  "id": "bible-passages:DEU",
+  "version": "0.1.0",
+  "kind": "bible-book",
+  "bookCode": "DEU",
+  "title": { "en": "Deuteronomy" },
+  "titleLanguages": ["en"],
+  "dataLicence": "CC-BY-SA-4.0",
+  "recordingLicence": "CC-BY-SA-4.0",
+  "attribution": "Berean Standard Bible (BSB), section headings, public domain; unfoldingWord versification, CC BY-SA 4.0. Original work available at https://door43.org/; unfoldingWord chunk divisions, CC BY-SA 4.0. Original work available at https://door43.org/",
+  "source": {
+    "url": "https://github.com/unfoldingWord/bible-passages",
+    "revision": "v0.1.0"
+  },
+  "chapters": [
+    {
+      "key": "DEU.1",
+      "number": 1,
+      "segments": [
+        {
+          "key": "DEU.1.1-2",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 1,
+            "startVerse": 1,
+            "endChapter": 1,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.1.3-4",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 1,
+            "startVerse": 3,
+            "endChapter": 1,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.1.5-6",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 1,
+            "startVerse": 5,
+            "endChapter": 1,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.1.7-8",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 1,
+            "startVerse": 7,
+            "endChapter": 1,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.1.9-11",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 1,
+            "startVerse": 9,
+            "endChapter": 1,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.1.12-14",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 1,
+            "startVerse": 12,
+            "endChapter": 1,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.1.15-16",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 1,
+            "startVerse": 15,
+            "endChapter": 1,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.1.17-18",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 1,
+            "startVerse": 17,
+            "endChapter": 1,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.1.19-19",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 1,
+            "startVerse": 19,
+            "endChapter": 1,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.1.20-21",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 1,
+            "startVerse": 20,
+            "endChapter": 1,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.1.22-24",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 1,
+            "startVerse": 22,
+            "endChapter": 1,
+            "endVerse": 24
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.1.25-25",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 1,
+            "startVerse": 25,
+            "endChapter": 1,
+            "endVerse": 25
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.1.26-28",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 1,
+            "startVerse": 26,
+            "endChapter": 1,
+            "endVerse": 28
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.1.29-31",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 1,
+            "startVerse": 29,
+            "endChapter": 1,
+            "endVerse": 31
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.1.32-33",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 1,
+            "startVerse": 32,
+            "endChapter": 1,
+            "endVerse": 33
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.1.34-36",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 1,
+            "startVerse": 34,
+            "endChapter": 1,
+            "endVerse": 36
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.1.37-38",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 1,
+            "startVerse": 37,
+            "endChapter": 1,
+            "endVerse": 38
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.1.39-40",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 1,
+            "startVerse": 39,
+            "endChapter": 1,
+            "endVerse": 40
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.1.41-42",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 1,
+            "startVerse": 41,
+            "endChapter": 1,
+            "endVerse": 42
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.1.43-44",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 1,
+            "startVerse": 43,
+            "endChapter": 1,
+            "endVerse": 44
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.1.45-46",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 1,
+            "startVerse": 45,
+            "endChapter": 1,
+            "endVerse": 46
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "DEU.2",
+      "number": 2,
+      "segments": [
+        {
+          "key": "DEU.2.1-3",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 2,
+            "startVerse": 1,
+            "endChapter": 2,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.2.4-5",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 2,
+            "startVerse": 4,
+            "endChapter": 2,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.2.6-7",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 2,
+            "startVerse": 6,
+            "endChapter": 2,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.2.8-8",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 2,
+            "startVerse": 8,
+            "endChapter": 2,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.2.9-9",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 2,
+            "startVerse": 9,
+            "endChapter": 2,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.2.10-11",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 2,
+            "startVerse": 10,
+            "endChapter": 2,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.2.12-12",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 2,
+            "startVerse": 12,
+            "endChapter": 2,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.2.13-15",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 2,
+            "startVerse": 13,
+            "endChapter": 2,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.2.16-19",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 2,
+            "startVerse": 16,
+            "endChapter": 2,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.2.20-22",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 2,
+            "startVerse": 20,
+            "endChapter": 2,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.2.23-23",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 2,
+            "startVerse": 23,
+            "endChapter": 2,
+            "endVerse": 23
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.2.24-25",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 2,
+            "startVerse": 24,
+            "endChapter": 2,
+            "endVerse": 25
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.2.26-27",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 2,
+            "startVerse": 26,
+            "endChapter": 2,
+            "endVerse": 27
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.2.28-29",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 2,
+            "startVerse": 28,
+            "endChapter": 2,
+            "endVerse": 29
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.2.30-31",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 2,
+            "startVerse": 30,
+            "endChapter": 2,
+            "endVerse": 31
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.2.32-33",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 2,
+            "startVerse": 32,
+            "endChapter": 2,
+            "endVerse": 33
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.2.34-35",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 2,
+            "startVerse": 34,
+            "endChapter": 2,
+            "endVerse": 35
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.2.36-37",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 2,
+            "startVerse": 36,
+            "endChapter": 2,
+            "endVerse": 37
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "DEU.3",
+      "number": 3,
+      "segments": [
+        {
+          "key": "DEU.3.1-2",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 3,
+            "startVerse": 1,
+            "endChapter": 3,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.3.3-4",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 3,
+            "startVerse": 3,
+            "endChapter": 3,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.3.5-7",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 3,
+            "startVerse": 5,
+            "endChapter": 3,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.3.8-10",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 3,
+            "startVerse": 8,
+            "endChapter": 3,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.3.11-11",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 3,
+            "startVerse": 11,
+            "endChapter": 3,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.3.12-13",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 3,
+            "startVerse": 12,
+            "endChapter": 3,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.3.14-14",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 3,
+            "startVerse": 14,
+            "endChapter": 3,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.3.15-16",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 3,
+            "startVerse": 15,
+            "endChapter": 3,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.3.17-17",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 3,
+            "startVerse": 17,
+            "endChapter": 3,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.3.18-18",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 3,
+            "startVerse": 18,
+            "endChapter": 3,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.3.19-20",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 3,
+            "startVerse": 19,
+            "endChapter": 3,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.3.21-22",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 3,
+            "startVerse": 21,
+            "endChapter": 3,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.3.23-25",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 3,
+            "startVerse": 23,
+            "endChapter": 3,
+            "endVerse": 25
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.3.26-27",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 3,
+            "startVerse": 26,
+            "endChapter": 3,
+            "endVerse": 27
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.3.28-29",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 3,
+            "startVerse": 28,
+            "endChapter": 3,
+            "endVerse": 29
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "DEU.4",
+      "number": 4,
+      "segments": [
+        {
+          "key": "DEU.4.1-2",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 4,
+            "startVerse": 1,
+            "endChapter": 4,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.4.3-4",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 4,
+            "startVerse": 3,
+            "endChapter": 4,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.4.5-6",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 4,
+            "startVerse": 5,
+            "endChapter": 4,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.4.7-8",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 4,
+            "startVerse": 7,
+            "endChapter": 4,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.4.9-10",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 4,
+            "startVerse": 9,
+            "endChapter": 4,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.4.11-12",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 4,
+            "startVerse": 11,
+            "endChapter": 4,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.4.13-14",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 4,
+            "startVerse": 13,
+            "endChapter": 4,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.4.15-18",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 4,
+            "startVerse": 15,
+            "endChapter": 4,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.4.19-20",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 4,
+            "startVerse": 19,
+            "endChapter": 4,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.4.21-22",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 4,
+            "startVerse": 21,
+            "endChapter": 4,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.4.23-24",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 4,
+            "startVerse": 23,
+            "endChapter": 4,
+            "endVerse": 24
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.4.25-26",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 4,
+            "startVerse": 25,
+            "endChapter": 4,
+            "endVerse": 26
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.4.27-28",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 4,
+            "startVerse": 27,
+            "endChapter": 4,
+            "endVerse": 28
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.4.29-29",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 4,
+            "startVerse": 29,
+            "endChapter": 4,
+            "endVerse": 29
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.4.30-31",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 4,
+            "startVerse": 30,
+            "endChapter": 4,
+            "endVerse": 31
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.4.32-33",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 4,
+            "startVerse": 32,
+            "endChapter": 4,
+            "endVerse": 33
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.4.34-34",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 4,
+            "startVerse": 34,
+            "endChapter": 4,
+            "endVerse": 34
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.4.35-36",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 4,
+            "startVerse": 35,
+            "endChapter": 4,
+            "endVerse": 36
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.4.37-38",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 4,
+            "startVerse": 37,
+            "endChapter": 4,
+            "endVerse": 38
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.4.39-40",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 4,
+            "startVerse": 39,
+            "endChapter": 4,
+            "endVerse": 40
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.4.41-43",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 4,
+            "startVerse": 41,
+            "endChapter": 4,
+            "endVerse": 43
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.4.44-46",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 4,
+            "startVerse": 44,
+            "endChapter": 4,
+            "endVerse": 46
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.4.47-49",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 4,
+            "startVerse": 47,
+            "endChapter": 4,
+            "endVerse": 49
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "DEU.5",
+      "number": 5,
+      "segments": [
+        {
+          "key": "DEU.5.1-3",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 5,
+            "startVerse": 1,
+            "endChapter": 5,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.5.4-4",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 5,
+            "startVerse": 4,
+            "endChapter": 5,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.5.5-6",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 5,
+            "startVerse": 5,
+            "endChapter": 5,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.5.7-8",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 5,
+            "startVerse": 7,
+            "endChapter": 5,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.5.9-10",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 5,
+            "startVerse": 9,
+            "endChapter": 5,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.5.11-11",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 5,
+            "startVerse": 11,
+            "endChapter": 5,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.5.12-14",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 5,
+            "startVerse": 12,
+            "endChapter": 5,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.5.15-15",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 5,
+            "startVerse": 15,
+            "endChapter": 5,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.5.16-16",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 5,
+            "startVerse": 16,
+            "endChapter": 5,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.5.17-20",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 5,
+            "startVerse": 17,
+            "endChapter": 5,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.5.21-21",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 5,
+            "startVerse": 21,
+            "endChapter": 5,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.5.22-22",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 5,
+            "startVerse": 22,
+            "endChapter": 5,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.5.23-24",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 5,
+            "startVerse": 23,
+            "endChapter": 5,
+            "endVerse": 24
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.5.25-27",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 5,
+            "startVerse": 25,
+            "endChapter": 5,
+            "endVerse": 27
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.5.28-30",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 5,
+            "startVerse": 28,
+            "endChapter": 5,
+            "endVerse": 30
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.5.31-31",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 5,
+            "startVerse": 31,
+            "endChapter": 5,
+            "endVerse": 31
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.5.32-33",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 5,
+            "startVerse": 32,
+            "endChapter": 5,
+            "endVerse": 33
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "DEU.6",
+      "number": 6,
+      "segments": [
+        {
+          "key": "DEU.6.1-2",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 6,
+            "startVerse": 1,
+            "endChapter": 6,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.6.3-3",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 6,
+            "startVerse": 3,
+            "endChapter": 6,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.6.4-5",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 6,
+            "startVerse": 4,
+            "endChapter": 6,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.6.6-7",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 6,
+            "startVerse": 6,
+            "endChapter": 6,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.6.8-9",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 6,
+            "startVerse": 8,
+            "endChapter": 6,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.6.10-12",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 6,
+            "startVerse": 10,
+            "endChapter": 6,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.6.13-15",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 6,
+            "startVerse": 13,
+            "endChapter": 6,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.6.16-17",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 6,
+            "startVerse": 16,
+            "endChapter": 6,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.6.18-19",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 6,
+            "startVerse": 18,
+            "endChapter": 6,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.6.20-23",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 6,
+            "startVerse": 20,
+            "endChapter": 6,
+            "endVerse": 23
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.6.24-25",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 6,
+            "startVerse": 24,
+            "endChapter": 6,
+            "endVerse": 25
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "DEU.7",
+      "number": 7,
+      "segments": [
+        {
+          "key": "DEU.7.1-1",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 7,
+            "startVerse": 1,
+            "endChapter": 7,
+            "endVerse": 1
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.7.2-3",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 7,
+            "startVerse": 2,
+            "endChapter": 7,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.7.4-5",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 7,
+            "startVerse": 4,
+            "endChapter": 7,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.7.6-6",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 7,
+            "startVerse": 6,
+            "endChapter": 7,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.7.7-8",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 7,
+            "startVerse": 7,
+            "endChapter": 7,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.7.9-11",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 7,
+            "startVerse": 9,
+            "endChapter": 7,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.7.12-13",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 7,
+            "startVerse": 12,
+            "endChapter": 7,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.7.14-15",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 7,
+            "startVerse": 14,
+            "endChapter": 7,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.7.16-16",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 7,
+            "startVerse": 16,
+            "endChapter": 7,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.7.17-19",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 7,
+            "startVerse": 17,
+            "endChapter": 7,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.7.20-22",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 7,
+            "startVerse": 20,
+            "endChapter": 7,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.7.23-24",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 7,
+            "startVerse": 23,
+            "endChapter": 7,
+            "endVerse": 24
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.7.25-26",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 7,
+            "startVerse": 25,
+            "endChapter": 7,
+            "endVerse": 26
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "DEU.8",
+      "number": 8,
+      "segments": [
+        {
+          "key": "DEU.8.1-2",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 8,
+            "startVerse": 1,
+            "endChapter": 8,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.8.3-3",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 8,
+            "startVerse": 3,
+            "endChapter": 8,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.8.4-6",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 8,
+            "startVerse": 4,
+            "endChapter": 8,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.8.7-8",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 8,
+            "startVerse": 7,
+            "endChapter": 8,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.8.9-10",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 8,
+            "startVerse": 9,
+            "endChapter": 8,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.8.11-12",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 8,
+            "startVerse": 11,
+            "endChapter": 8,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.8.13-14",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 8,
+            "startVerse": 13,
+            "endChapter": 8,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.8.15-17",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 8,
+            "startVerse": 15,
+            "endChapter": 8,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.8.18-20",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 8,
+            "startVerse": 18,
+            "endChapter": 8,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "DEU.9",
+      "number": 9,
+      "segments": [
+        {
+          "key": "DEU.9.1-2",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 9,
+            "startVerse": 1,
+            "endChapter": 9,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.9.3-3",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 9,
+            "startVerse": 3,
+            "endChapter": 9,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.9.4-4",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 9,
+            "startVerse": 4,
+            "endChapter": 9,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.9.5-5",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 9,
+            "startVerse": 5,
+            "endChapter": 9,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.9.6-6",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 9,
+            "startVerse": 6,
+            "endChapter": 9,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.9.7-8",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 9,
+            "startVerse": 7,
+            "endChapter": 9,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.9.9-10",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 9,
+            "startVerse": 9,
+            "endChapter": 9,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.9.11-12",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 9,
+            "startVerse": 11,
+            "endChapter": 9,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.9.13-14",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 9,
+            "startVerse": 13,
+            "endChapter": 9,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.9.15-16",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 9,
+            "startVerse": 15,
+            "endChapter": 9,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.9.17-18",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 9,
+            "startVerse": 17,
+            "endChapter": 9,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.9.19-20",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 9,
+            "startVerse": 19,
+            "endChapter": 9,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.9.21-21",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 9,
+            "startVerse": 21,
+            "endChapter": 9,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.9.22-24",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 9,
+            "startVerse": 22,
+            "endChapter": 9,
+            "endVerse": 24
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.9.25-26",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 9,
+            "startVerse": 25,
+            "endChapter": 9,
+            "endVerse": 26
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.9.27-29",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 9,
+            "startVerse": 27,
+            "endChapter": 9,
+            "endVerse": 29
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "DEU.10",
+      "number": 10,
+      "segments": [
+        {
+          "key": "DEU.10.1-2",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 10,
+            "startVerse": 1,
+            "endChapter": 10,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.10.3-4",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 10,
+            "startVerse": 3,
+            "endChapter": 10,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.10.5-5",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 10,
+            "startVerse": 5,
+            "endChapter": 10,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.10.6-7",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 10,
+            "startVerse": 6,
+            "endChapter": 10,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.10.8-9",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 10,
+            "startVerse": 8,
+            "endChapter": 10,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.10.10-11",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 10,
+            "startVerse": 10,
+            "endChapter": 10,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.10.12-13",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 10,
+            "startVerse": 12,
+            "endChapter": 10,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.10.14-15",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 10,
+            "startVerse": 14,
+            "endChapter": 10,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.10.16-17",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 10,
+            "startVerse": 16,
+            "endChapter": 10,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.10.18-19",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 10,
+            "startVerse": 18,
+            "endChapter": 10,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.10.20-21",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 10,
+            "startVerse": 20,
+            "endChapter": 10,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.10.22-22",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 10,
+            "startVerse": 22,
+            "endChapter": 10,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "DEU.11",
+      "number": 11,
+      "segments": [
+        {
+          "key": "DEU.11.1-1",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 11,
+            "startVerse": 1,
+            "endChapter": 11,
+            "endVerse": 1
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.11.2-3",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 11,
+            "startVerse": 2,
+            "endChapter": 11,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.11.4-5",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 11,
+            "startVerse": 4,
+            "endChapter": 11,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.11.6-7",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 11,
+            "startVerse": 6,
+            "endChapter": 11,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.11.8-9",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 11,
+            "startVerse": 8,
+            "endChapter": 11,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.11.10-12",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 11,
+            "startVerse": 10,
+            "endChapter": 11,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.11.13-15",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 11,
+            "startVerse": 13,
+            "endChapter": 11,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.11.16-17",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 11,
+            "startVerse": 16,
+            "endChapter": 11,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.11.18-19",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 11,
+            "startVerse": 18,
+            "endChapter": 11,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.11.20-21",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 11,
+            "startVerse": 20,
+            "endChapter": 11,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.11.22-23",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 11,
+            "startVerse": 22,
+            "endChapter": 11,
+            "endVerse": 23
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.11.24-25",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 11,
+            "startVerse": 24,
+            "endChapter": 11,
+            "endVerse": 25
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.11.26-28",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 11,
+            "startVerse": 26,
+            "endChapter": 11,
+            "endVerse": 28
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.11.29-30",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 11,
+            "startVerse": 29,
+            "endChapter": 11,
+            "endVerse": 30
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.11.31-32",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 11,
+            "startVerse": 31,
+            "endChapter": 11,
+            "endVerse": 32
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "DEU.12",
+      "number": 12,
+      "segments": [
+        {
+          "key": "DEU.12.1-2",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 12,
+            "startVerse": 1,
+            "endChapter": 12,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.12.3-4",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 12,
+            "startVerse": 3,
+            "endChapter": 12,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.12.5-6",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 12,
+            "startVerse": 5,
+            "endChapter": 12,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.12.7-7",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 12,
+            "startVerse": 7,
+            "endChapter": 12,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.12.8-9",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 12,
+            "startVerse": 8,
+            "endChapter": 12,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.12.10-11",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 12,
+            "startVerse": 10,
+            "endChapter": 12,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.12.12-12",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 12,
+            "startVerse": 12,
+            "endChapter": 12,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.12.13-14",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 12,
+            "startVerse": 13,
+            "endChapter": 12,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.12.15-16",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 12,
+            "startVerse": 15,
+            "endChapter": 12,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.12.17-17",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 12,
+            "startVerse": 17,
+            "endChapter": 12,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.12.18-19",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 12,
+            "startVerse": 18,
+            "endChapter": 12,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.12.20-20",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 12,
+            "startVerse": 20,
+            "endChapter": 12,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.12.21-22",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 12,
+            "startVerse": 21,
+            "endChapter": 12,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.12.23-25",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 12,
+            "startVerse": 23,
+            "endChapter": 12,
+            "endVerse": 25
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.12.26-27",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 12,
+            "startVerse": 26,
+            "endChapter": 12,
+            "endVerse": 27
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.12.28-28",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 12,
+            "startVerse": 28,
+            "endChapter": 12,
+            "endVerse": 28
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.12.29-30",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 12,
+            "startVerse": 29,
+            "endChapter": 12,
+            "endVerse": 30
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.12.31-32",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 12,
+            "startVerse": 31,
+            "endChapter": 12,
+            "endVerse": 32
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "DEU.13",
+      "number": 13,
+      "segments": [
+        {
+          "key": "DEU.13.1-3",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 13,
+            "startVerse": 1,
+            "endChapter": 13,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.13.4-5",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 13,
+            "startVerse": 4,
+            "endChapter": 13,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.13.6-7",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 13,
+            "startVerse": 6,
+            "endChapter": 13,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.13.8-9",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 13,
+            "startVerse": 8,
+            "endChapter": 13,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.13.10-11",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 13,
+            "startVerse": 10,
+            "endChapter": 13,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.13.12-14",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 13,
+            "startVerse": 12,
+            "endChapter": 13,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.13.15-16",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 13,
+            "startVerse": 15,
+            "endChapter": 13,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.13.17-18",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 13,
+            "startVerse": 17,
+            "endChapter": 13,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "DEU.14",
+      "number": 14,
+      "segments": [
+        {
+          "key": "DEU.14.1-2",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 14,
+            "startVerse": 1,
+            "endChapter": 14,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.14.3-5",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 14,
+            "startVerse": 3,
+            "endChapter": 14,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.14.6-7",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 14,
+            "startVerse": 6,
+            "endChapter": 14,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.14.8-8",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 14,
+            "startVerse": 8,
+            "endChapter": 14,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.14.9-10",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 14,
+            "startVerse": 9,
+            "endChapter": 14,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.14.11-13",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 14,
+            "startVerse": 11,
+            "endChapter": 14,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.14.14-17",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 14,
+            "startVerse": 14,
+            "endChapter": 14,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.14.18-20",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 14,
+            "startVerse": 18,
+            "endChapter": 14,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.14.21-21",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 14,
+            "startVerse": 21,
+            "endChapter": 14,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.14.22-23",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 14,
+            "startVerse": 22,
+            "endChapter": 14,
+            "endVerse": 23
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.14.24-25",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 14,
+            "startVerse": 24,
+            "endChapter": 14,
+            "endVerse": 25
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.14.26-27",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 14,
+            "startVerse": 26,
+            "endChapter": 14,
+            "endVerse": 27
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.14.28-29",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 14,
+            "startVerse": 28,
+            "endChapter": 14,
+            "endVerse": 29
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "DEU.15",
+      "number": 15,
+      "segments": [
+        {
+          "key": "DEU.15.1-3",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 15,
+            "startVerse": 1,
+            "endChapter": 15,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.15.4-6",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 15,
+            "startVerse": 4,
+            "endChapter": 15,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.15.7-8",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 15,
+            "startVerse": 7,
+            "endChapter": 15,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.15.9-10",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 15,
+            "startVerse": 9,
+            "endChapter": 15,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.15.11-11",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 15,
+            "startVerse": 11,
+            "endChapter": 15,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.15.12-14",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 15,
+            "startVerse": 12,
+            "endChapter": 15,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.15.15-17",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 15,
+            "startVerse": 15,
+            "endChapter": 15,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.15.18-18",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 15,
+            "startVerse": 18,
+            "endChapter": 15,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.15.19-21",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 15,
+            "startVerse": 19,
+            "endChapter": 15,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.15.22-23",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 15,
+            "startVerse": 22,
+            "endChapter": 15,
+            "endVerse": 23
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "DEU.16",
+      "number": 16,
+      "segments": [
+        {
+          "key": "DEU.16.1-2",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 16,
+            "startVerse": 1,
+            "endChapter": 16,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.16.3-4",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 16,
+            "startVerse": 3,
+            "endChapter": 16,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.16.5-6",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 16,
+            "startVerse": 5,
+            "endChapter": 16,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.16.7-8",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 16,
+            "startVerse": 7,
+            "endChapter": 16,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.16.9-10",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 16,
+            "startVerse": 9,
+            "endChapter": 16,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.16.11-12",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 16,
+            "startVerse": 11,
+            "endChapter": 16,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.16.13-14",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 16,
+            "startVerse": 13,
+            "endChapter": 16,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.16.15-15",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 16,
+            "startVerse": 15,
+            "endChapter": 16,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.16.16-17",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 16,
+            "startVerse": 16,
+            "endChapter": 16,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.16.18-20",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 16,
+            "startVerse": 18,
+            "endChapter": 16,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.16.21-22",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 16,
+            "startVerse": 21,
+            "endChapter": 16,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "DEU.17",
+      "number": 17,
+      "segments": [
+        {
+          "key": "DEU.17.1-1",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 17,
+            "startVerse": 1,
+            "endChapter": 17,
+            "endVerse": 1
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.17.2-4",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 17,
+            "startVerse": 2,
+            "endChapter": 17,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.17.5-7",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 17,
+            "startVerse": 5,
+            "endChapter": 17,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.17.8-9",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 17,
+            "startVerse": 8,
+            "endChapter": 17,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.17.10-11",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 17,
+            "startVerse": 10,
+            "endChapter": 17,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.17.12-13",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 17,
+            "startVerse": 12,
+            "endChapter": 17,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.17.14-15",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 17,
+            "startVerse": 14,
+            "endChapter": 17,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.17.16-17",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 17,
+            "startVerse": 16,
+            "endChapter": 17,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.17.18-19",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 17,
+            "startVerse": 18,
+            "endChapter": 17,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.17.20-20",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 17,
+            "startVerse": 20,
+            "endChapter": 17,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "DEU.18",
+      "number": 18,
+      "segments": [
+        {
+          "key": "DEU.18.1-2",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 18,
+            "startVerse": 1,
+            "endChapter": 18,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.18.3-5",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 18,
+            "startVerse": 3,
+            "endChapter": 18,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.18.6-8",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 18,
+            "startVerse": 6,
+            "endChapter": 18,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.18.9-11",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 18,
+            "startVerse": 9,
+            "endChapter": 18,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.18.12-14",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 18,
+            "startVerse": 12,
+            "endChapter": 18,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.18.15-16",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 18,
+            "startVerse": 15,
+            "endChapter": 18,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.18.17-19",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 18,
+            "startVerse": 17,
+            "endChapter": 18,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.18.20-21",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 18,
+            "startVerse": 20,
+            "endChapter": 18,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.18.22-22",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 18,
+            "startVerse": 22,
+            "endChapter": 18,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "DEU.19",
+      "number": 19,
+      "segments": [
+        {
+          "key": "DEU.19.1-3",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 19,
+            "startVerse": 1,
+            "endChapter": 19,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.19.4-5",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 19,
+            "startVerse": 4,
+            "endChapter": 19,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.19.6-7",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 19,
+            "startVerse": 6,
+            "endChapter": 19,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.19.8-10",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 19,
+            "startVerse": 8,
+            "endChapter": 19,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.19.11-13",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 19,
+            "startVerse": 11,
+            "endChapter": 19,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.19.14-14",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 19,
+            "startVerse": 14,
+            "endChapter": 19,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.19.15-16",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 19,
+            "startVerse": 15,
+            "endChapter": 19,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.19.17-19",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 19,
+            "startVerse": 17,
+            "endChapter": 19,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.19.20-21",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 19,
+            "startVerse": 20,
+            "endChapter": 19,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "DEU.20",
+      "number": 20,
+      "segments": [
+        {
+          "key": "DEU.20.1-1",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 20,
+            "startVerse": 1,
+            "endChapter": 20,
+            "endVerse": 1
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.20.2-4",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 20,
+            "startVerse": 2,
+            "endChapter": 20,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.20.5-5",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 20,
+            "startVerse": 5,
+            "endChapter": 20,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.20.6-7",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 20,
+            "startVerse": 6,
+            "endChapter": 20,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.20.8-9",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 20,
+            "startVerse": 8,
+            "endChapter": 20,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.20.10-11",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 20,
+            "startVerse": 10,
+            "endChapter": 20,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.20.12-13",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 20,
+            "startVerse": 12,
+            "endChapter": 20,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.20.14-15",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 20,
+            "startVerse": 14,
+            "endChapter": 20,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.20.16-18",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 20,
+            "startVerse": 16,
+            "endChapter": 20,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.20.19-20",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 20,
+            "startVerse": 19,
+            "endChapter": 20,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "DEU.21",
+      "number": 21,
+      "segments": [
+        {
+          "key": "DEU.21.1-2",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 21,
+            "startVerse": 1,
+            "endChapter": 21,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.21.3-4",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 21,
+            "startVerse": 3,
+            "endChapter": 21,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.21.5-5",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 21,
+            "startVerse": 5,
+            "endChapter": 21,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.21.6-7",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 21,
+            "startVerse": 6,
+            "endChapter": 21,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.21.8-9",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 21,
+            "startVerse": 8,
+            "endChapter": 21,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.21.10-12",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 21,
+            "startVerse": 10,
+            "endChapter": 21,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.21.13-14",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 21,
+            "startVerse": 13,
+            "endChapter": 21,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.21.15-17",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 21,
+            "startVerse": 15,
+            "endChapter": 21,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.21.18-19",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 21,
+            "startVerse": 18,
+            "endChapter": 21,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.21.20-21",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 21,
+            "startVerse": 20,
+            "endChapter": 21,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.21.22-23",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 21,
+            "startVerse": 22,
+            "endChapter": 21,
+            "endVerse": 23
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "DEU.22",
+      "number": 22,
+      "segments": [
+        {
+          "key": "DEU.22.1-2",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 22,
+            "startVerse": 1,
+            "endChapter": 22,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.22.3-4",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 22,
+            "startVerse": 3,
+            "endChapter": 22,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.22.5-5",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 22,
+            "startVerse": 5,
+            "endChapter": 22,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.22.6-7",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 22,
+            "startVerse": 6,
+            "endChapter": 22,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.22.8-8",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 22,
+            "startVerse": 8,
+            "endChapter": 22,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.22.9-11",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 22,
+            "startVerse": 9,
+            "endChapter": 22,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.22.12-12",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 22,
+            "startVerse": 12,
+            "endChapter": 22,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.22.13-14",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 22,
+            "startVerse": 13,
+            "endChapter": 22,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.22.15-15",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 22,
+            "startVerse": 15,
+            "endChapter": 22,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.22.16-17",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 22,
+            "startVerse": 16,
+            "endChapter": 22,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.22.18-19",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 22,
+            "startVerse": 18,
+            "endChapter": 22,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.22.20-21",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 22,
+            "startVerse": 20,
+            "endChapter": 22,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.22.22-22",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 22,
+            "startVerse": 22,
+            "endChapter": 22,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.22.23-24",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 22,
+            "startVerse": 23,
+            "endChapter": 22,
+            "endVerse": 24
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.22.25-27",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 22,
+            "startVerse": 25,
+            "endChapter": 22,
+            "endVerse": 27
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.22.28-29",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 22,
+            "startVerse": 28,
+            "endChapter": 22,
+            "endVerse": 29
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.22.30-30",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 22,
+            "startVerse": 30,
+            "endChapter": 22,
+            "endVerse": 30
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "DEU.23",
+      "number": 23,
+      "segments": [
+        {
+          "key": "DEU.23.1-2",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 23,
+            "startVerse": 1,
+            "endChapter": 23,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.23.3-4",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 23,
+            "startVerse": 3,
+            "endChapter": 23,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.23.5-6",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 23,
+            "startVerse": 5,
+            "endChapter": 23,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.23.7-8",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 23,
+            "startVerse": 7,
+            "endChapter": 23,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.23.9-11",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 23,
+            "startVerse": 9,
+            "endChapter": 23,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.23.12-14",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 23,
+            "startVerse": 12,
+            "endChapter": 23,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.23.15-16",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 23,
+            "startVerse": 15,
+            "endChapter": 23,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.23.17-18",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 23,
+            "startVerse": 17,
+            "endChapter": 23,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.23.19-20",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 23,
+            "startVerse": 19,
+            "endChapter": 23,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.23.21-23",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 23,
+            "startVerse": 21,
+            "endChapter": 23,
+            "endVerse": 23
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.23.24-25",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 23,
+            "startVerse": 24,
+            "endChapter": 23,
+            "endVerse": 25
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "DEU.24",
+      "number": 24,
+      "segments": [
+        {
+          "key": "DEU.24.1-2",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 24,
+            "startVerse": 1,
+            "endChapter": 24,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.24.3-4",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 24,
+            "startVerse": 3,
+            "endChapter": 24,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.24.5-5",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 24,
+            "startVerse": 5,
+            "endChapter": 24,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.24.6-6",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 24,
+            "startVerse": 6,
+            "endChapter": 24,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.24.7-7",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 24,
+            "startVerse": 7,
+            "endChapter": 24,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.24.8-9",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 24,
+            "startVerse": 8,
+            "endChapter": 24,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.24.10-11",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 24,
+            "startVerse": 10,
+            "endChapter": 24,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.24.12-13",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 24,
+            "startVerse": 12,
+            "endChapter": 24,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.24.14-15",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 24,
+            "startVerse": 14,
+            "endChapter": 24,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.24.16-16",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 24,
+            "startVerse": 16,
+            "endChapter": 24,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.24.17-18",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 24,
+            "startVerse": 17,
+            "endChapter": 24,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.24.19-20",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 24,
+            "startVerse": 19,
+            "endChapter": 24,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.24.21-22",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 24,
+            "startVerse": 21,
+            "endChapter": 24,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "DEU.25",
+      "number": 25,
+      "segments": [
+        {
+          "key": "DEU.25.1-2",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 25,
+            "startVerse": 1,
+            "endChapter": 25,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.25.3-3",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 25,
+            "startVerse": 3,
+            "endChapter": 25,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.25.4-4",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 25,
+            "startVerse": 4,
+            "endChapter": 25,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.25.5-6",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 25,
+            "startVerse": 5,
+            "endChapter": 25,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.25.7-8",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 25,
+            "startVerse": 7,
+            "endChapter": 25,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.25.9-10",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 25,
+            "startVerse": 9,
+            "endChapter": 25,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.25.11-12",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 25,
+            "startVerse": 11,
+            "endChapter": 25,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.25.13-14",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 25,
+            "startVerse": 13,
+            "endChapter": 25,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.25.15-16",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 25,
+            "startVerse": 15,
+            "endChapter": 25,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.25.17-19",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 25,
+            "startVerse": 17,
+            "endChapter": 25,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "DEU.26",
+      "number": 26,
+      "segments": [
+        {
+          "key": "DEU.26.1-2",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 26,
+            "startVerse": 1,
+            "endChapter": 26,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.26.3-4",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 26,
+            "startVerse": 3,
+            "endChapter": 26,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.26.5-5",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 26,
+            "startVerse": 5,
+            "endChapter": 26,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.26.6-7",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 26,
+            "startVerse": 6,
+            "endChapter": 26,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.26.8-9",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 26,
+            "startVerse": 8,
+            "endChapter": 26,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.26.10-11",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 26,
+            "startVerse": 10,
+            "endChapter": 26,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.26.12-13",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 26,
+            "startVerse": 12,
+            "endChapter": 26,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.26.14-15",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 26,
+            "startVerse": 14,
+            "endChapter": 26,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.26.16-17",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 26,
+            "startVerse": 16,
+            "endChapter": 26,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.26.18-19",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 26,
+            "startVerse": 18,
+            "endChapter": 26,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "DEU.27",
+      "number": 27,
+      "segments": [
+        {
+          "key": "DEU.27.1-3",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 27,
+            "startVerse": 1,
+            "endChapter": 27,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.27.4-5",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 27,
+            "startVerse": 4,
+            "endChapter": 27,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.27.6-8",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 27,
+            "startVerse": 6,
+            "endChapter": 27,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.27.9-10",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 27,
+            "startVerse": 9,
+            "endChapter": 27,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.27.11-12",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 27,
+            "startVerse": 11,
+            "endChapter": 27,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.27.13-14",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 27,
+            "startVerse": 13,
+            "endChapter": 27,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.27.15-15",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 27,
+            "startVerse": 15,
+            "endChapter": 27,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.27.16-17",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 27,
+            "startVerse": 16,
+            "endChapter": 27,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.27.18-19",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 27,
+            "startVerse": 18,
+            "endChapter": 27,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.27.20-21",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 27,
+            "startVerse": 20,
+            "endChapter": 27,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.27.22-23",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 27,
+            "startVerse": 22,
+            "endChapter": 27,
+            "endVerse": 23
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.27.24-25",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 27,
+            "startVerse": 24,
+            "endChapter": 27,
+            "endVerse": 25
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.27.26-26",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 27,
+            "startVerse": 26,
+            "endChapter": 27,
+            "endVerse": 26
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "DEU.28",
+      "number": 28,
+      "segments": [
+        {
+          "key": "DEU.28.1-2",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 28,
+            "startVerse": 1,
+            "endChapter": 28,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.28.3-4",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 28,
+            "startVerse": 3,
+            "endChapter": 28,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.28.5-6",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 28,
+            "startVerse": 5,
+            "endChapter": 28,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.28.7-8",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 28,
+            "startVerse": 7,
+            "endChapter": 28,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.28.9-10",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 28,
+            "startVerse": 9,
+            "endChapter": 28,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.28.11-12",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 28,
+            "startVerse": 11,
+            "endChapter": 28,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.28.13-14",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 28,
+            "startVerse": 13,
+            "endChapter": 28,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.28.15-15",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 28,
+            "startVerse": 15,
+            "endChapter": 28,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.28.16-17",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 28,
+            "startVerse": 16,
+            "endChapter": 28,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.28.18-19",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 28,
+            "startVerse": 18,
+            "endChapter": 28,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.28.20-21",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 28,
+            "startVerse": 20,
+            "endChapter": 28,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.28.22-22",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 28,
+            "startVerse": 22,
+            "endChapter": 28,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.28.23-24",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 28,
+            "startVerse": 23,
+            "endChapter": 28,
+            "endVerse": 24
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.28.25-26",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 28,
+            "startVerse": 25,
+            "endChapter": 28,
+            "endVerse": 26
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.28.27-29",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 28,
+            "startVerse": 27,
+            "endChapter": 28,
+            "endVerse": 29
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.28.30-31",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 28,
+            "startVerse": 30,
+            "endChapter": 28,
+            "endVerse": 31
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.28.32-32",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 28,
+            "startVerse": 32,
+            "endChapter": 28,
+            "endVerse": 32
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.28.33-35",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 28,
+            "startVerse": 33,
+            "endChapter": 28,
+            "endVerse": 35
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.28.36-37",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 28,
+            "startVerse": 36,
+            "endChapter": 28,
+            "endVerse": 37
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.28.38-39",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 28,
+            "startVerse": 38,
+            "endChapter": 28,
+            "endVerse": 39
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.28.40-41",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 28,
+            "startVerse": 40,
+            "endChapter": 28,
+            "endVerse": 41
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.28.42-44",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 28,
+            "startVerse": 42,
+            "endChapter": 28,
+            "endVerse": 44
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.28.45-46",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 28,
+            "startVerse": 45,
+            "endChapter": 28,
+            "endVerse": 46
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.28.47-48",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 28,
+            "startVerse": 47,
+            "endChapter": 28,
+            "endVerse": 48
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.28.49-51",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 28,
+            "startVerse": 49,
+            "endChapter": 28,
+            "endVerse": 51
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.28.52-53",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 28,
+            "startVerse": 52,
+            "endChapter": 28,
+            "endVerse": 53
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.28.54-55",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 28,
+            "startVerse": 54,
+            "endChapter": 28,
+            "endVerse": 55
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.28.56-57",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 28,
+            "startVerse": 56,
+            "endChapter": 28,
+            "endVerse": 57
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.28.58-59",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 28,
+            "startVerse": 58,
+            "endChapter": 28,
+            "endVerse": 59
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.28.60-62",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 28,
+            "startVerse": 60,
+            "endChapter": 28,
+            "endVerse": 62
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.28.63-64",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 28,
+            "startVerse": 63,
+            "endChapter": 28,
+            "endVerse": 64
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.28.65-66",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 28,
+            "startVerse": 65,
+            "endChapter": 28,
+            "endVerse": 66
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.28.67-68",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 28,
+            "startVerse": 67,
+            "endChapter": 28,
+            "endVerse": 68
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "DEU.29",
+      "number": 29,
+      "segments": [
+        {
+          "key": "DEU.29.1-1",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 29,
+            "startVerse": 1,
+            "endChapter": 29,
+            "endVerse": 1
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.29.2-4",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 29,
+            "startVerse": 2,
+            "endChapter": 29,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.29.5-6",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 29,
+            "startVerse": 5,
+            "endChapter": 29,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.29.7-9",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 29,
+            "startVerse": 7,
+            "endChapter": 29,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.29.10-11",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 29,
+            "startVerse": 10,
+            "endChapter": 29,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.29.12-13",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 29,
+            "startVerse": 12,
+            "endChapter": 29,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.29.14-16",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 29,
+            "startVerse": 14,
+            "endChapter": 29,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.29.17-19",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 29,
+            "startVerse": 17,
+            "endChapter": 29,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.29.20-21",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 29,
+            "startVerse": 20,
+            "endChapter": 29,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.29.22-24",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 29,
+            "startVerse": 22,
+            "endChapter": 29,
+            "endVerse": 24
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.29.25-26",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 29,
+            "startVerse": 25,
+            "endChapter": 29,
+            "endVerse": 26
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.29.27-28",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 29,
+            "startVerse": 27,
+            "endChapter": 29,
+            "endVerse": 28
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.29.29-29",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 29,
+            "startVerse": 29,
+            "endChapter": 29,
+            "endVerse": 29
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "DEU.30",
+      "number": 30,
+      "segments": [
+        {
+          "key": "DEU.30.1-3",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 30,
+            "startVerse": 1,
+            "endChapter": 30,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.30.4-5",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 30,
+            "startVerse": 4,
+            "endChapter": 30,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.30.6-8",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 30,
+            "startVerse": 6,
+            "endChapter": 30,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.30.9-10",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 30,
+            "startVerse": 9,
+            "endChapter": 30,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.30.11-12",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 30,
+            "startVerse": 11,
+            "endChapter": 30,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.30.13-14",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 30,
+            "startVerse": 13,
+            "endChapter": 30,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.30.15-16",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 30,
+            "startVerse": 15,
+            "endChapter": 30,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.30.17-18",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 30,
+            "startVerse": 17,
+            "endChapter": 30,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.30.19-20",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 30,
+            "startVerse": 19,
+            "endChapter": 30,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "DEU.31",
+      "number": 31,
+      "segments": [
+        {
+          "key": "DEU.31.1-3",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 31,
+            "startVerse": 1,
+            "endChapter": 31,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.31.4-6",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 31,
+            "startVerse": 4,
+            "endChapter": 31,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.31.7-8",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 31,
+            "startVerse": 7,
+            "endChapter": 31,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.31.9-11",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 31,
+            "startVerse": 9,
+            "endChapter": 31,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.31.12-13",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 31,
+            "startVerse": 12,
+            "endChapter": 31,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.31.14-15",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 31,
+            "startVerse": 14,
+            "endChapter": 31,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.31.16-16",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 31,
+            "startVerse": 16,
+            "endChapter": 31,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.31.17-18",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 31,
+            "startVerse": 17,
+            "endChapter": 31,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.31.19-20",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 31,
+            "startVerse": 19,
+            "endChapter": 31,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.31.21-21",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 31,
+            "startVerse": 21,
+            "endChapter": 31,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.31.22-23",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 31,
+            "startVerse": 22,
+            "endChapter": 31,
+            "endVerse": 23
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.31.24-26",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 31,
+            "startVerse": 24,
+            "endChapter": 31,
+            "endVerse": 26
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.31.27-29",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 31,
+            "startVerse": 27,
+            "endChapter": 31,
+            "endVerse": 29
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.31.30-30",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 31,
+            "startVerse": 30,
+            "endChapter": 31,
+            "endVerse": 30
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "DEU.32",
+      "number": 32,
+      "segments": [
+        {
+          "key": "DEU.32.1-2",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 32,
+            "startVerse": 1,
+            "endChapter": 32,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.32.3-4",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 32,
+            "startVerse": 3,
+            "endChapter": 32,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.32.5-6",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 32,
+            "startVerse": 5,
+            "endChapter": 32,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.32.7-8",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 32,
+            "startVerse": 7,
+            "endChapter": 32,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.32.9-10",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 32,
+            "startVerse": 9,
+            "endChapter": 32,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.32.11-12",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 32,
+            "startVerse": 11,
+            "endChapter": 32,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.32.13-13",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 32,
+            "startVerse": 13,
+            "endChapter": 32,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.32.14-14",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 32,
+            "startVerse": 14,
+            "endChapter": 32,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.32.15-16",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 32,
+            "startVerse": 15,
+            "endChapter": 32,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.32.17-18",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 32,
+            "startVerse": 17,
+            "endChapter": 32,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.32.19-20",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 32,
+            "startVerse": 19,
+            "endChapter": 32,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.32.21-21",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 32,
+            "startVerse": 21,
+            "endChapter": 32,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.32.22-22",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 32,
+            "startVerse": 22,
+            "endChapter": 32,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.32.23-24",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 32,
+            "startVerse": 23,
+            "endChapter": 32,
+            "endVerse": 24
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.32.25-26",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 32,
+            "startVerse": 25,
+            "endChapter": 32,
+            "endVerse": 26
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.32.27-27",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 32,
+            "startVerse": 27,
+            "endChapter": 32,
+            "endVerse": 27
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.32.28-29",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 32,
+            "startVerse": 28,
+            "endChapter": 32,
+            "endVerse": 29
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.32.30-31",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 32,
+            "startVerse": 30,
+            "endChapter": 32,
+            "endVerse": 31
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.32.32-32",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 32,
+            "startVerse": 32,
+            "endChapter": 32,
+            "endVerse": 32
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.32.33-34",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 32,
+            "startVerse": 33,
+            "endChapter": 32,
+            "endVerse": 34
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.32.35-35",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 32,
+            "startVerse": 35,
+            "endChapter": 32,
+            "endVerse": 35
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.32.36-36",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 32,
+            "startVerse": 36,
+            "endChapter": 32,
+            "endVerse": 36
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.32.37-38",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 32,
+            "startVerse": 37,
+            "endChapter": 32,
+            "endVerse": 38
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.32.39-40",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 32,
+            "startVerse": 39,
+            "endChapter": 32,
+            "endVerse": 40
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.32.41-41",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 32,
+            "startVerse": 41,
+            "endChapter": 32,
+            "endVerse": 41
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.32.42-42",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 32,
+            "startVerse": 42,
+            "endChapter": 32,
+            "endVerse": 42
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.32.43-43",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 32,
+            "startVerse": 43,
+            "endChapter": 32,
+            "endVerse": 43
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.32.44-45",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 32,
+            "startVerse": 44,
+            "endChapter": 32,
+            "endVerse": 45
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.32.46-47",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 32,
+            "startVerse": 46,
+            "endChapter": 32,
+            "endVerse": 47
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.32.48-49",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 32,
+            "startVerse": 48,
+            "endChapter": 32,
+            "endVerse": 49
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.32.50-52",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 32,
+            "startVerse": 50,
+            "endChapter": 32,
+            "endVerse": 52
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "DEU.33",
+      "number": 33,
+      "segments": [
+        {
+          "key": "DEU.33.1-2",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 33,
+            "startVerse": 1,
+            "endChapter": 33,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.33.3-4",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 33,
+            "startVerse": 3,
+            "endChapter": 33,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.33.5-6",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 33,
+            "startVerse": 5,
+            "endChapter": 33,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.33.7-7",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 33,
+            "startVerse": 7,
+            "endChapter": 33,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.33.8-8",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 33,
+            "startVerse": 8,
+            "endChapter": 33,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.33.9-9",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 33,
+            "startVerse": 9,
+            "endChapter": 33,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.33.10-10",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 33,
+            "startVerse": 10,
+            "endChapter": 33,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.33.11-11",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 33,
+            "startVerse": 11,
+            "endChapter": 33,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.33.12-12",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 33,
+            "startVerse": 12,
+            "endChapter": 33,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.33.13-13",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 33,
+            "startVerse": 13,
+            "endChapter": 33,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.33.14-15",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 33,
+            "startVerse": 14,
+            "endChapter": 33,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.33.16-16",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 33,
+            "startVerse": 16,
+            "endChapter": 33,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.33.17-17",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 33,
+            "startVerse": 17,
+            "endChapter": 33,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.33.18-19",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 33,
+            "startVerse": 18,
+            "endChapter": 33,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.33.20-20",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 33,
+            "startVerse": 20,
+            "endChapter": 33,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.33.21-21",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 33,
+            "startVerse": 21,
+            "endChapter": 33,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.33.22-22",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 33,
+            "startVerse": 22,
+            "endChapter": 33,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.33.23-23",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 33,
+            "startVerse": 23,
+            "endChapter": 33,
+            "endVerse": 23
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.33.24-25",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 33,
+            "startVerse": 24,
+            "endChapter": 33,
+            "endVerse": 25
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.33.26-26",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 33,
+            "startVerse": 26,
+            "endChapter": 33,
+            "endVerse": 26
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.33.27-27",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 33,
+            "startVerse": 27,
+            "endChapter": 33,
+            "endVerse": 27
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.33.28-28",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 33,
+            "startVerse": 28,
+            "endChapter": 33,
+            "endVerse": 28
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.33.29-29",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 33,
+            "startVerse": 29,
+            "endChapter": 33,
+            "endVerse": 29
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "DEU.34",
+      "number": 34,
+      "segments": [
+        {
+          "key": "DEU.34.1-3",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 34,
+            "startVerse": 1,
+            "endChapter": 34,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.34.4-6",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 34,
+            "startVerse": 4,
+            "endChapter": 34,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.34.7-8",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 34,
+            "startVerse": 7,
+            "endChapter": 34,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.34.9-9",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 34,
+            "startVerse": 9,
+            "endChapter": 34,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "DEU.34.10-12",
+          "reference": {
+            "book": "DEU",
+            "startChapter": 34,
+            "startVerse": 10,
+            "endChapter": 34,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        }
+      ]
+    }
+  ]
+}

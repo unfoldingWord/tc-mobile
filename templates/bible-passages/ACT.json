@@ -1,0 +1,4697 @@
+{
+  "format": "tc-mobile-template",
+  "formatVersion": 0,
+  "id": "bible-passages:ACT",
+  "version": "0.1.0",
+  "kind": "bible-book",
+  "bookCode": "ACT",
+  "title": { "en": "Acts" },
+  "titleLanguages": ["en"],
+  "dataLicence": "CC-BY-SA-4.0",
+  "recordingLicence": "CC-BY-SA-4.0",
+  "attribution": "Berean Standard Bible (BSB), section headings, public domain; unfoldingWord versification, CC BY-SA 4.0. Original work available at https://door43.org/; unfoldingWord chunk divisions, CC BY-SA 4.0. Original work available at https://door43.org/",
+  "source": {
+    "url": "https://github.com/unfoldingWord/bible-passages",
+    "revision": "v0.1.0"
+  },
+  "chapters": [
+    {
+      "key": "ACT.1",
+      "number": 1,
+      "segments": [
+        {
+          "key": "ACT.1.1-3",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 1,
+            "startVerse": 1,
+            "endChapter": 1,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.1.4-5",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 1,
+            "startVerse": 4,
+            "endChapter": 1,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.1.6-8",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 1,
+            "startVerse": 6,
+            "endChapter": 1,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.1.9-11",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 1,
+            "startVerse": 9,
+            "endChapter": 1,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.1.12-14",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 1,
+            "startVerse": 12,
+            "endChapter": 1,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.1.15-16",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 1,
+            "startVerse": 15,
+            "endChapter": 1,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.1.17-19",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 1,
+            "startVerse": 17,
+            "endChapter": 1,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.1.20-20",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 1,
+            "startVerse": 20,
+            "endChapter": 1,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.1.21-23",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 1,
+            "startVerse": 21,
+            "endChapter": 1,
+            "endVerse": 23
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.1.24-26",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 1,
+            "startVerse": 24,
+            "endChapter": 1,
+            "endVerse": 26
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "ACT.2",
+      "number": 2,
+      "segments": [
+        {
+          "key": "ACT.2.1-4",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 2,
+            "startVerse": 1,
+            "endChapter": 2,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.2.5-7",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 2,
+            "startVerse": 5,
+            "endChapter": 2,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.2.8-11",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 2,
+            "startVerse": 8,
+            "endChapter": 2,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.2.12-13",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 2,
+            "startVerse": 12,
+            "endChapter": 2,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.2.14-15",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 2,
+            "startVerse": 14,
+            "endChapter": 2,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.2.16-17",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 2,
+            "startVerse": 16,
+            "endChapter": 2,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.2.18-19",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 2,
+            "startVerse": 18,
+            "endChapter": 2,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.2.20-21",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 2,
+            "startVerse": 20,
+            "endChapter": 2,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.2.22-24",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 2,
+            "startVerse": 22,
+            "endChapter": 2,
+            "endVerse": 24
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.2.25-26",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 2,
+            "startVerse": 25,
+            "endChapter": 2,
+            "endVerse": 26
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.2.27-28",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 2,
+            "startVerse": 27,
+            "endChapter": 2,
+            "endVerse": 28
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.2.29-31",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 2,
+            "startVerse": 29,
+            "endChapter": 2,
+            "endVerse": 31
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.2.32-33",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 2,
+            "startVerse": 32,
+            "endChapter": 2,
+            "endVerse": 33
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.2.34-36",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 2,
+            "startVerse": 34,
+            "endChapter": 2,
+            "endVerse": 36
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.2.37-39",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 2,
+            "startVerse": 37,
+            "endChapter": 2,
+            "endVerse": 39
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.2.40-41",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 2,
+            "startVerse": 40,
+            "endChapter": 2,
+            "endVerse": 41
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.2.42-42",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 2,
+            "startVerse": 42,
+            "endChapter": 2,
+            "endVerse": 42
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.2.43-45",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 2,
+            "startVerse": 43,
+            "endChapter": 2,
+            "endVerse": 45
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.2.46-47",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 2,
+            "startVerse": 46,
+            "endChapter": 2,
+            "endVerse": 47
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "ACT.3",
+      "number": 3,
+      "segments": [
+        {
+          "key": "ACT.3.1-3",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 3,
+            "startVerse": 1,
+            "endChapter": 3,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.3.4-6",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 3,
+            "startVerse": 4,
+            "endChapter": 3,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.3.7-8",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 3,
+            "startVerse": 7,
+            "endChapter": 3,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.3.9-10",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 3,
+            "startVerse": 9,
+            "endChapter": 3,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.3.11-12",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 3,
+            "startVerse": 11,
+            "endChapter": 3,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.3.13-14",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 3,
+            "startVerse": 13,
+            "endChapter": 3,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.3.15-16",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 3,
+            "startVerse": 15,
+            "endChapter": 3,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.3.17-18",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 3,
+            "startVerse": 17,
+            "endChapter": 3,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.3.19-20",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 3,
+            "startVerse": 19,
+            "endChapter": 3,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.3.21-23",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 3,
+            "startVerse": 21,
+            "endChapter": 3,
+            "endVerse": 23
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.3.24-26",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 3,
+            "startVerse": 24,
+            "endChapter": 3,
+            "endVerse": 26
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "ACT.4",
+      "number": 4,
+      "segments": [
+        {
+          "key": "ACT.4.1-4",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 4,
+            "startVerse": 1,
+            "endChapter": 4,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.4.5-7",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 4,
+            "startVerse": 5,
+            "endChapter": 4,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.4.8-10",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 4,
+            "startVerse": 8,
+            "endChapter": 4,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.4.11-12",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 4,
+            "startVerse": 11,
+            "endChapter": 4,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.4.13-14",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 4,
+            "startVerse": 13,
+            "endChapter": 4,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.4.15-18",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 4,
+            "startVerse": 15,
+            "endChapter": 4,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.4.19-20",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 4,
+            "startVerse": 19,
+            "endChapter": 4,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.4.21-22",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 4,
+            "startVerse": 21,
+            "endChapter": 4,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.4.23-25",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 4,
+            "startVerse": 23,
+            "endChapter": 4,
+            "endVerse": 25
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.4.26-26",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 4,
+            "startVerse": 26,
+            "endChapter": 4,
+            "endVerse": 26
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.4.27-28",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 4,
+            "startVerse": 27,
+            "endChapter": 4,
+            "endVerse": 28
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.4.29-31",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 4,
+            "startVerse": 29,
+            "endChapter": 4,
+            "endVerse": 31
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.4.32-33",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 4,
+            "startVerse": 32,
+            "endChapter": 4,
+            "endVerse": 33
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.4.34-35",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 4,
+            "startVerse": 34,
+            "endChapter": 4,
+            "endVerse": 35
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.4.36-37",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 4,
+            "startVerse": 36,
+            "endChapter": 4,
+            "endVerse": 37
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "ACT.5",
+      "number": 5,
+      "segments": [
+        {
+          "key": "ACT.5.1-2",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 5,
+            "startVerse": 1,
+            "endChapter": 5,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.5.3-6",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 5,
+            "startVerse": 3,
+            "endChapter": 5,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.5.7-8",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 5,
+            "startVerse": 7,
+            "endChapter": 5,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.5.9-11",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 5,
+            "startVerse": 9,
+            "endChapter": 5,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.5.12-13",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 5,
+            "startVerse": 12,
+            "endChapter": 5,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.5.14-16",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 5,
+            "startVerse": 14,
+            "endChapter": 5,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.5.17-18",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 5,
+            "startVerse": 17,
+            "endChapter": 5,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.5.19-21",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 5,
+            "startVerse": 19,
+            "endChapter": 5,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.5.22-23",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 5,
+            "startVerse": 22,
+            "endChapter": 5,
+            "endVerse": 23
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.5.24-25",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 5,
+            "startVerse": 24,
+            "endChapter": 5,
+            "endVerse": 25
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.5.26-28",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 5,
+            "startVerse": 26,
+            "endChapter": 5,
+            "endVerse": 28
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.5.29-32",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 5,
+            "startVerse": 29,
+            "endChapter": 5,
+            "endVerse": 32
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.5.33-34",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 5,
+            "startVerse": 33,
+            "endChapter": 5,
+            "endVerse": 34
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.5.35-37",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 5,
+            "startVerse": 35,
+            "endChapter": 5,
+            "endVerse": 37
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.5.38-39",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 5,
+            "startVerse": 38,
+            "endChapter": 5,
+            "endVerse": 39
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.5.40-42",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 5,
+            "startVerse": 40,
+            "endChapter": 5,
+            "endVerse": 42
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "ACT.6",
+      "number": 6,
+      "segments": [
+        {
+          "key": "ACT.6.1-1",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 6,
+            "startVerse": 1,
+            "endChapter": 6,
+            "endVerse": 1
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.6.2-4",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 6,
+            "startVerse": 2,
+            "endChapter": 6,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.6.5-6",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 6,
+            "startVerse": 5,
+            "endChapter": 6,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.6.7-7",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 6,
+            "startVerse": 7,
+            "endChapter": 6,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.6.8-9",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 6,
+            "startVerse": 8,
+            "endChapter": 6,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.6.10-11",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 6,
+            "startVerse": 10,
+            "endChapter": 6,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.6.12-15",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 6,
+            "startVerse": 12,
+            "endChapter": 6,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "ACT.7",
+      "number": 7,
+      "segments": [
+        {
+          "key": "ACT.7.1-3",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 7,
+            "startVerse": 1,
+            "endChapter": 7,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.7.4-5",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 7,
+            "startVerse": 4,
+            "endChapter": 7,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.7.6-8",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 7,
+            "startVerse": 6,
+            "endChapter": 7,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.7.9-10",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 7,
+            "startVerse": 9,
+            "endChapter": 7,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.7.11-13",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 7,
+            "startVerse": 11,
+            "endChapter": 7,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.7.14-14",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 7,
+            "startVerse": 14,
+            "endChapter": 7,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.7.15-16",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 7,
+            "startVerse": 15,
+            "endChapter": 7,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.7.17-19",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 7,
+            "startVerse": 17,
+            "endChapter": 7,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.7.20-21",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 7,
+            "startVerse": 20,
+            "endChapter": 7,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.7.22-22",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 7,
+            "startVerse": 22,
+            "endChapter": 7,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.7.23-25",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 7,
+            "startVerse": 23,
+            "endChapter": 7,
+            "endVerse": 25
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.7.26-28",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 7,
+            "startVerse": 26,
+            "endChapter": 7,
+            "endVerse": 28
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.7.29-29",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 7,
+            "startVerse": 29,
+            "endChapter": 7,
+            "endVerse": 29
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.7.30-30",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 7,
+            "startVerse": 30,
+            "endChapter": 7,
+            "endVerse": 30
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.7.31-32",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 7,
+            "startVerse": 31,
+            "endChapter": 7,
+            "endVerse": 32
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.7.33-34",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 7,
+            "startVerse": 33,
+            "endChapter": 7,
+            "endVerse": 34
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.7.35-37",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 7,
+            "startVerse": 35,
+            "endChapter": 7,
+            "endVerse": 37
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.7.38-38",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 7,
+            "startVerse": 38,
+            "endChapter": 7,
+            "endVerse": 38
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.7.39-40",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 7,
+            "startVerse": 39,
+            "endChapter": 7,
+            "endVerse": 40
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.7.41-42",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 7,
+            "startVerse": 41,
+            "endChapter": 7,
+            "endVerse": 42
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.7.43-43",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 7,
+            "startVerse": 43,
+            "endChapter": 7,
+            "endVerse": 43
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.7.44-46",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 7,
+            "startVerse": 44,
+            "endChapter": 7,
+            "endVerse": 46
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.7.47-50",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 7,
+            "startVerse": 47,
+            "endChapter": 7,
+            "endVerse": 50
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.7.51-53",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 7,
+            "startVerse": 51,
+            "endChapter": 7,
+            "endVerse": 53
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.7.54-56",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 7,
+            "startVerse": 54,
+            "endChapter": 7,
+            "endVerse": 56
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.7.57-58",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 7,
+            "startVerse": 57,
+            "endChapter": 7,
+            "endVerse": 58
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.7.59-60",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 7,
+            "startVerse": 59,
+            "endChapter": 7,
+            "endVerse": 60
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "ACT.8",
+      "number": 8,
+      "segments": [
+        {
+          "key": "ACT.8.1-3",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 8,
+            "startVerse": 1,
+            "endChapter": 8,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.8.4-5",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 8,
+            "startVerse": 4,
+            "endChapter": 8,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.8.6-8",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 8,
+            "startVerse": 6,
+            "endChapter": 8,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.8.9-11",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 8,
+            "startVerse": 9,
+            "endChapter": 8,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.8.12-13",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 8,
+            "startVerse": 12,
+            "endChapter": 8,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.8.14-17",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 8,
+            "startVerse": 14,
+            "endChapter": 8,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.8.18-19",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 8,
+            "startVerse": 18,
+            "endChapter": 8,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.8.20-23",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 8,
+            "startVerse": 20,
+            "endChapter": 8,
+            "endVerse": 23
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.8.24-24",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 8,
+            "startVerse": 24,
+            "endChapter": 8,
+            "endVerse": 24
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.8.25-25",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 8,
+            "startVerse": 25,
+            "endChapter": 8,
+            "endVerse": 25
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.8.26-28",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 8,
+            "startVerse": 26,
+            "endChapter": 8,
+            "endVerse": 28
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.8.29-31",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 8,
+            "startVerse": 29,
+            "endChapter": 8,
+            "endVerse": 31
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.8.32-33",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 8,
+            "startVerse": 32,
+            "endChapter": 8,
+            "endVerse": 33
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.8.34-35",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 8,
+            "startVerse": 34,
+            "endChapter": 8,
+            "endVerse": 35
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.8.36-38",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 8,
+            "startVerse": 36,
+            "endChapter": 8,
+            "endVerse": 38
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.8.39-40",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 8,
+            "startVerse": 39,
+            "endChapter": 8,
+            "endVerse": 40
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "ACT.9",
+      "number": 9,
+      "segments": [
+        {
+          "key": "ACT.9.1-2",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 9,
+            "startVerse": 1,
+            "endChapter": 9,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.9.3-4",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 9,
+            "startVerse": 3,
+            "endChapter": 9,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.9.5-7",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 9,
+            "startVerse": 5,
+            "endChapter": 9,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.9.8-9",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 9,
+            "startVerse": 8,
+            "endChapter": 9,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.9.10-12",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 9,
+            "startVerse": 10,
+            "endChapter": 9,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.9.13-16",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 9,
+            "startVerse": 13,
+            "endChapter": 9,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.9.17-19",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 9,
+            "startVerse": 17,
+            "endChapter": 9,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.9.20-22",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 9,
+            "startVerse": 20,
+            "endChapter": 9,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.9.23-25",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 9,
+            "startVerse": 23,
+            "endChapter": 9,
+            "endVerse": 25
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.9.26-27",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 9,
+            "startVerse": 26,
+            "endChapter": 9,
+            "endVerse": 27
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.9.28-30",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 9,
+            "startVerse": 28,
+            "endChapter": 9,
+            "endVerse": 30
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.9.31-32",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 9,
+            "startVerse": 31,
+            "endChapter": 9,
+            "endVerse": 32
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.9.33-35",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 9,
+            "startVerse": 33,
+            "endChapter": 9,
+            "endVerse": 35
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.9.36-37",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 9,
+            "startVerse": 36,
+            "endChapter": 9,
+            "endVerse": 37
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.9.38-39",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 9,
+            "startVerse": 38,
+            "endChapter": 9,
+            "endVerse": 39
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.9.40-43",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 9,
+            "startVerse": 40,
+            "endChapter": 9,
+            "endVerse": 43
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "ACT.10",
+      "number": 10,
+      "segments": [
+        {
+          "key": "ACT.10.1-2",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 10,
+            "startVerse": 1,
+            "endChapter": 10,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.10.3-6",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 10,
+            "startVerse": 3,
+            "endChapter": 10,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.10.7-8",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 10,
+            "startVerse": 7,
+            "endChapter": 10,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.10.9-12",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 10,
+            "startVerse": 9,
+            "endChapter": 10,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.10.13-16",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 10,
+            "startVerse": 13,
+            "endChapter": 10,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.10.17-18",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 10,
+            "startVerse": 17,
+            "endChapter": 10,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.10.19-21",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 10,
+            "startVerse": 19,
+            "endChapter": 10,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.10.22-23",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 10,
+            "startVerse": 22,
+            "endChapter": 10,
+            "endVerse": 23
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.10.24-24",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 10,
+            "startVerse": 24,
+            "endChapter": 10,
+            "endVerse": 24
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.10.25-26",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 10,
+            "startVerse": 25,
+            "endChapter": 10,
+            "endVerse": 26
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.10.27-29",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 10,
+            "startVerse": 27,
+            "endChapter": 10,
+            "endVerse": 29
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.10.30-33",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 10,
+            "startVerse": 30,
+            "endChapter": 10,
+            "endVerse": 33
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.10.34-35",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 10,
+            "startVerse": 34,
+            "endChapter": 10,
+            "endVerse": 35
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.10.36-38",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 10,
+            "startVerse": 36,
+            "endChapter": 10,
+            "endVerse": 38
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.10.39-41",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 10,
+            "startVerse": 39,
+            "endChapter": 10,
+            "endVerse": 41
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.10.42-43",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 10,
+            "startVerse": 42,
+            "endChapter": 10,
+            "endVerse": 43
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.10.44-45",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 10,
+            "startVerse": 44,
+            "endChapter": 10,
+            "endVerse": 45
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.10.46-48",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 10,
+            "startVerse": 46,
+            "endChapter": 10,
+            "endVerse": 48
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "ACT.11",
+      "number": 11,
+      "segments": [
+        {
+          "key": "ACT.11.1-3",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 11,
+            "startVerse": 1,
+            "endChapter": 11,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.11.4-6",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 11,
+            "startVerse": 4,
+            "endChapter": 11,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.11.7-10",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 11,
+            "startVerse": 7,
+            "endChapter": 11,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.11.11-14",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 11,
+            "startVerse": 11,
+            "endChapter": 11,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.11.15-16",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 11,
+            "startVerse": 15,
+            "endChapter": 11,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.11.17-18",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 11,
+            "startVerse": 17,
+            "endChapter": 11,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.11.19-21",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 11,
+            "startVerse": 19,
+            "endChapter": 11,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.11.22-24",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 11,
+            "startVerse": 22,
+            "endChapter": 11,
+            "endVerse": 24
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.11.25-26",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 11,
+            "startVerse": 25,
+            "endChapter": 11,
+            "endVerse": 26
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.11.27-28",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 11,
+            "startVerse": 27,
+            "endChapter": 11,
+            "endVerse": 28
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.11.29-30",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 11,
+            "startVerse": 29,
+            "endChapter": 11,
+            "endVerse": 30
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "ACT.12",
+      "number": 12,
+      "segments": [
+        {
+          "key": "ACT.12.1-2",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 12,
+            "startVerse": 1,
+            "endChapter": 12,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.12.3-4",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 12,
+            "startVerse": 3,
+            "endChapter": 12,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.12.5-6",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 12,
+            "startVerse": 5,
+            "endChapter": 12,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.12.7-8",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 12,
+            "startVerse": 7,
+            "endChapter": 12,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.12.9-10",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 12,
+            "startVerse": 9,
+            "endChapter": 12,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.12.11-12",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 12,
+            "startVerse": 11,
+            "endChapter": 12,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.12.13-15",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 12,
+            "startVerse": 13,
+            "endChapter": 12,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.12.16-17",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 12,
+            "startVerse": 16,
+            "endChapter": 12,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.12.18-19",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 12,
+            "startVerse": 18,
+            "endChapter": 12,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.12.20-21",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 12,
+            "startVerse": 20,
+            "endChapter": 12,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.12.22-23",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 12,
+            "startVerse": 22,
+            "endChapter": 12,
+            "endVerse": 23
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.12.24-25",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 12,
+            "startVerse": 24,
+            "endChapter": 12,
+            "endVerse": 25
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "ACT.13",
+      "number": 13,
+      "segments": [
+        {
+          "key": "ACT.13.1-3",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 13,
+            "startVerse": 1,
+            "endChapter": 13,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.13.4-5",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 13,
+            "startVerse": 4,
+            "endChapter": 13,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.13.6-8",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 13,
+            "startVerse": 6,
+            "endChapter": 13,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.13.9-10",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 13,
+            "startVerse": 9,
+            "endChapter": 13,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.13.11-12",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 13,
+            "startVerse": 11,
+            "endChapter": 13,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.13.13-15",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 13,
+            "startVerse": 13,
+            "endChapter": 13,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.13.16-18",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 13,
+            "startVerse": 16,
+            "endChapter": 13,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.13.19-20",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 13,
+            "startVerse": 19,
+            "endChapter": 13,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.13.21-22",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 13,
+            "startVerse": 21,
+            "endChapter": 13,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.13.23-25",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 13,
+            "startVerse": 23,
+            "endChapter": 13,
+            "endVerse": 25
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.13.26-27",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 13,
+            "startVerse": 26,
+            "endChapter": 13,
+            "endVerse": 27
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.13.28-29",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 13,
+            "startVerse": 28,
+            "endChapter": 13,
+            "endVerse": 29
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.13.30-31",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 13,
+            "startVerse": 30,
+            "endChapter": 13,
+            "endVerse": 31
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.13.32-34",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 13,
+            "startVerse": 32,
+            "endChapter": 13,
+            "endVerse": 34
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.13.35-37",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 13,
+            "startVerse": 35,
+            "endChapter": 13,
+            "endVerse": 37
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.13.38-39",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 13,
+            "startVerse": 38,
+            "endChapter": 13,
+            "endVerse": 39
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.13.40-41",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 13,
+            "startVerse": 40,
+            "endChapter": 13,
+            "endVerse": 41
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.13.42-43",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 13,
+            "startVerse": 42,
+            "endChapter": 13,
+            "endVerse": 43
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.13.44-45",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 13,
+            "startVerse": 44,
+            "endChapter": 13,
+            "endVerse": 45
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.13.46-47",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 13,
+            "startVerse": 46,
+            "endChapter": 13,
+            "endVerse": 47
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.13.48-49",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 13,
+            "startVerse": 48,
+            "endChapter": 13,
+            "endVerse": 49
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.13.50-52",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 13,
+            "startVerse": 50,
+            "endChapter": 13,
+            "endVerse": 52
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "ACT.14",
+      "number": 14,
+      "segments": [
+        {
+          "key": "ACT.14.1-2",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 14,
+            "startVerse": 1,
+            "endChapter": 14,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.14.3-4",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 14,
+            "startVerse": 3,
+            "endChapter": 14,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.14.5-7",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 14,
+            "startVerse": 5,
+            "endChapter": 14,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.14.8-10",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 14,
+            "startVerse": 8,
+            "endChapter": 14,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.14.11-13",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 14,
+            "startVerse": 11,
+            "endChapter": 14,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.14.14-16",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 14,
+            "startVerse": 14,
+            "endChapter": 14,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.14.17-18",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 14,
+            "startVerse": 17,
+            "endChapter": 14,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.14.19-20",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 14,
+            "startVerse": 19,
+            "endChapter": 14,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.14.21-22",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 14,
+            "startVerse": 21,
+            "endChapter": 14,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.14.23-26",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 14,
+            "startVerse": 23,
+            "endChapter": 14,
+            "endVerse": 26
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.14.27-28",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 14,
+            "startVerse": 27,
+            "endChapter": 14,
+            "endVerse": 28
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "ACT.15",
+      "number": 15,
+      "segments": [
+        {
+          "key": "ACT.15.1-2",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 15,
+            "startVerse": 1,
+            "endChapter": 15,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.15.3-4",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 15,
+            "startVerse": 3,
+            "endChapter": 15,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.15.5-6",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 15,
+            "startVerse": 5,
+            "endChapter": 15,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.15.7-9",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 15,
+            "startVerse": 7,
+            "endChapter": 15,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.15.10-11",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 15,
+            "startVerse": 10,
+            "endChapter": 15,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.15.12-12",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 15,
+            "startVerse": 12,
+            "endChapter": 15,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.15.13-14",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 15,
+            "startVerse": 13,
+            "endChapter": 15,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.15.15-18",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 15,
+            "startVerse": 15,
+            "endChapter": 15,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.15.19-21",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 15,
+            "startVerse": 19,
+            "endChapter": 15,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.15.22-23",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 15,
+            "startVerse": 22,
+            "endChapter": 15,
+            "endVerse": 23
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.15.24-26",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 15,
+            "startVerse": 24,
+            "endChapter": 15,
+            "endVerse": 26
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.15.27-29",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 15,
+            "startVerse": 27,
+            "endChapter": 15,
+            "endVerse": 29
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.15.30-32",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 15,
+            "startVerse": 30,
+            "endChapter": 15,
+            "endVerse": 32
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.15.33-35",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 15,
+            "startVerse": 33,
+            "endChapter": 15,
+            "endVerse": 35
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.15.36-38",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 15,
+            "startVerse": 36,
+            "endChapter": 15,
+            "endVerse": 38
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.15.39-41",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 15,
+            "startVerse": 39,
+            "endChapter": 15,
+            "endVerse": 41
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "ACT.16",
+      "number": 16,
+      "segments": [
+        {
+          "key": "ACT.16.1-3",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 16,
+            "startVerse": 1,
+            "endChapter": 16,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.16.4-5",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 16,
+            "startVerse": 4,
+            "endChapter": 16,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.16.6-8",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 16,
+            "startVerse": 6,
+            "endChapter": 16,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.16.9-10",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 16,
+            "startVerse": 9,
+            "endChapter": 16,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.16.11-13",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 16,
+            "startVerse": 11,
+            "endChapter": 16,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.16.14-15",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 16,
+            "startVerse": 14,
+            "endChapter": 16,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.16.16-18",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 16,
+            "startVerse": 16,
+            "endChapter": 16,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.16.19-21",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 16,
+            "startVerse": 19,
+            "endChapter": 16,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.16.22-24",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 16,
+            "startVerse": 22,
+            "endChapter": 16,
+            "endVerse": 24
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.16.25-26",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 16,
+            "startVerse": 25,
+            "endChapter": 16,
+            "endVerse": 26
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.16.27-28",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 16,
+            "startVerse": 27,
+            "endChapter": 16,
+            "endVerse": 28
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.16.29-31",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 16,
+            "startVerse": 29,
+            "endChapter": 16,
+            "endVerse": 31
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.16.32-34",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 16,
+            "startVerse": 32,
+            "endChapter": 16,
+            "endVerse": 34
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.16.35-36",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 16,
+            "startVerse": 35,
+            "endChapter": 16,
+            "endVerse": 36
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.16.37-39",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 16,
+            "startVerse": 37,
+            "endChapter": 16,
+            "endVerse": 39
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.16.40-40",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 16,
+            "startVerse": 40,
+            "endChapter": 16,
+            "endVerse": 40
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "ACT.17",
+      "number": 17,
+      "segments": [
+        {
+          "key": "ACT.17.1-2",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 17,
+            "startVerse": 1,
+            "endChapter": 17,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.17.3-4",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 17,
+            "startVerse": 3,
+            "endChapter": 17,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.17.5-7",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 17,
+            "startVerse": 5,
+            "endChapter": 17,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.17.8-9",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 17,
+            "startVerse": 8,
+            "endChapter": 17,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.17.10-12",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 17,
+            "startVerse": 10,
+            "endChapter": 17,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.17.13-15",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 17,
+            "startVerse": 13,
+            "endChapter": 17,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.17.16-17",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 17,
+            "startVerse": 16,
+            "endChapter": 17,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.17.18-18",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 17,
+            "startVerse": 18,
+            "endChapter": 17,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.17.19-21",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 17,
+            "startVerse": 19,
+            "endChapter": 17,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.17.22-23",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 17,
+            "startVerse": 22,
+            "endChapter": 17,
+            "endVerse": 23
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.17.24-25",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 17,
+            "startVerse": 24,
+            "endChapter": 17,
+            "endVerse": 25
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.17.26-27",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 17,
+            "startVerse": 26,
+            "endChapter": 17,
+            "endVerse": 27
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.17.28-29",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 17,
+            "startVerse": 28,
+            "endChapter": 17,
+            "endVerse": 29
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.17.30-31",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 17,
+            "startVerse": 30,
+            "endChapter": 17,
+            "endVerse": 31
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.17.32-34",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 17,
+            "startVerse": 32,
+            "endChapter": 17,
+            "endVerse": 34
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "ACT.18",
+      "number": 18,
+      "segments": [
+        {
+          "key": "ACT.18.1-3",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 18,
+            "startVerse": 1,
+            "endChapter": 18,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.18.4-6",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 18,
+            "startVerse": 4,
+            "endChapter": 18,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.18.7-8",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 18,
+            "startVerse": 7,
+            "endChapter": 18,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.18.9-11",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 18,
+            "startVerse": 9,
+            "endChapter": 18,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.18.12-13",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 18,
+            "startVerse": 12,
+            "endChapter": 18,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.18.14-15",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 18,
+            "startVerse": 14,
+            "endChapter": 18,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.18.16-17",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 18,
+            "startVerse": 16,
+            "endChapter": 18,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.18.18-19",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 18,
+            "startVerse": 18,
+            "endChapter": 18,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.18.20-21",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 18,
+            "startVerse": 20,
+            "endChapter": 18,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.18.22-22",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 18,
+            "startVerse": 22,
+            "endChapter": 18,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.18.23-23",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 18,
+            "startVerse": 23,
+            "endChapter": 18,
+            "endVerse": 23
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.18.24-26",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 18,
+            "startVerse": 24,
+            "endChapter": 18,
+            "endVerse": 26
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.18.27-28",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 18,
+            "startVerse": 27,
+            "endChapter": 18,
+            "endVerse": 28
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "ACT.19",
+      "number": 19,
+      "segments": [
+        {
+          "key": "ACT.19.1-2",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 19,
+            "startVerse": 1,
+            "endChapter": 19,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.19.3-4",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 19,
+            "startVerse": 3,
+            "endChapter": 19,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.19.5-7",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 19,
+            "startVerse": 5,
+            "endChapter": 19,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.19.8-10",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 19,
+            "startVerse": 8,
+            "endChapter": 19,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.19.11-12",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 19,
+            "startVerse": 11,
+            "endChapter": 19,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.19.13-14",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 19,
+            "startVerse": 13,
+            "endChapter": 19,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.19.15-17",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 19,
+            "startVerse": 15,
+            "endChapter": 19,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.19.18-20",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 19,
+            "startVerse": 18,
+            "endChapter": 19,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.19.21-22",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 19,
+            "startVerse": 21,
+            "endChapter": 19,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.19.23-25",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 19,
+            "startVerse": 23,
+            "endChapter": 19,
+            "endVerse": 25
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.19.26-27",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 19,
+            "startVerse": 26,
+            "endChapter": 19,
+            "endVerse": 27
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.19.28-29",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 19,
+            "startVerse": 28,
+            "endChapter": 19,
+            "endVerse": 29
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.19.30-32",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 19,
+            "startVerse": 30,
+            "endChapter": 19,
+            "endVerse": 32
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.19.33-34",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 19,
+            "startVerse": 33,
+            "endChapter": 19,
+            "endVerse": 34
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.19.35-37",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 19,
+            "startVerse": 35,
+            "endChapter": 19,
+            "endVerse": 37
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.19.38-41",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 19,
+            "startVerse": 38,
+            "endChapter": 19,
+            "endVerse": 41
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "ACT.20",
+      "number": 20,
+      "segments": [
+        {
+          "key": "ACT.20.1-3",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 20,
+            "startVerse": 1,
+            "endChapter": 20,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.20.4-6",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 20,
+            "startVerse": 4,
+            "endChapter": 20,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.20.7-8",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 20,
+            "startVerse": 7,
+            "endChapter": 20,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.20.9-10",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 20,
+            "startVerse": 9,
+            "endChapter": 20,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.20.11-12",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 20,
+            "startVerse": 11,
+            "endChapter": 20,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.20.13-14",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 20,
+            "startVerse": 13,
+            "endChapter": 20,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.20.15-16",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 20,
+            "startVerse": 15,
+            "endChapter": 20,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.20.17-21",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 20,
+            "startVerse": 17,
+            "endChapter": 20,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.20.22-24",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 20,
+            "startVerse": 22,
+            "endChapter": 20,
+            "endVerse": 24
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.20.25-27",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 20,
+            "startVerse": 25,
+            "endChapter": 20,
+            "endVerse": 27
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.20.28-30",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 20,
+            "startVerse": 28,
+            "endChapter": 20,
+            "endVerse": 30
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.20.31-32",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 20,
+            "startVerse": 31,
+            "endChapter": 20,
+            "endVerse": 32
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.20.33-35",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 20,
+            "startVerse": 33,
+            "endChapter": 20,
+            "endVerse": 35
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.20.36-38",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 20,
+            "startVerse": 36,
+            "endChapter": 20,
+            "endVerse": 38
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "ACT.21",
+      "number": 21,
+      "segments": [
+        {
+          "key": "ACT.21.1-2",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 21,
+            "startVerse": 1,
+            "endChapter": 21,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.21.3-4",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 21,
+            "startVerse": 3,
+            "endChapter": 21,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.21.5-6",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 21,
+            "startVerse": 5,
+            "endChapter": 21,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.21.7-7",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 21,
+            "startVerse": 7,
+            "endChapter": 21,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.21.8-9",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 21,
+            "startVerse": 8,
+            "endChapter": 21,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.21.10-11",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 21,
+            "startVerse": 10,
+            "endChapter": 21,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.21.12-14",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 21,
+            "startVerse": 12,
+            "endChapter": 21,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.21.15-16",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 21,
+            "startVerse": 15,
+            "endChapter": 21,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.21.17-19",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 21,
+            "startVerse": 17,
+            "endChapter": 21,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.21.20-21",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 21,
+            "startVerse": 20,
+            "endChapter": 21,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.21.22-24",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 21,
+            "startVerse": 22,
+            "endChapter": 21,
+            "endVerse": 24
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.21.25-26",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 21,
+            "startVerse": 25,
+            "endChapter": 21,
+            "endVerse": 26
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.21.27-29",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 21,
+            "startVerse": 27,
+            "endChapter": 21,
+            "endVerse": 29
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.21.30-31",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 21,
+            "startVerse": 30,
+            "endChapter": 21,
+            "endVerse": 31
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.21.32-33",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 21,
+            "startVerse": 32,
+            "endChapter": 21,
+            "endVerse": 33
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.21.34-36",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 21,
+            "startVerse": 34,
+            "endChapter": 21,
+            "endVerse": 36
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.21.37-38",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 21,
+            "startVerse": 37,
+            "endChapter": 21,
+            "endVerse": 38
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.21.39-40",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 21,
+            "startVerse": 39,
+            "endChapter": 21,
+            "endVerse": 40
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "ACT.22",
+      "number": 22,
+      "segments": [
+        {
+          "key": "ACT.22.1-2",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 22,
+            "startVerse": 1,
+            "endChapter": 22,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.22.3-5",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 22,
+            "startVerse": 3,
+            "endChapter": 22,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.22.6-8",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 22,
+            "startVerse": 6,
+            "endChapter": 22,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.22.9-11",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 22,
+            "startVerse": 9,
+            "endChapter": 22,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.22.12-13",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 22,
+            "startVerse": 12,
+            "endChapter": 22,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.22.14-16",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 22,
+            "startVerse": 14,
+            "endChapter": 22,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.22.17-18",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 22,
+            "startVerse": 17,
+            "endChapter": 22,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.22.19-21",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 22,
+            "startVerse": 19,
+            "endChapter": 22,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.22.22-24",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 22,
+            "startVerse": 22,
+            "endChapter": 22,
+            "endVerse": 24
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.22.25-26",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 22,
+            "startVerse": 25,
+            "endChapter": 22,
+            "endVerse": 26
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.22.27-29",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 22,
+            "startVerse": 27,
+            "endChapter": 22,
+            "endVerse": 29
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.22.30-30",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 22,
+            "startVerse": 30,
+            "endChapter": 22,
+            "endVerse": 30
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "ACT.23",
+      "number": 23,
+      "segments": [
+        {
+          "key": "ACT.23.1-3",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 23,
+            "startVerse": 1,
+            "endChapter": 23,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.23.4-5",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 23,
+            "startVerse": 4,
+            "endChapter": 23,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.23.6-8",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 23,
+            "startVerse": 6,
+            "endChapter": 23,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.23.9-10",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 23,
+            "startVerse": 9,
+            "endChapter": 23,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.23.11-11",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 23,
+            "startVerse": 11,
+            "endChapter": 23,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.23.12-13",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 23,
+            "startVerse": 12,
+            "endChapter": 23,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.23.14-15",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 23,
+            "startVerse": 14,
+            "endChapter": 23,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.23.16-17",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 23,
+            "startVerse": 16,
+            "endChapter": 23,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.23.18-19",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 23,
+            "startVerse": 18,
+            "endChapter": 23,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.23.20-21",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 23,
+            "startVerse": 20,
+            "endChapter": 23,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.23.22-22",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 23,
+            "startVerse": 22,
+            "endChapter": 23,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.23.23-24",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 23,
+            "startVerse": 23,
+            "endChapter": 23,
+            "endVerse": 24
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.23.25-27",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 23,
+            "startVerse": 25,
+            "endChapter": 23,
+            "endVerse": 27
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.23.28-30",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 23,
+            "startVerse": 28,
+            "endChapter": 23,
+            "endVerse": 30
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.23.31-33",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 23,
+            "startVerse": 31,
+            "endChapter": 23,
+            "endVerse": 33
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.23.34-35",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 23,
+            "startVerse": 34,
+            "endChapter": 23,
+            "endVerse": 35
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "ACT.24",
+      "number": 24,
+      "segments": [
+        {
+          "key": "ACT.24.1-3",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 24,
+            "startVerse": 1,
+            "endChapter": 24,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.24.4-6",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 24,
+            "startVerse": 4,
+            "endChapter": 24,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.24.7-9",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 24,
+            "startVerse": 7,
+            "endChapter": 24,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.24.10-13",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 24,
+            "startVerse": 10,
+            "endChapter": 24,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.24.14-16",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 24,
+            "startVerse": 14,
+            "endChapter": 24,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.24.17-19",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 24,
+            "startVerse": 17,
+            "endChapter": 24,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.24.20-21",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 24,
+            "startVerse": 20,
+            "endChapter": 24,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.24.22-23",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 24,
+            "startVerse": 22,
+            "endChapter": 24,
+            "endVerse": 23
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.24.24-25",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 24,
+            "startVerse": 24,
+            "endChapter": 24,
+            "endVerse": 25
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.24.26-27",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 24,
+            "startVerse": 26,
+            "endChapter": 24,
+            "endVerse": 27
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "ACT.25",
+      "number": 25,
+      "segments": [
+        {
+          "key": "ACT.25.1-3",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 25,
+            "startVerse": 1,
+            "endChapter": 25,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.25.4-5",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 25,
+            "startVerse": 4,
+            "endChapter": 25,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.25.6-8",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 25,
+            "startVerse": 6,
+            "endChapter": 25,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.25.9-9",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 25,
+            "startVerse": 9,
+            "endChapter": 25,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.25.10-10",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 25,
+            "startVerse": 10,
+            "endChapter": 25,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.25.11-12",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 25,
+            "startVerse": 11,
+            "endChapter": 25,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.25.13-16",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 25,
+            "startVerse": 13,
+            "endChapter": 25,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.25.17-20",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 25,
+            "startVerse": 17,
+            "endChapter": 25,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.25.21-22",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 25,
+            "startVerse": 21,
+            "endChapter": 25,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.25.23-24",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 25,
+            "startVerse": 23,
+            "endChapter": 25,
+            "endVerse": 24
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.25.25-27",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 25,
+            "startVerse": 25,
+            "endChapter": 25,
+            "endVerse": 27
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "ACT.26",
+      "number": 26,
+      "segments": [
+        {
+          "key": "ACT.26.1-3",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 26,
+            "startVerse": 1,
+            "endChapter": 26,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.26.4-5",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 26,
+            "startVerse": 4,
+            "endChapter": 26,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.26.6-8",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 26,
+            "startVerse": 6,
+            "endChapter": 26,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.26.9-11",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 26,
+            "startVerse": 9,
+            "endChapter": 26,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.26.12-14",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 26,
+            "startVerse": 12,
+            "endChapter": 26,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.26.15-18",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 26,
+            "startVerse": 15,
+            "endChapter": 26,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.26.19-21",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 26,
+            "startVerse": 19,
+            "endChapter": 26,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.26.22-23",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 26,
+            "startVerse": 22,
+            "endChapter": 26,
+            "endVerse": 23
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.26.24-26",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 26,
+            "startVerse": 24,
+            "endChapter": 26,
+            "endVerse": 26
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.26.27-29",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 26,
+            "startVerse": 27,
+            "endChapter": 26,
+            "endVerse": 29
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.26.30-32",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 26,
+            "startVerse": 30,
+            "endChapter": 26,
+            "endVerse": 32
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "ACT.27",
+      "number": 27,
+      "segments": [
+        {
+          "key": "ACT.27.1-2",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 27,
+            "startVerse": 1,
+            "endChapter": 27,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.27.3-6",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 27,
+            "startVerse": 3,
+            "endChapter": 27,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.27.7-8",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 27,
+            "startVerse": 7,
+            "endChapter": 27,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.27.9-11",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 27,
+            "startVerse": 9,
+            "endChapter": 27,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.27.12-12",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 27,
+            "startVerse": 12,
+            "endChapter": 27,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.27.13-13",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 27,
+            "startVerse": 13,
+            "endChapter": 27,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.27.14-16",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 27,
+            "startVerse": 14,
+            "endChapter": 27,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.27.17-18",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 27,
+            "startVerse": 17,
+            "endChapter": 27,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.27.19-20",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 27,
+            "startVerse": 19,
+            "endChapter": 27,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.27.21-22",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 27,
+            "startVerse": 21,
+            "endChapter": 27,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.27.23-26",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 27,
+            "startVerse": 23,
+            "endChapter": 27,
+            "endVerse": 26
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.27.27-29",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 27,
+            "startVerse": 27,
+            "endChapter": 27,
+            "endVerse": 29
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.27.30-32",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 27,
+            "startVerse": 30,
+            "endChapter": 27,
+            "endVerse": 32
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.27.33-35",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 27,
+            "startVerse": 33,
+            "endChapter": 27,
+            "endVerse": 35
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.27.36-38",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 27,
+            "startVerse": 36,
+            "endChapter": 27,
+            "endVerse": 38
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.27.39-41",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 27,
+            "startVerse": 39,
+            "endChapter": 27,
+            "endVerse": 41
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.27.42-44",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 27,
+            "startVerse": 42,
+            "endChapter": 27,
+            "endVerse": 44
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "ACT.28",
+      "number": 28,
+      "segments": [
+        {
+          "key": "ACT.28.1-2",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 28,
+            "startVerse": 1,
+            "endChapter": 28,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.28.3-4",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 28,
+            "startVerse": 3,
+            "endChapter": 28,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.28.5-6",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 28,
+            "startVerse": 5,
+            "endChapter": 28,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.28.7-10",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 28,
+            "startVerse": 7,
+            "endChapter": 28,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.28.11-12",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 28,
+            "startVerse": 11,
+            "endChapter": 28,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.28.13-15",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 28,
+            "startVerse": 13,
+            "endChapter": 28,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.28.16-18",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 28,
+            "startVerse": 16,
+            "endChapter": 28,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.28.19-20",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 28,
+            "startVerse": 19,
+            "endChapter": 28,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.28.21-22",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 28,
+            "startVerse": 21,
+            "endChapter": 28,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.28.23-24",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 28,
+            "startVerse": 23,
+            "endChapter": 28,
+            "endVerse": 24
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.28.25-26",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 28,
+            "startVerse": 25,
+            "endChapter": 28,
+            "endVerse": 26
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.28.27-27",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 28,
+            "startVerse": 27,
+            "endChapter": 28,
+            "endVerse": 27
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.28.28-29",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 28,
+            "startVerse": 28,
+            "endChapter": 28,
+            "endVerse": 29
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ACT.28.30-31",
+          "reference": {
+            "book": "ACT",
+            "startChapter": 28,
+            "startVerse": 30,
+            "endChapter": 28,
+            "endVerse": 31
+          },
+          "thumbnail": null
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "packageId": "bible-passages:PHM",
+  "version": "0.1.0",
+  "language": "en",
+  "chapters": {},
+  "segments": {
+    "PHM.1.8-9": "Paul appeals to Philemon in love instead of giving orders",
+    "PHM.1.10-13": "Paul sends Onesimus, now useful, back to Philemon",
+    "PHM.1.14-16": "Paul wants Philemon to receive Onesimus as a brother",
+    "PHM.1.17-20": "Paul asks Philemon to welcome Onesimus and promises to pay",
+    "PHM.1.21-22": "Paul trusts Philemon and asks him to prepare a guest room"
+  }
+}

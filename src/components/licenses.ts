@@ -348,6 +348,16 @@ export const contentAttribution: readonly ContentAttribution[] = [
     href: "https://creativecommons.org/licenses/by-sa/3.0/",
   },
   {
+    // The Bible books the Template Library bakes (#1797): the Bible Passages
+    // dataset, whose packages each carry this licence and these sources in
+    // their own `dataLicence` and `attribution` fields.
+    what: "Bible Passages templates",
+    holder:
+      "© unfoldingWord (versification and chunk divisions); section headings from the Berean Standard Bible, public domain",
+    license: "CC BY-SA 4.0",
+    href: "https://creativecommons.org/licenses/by-sa/4.0/",
+  },
+  {
     // The language ask's list (#1492, ADR 0017): SIL's langtags, MIT, whose
     // names and autonyms come from Ethnologue. Its licence text is also one
     // of the in-drawer texts above.

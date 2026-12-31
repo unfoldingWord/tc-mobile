@@ -2,7 +2,7 @@
   "format": "tc-mobile-template",
   "formatVersion": 0,
   "id": "bible-passages:TIT",
-  "version": "0.0.0",
+  "version": "0.1.0",
   "kind": "bible-book",
   "bookCode": "TIT",
   "title": { "en": "Titus" },
@@ -12,7 +12,7 @@
   "attribution": "Berean Standard Bible (BSB), section headings, public domain; unfoldingWord versification, CC BY-SA 4.0. Original work available at https://door43.org/; unfoldingWord chunk divisions, CC BY-SA 4.0. Original work available at https://door43.org/",
   "source": {
     "url": "https://github.com/unfoldingWord/bible-passages",
-    "revision": "unreleased"
+    "revision": "v0.1.0"
   },
   "chapters": [
     {

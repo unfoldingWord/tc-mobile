@@ -1,0 +1,8038 @@
+{
+  "format": "tc-mobile-template",
+  "formatVersion": 0,
+  "id": "bible-passages:ISA",
+  "version": "0.1.0",
+  "kind": "bible-book",
+  "bookCode": "ISA",
+  "title": { "en": "Isaiah" },
+  "titleLanguages": ["en"],
+  "dataLicence": "CC-BY-SA-4.0",
+  "recordingLicence": "CC-BY-SA-4.0",
+  "attribution": "Berean Standard Bible (BSB), section headings, public domain; unfoldingWord versification, CC BY-SA 4.0. Original work available at https://door43.org/; unfoldingWord chunk divisions, CC BY-SA 4.0. Original work available at https://door43.org/",
+  "source": {
+    "url": "https://github.com/unfoldingWord/bible-passages",
+    "revision": "v0.1.0"
+  },
+  "chapters": [
+    {
+      "key": "ISA.1",
+      "number": 1,
+      "segments": [
+        {
+          "key": "ISA.1.1-1",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 1,
+            "startVerse": 1,
+            "endChapter": 1,
+            "endVerse": 1
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.1.2-3",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 1,
+            "startVerse": 2,
+            "endChapter": 1,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.1.4-4",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 1,
+            "startVerse": 4,
+            "endChapter": 1,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.1.5-6",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 1,
+            "startVerse": 5,
+            "endChapter": 1,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.1.7-8",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 1,
+            "startVerse": 7,
+            "endChapter": 1,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.1.9-9",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 1,
+            "startVerse": 9,
+            "endChapter": 1,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.1.10-11",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 1,
+            "startVerse": 10,
+            "endChapter": 1,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.1.12-13",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 1,
+            "startVerse": 12,
+            "endChapter": 1,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.1.14-15",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 1,
+            "startVerse": 14,
+            "endChapter": 1,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.1.16-17",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 1,
+            "startVerse": 16,
+            "endChapter": 1,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.1.18-18",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 1,
+            "startVerse": 18,
+            "endChapter": 1,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.1.19-20",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 1,
+            "startVerse": 19,
+            "endChapter": 1,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.1.21-22",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 1,
+            "startVerse": 21,
+            "endChapter": 1,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.1.23-23",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 1,
+            "startVerse": 23,
+            "endChapter": 1,
+            "endVerse": 23
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.1.24-25",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 1,
+            "startVerse": 24,
+            "endChapter": 1,
+            "endVerse": 25
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.1.26-26",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 1,
+            "startVerse": 26,
+            "endChapter": 1,
+            "endVerse": 26
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.1.27-28",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 1,
+            "startVerse": 27,
+            "endChapter": 1,
+            "endVerse": 28
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.1.29-30",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 1,
+            "startVerse": 29,
+            "endChapter": 1,
+            "endVerse": 30
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.1.31-31",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 1,
+            "startVerse": 31,
+            "endChapter": 1,
+            "endVerse": 31
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "ISA.2",
+      "number": 2,
+      "segments": [
+        {
+          "key": "ISA.2.1-2",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 2,
+            "startVerse": 1,
+            "endChapter": 2,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.2.3-3",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 2,
+            "startVerse": 3,
+            "endChapter": 2,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.2.4-4",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 2,
+            "startVerse": 4,
+            "endChapter": 2,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.2.5-6",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 2,
+            "startVerse": 5,
+            "endChapter": 2,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.2.7-8",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 2,
+            "startVerse": 7,
+            "endChapter": 2,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.2.9-11",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 2,
+            "startVerse": 9,
+            "endChapter": 2,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.2.12-13",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 2,
+            "startVerse": 12,
+            "endChapter": 2,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.2.14-16",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 2,
+            "startVerse": 14,
+            "endChapter": 2,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.2.17-19",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 2,
+            "startVerse": 17,
+            "endChapter": 2,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.2.20-22",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 2,
+            "startVerse": 20,
+            "endChapter": 2,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "ISA.3",
+      "number": 3,
+      "segments": [
+        {
+          "key": "ISA.3.1-3",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 3,
+            "startVerse": 1,
+            "endChapter": 3,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.3.4-5",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 3,
+            "startVerse": 4,
+            "endChapter": 3,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.3.6-7",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 3,
+            "startVerse": 6,
+            "endChapter": 3,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.3.8-9",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 3,
+            "startVerse": 8,
+            "endChapter": 3,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.3.10-12",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 3,
+            "startVerse": 10,
+            "endChapter": 3,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.3.13-15",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 3,
+            "startVerse": 13,
+            "endChapter": 3,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.3.16-17",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 3,
+            "startVerse": 16,
+            "endChapter": 3,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.3.18-20",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 3,
+            "startVerse": 18,
+            "endChapter": 3,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.3.21-23",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 3,
+            "startVerse": 21,
+            "endChapter": 3,
+            "endVerse": 23
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.3.24-26",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 3,
+            "startVerse": 24,
+            "endChapter": 3,
+            "endVerse": 26
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "ISA.4",
+      "number": 4,
+      "segments": [
+        {
+          "key": "ISA.4.1-2",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 4,
+            "startVerse": 1,
+            "endChapter": 4,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.4.3-4",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 4,
+            "startVerse": 3,
+            "endChapter": 4,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.4.5-6",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 4,
+            "startVerse": 5,
+            "endChapter": 4,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "ISA.5",
+      "number": 5,
+      "segments": [
+        {
+          "key": "ISA.5.1-2",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 5,
+            "startVerse": 1,
+            "endChapter": 5,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.5.3-4",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 5,
+            "startVerse": 3,
+            "endChapter": 5,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.5.5-6",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 5,
+            "startVerse": 5,
+            "endChapter": 5,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.5.7-7",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 5,
+            "startVerse": 7,
+            "endChapter": 5,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.5.8-10",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 5,
+            "startVerse": 8,
+            "endChapter": 5,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.5.11-12",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 5,
+            "startVerse": 11,
+            "endChapter": 5,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.5.13-14",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 5,
+            "startVerse": 13,
+            "endChapter": 5,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.5.15-17",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 5,
+            "startVerse": 15,
+            "endChapter": 5,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.5.18-19",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 5,
+            "startVerse": 18,
+            "endChapter": 5,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.5.20-21",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 5,
+            "startVerse": 20,
+            "endChapter": 5,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.5.22-23",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 5,
+            "startVerse": 22,
+            "endChapter": 5,
+            "endVerse": 23
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.5.24-24",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 5,
+            "startVerse": 24,
+            "endChapter": 5,
+            "endVerse": 24
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.5.25-25",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 5,
+            "startVerse": 25,
+            "endChapter": 5,
+            "endVerse": 25
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.5.26-26",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 5,
+            "startVerse": 26,
+            "endChapter": 5,
+            "endVerse": 26
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.5.27-28",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 5,
+            "startVerse": 27,
+            "endChapter": 5,
+            "endVerse": 28
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.5.29-30",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 5,
+            "startVerse": 29,
+            "endChapter": 5,
+            "endVerse": 30
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "ISA.6",
+      "number": 6,
+      "segments": [
+        {
+          "key": "ISA.6.1-2",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 6,
+            "startVerse": 1,
+            "endChapter": 6,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.6.3-3",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 6,
+            "startVerse": 3,
+            "endChapter": 6,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.6.4-5",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 6,
+            "startVerse": 4,
+            "endChapter": 6,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.6.6-7",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 6,
+            "startVerse": 6,
+            "endChapter": 6,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.6.8-9",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 6,
+            "startVerse": 8,
+            "endChapter": 6,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.6.10-10",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 6,
+            "startVerse": 10,
+            "endChapter": 6,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.6.11-12",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 6,
+            "startVerse": 11,
+            "endChapter": 6,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.6.13-13",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 6,
+            "startVerse": 13,
+            "endChapter": 6,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "ISA.7",
+      "number": 7,
+      "segments": [
+        {
+          "key": "ISA.7.1-2",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 7,
+            "startVerse": 1,
+            "endChapter": 7,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.7.3-4",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 7,
+            "startVerse": 3,
+            "endChapter": 7,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.7.5-6",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 7,
+            "startVerse": 5,
+            "endChapter": 7,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.7.7-9",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 7,
+            "startVerse": 7,
+            "endChapter": 7,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.7.10-12",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 7,
+            "startVerse": 10,
+            "endChapter": 7,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.7.13-15",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 7,
+            "startVerse": 13,
+            "endChapter": 7,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.7.16-16",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 7,
+            "startVerse": 16,
+            "endChapter": 7,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.7.17-17",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 7,
+            "startVerse": 17,
+            "endChapter": 7,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.7.18-19",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 7,
+            "startVerse": 18,
+            "endChapter": 7,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.7.20-22",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 7,
+            "startVerse": 20,
+            "endChapter": 7,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.7.23-25",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 7,
+            "startVerse": 23,
+            "endChapter": 7,
+            "endVerse": 25
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "ISA.8",
+      "number": 8,
+      "segments": [
+        {
+          "key": "ISA.8.1-2",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 8,
+            "startVerse": 1,
+            "endChapter": 8,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.8.3-4",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 8,
+            "startVerse": 3,
+            "endChapter": 8,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.8.5-7",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 8,
+            "startVerse": 5,
+            "endChapter": 8,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.8.8-8",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 8,
+            "startVerse": 8,
+            "endChapter": 8,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.8.9-10",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 8,
+            "startVerse": 9,
+            "endChapter": 8,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.8.11-13",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 8,
+            "startVerse": 11,
+            "endChapter": 8,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.8.14-15",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 8,
+            "startVerse": 14,
+            "endChapter": 8,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.8.16-18",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 8,
+            "startVerse": 16,
+            "endChapter": 8,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.8.19-20",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 8,
+            "startVerse": 19,
+            "endChapter": 8,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.8.21-22",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 8,
+            "startVerse": 21,
+            "endChapter": 8,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "ISA.9",
+      "number": 9,
+      "segments": [
+        {
+          "key": "ISA.9.1-2",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 9,
+            "startVerse": 1,
+            "endChapter": 9,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.9.3-3",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 9,
+            "startVerse": 3,
+            "endChapter": 9,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.9.4-5",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 9,
+            "startVerse": 4,
+            "endChapter": 9,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.9.6-7",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 9,
+            "startVerse": 6,
+            "endChapter": 9,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.9.8-10",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 9,
+            "startVerse": 8,
+            "endChapter": 9,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.9.11-12",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 9,
+            "startVerse": 11,
+            "endChapter": 9,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.9.13-15",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 9,
+            "startVerse": 13,
+            "endChapter": 9,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.9.16-17",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 9,
+            "startVerse": 16,
+            "endChapter": 9,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.9.18-19",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 9,
+            "startVerse": 18,
+            "endChapter": 9,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.9.20-21",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 9,
+            "startVerse": 20,
+            "endChapter": 9,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "ISA.10",
+      "number": 10,
+      "segments": [
+        {
+          "key": "ISA.10.1-2",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 10,
+            "startVerse": 1,
+            "endChapter": 10,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.10.3-4",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 10,
+            "startVerse": 3,
+            "endChapter": 10,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.10.5-6",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 10,
+            "startVerse": 5,
+            "endChapter": 10,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.10.7-9",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 10,
+            "startVerse": 7,
+            "endChapter": 10,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.10.10-11",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 10,
+            "startVerse": 10,
+            "endChapter": 10,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.10.12-13",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 10,
+            "startVerse": 12,
+            "endChapter": 10,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.10.14-14",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 10,
+            "startVerse": 14,
+            "endChapter": 10,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.10.15-16",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 10,
+            "startVerse": 15,
+            "endChapter": 10,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.10.17-19",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 10,
+            "startVerse": 17,
+            "endChapter": 10,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.10.20-21",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 10,
+            "startVerse": 20,
+            "endChapter": 10,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.10.22-23",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 10,
+            "startVerse": 22,
+            "endChapter": 10,
+            "endVerse": 23
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.10.24-25",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 10,
+            "startVerse": 24,
+            "endChapter": 10,
+            "endVerse": 25
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.10.26-27",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 10,
+            "startVerse": 26,
+            "endChapter": 10,
+            "endVerse": 27
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.10.28-29",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 10,
+            "startVerse": 28,
+            "endChapter": 10,
+            "endVerse": 29
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.10.30-32",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 10,
+            "startVerse": 30,
+            "endChapter": 10,
+            "endVerse": 32
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.10.33-34",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 10,
+            "startVerse": 33,
+            "endChapter": 10,
+            "endVerse": 34
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "ISA.11",
+      "number": 11,
+      "segments": [
+        {
+          "key": "ISA.11.1-2",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 11,
+            "startVerse": 1,
+            "endChapter": 11,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.11.3-5",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 11,
+            "startVerse": 3,
+            "endChapter": 11,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.11.6-7",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 11,
+            "startVerse": 6,
+            "endChapter": 11,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.11.8-9",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 11,
+            "startVerse": 8,
+            "endChapter": 11,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.11.10-11",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 11,
+            "startVerse": 10,
+            "endChapter": 11,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.11.12-13",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 11,
+            "startVerse": 12,
+            "endChapter": 11,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.11.14-15",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 11,
+            "startVerse": 14,
+            "endChapter": 11,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.11.16-16",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 11,
+            "startVerse": 16,
+            "endChapter": 11,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "ISA.12",
+      "number": 12,
+      "segments": [
+        {
+          "key": "ISA.12.1-2",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 12,
+            "startVerse": 1,
+            "endChapter": 12,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.12.3-4",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 12,
+            "startVerse": 3,
+            "endChapter": 12,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.12.5-6",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 12,
+            "startVerse": 5,
+            "endChapter": 12,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "ISA.13",
+      "number": 13,
+      "segments": [
+        {
+          "key": "ISA.13.1-3",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 13,
+            "startVerse": 1,
+            "endChapter": 13,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.13.4-5",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 13,
+            "startVerse": 4,
+            "endChapter": 13,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.13.6-8",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 13,
+            "startVerse": 6,
+            "endChapter": 13,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.13.9-10",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 13,
+            "startVerse": 9,
+            "endChapter": 13,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.13.11-12",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 13,
+            "startVerse": 11,
+            "endChapter": 13,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.13.13-14",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 13,
+            "startVerse": 13,
+            "endChapter": 13,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.13.15-16",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 13,
+            "startVerse": 15,
+            "endChapter": 13,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.13.17-18",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 13,
+            "startVerse": 17,
+            "endChapter": 13,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.13.19-20",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 13,
+            "startVerse": 19,
+            "endChapter": 13,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.13.21-22",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 13,
+            "startVerse": 21,
+            "endChapter": 13,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "ISA.14",
+      "number": 14,
+      "segments": [
+        {
+          "key": "ISA.14.1-2",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 14,
+            "startVerse": 1,
+            "endChapter": 14,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.14.3-4",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 14,
+            "startVerse": 3,
+            "endChapter": 14,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.14.5-6",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 14,
+            "startVerse": 5,
+            "endChapter": 14,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.14.7-9",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 14,
+            "startVerse": 7,
+            "endChapter": 14,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.14.10-11",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 14,
+            "startVerse": 10,
+            "endChapter": 14,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.14.12-14",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 14,
+            "startVerse": 12,
+            "endChapter": 14,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.14.15-17",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 14,
+            "startVerse": 15,
+            "endChapter": 14,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.14.18-20",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 14,
+            "startVerse": 18,
+            "endChapter": 14,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.14.21-23",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 14,
+            "startVerse": 21,
+            "endChapter": 14,
+            "endVerse": 23
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.14.24-25",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 14,
+            "startVerse": 24,
+            "endChapter": 14,
+            "endVerse": 25
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.14.26-27",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 14,
+            "startVerse": 26,
+            "endChapter": 14,
+            "endVerse": 27
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.14.28-30",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 14,
+            "startVerse": 28,
+            "endChapter": 14,
+            "endVerse": 30
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.14.31-32",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 14,
+            "startVerse": 31,
+            "endChapter": 14,
+            "endVerse": 32
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "ISA.15",
+      "number": 15,
+      "segments": [
+        {
+          "key": "ISA.15.1-2",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 15,
+            "startVerse": 1,
+            "endChapter": 15,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.15.3-4",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 15,
+            "startVerse": 3,
+            "endChapter": 15,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.15.5-7",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 15,
+            "startVerse": 5,
+            "endChapter": 15,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.15.8-9",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 15,
+            "startVerse": 8,
+            "endChapter": 15,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "ISA.16",
+      "number": 16,
+      "segments": [
+        {
+          "key": "ISA.16.1-2",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 16,
+            "startVerse": 1,
+            "endChapter": 16,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.16.3-4",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 16,
+            "startVerse": 3,
+            "endChapter": 16,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.16.5-5",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 16,
+            "startVerse": 5,
+            "endChapter": 16,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.16.6-7",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 16,
+            "startVerse": 6,
+            "endChapter": 16,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.16.8-8",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 16,
+            "startVerse": 8,
+            "endChapter": 16,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.16.9-10",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 16,
+            "startVerse": 9,
+            "endChapter": 16,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.16.11-12",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 16,
+            "startVerse": 11,
+            "endChapter": 16,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.16.13-14",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 16,
+            "startVerse": 13,
+            "endChapter": 16,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "ISA.17",
+      "number": 17,
+      "segments": [
+        {
+          "key": "ISA.17.1-3",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 17,
+            "startVerse": 1,
+            "endChapter": 17,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.17.4-5",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 17,
+            "startVerse": 4,
+            "endChapter": 17,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.17.6-7",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 17,
+            "startVerse": 6,
+            "endChapter": 17,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.17.8-9",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 17,
+            "startVerse": 8,
+            "endChapter": 17,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.17.10-11",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 17,
+            "startVerse": 10,
+            "endChapter": 17,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.17.12-14",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 17,
+            "startVerse": 12,
+            "endChapter": 17,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "ISA.18",
+      "number": 18,
+      "segments": [
+        {
+          "key": "ISA.18.1-2",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 18,
+            "startVerse": 1,
+            "endChapter": 18,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.18.3-3",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 18,
+            "startVerse": 3,
+            "endChapter": 18,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.18.4-5",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 18,
+            "startVerse": 4,
+            "endChapter": 18,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.18.6-7",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 18,
+            "startVerse": 6,
+            "endChapter": 18,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "ISA.19",
+      "number": 19,
+      "segments": [
+        {
+          "key": "ISA.19.1-2",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 19,
+            "startVerse": 1,
+            "endChapter": 19,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.19.3-4",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 19,
+            "startVerse": 3,
+            "endChapter": 19,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.19.5-6",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 19,
+            "startVerse": 5,
+            "endChapter": 19,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.19.7-8",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 19,
+            "startVerse": 7,
+            "endChapter": 19,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.19.9-10",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 19,
+            "startVerse": 9,
+            "endChapter": 19,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.19.11-12",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 19,
+            "startVerse": 11,
+            "endChapter": 19,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.19.13-15",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 19,
+            "startVerse": 13,
+            "endChapter": 19,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.19.16-17",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 19,
+            "startVerse": 16,
+            "endChapter": 19,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.19.18-18",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 19,
+            "startVerse": 18,
+            "endChapter": 19,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.19.19-20",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 19,
+            "startVerse": 19,
+            "endChapter": 19,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.19.21-22",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 19,
+            "startVerse": 21,
+            "endChapter": 19,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.19.23-23",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 19,
+            "startVerse": 23,
+            "endChapter": 19,
+            "endVerse": 23
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.19.24-25",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 19,
+            "startVerse": 24,
+            "endChapter": 19,
+            "endVerse": 25
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "ISA.20",
+      "number": 20,
+      "segments": [
+        {
+          "key": "ISA.20.1-2",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 20,
+            "startVerse": 1,
+            "endChapter": 20,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.20.3-4",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 20,
+            "startVerse": 3,
+            "endChapter": 20,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.20.5-6",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 20,
+            "startVerse": 5,
+            "endChapter": 20,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "ISA.21",
+      "number": 21,
+      "segments": [
+        {
+          "key": "ISA.21.1-2",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 21,
+            "startVerse": 1,
+            "endChapter": 21,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.21.3-4",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 21,
+            "startVerse": 3,
+            "endChapter": 21,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.21.5-5",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 21,
+            "startVerse": 5,
+            "endChapter": 21,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.21.6-7",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 21,
+            "startVerse": 6,
+            "endChapter": 21,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.21.8-9",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 21,
+            "startVerse": 8,
+            "endChapter": 21,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.21.10-10",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 21,
+            "startVerse": 10,
+            "endChapter": 21,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.21.11-12",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 21,
+            "startVerse": 11,
+            "endChapter": 21,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.21.13-15",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 21,
+            "startVerse": 13,
+            "endChapter": 21,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.21.16-17",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 21,
+            "startVerse": 16,
+            "endChapter": 21,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "ISA.22",
+      "number": 22,
+      "segments": [
+        {
+          "key": "ISA.22.1-2",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 22,
+            "startVerse": 1,
+            "endChapter": 22,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.22.3-4",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 22,
+            "startVerse": 3,
+            "endChapter": 22,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.22.5-7",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 22,
+            "startVerse": 5,
+            "endChapter": 22,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.22.8-9",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 22,
+            "startVerse": 8,
+            "endChapter": 22,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.22.10-11",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 22,
+            "startVerse": 10,
+            "endChapter": 22,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.22.12-14",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 22,
+            "startVerse": 12,
+            "endChapter": 22,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.22.15-16",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 22,
+            "startVerse": 15,
+            "endChapter": 22,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.22.17-19",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 22,
+            "startVerse": 17,
+            "endChapter": 22,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.22.20-22",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 22,
+            "startVerse": 20,
+            "endChapter": 22,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.22.23-24",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 22,
+            "startVerse": 23,
+            "endChapter": 22,
+            "endVerse": 24
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.22.25-25",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 22,
+            "startVerse": 25,
+            "endChapter": 22,
+            "endVerse": 25
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "ISA.23",
+      "number": 23,
+      "segments": [
+        {
+          "key": "ISA.23.1-3",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 23,
+            "startVerse": 1,
+            "endChapter": 23,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.23.4-5",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 23,
+            "startVerse": 4,
+            "endChapter": 23,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.23.6-7",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 23,
+            "startVerse": 6,
+            "endChapter": 23,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.23.8-9",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 23,
+            "startVerse": 8,
+            "endChapter": 23,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.23.10-12",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 23,
+            "startVerse": 10,
+            "endChapter": 23,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.23.13-14",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 23,
+            "startVerse": 13,
+            "endChapter": 23,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.23.15-16",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 23,
+            "startVerse": 15,
+            "endChapter": 23,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.23.17-18",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 23,
+            "startVerse": 17,
+            "endChapter": 23,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "ISA.24",
+      "number": 24,
+      "segments": [
+        {
+          "key": "ISA.24.1-2",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 24,
+            "startVerse": 1,
+            "endChapter": 24,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.24.3-5",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 24,
+            "startVerse": 3,
+            "endChapter": 24,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.24.6-7",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 24,
+            "startVerse": 6,
+            "endChapter": 24,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.24.8-9",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 24,
+            "startVerse": 8,
+            "endChapter": 24,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.24.10-11",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 24,
+            "startVerse": 10,
+            "endChapter": 24,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.24.12-13",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 24,
+            "startVerse": 12,
+            "endChapter": 24,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.24.14-15",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 24,
+            "startVerse": 14,
+            "endChapter": 24,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.24.16-16",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 24,
+            "startVerse": 16,
+            "endChapter": 24,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.24.17-18",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 24,
+            "startVerse": 17,
+            "endChapter": 24,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.24.19-20",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 24,
+            "startVerse": 19,
+            "endChapter": 24,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.24.21-23",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 24,
+            "startVerse": 21,
+            "endChapter": 24,
+            "endVerse": 23
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "ISA.25",
+      "number": 25,
+      "segments": [
+        {
+          "key": "ISA.25.1-3",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 25,
+            "startVerse": 1,
+            "endChapter": 25,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.25.4-5",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 25,
+            "startVerse": 4,
+            "endChapter": 25,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.25.6-8",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 25,
+            "startVerse": 6,
+            "endChapter": 25,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.25.9-10",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 25,
+            "startVerse": 9,
+            "endChapter": 25,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.25.11-12",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 25,
+            "startVerse": 11,
+            "endChapter": 25,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "ISA.26",
+      "number": 26,
+      "segments": [
+        {
+          "key": "ISA.26.1-2",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 26,
+            "startVerse": 1,
+            "endChapter": 26,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.26.3-4",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 26,
+            "startVerse": 3,
+            "endChapter": 26,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.26.5-6",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 26,
+            "startVerse": 5,
+            "endChapter": 26,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.26.7-9",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 26,
+            "startVerse": 7,
+            "endChapter": 26,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.26.10-10",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 26,
+            "startVerse": 10,
+            "endChapter": 26,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.26.11-12",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 26,
+            "startVerse": 11,
+            "endChapter": 26,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.26.13-14",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 26,
+            "startVerse": 13,
+            "endChapter": 26,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.26.15-15",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 26,
+            "startVerse": 15,
+            "endChapter": 26,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.26.16-17",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 26,
+            "startVerse": 16,
+            "endChapter": 26,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.26.18-18",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 26,
+            "startVerse": 18,
+            "endChapter": 26,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.26.19-19",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 26,
+            "startVerse": 19,
+            "endChapter": 26,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.26.20-21",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 26,
+            "startVerse": 20,
+            "endChapter": 26,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "ISA.27",
+      "number": 27,
+      "segments": [
+        {
+          "key": "ISA.27.1-3",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 27,
+            "startVerse": 1,
+            "endChapter": 27,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.27.4-5",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 27,
+            "startVerse": 4,
+            "endChapter": 27,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.27.6-6",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 27,
+            "startVerse": 6,
+            "endChapter": 27,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.27.7-8",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 27,
+            "startVerse": 7,
+            "endChapter": 27,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.27.9-9",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 27,
+            "startVerse": 9,
+            "endChapter": 27,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.27.10-11",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 27,
+            "startVerse": 10,
+            "endChapter": 27,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.27.12-13",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 27,
+            "startVerse": 12,
+            "endChapter": 27,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "ISA.28",
+      "number": 28,
+      "segments": [
+        {
+          "key": "ISA.28.1-2",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 28,
+            "startVerse": 1,
+            "endChapter": 28,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.28.3-4",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 28,
+            "startVerse": 3,
+            "endChapter": 28,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.28.5-6",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 28,
+            "startVerse": 5,
+            "endChapter": 28,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.28.7-8",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 28,
+            "startVerse": 7,
+            "endChapter": 28,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.28.9-10",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 28,
+            "startVerse": 9,
+            "endChapter": 28,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.28.11-12",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 28,
+            "startVerse": 11,
+            "endChapter": 28,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.28.13-13",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 28,
+            "startVerse": 13,
+            "endChapter": 28,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.28.14-15",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 28,
+            "startVerse": 14,
+            "endChapter": 28,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.28.16-16",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 28,
+            "startVerse": 16,
+            "endChapter": 28,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.28.17-17",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 28,
+            "startVerse": 17,
+            "endChapter": 28,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.28.18-19",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 28,
+            "startVerse": 18,
+            "endChapter": 28,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.28.20-21",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 28,
+            "startVerse": 20,
+            "endChapter": 28,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.28.22-22",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 28,
+            "startVerse": 22,
+            "endChapter": 28,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.28.23-24",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 28,
+            "startVerse": 23,
+            "endChapter": 28,
+            "endVerse": 24
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.28.25-26",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 28,
+            "startVerse": 25,
+            "endChapter": 28,
+            "endVerse": 26
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.28.27-28",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 28,
+            "startVerse": 27,
+            "endChapter": 28,
+            "endVerse": 28
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.28.29-29",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 28,
+            "startVerse": 29,
+            "endChapter": 28,
+            "endVerse": 29
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "ISA.29",
+      "number": 29,
+      "segments": [
+        {
+          "key": "ISA.29.1-2",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 29,
+            "startVerse": 1,
+            "endChapter": 29,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.29.3-4",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 29,
+            "startVerse": 3,
+            "endChapter": 29,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.29.5-6",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 29,
+            "startVerse": 5,
+            "endChapter": 29,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.29.7-8",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 29,
+            "startVerse": 7,
+            "endChapter": 29,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.29.9-10",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 29,
+            "startVerse": 9,
+            "endChapter": 29,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.29.11-12",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 29,
+            "startVerse": 11,
+            "endChapter": 29,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.29.13-14",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 29,
+            "startVerse": 13,
+            "endChapter": 29,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.29.15-15",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 29,
+            "startVerse": 15,
+            "endChapter": 29,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.29.16-16",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 29,
+            "startVerse": 16,
+            "endChapter": 29,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.29.17-19",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 29,
+            "startVerse": 17,
+            "endChapter": 29,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.29.20-21",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 29,
+            "startVerse": 20,
+            "endChapter": 29,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.29.22-24",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 29,
+            "startVerse": 22,
+            "endChapter": 29,
+            "endVerse": 24
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "ISA.30",
+      "number": 30,
+      "segments": [
+        {
+          "key": "ISA.30.1-2",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 30,
+            "startVerse": 1,
+            "endChapter": 30,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.30.3-5",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 30,
+            "startVerse": 3,
+            "endChapter": 30,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.30.6-7",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 30,
+            "startVerse": 6,
+            "endChapter": 30,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.30.8-9",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 30,
+            "startVerse": 8,
+            "endChapter": 30,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.30.10-11",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 30,
+            "startVerse": 10,
+            "endChapter": 30,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.30.12-13",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 30,
+            "startVerse": 12,
+            "endChapter": 30,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.30.14-14",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 30,
+            "startVerse": 14,
+            "endChapter": 30,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.30.15-16",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 30,
+            "startVerse": 15,
+            "endChapter": 30,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.30.17-17",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 30,
+            "startVerse": 17,
+            "endChapter": 30,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.30.18-19",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 30,
+            "startVerse": 18,
+            "endChapter": 30,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.30.20-21",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 30,
+            "startVerse": 20,
+            "endChapter": 30,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.30.22-22",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 30,
+            "startVerse": 22,
+            "endChapter": 30,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.30.23-24",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 30,
+            "startVerse": 23,
+            "endChapter": 30,
+            "endVerse": 24
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.30.25-26",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 30,
+            "startVerse": 25,
+            "endChapter": 30,
+            "endVerse": 26
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.30.27-28",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 30,
+            "startVerse": 27,
+            "endChapter": 30,
+            "endVerse": 28
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.30.29-29",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 30,
+            "startVerse": 29,
+            "endChapter": 30,
+            "endVerse": 29
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.30.30-30",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 30,
+            "startVerse": 30,
+            "endChapter": 30,
+            "endVerse": 30
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.30.31-32",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 30,
+            "startVerse": 31,
+            "endChapter": 30,
+            "endVerse": 32
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.30.33-33",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 30,
+            "startVerse": 33,
+            "endChapter": 30,
+            "endVerse": 33
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "ISA.31",
+      "number": 31,
+      "segments": [
+        {
+          "key": "ISA.31.1-2",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 31,
+            "startVerse": 1,
+            "endChapter": 31,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.31.3-3",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 31,
+            "startVerse": 3,
+            "endChapter": 31,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.31.4-4",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 31,
+            "startVerse": 4,
+            "endChapter": 31,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.31.5-9",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 31,
+            "startVerse": 5,
+            "endChapter": 31,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "ISA.32",
+      "number": 32,
+      "segments": [
+        {
+          "key": "ISA.32.1-3",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 32,
+            "startVerse": 1,
+            "endChapter": 32,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.32.4-6",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 32,
+            "startVerse": 4,
+            "endChapter": 32,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.32.7-8",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 32,
+            "startVerse": 7,
+            "endChapter": 32,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.32.9-10",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 32,
+            "startVerse": 9,
+            "endChapter": 32,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.32.11-13",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 32,
+            "startVerse": 11,
+            "endChapter": 32,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.32.14-15",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 32,
+            "startVerse": 14,
+            "endChapter": 32,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.32.16-18",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 32,
+            "startVerse": 16,
+            "endChapter": 32,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.32.19-20",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 32,
+            "startVerse": 19,
+            "endChapter": 32,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "ISA.33",
+      "number": 33,
+      "segments": [
+        {
+          "key": "ISA.33.1-1",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 33,
+            "startVerse": 1,
+            "endChapter": 33,
+            "endVerse": 1
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.33.2-2",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 33,
+            "startVerse": 2,
+            "endChapter": 33,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.33.3-4",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 33,
+            "startVerse": 3,
+            "endChapter": 33,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.33.5-6",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 33,
+            "startVerse": 5,
+            "endChapter": 33,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.33.7-8",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 33,
+            "startVerse": 7,
+            "endChapter": 33,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.33.9-9",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 33,
+            "startVerse": 9,
+            "endChapter": 33,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.33.10-12",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 33,
+            "startVerse": 10,
+            "endChapter": 33,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.33.13-14",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 33,
+            "startVerse": 13,
+            "endChapter": 33,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.33.15-16",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 33,
+            "startVerse": 15,
+            "endChapter": 33,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.33.17-19",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 33,
+            "startVerse": 17,
+            "endChapter": 33,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.33.20-21",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 33,
+            "startVerse": 20,
+            "endChapter": 33,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.33.22-22",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 33,
+            "startVerse": 22,
+            "endChapter": 33,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.33.23-24",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 33,
+            "startVerse": 23,
+            "endChapter": 33,
+            "endVerse": 24
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "ISA.34",
+      "number": 34,
+      "segments": [
+        {
+          "key": "ISA.34.1-2",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 34,
+            "startVerse": 1,
+            "endChapter": 34,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.34.3-4",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 34,
+            "startVerse": 3,
+            "endChapter": 34,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.34.5-6",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 34,
+            "startVerse": 5,
+            "endChapter": 34,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.34.7-7",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 34,
+            "startVerse": 7,
+            "endChapter": 34,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.34.8-10",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 34,
+            "startVerse": 8,
+            "endChapter": 34,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.34.11-12",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 34,
+            "startVerse": 11,
+            "endChapter": 34,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.34.13-15",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 34,
+            "startVerse": 13,
+            "endChapter": 34,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.34.16-17",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 34,
+            "startVerse": 16,
+            "endChapter": 34,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "ISA.35",
+      "number": 35,
+      "segments": [
+        {
+          "key": "ISA.35.1-2",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 35,
+            "startVerse": 1,
+            "endChapter": 35,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.35.3-4",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 35,
+            "startVerse": 3,
+            "endChapter": 35,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.35.5-7",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 35,
+            "startVerse": 5,
+            "endChapter": 35,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.35.8-9",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 35,
+            "startVerse": 8,
+            "endChapter": 35,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.35.10-10",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 35,
+            "startVerse": 10,
+            "endChapter": 35,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "ISA.36",
+      "number": 36,
+      "segments": [
+        {
+          "key": "ISA.36.1-3",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 36,
+            "startVerse": 1,
+            "endChapter": 36,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.36.4-5",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 36,
+            "startVerse": 4,
+            "endChapter": 36,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.36.6-7",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 36,
+            "startVerse": 6,
+            "endChapter": 36,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.36.8-8",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 36,
+            "startVerse": 8,
+            "endChapter": 36,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.36.9-10",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 36,
+            "startVerse": 9,
+            "endChapter": 36,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.36.11-12",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 36,
+            "startVerse": 11,
+            "endChapter": 36,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.36.13-15",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 36,
+            "startVerse": 13,
+            "endChapter": 36,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.36.16-17",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 36,
+            "startVerse": 16,
+            "endChapter": 36,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.36.18-20",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 36,
+            "startVerse": 18,
+            "endChapter": 36,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.36.21-22",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 36,
+            "startVerse": 21,
+            "endChapter": 36,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "ISA.37",
+      "number": 37,
+      "segments": [
+        {
+          "key": "ISA.37.1-2",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 37,
+            "startVerse": 1,
+            "endChapter": 37,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.37.3-4",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 37,
+            "startVerse": 3,
+            "endChapter": 37,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.37.5-7",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 37,
+            "startVerse": 5,
+            "endChapter": 37,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.37.8-10",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 37,
+            "startVerse": 8,
+            "endChapter": 37,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.37.11-13",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 37,
+            "startVerse": 11,
+            "endChapter": 37,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.37.14-16",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 37,
+            "startVerse": 14,
+            "endChapter": 37,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.37.17-18",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 37,
+            "startVerse": 17,
+            "endChapter": 37,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.37.19-20",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 37,
+            "startVerse": 19,
+            "endChapter": 37,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.37.21-23",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 37,
+            "startVerse": 21,
+            "endChapter": 37,
+            "endVerse": 23
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.37.24-25",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 37,
+            "startVerse": 24,
+            "endChapter": 37,
+            "endVerse": 25
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.37.26-27",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 37,
+            "startVerse": 26,
+            "endChapter": 37,
+            "endVerse": 27
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.37.28-29",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 37,
+            "startVerse": 28,
+            "endChapter": 37,
+            "endVerse": 29
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.37.30-30",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 37,
+            "startVerse": 30,
+            "endChapter": 37,
+            "endVerse": 30
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.37.31-32",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 37,
+            "startVerse": 31,
+            "endChapter": 37,
+            "endVerse": 32
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.37.33-34",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 37,
+            "startVerse": 33,
+            "endChapter": 37,
+            "endVerse": 34
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.37.35-35",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 37,
+            "startVerse": 35,
+            "endChapter": 37,
+            "endVerse": 35
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.37.36-37",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 37,
+            "startVerse": 36,
+            "endChapter": 37,
+            "endVerse": 37
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.37.38-38",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 37,
+            "startVerse": 38,
+            "endChapter": 37,
+            "endVerse": 38
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "ISA.38",
+      "number": 38,
+      "segments": [
+        {
+          "key": "ISA.38.1-3",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 38,
+            "startVerse": 1,
+            "endChapter": 38,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.38.4-6",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 38,
+            "startVerse": 4,
+            "endChapter": 38,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.38.7-8",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 38,
+            "startVerse": 7,
+            "endChapter": 38,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.38.9-11",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 38,
+            "startVerse": 9,
+            "endChapter": 38,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.38.12-13",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 38,
+            "startVerse": 12,
+            "endChapter": 38,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.38.14-15",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 38,
+            "startVerse": 14,
+            "endChapter": 38,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.38.16-17",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 38,
+            "startVerse": 16,
+            "endChapter": 38,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.38.18-19",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 38,
+            "startVerse": 18,
+            "endChapter": 38,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.38.20-20",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 38,
+            "startVerse": 20,
+            "endChapter": 38,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.38.21-22",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 38,
+            "startVerse": 21,
+            "endChapter": 38,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "ISA.39",
+      "number": 39,
+      "segments": [
+        {
+          "key": "ISA.39.1-2",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 39,
+            "startVerse": 1,
+            "endChapter": 39,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.39.3-4",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 39,
+            "startVerse": 3,
+            "endChapter": 39,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.39.5-6",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 39,
+            "startVerse": 5,
+            "endChapter": 39,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.39.7-8",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 39,
+            "startVerse": 7,
+            "endChapter": 39,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "ISA.40",
+      "number": 40,
+      "segments": [
+        {
+          "key": "ISA.40.1-2",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 40,
+            "startVerse": 1,
+            "endChapter": 40,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.40.3-5",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 40,
+            "startVerse": 3,
+            "endChapter": 40,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.40.6-8",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 40,
+            "startVerse": 6,
+            "endChapter": 40,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.40.9-10",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 40,
+            "startVerse": 9,
+            "endChapter": 40,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.40.11-11",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 40,
+            "startVerse": 11,
+            "endChapter": 40,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.40.12-12",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 40,
+            "startVerse": 12,
+            "endChapter": 40,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.40.13-14",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 40,
+            "startVerse": 13,
+            "endChapter": 40,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.40.15-17",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 40,
+            "startVerse": 15,
+            "endChapter": 40,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.40.18-20",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 40,
+            "startVerse": 18,
+            "endChapter": 40,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.40.21-22",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 40,
+            "startVerse": 21,
+            "endChapter": 40,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.40.23-24",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 40,
+            "startVerse": 23,
+            "endChapter": 40,
+            "endVerse": 24
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.40.25-26",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 40,
+            "startVerse": 25,
+            "endChapter": 40,
+            "endVerse": 26
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.40.27-28",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 40,
+            "startVerse": 27,
+            "endChapter": 40,
+            "endVerse": 28
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.40.29-31",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 40,
+            "startVerse": 29,
+            "endChapter": 40,
+            "endVerse": 31
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "ISA.41",
+      "number": 41,
+      "segments": [
+        {
+          "key": "ISA.41.1-2",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 41,
+            "startVerse": 1,
+            "endChapter": 41,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.41.3-4",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 41,
+            "startVerse": 3,
+            "endChapter": 41,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.41.5-7",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 41,
+            "startVerse": 5,
+            "endChapter": 41,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.41.8-9",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 41,
+            "startVerse": 8,
+            "endChapter": 41,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.41.10-10",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 41,
+            "startVerse": 10,
+            "endChapter": 41,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.41.11-11",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 41,
+            "startVerse": 11,
+            "endChapter": 41,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.41.12-13",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 41,
+            "startVerse": 12,
+            "endChapter": 41,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.41.14-15",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 41,
+            "startVerse": 14,
+            "endChapter": 41,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.41.16-16",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 41,
+            "startVerse": 16,
+            "endChapter": 41,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.41.17-18",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 41,
+            "startVerse": 17,
+            "endChapter": 41,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.41.19-20",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 41,
+            "startVerse": 19,
+            "endChapter": 41,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.41.21-22",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 41,
+            "startVerse": 21,
+            "endChapter": 41,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.41.23-24",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 41,
+            "startVerse": 23,
+            "endChapter": 41,
+            "endVerse": 24
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.41.25-26",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 41,
+            "startVerse": 25,
+            "endChapter": 41,
+            "endVerse": 26
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.41.27-29",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 41,
+            "startVerse": 27,
+            "endChapter": 41,
+            "endVerse": 29
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "ISA.42",
+      "number": 42,
+      "segments": [
+        {
+          "key": "ISA.42.1-2",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 42,
+            "startVerse": 1,
+            "endChapter": 42,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.42.3-4",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 42,
+            "startVerse": 3,
+            "endChapter": 42,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.42.5-6",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 42,
+            "startVerse": 5,
+            "endChapter": 42,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.42.7-7",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 42,
+            "startVerse": 7,
+            "endChapter": 42,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.42.8-9",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 42,
+            "startVerse": 8,
+            "endChapter": 42,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.42.10-11",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 42,
+            "startVerse": 10,
+            "endChapter": 42,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.42.12-13",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 42,
+            "startVerse": 12,
+            "endChapter": 42,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.42.14-15",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 42,
+            "startVerse": 14,
+            "endChapter": 42,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.42.16-16",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 42,
+            "startVerse": 16,
+            "endChapter": 42,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.42.17-17",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 42,
+            "startVerse": 17,
+            "endChapter": 42,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.42.18-19",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 42,
+            "startVerse": 18,
+            "endChapter": 42,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.42.20-21",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 42,
+            "startVerse": 20,
+            "endChapter": 42,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.42.22-22",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 42,
+            "startVerse": 22,
+            "endChapter": 42,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.42.23-24",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 42,
+            "startVerse": 23,
+            "endChapter": 42,
+            "endVerse": 24
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.42.25-25",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 42,
+            "startVerse": 25,
+            "endChapter": 42,
+            "endVerse": 25
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "ISA.43",
+      "number": 43,
+      "segments": [
+        {
+          "key": "ISA.43.1-1",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 43,
+            "startVerse": 1,
+            "endChapter": 43,
+            "endVerse": 1
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.43.2-3",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 43,
+            "startVerse": 2,
+            "endChapter": 43,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.43.4-5",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 43,
+            "startVerse": 4,
+            "endChapter": 43,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.43.6-7",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 43,
+            "startVerse": 6,
+            "endChapter": 43,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.43.8-9",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 43,
+            "startVerse": 8,
+            "endChapter": 43,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.43.10-11",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 43,
+            "startVerse": 10,
+            "endChapter": 43,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.43.12-13",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 43,
+            "startVerse": 12,
+            "endChapter": 43,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.43.14-15",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 43,
+            "startVerse": 14,
+            "endChapter": 43,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.43.16-17",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 43,
+            "startVerse": 16,
+            "endChapter": 43,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.43.18-19",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 43,
+            "startVerse": 18,
+            "endChapter": 43,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.43.20-21",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 43,
+            "startVerse": 20,
+            "endChapter": 43,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.43.22-23",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 43,
+            "startVerse": 22,
+            "endChapter": 43,
+            "endVerse": 23
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.43.24-24",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 43,
+            "startVerse": 24,
+            "endChapter": 43,
+            "endVerse": 24
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.43.25-26",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 43,
+            "startVerse": 25,
+            "endChapter": 43,
+            "endVerse": 26
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.43.27-28",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 43,
+            "startVerse": 27,
+            "endChapter": 43,
+            "endVerse": 28
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "ISA.44",
+      "number": 44,
+      "segments": [
+        {
+          "key": "ISA.44.1-2",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 44,
+            "startVerse": 1,
+            "endChapter": 44,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.44.3-4",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 44,
+            "startVerse": 3,
+            "endChapter": 44,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.44.5-5",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 44,
+            "startVerse": 5,
+            "endChapter": 44,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.44.6-6",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 44,
+            "startVerse": 6,
+            "endChapter": 44,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.44.7-7",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 44,
+            "startVerse": 7,
+            "endChapter": 44,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.44.8-8",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 44,
+            "startVerse": 8,
+            "endChapter": 44,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.44.9-10",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 44,
+            "startVerse": 9,
+            "endChapter": 44,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.44.11-11",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 44,
+            "startVerse": 11,
+            "endChapter": 44,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.44.12-12",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 44,
+            "startVerse": 12,
+            "endChapter": 44,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.44.13-13",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 44,
+            "startVerse": 13,
+            "endChapter": 44,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.44.14-14",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 44,
+            "startVerse": 14,
+            "endChapter": 44,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.44.15-16",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 44,
+            "startVerse": 15,
+            "endChapter": 44,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.44.17-17",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 44,
+            "startVerse": 17,
+            "endChapter": 44,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.44.18-18",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 44,
+            "startVerse": 18,
+            "endChapter": 44,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.44.19-19",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 44,
+            "startVerse": 19,
+            "endChapter": 44,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.44.20-20",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 44,
+            "startVerse": 20,
+            "endChapter": 44,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.44.21-22",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 44,
+            "startVerse": 21,
+            "endChapter": 44,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.44.23-23",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 44,
+            "startVerse": 23,
+            "endChapter": 44,
+            "endVerse": 23
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.44.24-25",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 44,
+            "startVerse": 24,
+            "endChapter": 44,
+            "endVerse": 25
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.44.26-27",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 44,
+            "startVerse": 26,
+            "endChapter": 44,
+            "endVerse": 27
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.44.28-28",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 44,
+            "startVerse": 28,
+            "endChapter": 44,
+            "endVerse": 28
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "ISA.45",
+      "number": 45,
+      "segments": [
+        {
+          "key": "ISA.45.1-1",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 45,
+            "startVerse": 1,
+            "endChapter": 45,
+            "endVerse": 1
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.45.2-3",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 45,
+            "startVerse": 2,
+            "endChapter": 45,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.45.4-6",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 45,
+            "startVerse": 4,
+            "endChapter": 45,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.45.7-8",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 45,
+            "startVerse": 7,
+            "endChapter": 45,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.45.9-9",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 45,
+            "startVerse": 9,
+            "endChapter": 45,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.45.10-10",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 45,
+            "startVerse": 10,
+            "endChapter": 45,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.45.11-11",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 45,
+            "startVerse": 11,
+            "endChapter": 45,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.45.12-12",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 45,
+            "startVerse": 12,
+            "endChapter": 45,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.45.13-13",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 45,
+            "startVerse": 13,
+            "endChapter": 45,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.45.14-15",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 45,
+            "startVerse": 14,
+            "endChapter": 45,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.45.16-17",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 45,
+            "startVerse": 16,
+            "endChapter": 45,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.45.18-18",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 45,
+            "startVerse": 18,
+            "endChapter": 45,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.45.19-19",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 45,
+            "startVerse": 19,
+            "endChapter": 45,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.45.20-20",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 45,
+            "startVerse": 20,
+            "endChapter": 45,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.45.21-21",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 45,
+            "startVerse": 21,
+            "endChapter": 45,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.45.22-23",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 45,
+            "startVerse": 22,
+            "endChapter": 45,
+            "endVerse": 23
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.45.24-25",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 45,
+            "startVerse": 24,
+            "endChapter": 45,
+            "endVerse": 25
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "ISA.46",
+      "number": 46,
+      "segments": [
+        {
+          "key": "ISA.46.1-2",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 46,
+            "startVerse": 1,
+            "endChapter": 46,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.46.3-4",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 46,
+            "startVerse": 3,
+            "endChapter": 46,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.46.5-6",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 46,
+            "startVerse": 5,
+            "endChapter": 46,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.46.7-7",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 46,
+            "startVerse": 7,
+            "endChapter": 46,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.46.8-9",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 46,
+            "startVerse": 8,
+            "endChapter": 46,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.46.10-11",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 46,
+            "startVerse": 10,
+            "endChapter": 46,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.46.12-13",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 46,
+            "startVerse": 12,
+            "endChapter": 46,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "ISA.47",
+      "number": 47,
+      "segments": [
+        {
+          "key": "ISA.47.1-2",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 47,
+            "startVerse": 1,
+            "endChapter": 47,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.47.3-5",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 47,
+            "startVerse": 3,
+            "endChapter": 47,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.47.6-7",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 47,
+            "startVerse": 6,
+            "endChapter": 47,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.47.8-9",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 47,
+            "startVerse": 8,
+            "endChapter": 47,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.47.10-11",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 47,
+            "startVerse": 10,
+            "endChapter": 47,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.47.12-13",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 47,
+            "startVerse": 12,
+            "endChapter": 47,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.47.14-15",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 47,
+            "startVerse": 14,
+            "endChapter": 47,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "ISA.48",
+      "number": 48,
+      "segments": [
+        {
+          "key": "ISA.48.1-2",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 48,
+            "startVerse": 1,
+            "endChapter": 48,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.48.3-5",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 48,
+            "startVerse": 3,
+            "endChapter": 48,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.48.6-7",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 48,
+            "startVerse": 6,
+            "endChapter": 48,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.48.8-8",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 48,
+            "startVerse": 8,
+            "endChapter": 48,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.48.9-11",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 48,
+            "startVerse": 9,
+            "endChapter": 48,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.48.12-13",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 48,
+            "startVerse": 12,
+            "endChapter": 48,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.48.14-15",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 48,
+            "startVerse": 14,
+            "endChapter": 48,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.48.16-16",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 48,
+            "startVerse": 16,
+            "endChapter": 48,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.48.17-18",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 48,
+            "startVerse": 17,
+            "endChapter": 48,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.48.19-19",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 48,
+            "startVerse": 19,
+            "endChapter": 48,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.48.20-20",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 48,
+            "startVerse": 20,
+            "endChapter": 48,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.48.21-22",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 48,
+            "startVerse": 21,
+            "endChapter": 48,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "ISA.49",
+      "number": 49,
+      "segments": [
+        {
+          "key": "ISA.49.1-2",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 49,
+            "startVerse": 1,
+            "endChapter": 49,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.49.3-4",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 49,
+            "startVerse": 3,
+            "endChapter": 49,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.49.5-6",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 49,
+            "startVerse": 5,
+            "endChapter": 49,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.49.7-7",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 49,
+            "startVerse": 7,
+            "endChapter": 49,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.49.8-8",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 49,
+            "startVerse": 8,
+            "endChapter": 49,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.49.9-9",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 49,
+            "startVerse": 9,
+            "endChapter": 49,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.49.10-11",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 49,
+            "startVerse": 10,
+            "endChapter": 49,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.49.12-13",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 49,
+            "startVerse": 12,
+            "endChapter": 49,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.49.14-15",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 49,
+            "startVerse": 14,
+            "endChapter": 49,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.49.16-18",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 49,
+            "startVerse": 16,
+            "endChapter": 49,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.49.19-20",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 49,
+            "startVerse": 19,
+            "endChapter": 49,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.49.21-21",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 49,
+            "startVerse": 21,
+            "endChapter": 49,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.49.22-22",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 49,
+            "startVerse": 22,
+            "endChapter": 49,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.49.23-23",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 49,
+            "startVerse": 23,
+            "endChapter": 49,
+            "endVerse": 23
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.49.24-25",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 49,
+            "startVerse": 24,
+            "endChapter": 49,
+            "endVerse": 25
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.49.26-26",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 49,
+            "startVerse": 26,
+            "endChapter": 49,
+            "endVerse": 26
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "ISA.50",
+      "number": 50,
+      "segments": [
+        {
+          "key": "ISA.50.1-1",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 50,
+            "startVerse": 1,
+            "endChapter": 50,
+            "endVerse": 1
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.50.2-3",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 50,
+            "startVerse": 2,
+            "endChapter": 50,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.50.4-4",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 50,
+            "startVerse": 4,
+            "endChapter": 50,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.50.5-6",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 50,
+            "startVerse": 5,
+            "endChapter": 50,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.50.7-7",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 50,
+            "startVerse": 7,
+            "endChapter": 50,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.50.8-9",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 50,
+            "startVerse": 8,
+            "endChapter": 50,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.50.10-10",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 50,
+            "startVerse": 10,
+            "endChapter": 50,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.50.11-11",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 50,
+            "startVerse": 11,
+            "endChapter": 50,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "ISA.51",
+      "number": 51,
+      "segments": [
+        {
+          "key": "ISA.51.1-1",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 51,
+            "startVerse": 1,
+            "endChapter": 51,
+            "endVerse": 1
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.51.2-2",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 51,
+            "startVerse": 2,
+            "endChapter": 51,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.51.3-3",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 51,
+            "startVerse": 3,
+            "endChapter": 51,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.51.4-5",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 51,
+            "startVerse": 4,
+            "endChapter": 51,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.51.6-6",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 51,
+            "startVerse": 6,
+            "endChapter": 51,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.51.7-8",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 51,
+            "startVerse": 7,
+            "endChapter": 51,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.51.9-10",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 51,
+            "startVerse": 9,
+            "endChapter": 51,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.51.11-11",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 51,
+            "startVerse": 11,
+            "endChapter": 51,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.51.12-12",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 51,
+            "startVerse": 12,
+            "endChapter": 51,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.51.13-13",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 51,
+            "startVerse": 13,
+            "endChapter": 51,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.51.14-15",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 51,
+            "startVerse": 14,
+            "endChapter": 51,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.51.16-16",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 51,
+            "startVerse": 16,
+            "endChapter": 51,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.51.17-18",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 51,
+            "startVerse": 17,
+            "endChapter": 51,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.51.19-20",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 51,
+            "startVerse": 19,
+            "endChapter": 51,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.51.21-22",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 51,
+            "startVerse": 21,
+            "endChapter": 51,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.51.23-23",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 51,
+            "startVerse": 23,
+            "endChapter": 51,
+            "endVerse": 23
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "ISA.52",
+      "number": 52,
+      "segments": [
+        {
+          "key": "ISA.52.1-1",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 52,
+            "startVerse": 1,
+            "endChapter": 52,
+            "endVerse": 1
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.52.2-3",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 52,
+            "startVerse": 2,
+            "endChapter": 52,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.52.4-4",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 52,
+            "startVerse": 4,
+            "endChapter": 52,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.52.5-6",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 52,
+            "startVerse": 5,
+            "endChapter": 52,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.52.7-8",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 52,
+            "startVerse": 7,
+            "endChapter": 52,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.52.9-10",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 52,
+            "startVerse": 9,
+            "endChapter": 52,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.52.11-12",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 52,
+            "startVerse": 11,
+            "endChapter": 52,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.52.13-14",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 52,
+            "startVerse": 13,
+            "endChapter": 52,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.52.15-15",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 52,
+            "startVerse": 15,
+            "endChapter": 52,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "ISA.53",
+      "number": 53,
+      "segments": [
+        {
+          "key": "ISA.53.1-2",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 53,
+            "startVerse": 1,
+            "endChapter": 53,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.53.3-3",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 53,
+            "startVerse": 3,
+            "endChapter": 53,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.53.4-4",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 53,
+            "startVerse": 4,
+            "endChapter": 53,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.53.5-5",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 53,
+            "startVerse": 5,
+            "endChapter": 53,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.53.6-6",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 53,
+            "startVerse": 6,
+            "endChapter": 53,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.53.7-7",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 53,
+            "startVerse": 7,
+            "endChapter": 53,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.53.8-8",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 53,
+            "startVerse": 8,
+            "endChapter": 53,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.53.9-9",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 53,
+            "startVerse": 9,
+            "endChapter": 53,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.53.10-11",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 53,
+            "startVerse": 10,
+            "endChapter": 53,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.53.12-12",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 53,
+            "startVerse": 12,
+            "endChapter": 53,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "ISA.54",
+      "number": 54,
+      "segments": [
+        {
+          "key": "ISA.54.1-1",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 54,
+            "startVerse": 1,
+            "endChapter": 54,
+            "endVerse": 1
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.54.2-3",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 54,
+            "startVerse": 2,
+            "endChapter": 54,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.54.4-4",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 54,
+            "startVerse": 4,
+            "endChapter": 54,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.54.5-6",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 54,
+            "startVerse": 5,
+            "endChapter": 54,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.54.7-8",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 54,
+            "startVerse": 7,
+            "endChapter": 54,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.54.9-10",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 54,
+            "startVerse": 9,
+            "endChapter": 54,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.54.11-12",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 54,
+            "startVerse": 11,
+            "endChapter": 54,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.54.13-14",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 54,
+            "startVerse": 13,
+            "endChapter": 54,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.54.15-16",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 54,
+            "startVerse": 15,
+            "endChapter": 54,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.54.17-17",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 54,
+            "startVerse": 17,
+            "endChapter": 54,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "ISA.55",
+      "number": 55,
+      "segments": [
+        {
+          "key": "ISA.55.1-1",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 55,
+            "startVerse": 1,
+            "endChapter": 55,
+            "endVerse": 1
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.55.2-2",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 55,
+            "startVerse": 2,
+            "endChapter": 55,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.55.3-4",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 55,
+            "startVerse": 3,
+            "endChapter": 55,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.55.5-5",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 55,
+            "startVerse": 5,
+            "endChapter": 55,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.55.6-7",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 55,
+            "startVerse": 6,
+            "endChapter": 55,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.55.8-9",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 55,
+            "startVerse": 8,
+            "endChapter": 55,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.55.10-11",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 55,
+            "startVerse": 10,
+            "endChapter": 55,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.55.12-13",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 55,
+            "startVerse": 12,
+            "endChapter": 55,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "ISA.56",
+      "number": 56,
+      "segments": [
+        {
+          "key": "ISA.56.1-2",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 56,
+            "startVerse": 1,
+            "endChapter": 56,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.56.3-3",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 56,
+            "startVerse": 3,
+            "endChapter": 56,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.56.4-5",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 56,
+            "startVerse": 4,
+            "endChapter": 56,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.56.6-7",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 56,
+            "startVerse": 6,
+            "endChapter": 56,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.56.8-8",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 56,
+            "startVerse": 8,
+            "endChapter": 56,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.56.9-10",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 56,
+            "startVerse": 9,
+            "endChapter": 56,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.56.11-12",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 56,
+            "startVerse": 11,
+            "endChapter": 56,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "ISA.57",
+      "number": 57,
+      "segments": [
+        {
+          "key": "ISA.57.1-2",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 57,
+            "startVerse": 1,
+            "endChapter": 57,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.57.3-4",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 57,
+            "startVerse": 3,
+            "endChapter": 57,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.57.5-5",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 57,
+            "startVerse": 5,
+            "endChapter": 57,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.57.6-6",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 57,
+            "startVerse": 6,
+            "endChapter": 57,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.57.7-8",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 57,
+            "startVerse": 7,
+            "endChapter": 57,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.57.9-10",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 57,
+            "startVerse": 9,
+            "endChapter": 57,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.57.11-12",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 57,
+            "startVerse": 11,
+            "endChapter": 57,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.57.13-13",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 57,
+            "startVerse": 13,
+            "endChapter": 57,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.57.14-15",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 57,
+            "startVerse": 14,
+            "endChapter": 57,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.57.16-17",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 57,
+            "startVerse": 16,
+            "endChapter": 57,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.57.18-19",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 57,
+            "startVerse": 18,
+            "endChapter": 57,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.57.20-21",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 57,
+            "startVerse": 20,
+            "endChapter": 57,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "ISA.58",
+      "number": 58,
+      "segments": [
+        {
+          "key": "ISA.58.1-2",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 58,
+            "startVerse": 1,
+            "endChapter": 58,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.58.3-3",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 58,
+            "startVerse": 3,
+            "endChapter": 58,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.58.4-5",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 58,
+            "startVerse": 4,
+            "endChapter": 58,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.58.6-7",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 58,
+            "startVerse": 6,
+            "endChapter": 58,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.58.8-8",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 58,
+            "startVerse": 8,
+            "endChapter": 58,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.58.9-10",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 58,
+            "startVerse": 9,
+            "endChapter": 58,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.58.11-11",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 58,
+            "startVerse": 11,
+            "endChapter": 58,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.58.12-12",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 58,
+            "startVerse": 12,
+            "endChapter": 58,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.58.13-13",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 58,
+            "startVerse": 13,
+            "endChapter": 58,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.58.14-14",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 58,
+            "startVerse": 14,
+            "endChapter": 58,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "ISA.59",
+      "number": 59,
+      "segments": [
+        {
+          "key": "ISA.59.1-2",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 59,
+            "startVerse": 1,
+            "endChapter": 59,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.59.3-4",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 59,
+            "startVerse": 3,
+            "endChapter": 59,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.59.5-6",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 59,
+            "startVerse": 5,
+            "endChapter": 59,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.59.7-8",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 59,
+            "startVerse": 7,
+            "endChapter": 59,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.59.9-10",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 59,
+            "startVerse": 9,
+            "endChapter": 59,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.59.11-11",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 59,
+            "startVerse": 11,
+            "endChapter": 59,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.59.12-13",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 59,
+            "startVerse": 12,
+            "endChapter": 59,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.59.14-15",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 59,
+            "startVerse": 14,
+            "endChapter": 59,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.59.16-16",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 59,
+            "startVerse": 16,
+            "endChapter": 59,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.59.17-17",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 59,
+            "startVerse": 17,
+            "endChapter": 59,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.59.18-18",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 59,
+            "startVerse": 18,
+            "endChapter": 59,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.59.19-20",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 59,
+            "startVerse": 19,
+            "endChapter": 59,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.59.21-21",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 59,
+            "startVerse": 21,
+            "endChapter": 59,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "ISA.60",
+      "number": 60,
+      "segments": [
+        {
+          "key": "ISA.60.1-1",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 60,
+            "startVerse": 1,
+            "endChapter": 60,
+            "endVerse": 1
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.60.2-3",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 60,
+            "startVerse": 2,
+            "endChapter": 60,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.60.4-5",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 60,
+            "startVerse": 4,
+            "endChapter": 60,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.60.6-7",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 60,
+            "startVerse": 6,
+            "endChapter": 60,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.60.8-9",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 60,
+            "startVerse": 8,
+            "endChapter": 60,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.60.10-11",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 60,
+            "startVerse": 10,
+            "endChapter": 60,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.60.12-13",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 60,
+            "startVerse": 12,
+            "endChapter": 60,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.60.14-14",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 60,
+            "startVerse": 14,
+            "endChapter": 60,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.60.15-16",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 60,
+            "startVerse": 15,
+            "endChapter": 60,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.60.17-18",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 60,
+            "startVerse": 17,
+            "endChapter": 60,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.60.19-20",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 60,
+            "startVerse": 19,
+            "endChapter": 60,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.60.21-22",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 60,
+            "startVerse": 21,
+            "endChapter": 60,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "ISA.61",
+      "number": 61,
+      "segments": [
+        {
+          "key": "ISA.61.1-1",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 61,
+            "startVerse": 1,
+            "endChapter": 61,
+            "endVerse": 1
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.61.2-2",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 61,
+            "startVerse": 2,
+            "endChapter": 61,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.61.3-3",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 61,
+            "startVerse": 3,
+            "endChapter": 61,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.61.4-5",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 61,
+            "startVerse": 4,
+            "endChapter": 61,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.61.6-7",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 61,
+            "startVerse": 6,
+            "endChapter": 61,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.61.8-9",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 61,
+            "startVerse": 8,
+            "endChapter": 61,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.61.10-11",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 61,
+            "startVerse": 10,
+            "endChapter": 61,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "ISA.62",
+      "number": 62,
+      "segments": [
+        {
+          "key": "ISA.62.1-2",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 62,
+            "startVerse": 1,
+            "endChapter": 62,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.62.3-4",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 62,
+            "startVerse": 3,
+            "endChapter": 62,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.62.5-5",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 62,
+            "startVerse": 5,
+            "endChapter": 62,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.62.6-7",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 62,
+            "startVerse": 6,
+            "endChapter": 62,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.62.8-9",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 62,
+            "startVerse": 8,
+            "endChapter": 62,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.62.10-10",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 62,
+            "startVerse": 10,
+            "endChapter": 62,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.62.11-12",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 62,
+            "startVerse": 11,
+            "endChapter": 62,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "ISA.63",
+      "number": 63,
+      "segments": [
+        {
+          "key": "ISA.63.1-2",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 63,
+            "startVerse": 1,
+            "endChapter": 63,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.63.3-4",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 63,
+            "startVerse": 3,
+            "endChapter": 63,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.63.5-6",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 63,
+            "startVerse": 5,
+            "endChapter": 63,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.63.7-8",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 63,
+            "startVerse": 7,
+            "endChapter": 63,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.63.9-9",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 63,
+            "startVerse": 9,
+            "endChapter": 63,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.63.10-10",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 63,
+            "startVerse": 10,
+            "endChapter": 63,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.63.11-11",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 63,
+            "startVerse": 11,
+            "endChapter": 63,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.63.12-13",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 63,
+            "startVerse": 12,
+            "endChapter": 63,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.63.14-14",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 63,
+            "startVerse": 14,
+            "endChapter": 63,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.63.15-16",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 63,
+            "startVerse": 15,
+            "endChapter": 63,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.63.17-17",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 63,
+            "startVerse": 17,
+            "endChapter": 63,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.63.18-19",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 63,
+            "startVerse": 18,
+            "endChapter": 63,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "ISA.64",
+      "number": 64,
+      "segments": [
+        {
+          "key": "ISA.64.1-2",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 64,
+            "startVerse": 1,
+            "endChapter": 64,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.64.3-4",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 64,
+            "startVerse": 3,
+            "endChapter": 64,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.64.5-5",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 64,
+            "startVerse": 5,
+            "endChapter": 64,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.64.6-7",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 64,
+            "startVerse": 6,
+            "endChapter": 64,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.64.8-9",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 64,
+            "startVerse": 8,
+            "endChapter": 64,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.64.10-12",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 64,
+            "startVerse": 10,
+            "endChapter": 64,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "ISA.65",
+      "number": 65,
+      "segments": [
+        {
+          "key": "ISA.65.1-2",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 65,
+            "startVerse": 1,
+            "endChapter": 65,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.65.3-4",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 65,
+            "startVerse": 3,
+            "endChapter": 65,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.65.5-5",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 65,
+            "startVerse": 5,
+            "endChapter": 65,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.65.6-7",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 65,
+            "startVerse": 6,
+            "endChapter": 65,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.65.8-8",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 65,
+            "startVerse": 8,
+            "endChapter": 65,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.65.9-10",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 65,
+            "startVerse": 9,
+            "endChapter": 65,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.65.11-11",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 65,
+            "startVerse": 11,
+            "endChapter": 65,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.65.12-12",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 65,
+            "startVerse": 12,
+            "endChapter": 65,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.65.13-14",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 65,
+            "startVerse": 13,
+            "endChapter": 65,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.65.15-16",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 65,
+            "startVerse": 15,
+            "endChapter": 65,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.65.17-19",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 65,
+            "startVerse": 17,
+            "endChapter": 65,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.65.20-21",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 65,
+            "startVerse": 20,
+            "endChapter": 65,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.65.22-23",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 65,
+            "startVerse": 22,
+            "endChapter": 65,
+            "endVerse": 23
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.65.24-25",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 65,
+            "startVerse": 24,
+            "endChapter": 65,
+            "endVerse": 25
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "ISA.66",
+      "number": 66,
+      "segments": [
+        {
+          "key": "ISA.66.1-1",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 66,
+            "startVerse": 1,
+            "endChapter": 66,
+            "endVerse": 1
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.66.2-2",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 66,
+            "startVerse": 2,
+            "endChapter": 66,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.66.3-3",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 66,
+            "startVerse": 3,
+            "endChapter": 66,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.66.4-4",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 66,
+            "startVerse": 4,
+            "endChapter": 66,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.66.5-5",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 66,
+            "startVerse": 5,
+            "endChapter": 66,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.66.6-6",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 66,
+            "startVerse": 6,
+            "endChapter": 66,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.66.7-8",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 66,
+            "startVerse": 7,
+            "endChapter": 66,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.66.9-9",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 66,
+            "startVerse": 9,
+            "endChapter": 66,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.66.10-11",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 66,
+            "startVerse": 10,
+            "endChapter": 66,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.66.12-13",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 66,
+            "startVerse": 12,
+            "endChapter": 66,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.66.14-14",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 66,
+            "startVerse": 14,
+            "endChapter": 66,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.66.15-16",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 66,
+            "startVerse": 15,
+            "endChapter": 66,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.66.17-17",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 66,
+            "startVerse": 17,
+            "endChapter": 66,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.66.18-19",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 66,
+            "startVerse": 18,
+            "endChapter": 66,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.66.20-21",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 66,
+            "startVerse": 20,
+            "endChapter": 66,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.66.22-23",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 66,
+            "startVerse": 22,
+            "endChapter": 66,
+            "endVerse": 23
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "ISA.66.24-24",
+          "reference": {
+            "book": "ISA",
+            "startChapter": 66,
+            "startVerse": 24,
+            "endChapter": 66,
+            "endVerse": 24
+          },
+          "thumbnail": null
+        }
+      ]
+    }
+  ]
+}

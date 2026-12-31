@@ -1,0 +1,5462 @@
+{
+  "format": "tc-mobile-template",
+  "formatVersion": 0,
+  "id": "bible-passages:EXO",
+  "version": "0.1.0",
+  "kind": "bible-book",
+  "bookCode": "EXO",
+  "title": { "en": "Exodus" },
+  "titleLanguages": ["en"],
+  "dataLicence": "CC-BY-SA-4.0",
+  "recordingLicence": "CC-BY-SA-4.0",
+  "attribution": "Berean Standard Bible (BSB), section headings, public domain; unfoldingWord versification, CC BY-SA 4.0. Original work available at https://door43.org/; unfoldingWord chunk divisions, CC BY-SA 4.0. Original work available at https://door43.org/",
+  "source": {
+    "url": "https://github.com/unfoldingWord/bible-passages",
+    "revision": "v0.1.0"
+  },
+  "chapters": [
+    {
+      "key": "EXO.1",
+      "number": 1,
+      "segments": [
+        {
+          "key": "EXO.1.1-5",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 1,
+            "startVerse": 1,
+            "endChapter": 1,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.1.6-7",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 1,
+            "startVerse": 6,
+            "endChapter": 1,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.1.8-10",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 1,
+            "startVerse": 8,
+            "endChapter": 1,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.1.11-12",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 1,
+            "startVerse": 11,
+            "endChapter": 1,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.1.13-14",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 1,
+            "startVerse": 13,
+            "endChapter": 1,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.1.15-17",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 1,
+            "startVerse": 15,
+            "endChapter": 1,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.1.18-19",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 1,
+            "startVerse": 18,
+            "endChapter": 1,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.1.20-22",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 1,
+            "startVerse": 20,
+            "endChapter": 1,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "EXO.2",
+      "number": 2,
+      "segments": [
+        {
+          "key": "EXO.2.1-2",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 2,
+            "startVerse": 1,
+            "endChapter": 2,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.2.3-4",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 2,
+            "startVerse": 3,
+            "endChapter": 2,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.2.5-6",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 2,
+            "startVerse": 5,
+            "endChapter": 2,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.2.7-8",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 2,
+            "startVerse": 7,
+            "endChapter": 2,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.2.9-10",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 2,
+            "startVerse": 9,
+            "endChapter": 2,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.2.11-12",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 2,
+            "startVerse": 11,
+            "endChapter": 2,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.2.13-14",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 2,
+            "startVerse": 13,
+            "endChapter": 2,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.2.15-17",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 2,
+            "startVerse": 15,
+            "endChapter": 2,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.2.18-20",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 2,
+            "startVerse": 18,
+            "endChapter": 2,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.2.21-22",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 2,
+            "startVerse": 21,
+            "endChapter": 2,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.2.23-25",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 2,
+            "startVerse": 23,
+            "endChapter": 2,
+            "endVerse": 25
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "EXO.3",
+      "number": 3,
+      "segments": [
+        {
+          "key": "EXO.3.1-3",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 3,
+            "startVerse": 1,
+            "endChapter": 3,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.3.4-6",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 3,
+            "startVerse": 4,
+            "endChapter": 3,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.3.7-8",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 3,
+            "startVerse": 7,
+            "endChapter": 3,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.3.9-10",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 3,
+            "startVerse": 9,
+            "endChapter": 3,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.3.11-12",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 3,
+            "startVerse": 11,
+            "endChapter": 3,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.3.13-15",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 3,
+            "startVerse": 13,
+            "endChapter": 3,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.3.16-18",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 3,
+            "startVerse": 16,
+            "endChapter": 3,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.3.19-22",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 3,
+            "startVerse": 19,
+            "endChapter": 3,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "EXO.4",
+      "number": 4,
+      "segments": [
+        {
+          "key": "EXO.4.1-3",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 4,
+            "startVerse": 1,
+            "endChapter": 4,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.4.4-5",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 4,
+            "startVerse": 4,
+            "endChapter": 4,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.4.6-7",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 4,
+            "startVerse": 6,
+            "endChapter": 4,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.4.8-9",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 4,
+            "startVerse": 8,
+            "endChapter": 4,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.4.10-13",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 4,
+            "startVerse": 10,
+            "endChapter": 4,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.4.14-17",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 4,
+            "startVerse": 14,
+            "endChapter": 4,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.4.18-20",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 4,
+            "startVerse": 18,
+            "endChapter": 4,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.4.21-23",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 4,
+            "startVerse": 21,
+            "endChapter": 4,
+            "endVerse": 23
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.4.24-26",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 4,
+            "startVerse": 24,
+            "endChapter": 4,
+            "endVerse": 26
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.4.27-28",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 4,
+            "startVerse": 27,
+            "endChapter": 4,
+            "endVerse": 28
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.4.29-31",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 4,
+            "startVerse": 29,
+            "endChapter": 4,
+            "endVerse": 31
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "EXO.5",
+      "number": 5,
+      "segments": [
+        {
+          "key": "EXO.5.1-2",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 5,
+            "startVerse": 1,
+            "endChapter": 5,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.5.3-5",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 5,
+            "startVerse": 3,
+            "endChapter": 5,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.5.6-9",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 5,
+            "startVerse": 6,
+            "endChapter": 5,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.5.10-11",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 5,
+            "startVerse": 10,
+            "endChapter": 5,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.5.12-14",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 5,
+            "startVerse": 12,
+            "endChapter": 5,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.5.15-18",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 5,
+            "startVerse": 15,
+            "endChapter": 5,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.5.19-21",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 5,
+            "startVerse": 19,
+            "endChapter": 5,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.5.22-23",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 5,
+            "startVerse": 22,
+            "endChapter": 5,
+            "endVerse": 23
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "EXO.6",
+      "number": 6,
+      "segments": [
+        {
+          "key": "EXO.6.1-1",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 6,
+            "startVerse": 1,
+            "endChapter": 6,
+            "endVerse": 1
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.6.2-5",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 6,
+            "startVerse": 2,
+            "endChapter": 6,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.6.6-7",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 6,
+            "startVerse": 6,
+            "endChapter": 6,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.6.8-9",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 6,
+            "startVerse": 8,
+            "endChapter": 6,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.6.10-13",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 6,
+            "startVerse": 10,
+            "endChapter": 6,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.6.14-15",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 6,
+            "startVerse": 14,
+            "endChapter": 6,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.6.16-19",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 6,
+            "startVerse": 16,
+            "endChapter": 6,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.6.20-22",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 6,
+            "startVerse": 20,
+            "endChapter": 6,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.6.23-25",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 6,
+            "startVerse": 23,
+            "endChapter": 6,
+            "endVerse": 25
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.6.26-27",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 6,
+            "startVerse": 26,
+            "endChapter": 6,
+            "endVerse": 27
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.6.28-30",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 6,
+            "startVerse": 28,
+            "endChapter": 6,
+            "endVerse": 30
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "EXO.7",
+      "number": 7,
+      "segments": [
+        {
+          "key": "EXO.7.1-2",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 7,
+            "startVerse": 1,
+            "endChapter": 7,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.7.3-5",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 7,
+            "startVerse": 3,
+            "endChapter": 7,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.7.6-7",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 7,
+            "startVerse": 6,
+            "endChapter": 7,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.7.8-10",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 7,
+            "startVerse": 8,
+            "endChapter": 7,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.7.11-13",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 7,
+            "startVerse": 11,
+            "endChapter": 7,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.7.14-15",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 7,
+            "startVerse": 14,
+            "endChapter": 7,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.7.16-18",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 7,
+            "startVerse": 16,
+            "endChapter": 7,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.7.19-19",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 7,
+            "startVerse": 19,
+            "endChapter": 7,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.7.20-22",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 7,
+            "startVerse": 20,
+            "endChapter": 7,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.7.23-25",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 7,
+            "startVerse": 23,
+            "endChapter": 7,
+            "endVerse": 25
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "EXO.8",
+      "number": 8,
+      "segments": [
+        {
+          "key": "EXO.8.1-4",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 8,
+            "startVerse": 1,
+            "endChapter": 8,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.8.5-7",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 8,
+            "startVerse": 5,
+            "endChapter": 8,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.8.8-9",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 8,
+            "startVerse": 8,
+            "endChapter": 8,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.8.10-12",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 8,
+            "startVerse": 10,
+            "endChapter": 8,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.8.13-15",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 8,
+            "startVerse": 13,
+            "endChapter": 8,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.8.16-17",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 8,
+            "startVerse": 16,
+            "endChapter": 8,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.8.18-19",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 8,
+            "startVerse": 18,
+            "endChapter": 8,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.8.20-21",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 8,
+            "startVerse": 20,
+            "endChapter": 8,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.8.22-24",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 8,
+            "startVerse": 22,
+            "endChapter": 8,
+            "endVerse": 24
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.8.25-27",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 8,
+            "startVerse": 25,
+            "endChapter": 8,
+            "endVerse": 27
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.8.28-29",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 8,
+            "startVerse": 28,
+            "endChapter": 8,
+            "endVerse": 29
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.8.30-32",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 8,
+            "startVerse": 30,
+            "endChapter": 8,
+            "endVerse": 32
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "EXO.9",
+      "number": 9,
+      "segments": [
+        {
+          "key": "EXO.9.1-4",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 9,
+            "startVerse": 1,
+            "endChapter": 9,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.9.5-7",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 9,
+            "startVerse": 5,
+            "endChapter": 9,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.9.8-10",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 9,
+            "startVerse": 8,
+            "endChapter": 9,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.9.11-12",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 9,
+            "startVerse": 11,
+            "endChapter": 9,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.9.13-14",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 9,
+            "startVerse": 13,
+            "endChapter": 9,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.9.15-17",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 9,
+            "startVerse": 15,
+            "endChapter": 9,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.9.18-19",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 9,
+            "startVerse": 18,
+            "endChapter": 9,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.9.20-21",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 9,
+            "startVerse": 20,
+            "endChapter": 9,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.9.22-24",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 9,
+            "startVerse": 22,
+            "endChapter": 9,
+            "endVerse": 24
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.9.25-26",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 9,
+            "startVerse": 25,
+            "endChapter": 9,
+            "endVerse": 26
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.9.27-28",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 9,
+            "startVerse": 27,
+            "endChapter": 9,
+            "endVerse": 28
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.9.29-30",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 9,
+            "startVerse": 29,
+            "endChapter": 9,
+            "endVerse": 30
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.9.31-33",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 9,
+            "startVerse": 31,
+            "endChapter": 9,
+            "endVerse": 33
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.9.34-35",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 9,
+            "startVerse": 34,
+            "endChapter": 9,
+            "endVerse": 35
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "EXO.10",
+      "number": 10,
+      "segments": [
+        {
+          "key": "EXO.10.1-2",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 10,
+            "startVerse": 1,
+            "endChapter": 10,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.10.3-4",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 10,
+            "startVerse": 3,
+            "endChapter": 10,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.10.5-6",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 10,
+            "startVerse": 5,
+            "endChapter": 10,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.10.7-8",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 10,
+            "startVerse": 7,
+            "endChapter": 10,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.10.9-11",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 10,
+            "startVerse": 9,
+            "endChapter": 10,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.10.12-13",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 10,
+            "startVerse": 12,
+            "endChapter": 10,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.10.14-15",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 10,
+            "startVerse": 14,
+            "endChapter": 10,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.10.16-18",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 10,
+            "startVerse": 16,
+            "endChapter": 10,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.10.19-20",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 10,
+            "startVerse": 19,
+            "endChapter": 10,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.10.21-23",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 10,
+            "startVerse": 21,
+            "endChapter": 10,
+            "endVerse": 23
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.10.24-26",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 10,
+            "startVerse": 24,
+            "endChapter": 10,
+            "endVerse": 26
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.10.27-29",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 10,
+            "startVerse": 27,
+            "endChapter": 10,
+            "endVerse": 29
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "EXO.11",
+      "number": 11,
+      "segments": [
+        {
+          "key": "EXO.11.1-3",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 11,
+            "startVerse": 1,
+            "endChapter": 11,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.11.4-5",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 11,
+            "startVerse": 4,
+            "endChapter": 11,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.11.6-8",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 11,
+            "startVerse": 6,
+            "endChapter": 11,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.11.9-10",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 11,
+            "startVerse": 9,
+            "endChapter": 11,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "EXO.12",
+      "number": 12,
+      "segments": [
+        {
+          "key": "EXO.12.1-2",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 12,
+            "startVerse": 1,
+            "endChapter": 12,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.12.3-4",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 12,
+            "startVerse": 3,
+            "endChapter": 12,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.12.5-8",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 12,
+            "startVerse": 5,
+            "endChapter": 12,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.12.9-11",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 12,
+            "startVerse": 9,
+            "endChapter": 12,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.12.12-13",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 12,
+            "startVerse": 12,
+            "endChapter": 12,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.12.14-14",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 12,
+            "startVerse": 14,
+            "endChapter": 12,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.12.15-16",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 12,
+            "startVerse": 15,
+            "endChapter": 12,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.12.17-18",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 12,
+            "startVerse": 17,
+            "endChapter": 12,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.12.19-20",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 12,
+            "startVerse": 19,
+            "endChapter": 12,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.12.21-22",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 12,
+            "startVerse": 21,
+            "endChapter": 12,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.12.23-23",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 12,
+            "startVerse": 23,
+            "endChapter": 12,
+            "endVerse": 23
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.12.24-25",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 12,
+            "startVerse": 24,
+            "endChapter": 12,
+            "endVerse": 25
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.12.26-28",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 12,
+            "startVerse": 26,
+            "endChapter": 12,
+            "endVerse": 28
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.12.29-30",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 12,
+            "startVerse": 29,
+            "endChapter": 12,
+            "endVerse": 30
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.12.31-33",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 12,
+            "startVerse": 31,
+            "endChapter": 12,
+            "endVerse": 33
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.12.34-36",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 12,
+            "startVerse": 34,
+            "endChapter": 12,
+            "endVerse": 36
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.12.37-40",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 12,
+            "startVerse": 37,
+            "endChapter": 12,
+            "endVerse": 40
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.12.41-42",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 12,
+            "startVerse": 41,
+            "endChapter": 12,
+            "endVerse": 42
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.12.43-44",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 12,
+            "startVerse": 43,
+            "endChapter": 12,
+            "endVerse": 44
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.12.45-46",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 12,
+            "startVerse": 45,
+            "endChapter": 12,
+            "endVerse": 46
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.12.47-48",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 12,
+            "startVerse": 47,
+            "endChapter": 12,
+            "endVerse": 48
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.12.49-51",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 12,
+            "startVerse": 49,
+            "endChapter": 12,
+            "endVerse": 51
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "EXO.13",
+      "number": 13,
+      "segments": [
+        {
+          "key": "EXO.13.1-2",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 13,
+            "startVerse": 1,
+            "endChapter": 13,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.13.3-5",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 13,
+            "startVerse": 3,
+            "endChapter": 13,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.13.6-7",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 13,
+            "startVerse": 6,
+            "endChapter": 13,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.13.8-10",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 13,
+            "startVerse": 8,
+            "endChapter": 13,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.13.11-13",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 13,
+            "startVerse": 11,
+            "endChapter": 13,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.13.14-16",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 13,
+            "startVerse": 14,
+            "endChapter": 13,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.13.17-18",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 13,
+            "startVerse": 17,
+            "endChapter": 13,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.13.19-22",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 13,
+            "startVerse": 19,
+            "endChapter": 13,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "EXO.14",
+      "number": 14,
+      "segments": [
+        {
+          "key": "EXO.14.1-3",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 14,
+            "startVerse": 1,
+            "endChapter": 14,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.14.4-5",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 14,
+            "startVerse": 4,
+            "endChapter": 14,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.14.6-9",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 14,
+            "startVerse": 6,
+            "endChapter": 14,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.14.10-12",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 14,
+            "startVerse": 10,
+            "endChapter": 14,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.14.13-14",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 14,
+            "startVerse": 13,
+            "endChapter": 14,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.14.15-18",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 14,
+            "startVerse": 15,
+            "endChapter": 14,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.14.19-20",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 14,
+            "startVerse": 19,
+            "endChapter": 14,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.14.21-22",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 14,
+            "startVerse": 21,
+            "endChapter": 14,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.14.23-25",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 14,
+            "startVerse": 23,
+            "endChapter": 14,
+            "endVerse": 25
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.14.26-28",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 14,
+            "startVerse": 26,
+            "endChapter": 14,
+            "endVerse": 28
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.14.29-31",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 14,
+            "startVerse": 29,
+            "endChapter": 14,
+            "endVerse": 31
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "EXO.15",
+      "number": 15,
+      "segments": [
+        {
+          "key": "EXO.15.1-1",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 15,
+            "startVerse": 1,
+            "endChapter": 15,
+            "endVerse": 1
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.15.2-3",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 15,
+            "startVerse": 2,
+            "endChapter": 15,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.15.4-5",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 15,
+            "startVerse": 4,
+            "endChapter": 15,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.15.6-8",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 15,
+            "startVerse": 6,
+            "endChapter": 15,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.15.9-11",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 15,
+            "startVerse": 9,
+            "endChapter": 15,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.15.12-13",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 15,
+            "startVerse": 12,
+            "endChapter": 15,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.15.14-15",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 15,
+            "startVerse": 14,
+            "endChapter": 15,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.15.16-16",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 15,
+            "startVerse": 16,
+            "endChapter": 15,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.15.17-18",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 15,
+            "startVerse": 17,
+            "endChapter": 15,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.15.19-21",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 15,
+            "startVerse": 19,
+            "endChapter": 15,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.15.22-23",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 15,
+            "startVerse": 22,
+            "endChapter": 15,
+            "endVerse": 23
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.15.24-26",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 15,
+            "startVerse": 24,
+            "endChapter": 15,
+            "endVerse": 26
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.15.27-27",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 15,
+            "startVerse": 27,
+            "endChapter": 15,
+            "endVerse": 27
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "EXO.16",
+      "number": 16,
+      "segments": [
+        {
+          "key": "EXO.16.1-3",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 16,
+            "startVerse": 1,
+            "endChapter": 16,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.16.4-5",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 16,
+            "startVerse": 4,
+            "endChapter": 16,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.16.6-8",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 16,
+            "startVerse": 6,
+            "endChapter": 16,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.16.9-12",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 16,
+            "startVerse": 9,
+            "endChapter": 16,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.16.13-15",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 16,
+            "startVerse": 13,
+            "endChapter": 16,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.16.16-18",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 16,
+            "startVerse": 16,
+            "endChapter": 16,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.16.19-21",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 16,
+            "startVerse": 19,
+            "endChapter": 16,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.16.22-23",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 16,
+            "startVerse": 22,
+            "endChapter": 16,
+            "endVerse": 23
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.16.24-25",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 16,
+            "startVerse": 24,
+            "endChapter": 16,
+            "endVerse": 25
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.16.26-27",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 16,
+            "startVerse": 26,
+            "endChapter": 16,
+            "endVerse": 27
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.16.28-30",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 16,
+            "startVerse": 28,
+            "endChapter": 16,
+            "endVerse": 30
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.16.31-32",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 16,
+            "startVerse": 31,
+            "endChapter": 16,
+            "endVerse": 32
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.16.33-36",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 16,
+            "startVerse": 33,
+            "endChapter": 16,
+            "endVerse": 36
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "EXO.17",
+      "number": 17,
+      "segments": [
+        {
+          "key": "EXO.17.1-3",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 17,
+            "startVerse": 1,
+            "endChapter": 17,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.17.4-7",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 17,
+            "startVerse": 4,
+            "endChapter": 17,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.17.8-10",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 17,
+            "startVerse": 8,
+            "endChapter": 17,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.17.11-13",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 17,
+            "startVerse": 11,
+            "endChapter": 17,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.17.14-16",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 17,
+            "startVerse": 14,
+            "endChapter": 17,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "EXO.18",
+      "number": 18,
+      "segments": [
+        {
+          "key": "EXO.18.1-4",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 18,
+            "startVerse": 1,
+            "endChapter": 18,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.18.5-6",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 18,
+            "startVerse": 5,
+            "endChapter": 18,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.18.7-8",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 18,
+            "startVerse": 7,
+            "endChapter": 18,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.18.9-11",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 18,
+            "startVerse": 9,
+            "endChapter": 18,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.18.12-12",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 18,
+            "startVerse": 12,
+            "endChapter": 18,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.18.13-14",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 18,
+            "startVerse": 13,
+            "endChapter": 18,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.18.15-16",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 18,
+            "startVerse": 15,
+            "endChapter": 18,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.18.17-20",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 18,
+            "startVerse": 17,
+            "endChapter": 18,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.18.21-23",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 18,
+            "startVerse": 21,
+            "endChapter": 18,
+            "endVerse": 23
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.18.24-27",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 18,
+            "startVerse": 24,
+            "endChapter": 18,
+            "endVerse": 27
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "EXO.19",
+      "number": 19,
+      "segments": [
+        {
+          "key": "EXO.19.1-2",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 19,
+            "startVerse": 1,
+            "endChapter": 19,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.19.3-6",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 19,
+            "startVerse": 3,
+            "endChapter": 19,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.19.7-9",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 19,
+            "startVerse": 7,
+            "endChapter": 19,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.19.10-11",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 19,
+            "startVerse": 10,
+            "endChapter": 19,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.19.12-13",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 19,
+            "startVerse": 12,
+            "endChapter": 19,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.19.14-15",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 19,
+            "startVerse": 14,
+            "endChapter": 19,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.19.16-18",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 19,
+            "startVerse": 16,
+            "endChapter": 19,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.19.19-22",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 19,
+            "startVerse": 19,
+            "endChapter": 19,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.19.23-25",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 19,
+            "startVerse": 23,
+            "endChapter": 19,
+            "endVerse": 25
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "EXO.20",
+      "number": 20,
+      "segments": [
+        {
+          "key": "EXO.20.1-3",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 20,
+            "startVerse": 1,
+            "endChapter": 20,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.20.4-6",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 20,
+            "startVerse": 4,
+            "endChapter": 20,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.20.7-7",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 20,
+            "startVerse": 7,
+            "endChapter": 20,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.20.8-11",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 20,
+            "startVerse": 8,
+            "endChapter": 20,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.20.12-14",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 20,
+            "startVerse": 12,
+            "endChapter": 20,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.20.15-17",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 20,
+            "startVerse": 15,
+            "endChapter": 20,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.20.18-21",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 20,
+            "startVerse": 18,
+            "endChapter": 20,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.20.22-23",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 20,
+            "startVerse": 22,
+            "endChapter": 20,
+            "endVerse": 23
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.20.24-26",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 20,
+            "startVerse": 24,
+            "endChapter": 20,
+            "endVerse": 26
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "EXO.21",
+      "number": 21,
+      "segments": [
+        {
+          "key": "EXO.21.1-1",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 21,
+            "startVerse": 1,
+            "endChapter": 21,
+            "endVerse": 1
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.21.2-4",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 21,
+            "startVerse": 2,
+            "endChapter": 21,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.21.5-6",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 21,
+            "startVerse": 5,
+            "endChapter": 21,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.21.7-8",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 21,
+            "startVerse": 7,
+            "endChapter": 21,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.21.9-11",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 21,
+            "startVerse": 9,
+            "endChapter": 21,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.21.12-14",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 21,
+            "startVerse": 12,
+            "endChapter": 21,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.21.15-17",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 21,
+            "startVerse": 15,
+            "endChapter": 21,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.21.18-19",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 21,
+            "startVerse": 18,
+            "endChapter": 21,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.21.20-21",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 21,
+            "startVerse": 20,
+            "endChapter": 21,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.21.22-25",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 21,
+            "startVerse": 22,
+            "endChapter": 21,
+            "endVerse": 25
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.21.26-27",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 21,
+            "startVerse": 26,
+            "endChapter": 21,
+            "endVerse": 27
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.21.28-30",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 21,
+            "startVerse": 28,
+            "endChapter": 21,
+            "endVerse": 30
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.21.31-32",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 21,
+            "startVerse": 31,
+            "endChapter": 21,
+            "endVerse": 32
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.21.33-34",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 21,
+            "startVerse": 33,
+            "endChapter": 21,
+            "endVerse": 34
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.21.35-36",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 21,
+            "startVerse": 35,
+            "endChapter": 21,
+            "endVerse": 36
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "EXO.22",
+      "number": 22,
+      "segments": [
+        {
+          "key": "EXO.22.1-4",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 22,
+            "startVerse": 1,
+            "endChapter": 22,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.22.5-5",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 22,
+            "startVerse": 5,
+            "endChapter": 22,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.22.6-6",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 22,
+            "startVerse": 6,
+            "endChapter": 22,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.22.7-9",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 22,
+            "startVerse": 7,
+            "endChapter": 22,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.22.10-13",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 22,
+            "startVerse": 10,
+            "endChapter": 22,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.22.14-15",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 22,
+            "startVerse": 14,
+            "endChapter": 22,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.22.16-17",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 22,
+            "startVerse": 16,
+            "endChapter": 22,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.22.18-19",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 22,
+            "startVerse": 18,
+            "endChapter": 22,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.22.20-21",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 22,
+            "startVerse": 20,
+            "endChapter": 22,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.22.22-24",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 22,
+            "startVerse": 22,
+            "endChapter": 22,
+            "endVerse": 24
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.22.25-27",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 22,
+            "startVerse": 25,
+            "endChapter": 22,
+            "endVerse": 27
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.22.28-28",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 22,
+            "startVerse": 28,
+            "endChapter": 22,
+            "endVerse": 28
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.22.29-31",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 22,
+            "startVerse": 29,
+            "endChapter": 22,
+            "endVerse": 31
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "EXO.23",
+      "number": 23,
+      "segments": [
+        {
+          "key": "EXO.23.1-3",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 23,
+            "startVerse": 1,
+            "endChapter": 23,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.23.4-5",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 23,
+            "startVerse": 4,
+            "endChapter": 23,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.23.6-9",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 23,
+            "startVerse": 6,
+            "endChapter": 23,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.23.10-11",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 23,
+            "startVerse": 10,
+            "endChapter": 23,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.23.12-13",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 23,
+            "startVerse": 12,
+            "endChapter": 23,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.23.14-15",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 23,
+            "startVerse": 14,
+            "endChapter": 23,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.23.16-17",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 23,
+            "startVerse": 16,
+            "endChapter": 23,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.23.18-19",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 23,
+            "startVerse": 18,
+            "endChapter": 23,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.23.20-22",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 23,
+            "startVerse": 20,
+            "endChapter": 23,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.23.23-25",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 23,
+            "startVerse": 23,
+            "endChapter": 23,
+            "endVerse": 25
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.23.26-29",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 23,
+            "startVerse": 26,
+            "endChapter": 23,
+            "endVerse": 29
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.23.30-33",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 23,
+            "startVerse": 30,
+            "endChapter": 23,
+            "endVerse": 33
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "EXO.24",
+      "number": 24,
+      "segments": [
+        {
+          "key": "EXO.24.1-2",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 24,
+            "startVerse": 1,
+            "endChapter": 24,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.24.3-4",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 24,
+            "startVerse": 3,
+            "endChapter": 24,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.24.5-6",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 24,
+            "startVerse": 5,
+            "endChapter": 24,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.24.7-8",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 24,
+            "startVerse": 7,
+            "endChapter": 24,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.24.9-11",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 24,
+            "startVerse": 9,
+            "endChapter": 24,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.24.12-13",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 24,
+            "startVerse": 12,
+            "endChapter": 24,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.24.14-15",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 24,
+            "startVerse": 14,
+            "endChapter": 24,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.24.16-18",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 24,
+            "startVerse": 16,
+            "endChapter": 24,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "EXO.25",
+      "number": 25,
+      "segments": [
+        {
+          "key": "EXO.25.1-2",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 25,
+            "startVerse": 1,
+            "endChapter": 25,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.25.3-7",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 25,
+            "startVerse": 3,
+            "endChapter": 25,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.25.8-9",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 25,
+            "startVerse": 8,
+            "endChapter": 25,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.25.10-11",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 25,
+            "startVerse": 10,
+            "endChapter": 25,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.25.12-14",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 25,
+            "startVerse": 12,
+            "endChapter": 25,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.25.15-16",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 25,
+            "startVerse": 15,
+            "endChapter": 25,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.25.17-18",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 25,
+            "startVerse": 17,
+            "endChapter": 25,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.25.19-21",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 25,
+            "startVerse": 19,
+            "endChapter": 25,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.25.22-22",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 25,
+            "startVerse": 22,
+            "endChapter": 25,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.25.23-24",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 25,
+            "startVerse": 23,
+            "endChapter": 25,
+            "endVerse": 24
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.25.25-27",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 25,
+            "startVerse": 25,
+            "endChapter": 25,
+            "endVerse": 27
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.25.28-30",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 25,
+            "startVerse": 28,
+            "endChapter": 25,
+            "endVerse": 30
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.25.31-32",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 25,
+            "startVerse": 31,
+            "endChapter": 25,
+            "endVerse": 32
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.25.33-34",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 25,
+            "startVerse": 33,
+            "endChapter": 25,
+            "endVerse": 34
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.25.35-36",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 25,
+            "startVerse": 35,
+            "endChapter": 25,
+            "endVerse": 36
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.25.37-40",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 25,
+            "startVerse": 37,
+            "endChapter": 25,
+            "endVerse": 40
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "EXO.26",
+      "number": 26,
+      "segments": [
+        {
+          "key": "EXO.26.1-3",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 26,
+            "startVerse": 1,
+            "endChapter": 26,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.26.4-6",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 26,
+            "startVerse": 4,
+            "endChapter": 26,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.26.7-9",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 26,
+            "startVerse": 7,
+            "endChapter": 26,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.26.10-11",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 26,
+            "startVerse": 10,
+            "endChapter": 26,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.26.12-14",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 26,
+            "startVerse": 12,
+            "endChapter": 26,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.26.15-18",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 26,
+            "startVerse": 15,
+            "endChapter": 26,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.26.19-21",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 26,
+            "startVerse": 19,
+            "endChapter": 26,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.26.22-25",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 26,
+            "startVerse": 22,
+            "endChapter": 26,
+            "endVerse": 25
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.26.26-28",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 26,
+            "startVerse": 26,
+            "endChapter": 26,
+            "endVerse": 28
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.26.29-30",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 26,
+            "startVerse": 29,
+            "endChapter": 26,
+            "endVerse": 30
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.26.31-33",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 26,
+            "startVerse": 31,
+            "endChapter": 26,
+            "endVerse": 33
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.26.34-35",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 26,
+            "startVerse": 34,
+            "endChapter": 26,
+            "endVerse": 35
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.26.36-37",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 26,
+            "startVerse": 36,
+            "endChapter": 26,
+            "endVerse": 37
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "EXO.27",
+      "number": 27,
+      "segments": [
+        {
+          "key": "EXO.27.1-2",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 27,
+            "startVerse": 1,
+            "endChapter": 27,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.27.3-4",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 27,
+            "startVerse": 3,
+            "endChapter": 27,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.27.5-6",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 27,
+            "startVerse": 5,
+            "endChapter": 27,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.27.7-8",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 27,
+            "startVerse": 7,
+            "endChapter": 27,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.27.9-10",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 27,
+            "startVerse": 9,
+            "endChapter": 27,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.27.11-13",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 27,
+            "startVerse": 11,
+            "endChapter": 27,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.27.14-16",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 27,
+            "startVerse": 14,
+            "endChapter": 27,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.27.17-19",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 27,
+            "startVerse": 17,
+            "endChapter": 27,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.27.20-21",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 27,
+            "startVerse": 20,
+            "endChapter": 27,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "EXO.28",
+      "number": 28,
+      "segments": [
+        {
+          "key": "EXO.28.1-3",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 28,
+            "startVerse": 1,
+            "endChapter": 28,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.28.4-5",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 28,
+            "startVerse": 4,
+            "endChapter": 28,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.28.6-9",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 28,
+            "startVerse": 6,
+            "endChapter": 28,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.28.10-12",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 28,
+            "startVerse": 10,
+            "endChapter": 28,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.28.13-14",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 28,
+            "startVerse": 13,
+            "endChapter": 28,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.28.15-16",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 28,
+            "startVerse": 15,
+            "endChapter": 28,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.28.17-20",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 28,
+            "startVerse": 17,
+            "endChapter": 28,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.28.21-24",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 28,
+            "startVerse": 21,
+            "endChapter": 28,
+            "endVerse": 24
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.28.25-26",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 28,
+            "startVerse": 25,
+            "endChapter": 28,
+            "endVerse": 26
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.28.27-28",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 28,
+            "startVerse": 27,
+            "endChapter": 28,
+            "endVerse": 28
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.28.29-30",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 28,
+            "startVerse": 29,
+            "endChapter": 28,
+            "endVerse": 30
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.28.31-32",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 28,
+            "startVerse": 31,
+            "endChapter": 28,
+            "endVerse": 32
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.28.33-35",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 28,
+            "startVerse": 33,
+            "endChapter": 28,
+            "endVerse": 35
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.28.36-38",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 28,
+            "startVerse": 36,
+            "endChapter": 28,
+            "endVerse": 38
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.28.39-39",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 28,
+            "startVerse": 39,
+            "endChapter": 28,
+            "endVerse": 39
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.28.40-41",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 28,
+            "startVerse": 40,
+            "endChapter": 28,
+            "endVerse": 41
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.28.42-43",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 28,
+            "startVerse": 42,
+            "endChapter": 28,
+            "endVerse": 43
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "EXO.29",
+      "number": 29,
+      "segments": [
+        {
+          "key": "EXO.29.1-2",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 29,
+            "startVerse": 1,
+            "endChapter": 29,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.29.3-4",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 29,
+            "startVerse": 3,
+            "endChapter": 29,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.29.5-7",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 29,
+            "startVerse": 5,
+            "endChapter": 29,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.29.8-9",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 29,
+            "startVerse": 8,
+            "endChapter": 29,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.29.10-11",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 29,
+            "startVerse": 10,
+            "endChapter": 29,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.29.12-14",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 29,
+            "startVerse": 12,
+            "endChapter": 29,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.29.15-18",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 29,
+            "startVerse": 15,
+            "endChapter": 29,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.29.19-20",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 29,
+            "startVerse": 19,
+            "endChapter": 29,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.29.21-21",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 29,
+            "startVerse": 21,
+            "endChapter": 29,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.29.22-23",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 29,
+            "startVerse": 22,
+            "endChapter": 29,
+            "endVerse": 23
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.29.24-25",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 29,
+            "startVerse": 24,
+            "endChapter": 29,
+            "endVerse": 25
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.29.26-28",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 29,
+            "startVerse": 26,
+            "endChapter": 29,
+            "endVerse": 28
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.29.29-30",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 29,
+            "startVerse": 29,
+            "endChapter": 29,
+            "endVerse": 30
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.29.31-34",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 29,
+            "startVerse": 31,
+            "endChapter": 29,
+            "endVerse": 34
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.29.35-37",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 29,
+            "startVerse": 35,
+            "endChapter": 29,
+            "endVerse": 37
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.29.38-39",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 29,
+            "startVerse": 38,
+            "endChapter": 29,
+            "endVerse": 39
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.29.40-40",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 29,
+            "startVerse": 40,
+            "endChapter": 29,
+            "endVerse": 40
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.29.41-42",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 29,
+            "startVerse": 41,
+            "endChapter": 29,
+            "endVerse": 42
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.29.43-44",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 29,
+            "startVerse": 43,
+            "endChapter": 29,
+            "endVerse": 44
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.29.45-46",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 29,
+            "startVerse": 45,
+            "endChapter": 29,
+            "endVerse": 46
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "EXO.30",
+      "number": 30,
+      "segments": [
+        {
+          "key": "EXO.30.1-2",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 30,
+            "startVerse": 1,
+            "endChapter": 30,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.30.3-4",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 30,
+            "startVerse": 3,
+            "endChapter": 30,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.30.5-6",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 30,
+            "startVerse": 5,
+            "endChapter": 30,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.30.7-9",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 30,
+            "startVerse": 7,
+            "endChapter": 30,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.30.10-10",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 30,
+            "startVerse": 10,
+            "endChapter": 30,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.30.11-14",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 30,
+            "startVerse": 11,
+            "endChapter": 30,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.30.15-16",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 30,
+            "startVerse": 15,
+            "endChapter": 30,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.30.17-18",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 30,
+            "startVerse": 17,
+            "endChapter": 30,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.30.19-21",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 30,
+            "startVerse": 19,
+            "endChapter": 30,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.30.22-25",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 30,
+            "startVerse": 22,
+            "endChapter": 30,
+            "endVerse": 25
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.30.26-28",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 30,
+            "startVerse": 26,
+            "endChapter": 30,
+            "endVerse": 28
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.30.29-31",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 30,
+            "startVerse": 29,
+            "endChapter": 30,
+            "endVerse": 31
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.30.32-33",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 30,
+            "startVerse": 32,
+            "endChapter": 30,
+            "endVerse": 33
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.30.34-36",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 30,
+            "startVerse": 34,
+            "endChapter": 30,
+            "endVerse": 36
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.30.37-38",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 30,
+            "startVerse": 37,
+            "endChapter": 30,
+            "endVerse": 38
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "EXO.31",
+      "number": 31,
+      "segments": [
+        {
+          "key": "EXO.31.1-2",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 31,
+            "startVerse": 1,
+            "endChapter": 31,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.31.3-5",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 31,
+            "startVerse": 3,
+            "endChapter": 31,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.31.6-9",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 31,
+            "startVerse": 6,
+            "endChapter": 31,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.31.10-11",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 31,
+            "startVerse": 10,
+            "endChapter": 31,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.31.12-15",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 31,
+            "startVerse": 12,
+            "endChapter": 31,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.31.16-17",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 31,
+            "startVerse": 16,
+            "endChapter": 31,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.31.18-18",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 31,
+            "startVerse": 18,
+            "endChapter": 31,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "EXO.32",
+      "number": 32,
+      "segments": [
+        {
+          "key": "EXO.32.1-2",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 32,
+            "startVerse": 1,
+            "endChapter": 32,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.32.3-4",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 32,
+            "startVerse": 3,
+            "endChapter": 32,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.32.5-6",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 32,
+            "startVerse": 5,
+            "endChapter": 32,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.32.7-8",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 32,
+            "startVerse": 7,
+            "endChapter": 32,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.32.9-11",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 32,
+            "startVerse": 9,
+            "endChapter": 32,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.32.12-14",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 32,
+            "startVerse": 12,
+            "endChapter": 32,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.32.15-16",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 32,
+            "startVerse": 15,
+            "endChapter": 32,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.32.17-18",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 32,
+            "startVerse": 17,
+            "endChapter": 32,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.32.19-20",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 32,
+            "startVerse": 19,
+            "endChapter": 32,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.32.21-24",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 32,
+            "startVerse": 21,
+            "endChapter": 32,
+            "endVerse": 24
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.32.25-27",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 32,
+            "startVerse": 25,
+            "endChapter": 32,
+            "endVerse": 27
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.32.28-29",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 32,
+            "startVerse": 28,
+            "endChapter": 32,
+            "endVerse": 29
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.32.30-32",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 32,
+            "startVerse": 30,
+            "endChapter": 32,
+            "endVerse": 32
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.32.33-35",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 32,
+            "startVerse": 33,
+            "endChapter": 32,
+            "endVerse": 35
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "EXO.33",
+      "number": 33,
+      "segments": [
+        {
+          "key": "EXO.33.1-3",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 33,
+            "startVerse": 1,
+            "endChapter": 33,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.33.4-6",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 33,
+            "startVerse": 4,
+            "endChapter": 33,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.33.7-9",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 33,
+            "startVerse": 7,
+            "endChapter": 33,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.33.10-11",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 33,
+            "startVerse": 10,
+            "endChapter": 33,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.33.12-13",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 33,
+            "startVerse": 12,
+            "endChapter": 33,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.33.14-16",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 33,
+            "startVerse": 14,
+            "endChapter": 33,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.33.17-18",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 33,
+            "startVerse": 17,
+            "endChapter": 33,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.33.19-20",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 33,
+            "startVerse": 19,
+            "endChapter": 33,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.33.21-23",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 33,
+            "startVerse": 21,
+            "endChapter": 33,
+            "endVerse": 23
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "EXO.34",
+      "number": 34,
+      "segments": [
+        {
+          "key": "EXO.34.1-2",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 34,
+            "startVerse": 1,
+            "endChapter": 34,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.34.3-4",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 34,
+            "startVerse": 3,
+            "endChapter": 34,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.34.5-7",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 34,
+            "startVerse": 5,
+            "endChapter": 34,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.34.8-9",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 34,
+            "startVerse": 8,
+            "endChapter": 34,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.34.10-11",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 34,
+            "startVerse": 10,
+            "endChapter": 34,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.34.12-14",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 34,
+            "startVerse": 12,
+            "endChapter": 34,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.34.15-17",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 34,
+            "startVerse": 15,
+            "endChapter": 34,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.34.18-18",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 34,
+            "startVerse": 18,
+            "endChapter": 34,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.34.19-20",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 34,
+            "startVerse": 19,
+            "endChapter": 34,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.34.21-22",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 34,
+            "startVerse": 21,
+            "endChapter": 34,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.34.23-24",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 34,
+            "startVerse": 23,
+            "endChapter": 34,
+            "endVerse": 24
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.34.25-26",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 34,
+            "startVerse": 25,
+            "endChapter": 34,
+            "endVerse": 26
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.34.27-28",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 34,
+            "startVerse": 27,
+            "endChapter": 34,
+            "endVerse": 28
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.34.29-31",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 34,
+            "startVerse": 29,
+            "endChapter": 34,
+            "endVerse": 31
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.34.32-33",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 34,
+            "startVerse": 32,
+            "endChapter": 34,
+            "endVerse": 33
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.34.34-35",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 34,
+            "startVerse": 34,
+            "endChapter": 34,
+            "endVerse": 35
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "EXO.35",
+      "number": 35,
+      "segments": [
+        {
+          "key": "EXO.35.1-3",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 35,
+            "startVerse": 1,
+            "endChapter": 35,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.35.4-9",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 35,
+            "startVerse": 4,
+            "endChapter": 35,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.35.10-12",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 35,
+            "startVerse": 10,
+            "endChapter": 35,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.35.13-16",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 35,
+            "startVerse": 13,
+            "endChapter": 35,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.35.17-19",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 35,
+            "startVerse": 17,
+            "endChapter": 35,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.35.20-22",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 35,
+            "startVerse": 20,
+            "endChapter": 35,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.35.23-24",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 35,
+            "startVerse": 23,
+            "endChapter": 35,
+            "endVerse": 24
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.35.25-26",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 35,
+            "startVerse": 25,
+            "endChapter": 35,
+            "endVerse": 26
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.35.27-29",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 35,
+            "startVerse": 27,
+            "endChapter": 35,
+            "endVerse": 29
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.35.30-33",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 35,
+            "startVerse": 30,
+            "endChapter": 35,
+            "endVerse": 33
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.35.34-35",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 35,
+            "startVerse": 34,
+            "endChapter": 35,
+            "endVerse": 35
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "EXO.36",
+      "number": 36,
+      "segments": [
+        {
+          "key": "EXO.36.1-1",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 36,
+            "startVerse": 1,
+            "endChapter": 36,
+            "endVerse": 1
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.36.2-4",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 36,
+            "startVerse": 2,
+            "endChapter": 36,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.36.5-7",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 36,
+            "startVerse": 5,
+            "endChapter": 36,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.36.8-10",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 36,
+            "startVerse": 8,
+            "endChapter": 36,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.36.11-13",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 36,
+            "startVerse": 11,
+            "endChapter": 36,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.36.14-17",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 36,
+            "startVerse": 14,
+            "endChapter": 36,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.36.18-19",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 36,
+            "startVerse": 18,
+            "endChapter": 36,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.36.20-23",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 36,
+            "startVerse": 20,
+            "endChapter": 36,
+            "endVerse": 23
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.36.24-26",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 36,
+            "startVerse": 24,
+            "endChapter": 36,
+            "endVerse": 26
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.36.27-28",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 36,
+            "startVerse": 27,
+            "endChapter": 36,
+            "endVerse": 28
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.36.29-30",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 36,
+            "startVerse": 29,
+            "endChapter": 36,
+            "endVerse": 30
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.36.31-34",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 36,
+            "startVerse": 31,
+            "endChapter": 36,
+            "endVerse": 34
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.36.35-36",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 36,
+            "startVerse": 35,
+            "endChapter": 36,
+            "endVerse": 36
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.36.37-38",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 36,
+            "startVerse": 37,
+            "endChapter": 36,
+            "endVerse": 38
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "EXO.37",
+      "number": 37,
+      "segments": [
+        {
+          "key": "EXO.37.1-3",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 37,
+            "startVerse": 1,
+            "endChapter": 37,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.37.4-5",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 37,
+            "startVerse": 4,
+            "endChapter": 37,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.37.6-6",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 37,
+            "startVerse": 6,
+            "endChapter": 37,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.37.7-9",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 37,
+            "startVerse": 7,
+            "endChapter": 37,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.37.10-13",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 37,
+            "startVerse": 10,
+            "endChapter": 37,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.37.14-16",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 37,
+            "startVerse": 14,
+            "endChapter": 37,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.37.17-19",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 37,
+            "startVerse": 17,
+            "endChapter": 37,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.37.20-22",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 37,
+            "startVerse": 20,
+            "endChapter": 37,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.37.23-24",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 37,
+            "startVerse": 23,
+            "endChapter": 37,
+            "endVerse": 24
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.37.25-26",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 37,
+            "startVerse": 25,
+            "endChapter": 37,
+            "endVerse": 26
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.37.27-29",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 37,
+            "startVerse": 27,
+            "endChapter": 37,
+            "endVerse": 29
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "EXO.38",
+      "number": 38,
+      "segments": [
+        {
+          "key": "EXO.38.1-3",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 38,
+            "startVerse": 1,
+            "endChapter": 38,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.38.4-5",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 38,
+            "startVerse": 4,
+            "endChapter": 38,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.38.6-7",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 38,
+            "startVerse": 6,
+            "endChapter": 38,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.38.8-8",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 38,
+            "startVerse": 8,
+            "endChapter": 38,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.38.9-10",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 38,
+            "startVerse": 9,
+            "endChapter": 38,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.38.11-12",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 38,
+            "startVerse": 11,
+            "endChapter": 38,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.38.13-16",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 38,
+            "startVerse": 13,
+            "endChapter": 38,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.38.17-20",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 38,
+            "startVerse": 17,
+            "endChapter": 38,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.38.21-23",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 38,
+            "startVerse": 21,
+            "endChapter": 38,
+            "endVerse": 23
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.38.24-26",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 38,
+            "startVerse": 24,
+            "endChapter": 38,
+            "endVerse": 26
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.38.27-29",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 38,
+            "startVerse": 27,
+            "endChapter": 38,
+            "endVerse": 29
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.38.30-31",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 38,
+            "startVerse": 30,
+            "endChapter": 38,
+            "endVerse": 31
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "EXO.39",
+      "number": 39,
+      "segments": [
+        {
+          "key": "EXO.39.1-1",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 39,
+            "startVerse": 1,
+            "endChapter": 39,
+            "endVerse": 1
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.39.2-3",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 39,
+            "startVerse": 2,
+            "endChapter": 39,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.39.4-5",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 39,
+            "startVerse": 4,
+            "endChapter": 39,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.39.6-7",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 39,
+            "startVerse": 6,
+            "endChapter": 39,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.39.8-9",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 39,
+            "startVerse": 8,
+            "endChapter": 39,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.39.10-13",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 39,
+            "startVerse": 10,
+            "endChapter": 39,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.39.14-16",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 39,
+            "startVerse": 14,
+            "endChapter": 39,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.39.17-18",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 39,
+            "startVerse": 17,
+            "endChapter": 39,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.39.19-20",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 39,
+            "startVerse": 19,
+            "endChapter": 39,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.39.21-21",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 39,
+            "startVerse": 21,
+            "endChapter": 39,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.39.22-24",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 39,
+            "startVerse": 22,
+            "endChapter": 39,
+            "endVerse": 24
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.39.25-26",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 39,
+            "startVerse": 25,
+            "endChapter": 39,
+            "endVerse": 26
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.39.27-29",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 39,
+            "startVerse": 27,
+            "endChapter": 39,
+            "endVerse": 29
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.39.30-31",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 39,
+            "startVerse": 30,
+            "endChapter": 39,
+            "endVerse": 31
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.39.32-35",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 39,
+            "startVerse": 32,
+            "endChapter": 39,
+            "endVerse": 35
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.39.36-39",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 39,
+            "startVerse": 36,
+            "endChapter": 39,
+            "endVerse": 39
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.39.40-41",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 39,
+            "startVerse": 40,
+            "endChapter": 39,
+            "endVerse": 41
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.39.42-43",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 39,
+            "startVerse": 42,
+            "endChapter": 39,
+            "endVerse": 43
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "EXO.40",
+      "number": 40,
+      "segments": [
+        {
+          "key": "EXO.40.1-2",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 40,
+            "startVerse": 1,
+            "endChapter": 40,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.40.3-4",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 40,
+            "startVerse": 3,
+            "endChapter": 40,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.40.5-7",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 40,
+            "startVerse": 5,
+            "endChapter": 40,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.40.8-11",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 40,
+            "startVerse": 8,
+            "endChapter": 40,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.40.12-13",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 40,
+            "startVerse": 12,
+            "endChapter": 40,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.40.14-16",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 40,
+            "startVerse": 14,
+            "endChapter": 40,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.40.17-20",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 40,
+            "startVerse": 17,
+            "endChapter": 40,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.40.21-23",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 40,
+            "startVerse": 21,
+            "endChapter": 40,
+            "endVerse": 23
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.40.24-25",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 40,
+            "startVerse": 24,
+            "endChapter": 40,
+            "endVerse": 25
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.40.26-27",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 40,
+            "startVerse": 26,
+            "endChapter": 40,
+            "endVerse": 27
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.40.28-30",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 40,
+            "startVerse": 28,
+            "endChapter": 40,
+            "endVerse": 30
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.40.31-33",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 40,
+            "startVerse": 31,
+            "endChapter": 40,
+            "endVerse": 33
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.40.34-35",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 40,
+            "startVerse": 34,
+            "endChapter": 40,
+            "endVerse": 35
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "EXO.40.36-38",
+          "reference": {
+            "book": "EXO",
+            "startChapter": 40,
+            "startVerse": 36,
+            "endChapter": 40,
+            "endVerse": 38
+          },
+          "thumbnail": null
+        }
+      ]
+    }
+  ]
+}

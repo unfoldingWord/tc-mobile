@@ -1,0 +1,1318 @@
+{
+  "format": "tc-mobile-template",
+  "formatVersion": 0,
+  "id": "bible-passages:2CO",
+  "version": "0.1.0",
+  "kind": "bible-book",
+  "bookCode": "2CO",
+  "title": { "en": "2 Corinthians" },
+  "titleLanguages": ["en"],
+  "dataLicence": "CC-BY-SA-4.0",
+  "recordingLicence": "CC-BY-SA-4.0",
+  "attribution": "Berean Standard Bible (BSB), section headings, public domain; unfoldingWord versification, CC BY-SA 4.0. Original work available at https://door43.org/; unfoldingWord chunk divisions, CC BY-SA 4.0. Original work available at https://door43.org/",
+  "source": {
+    "url": "https://github.com/unfoldingWord/bible-passages",
+    "revision": "v0.1.0"
+  },
+  "chapters": [
+    {
+      "key": "2CO.1",
+      "number": 1,
+      "segments": [
+        {
+          "key": "2CO.1.1-2",
+          "reference": {
+            "book": "2CO",
+            "startChapter": 1,
+            "startVerse": 1,
+            "endChapter": 1,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CO.1.3-4",
+          "reference": {
+            "book": "2CO",
+            "startChapter": 1,
+            "startVerse": 3,
+            "endChapter": 1,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CO.1.5-7",
+          "reference": {
+            "book": "2CO",
+            "startChapter": 1,
+            "startVerse": 5,
+            "endChapter": 1,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CO.1.8-10",
+          "reference": {
+            "book": "2CO",
+            "startChapter": 1,
+            "startVerse": 8,
+            "endChapter": 1,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CO.1.11-11",
+          "reference": {
+            "book": "2CO",
+            "startChapter": 1,
+            "startVerse": 11,
+            "endChapter": 1,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CO.1.12-14",
+          "reference": {
+            "book": "2CO",
+            "startChapter": 1,
+            "startVerse": 12,
+            "endChapter": 1,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CO.1.15-16",
+          "reference": {
+            "book": "2CO",
+            "startChapter": 1,
+            "startVerse": 15,
+            "endChapter": 1,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CO.1.17-18",
+          "reference": {
+            "book": "2CO",
+            "startChapter": 1,
+            "startVerse": 17,
+            "endChapter": 1,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CO.1.19-20",
+          "reference": {
+            "book": "2CO",
+            "startChapter": 1,
+            "startVerse": 19,
+            "endChapter": 1,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CO.1.21-22",
+          "reference": {
+            "book": "2CO",
+            "startChapter": 1,
+            "startVerse": 21,
+            "endChapter": 1,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CO.1.23-24",
+          "reference": {
+            "book": "2CO",
+            "startChapter": 1,
+            "startVerse": 23,
+            "endChapter": 1,
+            "endVerse": 24
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "2CO.2",
+      "number": 2,
+      "segments": [
+        {
+          "key": "2CO.2.1-2",
+          "reference": {
+            "book": "2CO",
+            "startChapter": 2,
+            "startVerse": 1,
+            "endChapter": 2,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CO.2.3-4",
+          "reference": {
+            "book": "2CO",
+            "startChapter": 2,
+            "startVerse": 3,
+            "endChapter": 2,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CO.2.5-7",
+          "reference": {
+            "book": "2CO",
+            "startChapter": 2,
+            "startVerse": 5,
+            "endChapter": 2,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CO.2.8-9",
+          "reference": {
+            "book": "2CO",
+            "startChapter": 2,
+            "startVerse": 8,
+            "endChapter": 2,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CO.2.10-11",
+          "reference": {
+            "book": "2CO",
+            "startChapter": 2,
+            "startVerse": 10,
+            "endChapter": 2,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CO.2.12-13",
+          "reference": {
+            "book": "2CO",
+            "startChapter": 2,
+            "startVerse": 12,
+            "endChapter": 2,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CO.2.14-15",
+          "reference": {
+            "book": "2CO",
+            "startChapter": 2,
+            "startVerse": 14,
+            "endChapter": 2,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CO.2.16-17",
+          "reference": {
+            "book": "2CO",
+            "startChapter": 2,
+            "startVerse": 16,
+            "endChapter": 2,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "2CO.3",
+      "number": 3,
+      "segments": [
+        {
+          "key": "2CO.3.1-3",
+          "reference": {
+            "book": "2CO",
+            "startChapter": 3,
+            "startVerse": 1,
+            "endChapter": 3,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CO.3.4-6",
+          "reference": {
+            "book": "2CO",
+            "startChapter": 3,
+            "startVerse": 4,
+            "endChapter": 3,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CO.3.7-8",
+          "reference": {
+            "book": "2CO",
+            "startChapter": 3,
+            "startVerse": 7,
+            "endChapter": 3,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CO.3.9-11",
+          "reference": {
+            "book": "2CO",
+            "startChapter": 3,
+            "startVerse": 9,
+            "endChapter": 3,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CO.3.12-13",
+          "reference": {
+            "book": "2CO",
+            "startChapter": 3,
+            "startVerse": 12,
+            "endChapter": 3,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CO.3.14-16",
+          "reference": {
+            "book": "2CO",
+            "startChapter": 3,
+            "startVerse": 14,
+            "endChapter": 3,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CO.3.17-18",
+          "reference": {
+            "book": "2CO",
+            "startChapter": 3,
+            "startVerse": 17,
+            "endChapter": 3,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "2CO.4",
+      "number": 4,
+      "segments": [
+        {
+          "key": "2CO.4.1-2",
+          "reference": {
+            "book": "2CO",
+            "startChapter": 4,
+            "startVerse": 1,
+            "endChapter": 4,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CO.4.3-4",
+          "reference": {
+            "book": "2CO",
+            "startChapter": 4,
+            "startVerse": 3,
+            "endChapter": 4,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CO.4.5-6",
+          "reference": {
+            "book": "2CO",
+            "startChapter": 4,
+            "startVerse": 5,
+            "endChapter": 4,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CO.4.7-10",
+          "reference": {
+            "book": "2CO",
+            "startChapter": 4,
+            "startVerse": 7,
+            "endChapter": 4,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CO.4.11-12",
+          "reference": {
+            "book": "2CO",
+            "startChapter": 4,
+            "startVerse": 11,
+            "endChapter": 4,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CO.4.13-15",
+          "reference": {
+            "book": "2CO",
+            "startChapter": 4,
+            "startVerse": 13,
+            "endChapter": 4,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CO.4.16-18",
+          "reference": {
+            "book": "2CO",
+            "startChapter": 4,
+            "startVerse": 16,
+            "endChapter": 4,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "2CO.5",
+      "number": 5,
+      "segments": [
+        {
+          "key": "2CO.5.1-3",
+          "reference": {
+            "book": "2CO",
+            "startChapter": 5,
+            "startVerse": 1,
+            "endChapter": 5,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CO.5.4-5",
+          "reference": {
+            "book": "2CO",
+            "startChapter": 5,
+            "startVerse": 4,
+            "endChapter": 5,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CO.5.6-8",
+          "reference": {
+            "book": "2CO",
+            "startChapter": 5,
+            "startVerse": 6,
+            "endChapter": 5,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CO.5.9-10",
+          "reference": {
+            "book": "2CO",
+            "startChapter": 5,
+            "startVerse": 9,
+            "endChapter": 5,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CO.5.11-12",
+          "reference": {
+            "book": "2CO",
+            "startChapter": 5,
+            "startVerse": 11,
+            "endChapter": 5,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CO.5.13-15",
+          "reference": {
+            "book": "2CO",
+            "startChapter": 5,
+            "startVerse": 13,
+            "endChapter": 5,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CO.5.16-17",
+          "reference": {
+            "book": "2CO",
+            "startChapter": 5,
+            "startVerse": 16,
+            "endChapter": 5,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CO.5.18-19",
+          "reference": {
+            "book": "2CO",
+            "startChapter": 5,
+            "startVerse": 18,
+            "endChapter": 5,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CO.5.20-21",
+          "reference": {
+            "book": "2CO",
+            "startChapter": 5,
+            "startVerse": 20,
+            "endChapter": 5,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "2CO.6",
+      "number": 6,
+      "segments": [
+        {
+          "key": "2CO.6.1-3",
+          "reference": {
+            "book": "2CO",
+            "startChapter": 6,
+            "startVerse": 1,
+            "endChapter": 6,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CO.6.4-7",
+          "reference": {
+            "book": "2CO",
+            "startChapter": 6,
+            "startVerse": 4,
+            "endChapter": 6,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CO.6.8-10",
+          "reference": {
+            "book": "2CO",
+            "startChapter": 6,
+            "startVerse": 8,
+            "endChapter": 6,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CO.6.11-13",
+          "reference": {
+            "book": "2CO",
+            "startChapter": 6,
+            "startVerse": 11,
+            "endChapter": 6,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CO.6.14-16",
+          "reference": {
+            "book": "2CO",
+            "startChapter": 6,
+            "startVerse": 14,
+            "endChapter": 6,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CO.6.17-18",
+          "reference": {
+            "book": "2CO",
+            "startChapter": 6,
+            "startVerse": 17,
+            "endChapter": 6,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "2CO.7",
+      "number": 7,
+      "segments": [
+        {
+          "key": "2CO.7.1-1",
+          "reference": {
+            "book": "2CO",
+            "startChapter": 7,
+            "startVerse": 1,
+            "endChapter": 7,
+            "endVerse": 1
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CO.7.2-4",
+          "reference": {
+            "book": "2CO",
+            "startChapter": 7,
+            "startVerse": 2,
+            "endChapter": 7,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CO.7.5-7",
+          "reference": {
+            "book": "2CO",
+            "startChapter": 7,
+            "startVerse": 5,
+            "endChapter": 7,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CO.7.8-10",
+          "reference": {
+            "book": "2CO",
+            "startChapter": 7,
+            "startVerse": 8,
+            "endChapter": 7,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CO.7.11-12",
+          "reference": {
+            "book": "2CO",
+            "startChapter": 7,
+            "startVerse": 11,
+            "endChapter": 7,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CO.7.13-14",
+          "reference": {
+            "book": "2CO",
+            "startChapter": 7,
+            "startVerse": 13,
+            "endChapter": 7,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CO.7.15-16",
+          "reference": {
+            "book": "2CO",
+            "startChapter": 7,
+            "startVerse": 15,
+            "endChapter": 7,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "2CO.8",
+      "number": 8,
+      "segments": [
+        {
+          "key": "2CO.8.1-2",
+          "reference": {
+            "book": "2CO",
+            "startChapter": 8,
+            "startVerse": 1,
+            "endChapter": 8,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CO.8.3-5",
+          "reference": {
+            "book": "2CO",
+            "startChapter": 8,
+            "startVerse": 3,
+            "endChapter": 8,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CO.8.6-7",
+          "reference": {
+            "book": "2CO",
+            "startChapter": 8,
+            "startVerse": 6,
+            "endChapter": 8,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CO.8.8-9",
+          "reference": {
+            "book": "2CO",
+            "startChapter": 8,
+            "startVerse": 8,
+            "endChapter": 8,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CO.8.10-12",
+          "reference": {
+            "book": "2CO",
+            "startChapter": 8,
+            "startVerse": 10,
+            "endChapter": 8,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CO.8.13-15",
+          "reference": {
+            "book": "2CO",
+            "startChapter": 8,
+            "startVerse": 13,
+            "endChapter": 8,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CO.8.16-17",
+          "reference": {
+            "book": "2CO",
+            "startChapter": 8,
+            "startVerse": 16,
+            "endChapter": 8,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CO.8.18-19",
+          "reference": {
+            "book": "2CO",
+            "startChapter": 8,
+            "startVerse": 18,
+            "endChapter": 8,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CO.8.20-21",
+          "reference": {
+            "book": "2CO",
+            "startChapter": 8,
+            "startVerse": 20,
+            "endChapter": 8,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CO.8.22-24",
+          "reference": {
+            "book": "2CO",
+            "startChapter": 8,
+            "startVerse": 22,
+            "endChapter": 8,
+            "endVerse": 24
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "2CO.9",
+      "number": 9,
+      "segments": [
+        {
+          "key": "2CO.9.1-2",
+          "reference": {
+            "book": "2CO",
+            "startChapter": 9,
+            "startVerse": 1,
+            "endChapter": 9,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CO.9.3-5",
+          "reference": {
+            "book": "2CO",
+            "startChapter": 9,
+            "startVerse": 3,
+            "endChapter": 9,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CO.9.6-7",
+          "reference": {
+            "book": "2CO",
+            "startChapter": 9,
+            "startVerse": 6,
+            "endChapter": 9,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CO.9.8-9",
+          "reference": {
+            "book": "2CO",
+            "startChapter": 9,
+            "startVerse": 8,
+            "endChapter": 9,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CO.9.10-11",
+          "reference": {
+            "book": "2CO",
+            "startChapter": 9,
+            "startVerse": 10,
+            "endChapter": 9,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CO.9.12-15",
+          "reference": {
+            "book": "2CO",
+            "startChapter": 9,
+            "startVerse": 12,
+            "endChapter": 9,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "2CO.10",
+      "number": 10,
+      "segments": [
+        {
+          "key": "2CO.10.1-2",
+          "reference": {
+            "book": "2CO",
+            "startChapter": 10,
+            "startVerse": 1,
+            "endChapter": 10,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CO.10.3-4",
+          "reference": {
+            "book": "2CO",
+            "startChapter": 10,
+            "startVerse": 3,
+            "endChapter": 10,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CO.10.5-6",
+          "reference": {
+            "book": "2CO",
+            "startChapter": 10,
+            "startVerse": 5,
+            "endChapter": 10,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CO.10.7-8",
+          "reference": {
+            "book": "2CO",
+            "startChapter": 10,
+            "startVerse": 7,
+            "endChapter": 10,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CO.10.9-10",
+          "reference": {
+            "book": "2CO",
+            "startChapter": 10,
+            "startVerse": 9,
+            "endChapter": 10,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CO.10.11-12",
+          "reference": {
+            "book": "2CO",
+            "startChapter": 10,
+            "startVerse": 11,
+            "endChapter": 10,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CO.10.13-14",
+          "reference": {
+            "book": "2CO",
+            "startChapter": 10,
+            "startVerse": 13,
+            "endChapter": 10,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CO.10.15-16",
+          "reference": {
+            "book": "2CO",
+            "startChapter": 10,
+            "startVerse": 15,
+            "endChapter": 10,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CO.10.17-18",
+          "reference": {
+            "book": "2CO",
+            "startChapter": 10,
+            "startVerse": 17,
+            "endChapter": 10,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "2CO.11",
+      "number": 11,
+      "segments": [
+        {
+          "key": "2CO.11.1-2",
+          "reference": {
+            "book": "2CO",
+            "startChapter": 11,
+            "startVerse": 1,
+            "endChapter": 11,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CO.11.3-4",
+          "reference": {
+            "book": "2CO",
+            "startChapter": 11,
+            "startVerse": 3,
+            "endChapter": 11,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CO.11.5-6",
+          "reference": {
+            "book": "2CO",
+            "startChapter": 11,
+            "startVerse": 5,
+            "endChapter": 11,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CO.11.7-9",
+          "reference": {
+            "book": "2CO",
+            "startChapter": 11,
+            "startVerse": 7,
+            "endChapter": 11,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CO.11.10-11",
+          "reference": {
+            "book": "2CO",
+            "startChapter": 11,
+            "startVerse": 10,
+            "endChapter": 11,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CO.11.12-13",
+          "reference": {
+            "book": "2CO",
+            "startChapter": 11,
+            "startVerse": 12,
+            "endChapter": 11,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CO.11.14-15",
+          "reference": {
+            "book": "2CO",
+            "startChapter": 11,
+            "startVerse": 14,
+            "endChapter": 11,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CO.11.16-18",
+          "reference": {
+            "book": "2CO",
+            "startChapter": 11,
+            "startVerse": 16,
+            "endChapter": 11,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CO.11.19-21",
+          "reference": {
+            "book": "2CO",
+            "startChapter": 11,
+            "startVerse": 19,
+            "endChapter": 11,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CO.11.22-23",
+          "reference": {
+            "book": "2CO",
+            "startChapter": 11,
+            "startVerse": 22,
+            "endChapter": 11,
+            "endVerse": 23
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CO.11.24-26",
+          "reference": {
+            "book": "2CO",
+            "startChapter": 11,
+            "startVerse": 24,
+            "endChapter": 11,
+            "endVerse": 26
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CO.11.27-29",
+          "reference": {
+            "book": "2CO",
+            "startChapter": 11,
+            "startVerse": 27,
+            "endChapter": 11,
+            "endVerse": 29
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CO.11.30-31",
+          "reference": {
+            "book": "2CO",
+            "startChapter": 11,
+            "startVerse": 30,
+            "endChapter": 11,
+            "endVerse": 31
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CO.11.32-33",
+          "reference": {
+            "book": "2CO",
+            "startChapter": 11,
+            "startVerse": 32,
+            "endChapter": 11,
+            "endVerse": 33
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "2CO.12",
+      "number": 12,
+      "segments": [
+        {
+          "key": "2CO.12.1-2",
+          "reference": {
+            "book": "2CO",
+            "startChapter": 12,
+            "startVerse": 1,
+            "endChapter": 12,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CO.12.3-4",
+          "reference": {
+            "book": "2CO",
+            "startChapter": 12,
+            "startVerse": 3,
+            "endChapter": 12,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CO.12.5-5",
+          "reference": {
+            "book": "2CO",
+            "startChapter": 12,
+            "startVerse": 5,
+            "endChapter": 12,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CO.12.6-7",
+          "reference": {
+            "book": "2CO",
+            "startChapter": 12,
+            "startVerse": 6,
+            "endChapter": 12,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CO.12.8-10",
+          "reference": {
+            "book": "2CO",
+            "startChapter": 12,
+            "startVerse": 8,
+            "endChapter": 12,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CO.12.11-13",
+          "reference": {
+            "book": "2CO",
+            "startChapter": 12,
+            "startVerse": 11,
+            "endChapter": 12,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CO.12.14-15",
+          "reference": {
+            "book": "2CO",
+            "startChapter": 12,
+            "startVerse": 14,
+            "endChapter": 12,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CO.12.16-18",
+          "reference": {
+            "book": "2CO",
+            "startChapter": 12,
+            "startVerse": 16,
+            "endChapter": 12,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CO.12.19-19",
+          "reference": {
+            "book": "2CO",
+            "startChapter": 12,
+            "startVerse": 19,
+            "endChapter": 12,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CO.12.20-21",
+          "reference": {
+            "book": "2CO",
+            "startChapter": 12,
+            "startVerse": 20,
+            "endChapter": 12,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "2CO.13",
+      "number": 13,
+      "segments": [
+        {
+          "key": "2CO.13.1-2",
+          "reference": {
+            "book": "2CO",
+            "startChapter": 13,
+            "startVerse": 1,
+            "endChapter": 13,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CO.13.3-4",
+          "reference": {
+            "book": "2CO",
+            "startChapter": 13,
+            "startVerse": 3,
+            "endChapter": 13,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CO.13.5-6",
+          "reference": {
+            "book": "2CO",
+            "startChapter": 13,
+            "startVerse": 5,
+            "endChapter": 13,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CO.13.7-8",
+          "reference": {
+            "book": "2CO",
+            "startChapter": 13,
+            "startVerse": 7,
+            "endChapter": 13,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CO.13.9-10",
+          "reference": {
+            "book": "2CO",
+            "startChapter": 13,
+            "startVerse": 9,
+            "endChapter": 13,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CO.13.11-12",
+          "reference": {
+            "book": "2CO",
+            "startChapter": 13,
+            "startVerse": 11,
+            "endChapter": 13,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CO.13.13-14",
+          "reference": {
+            "book": "2CO",
+            "startChapter": 13,
+            "startVerse": 13,
+            "endChapter": 13,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        }
+      ]
+    }
+  ]
+}

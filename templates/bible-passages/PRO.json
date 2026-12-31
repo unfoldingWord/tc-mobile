@@ -1,0 +1,5067 @@
+{
+  "format": "tc-mobile-template",
+  "formatVersion": 0,
+  "id": "bible-passages:PRO",
+  "version": "0.1.0",
+  "kind": "bible-book",
+  "bookCode": "PRO",
+  "title": { "en": "Proverbs" },
+  "titleLanguages": ["en"],
+  "dataLicence": "CC-BY-SA-4.0",
+  "recordingLicence": "CC-BY-SA-4.0",
+  "attribution": "Berean Standard Bible (BSB), section headings, public domain; unfoldingWord versification, CC BY-SA 4.0. Original work available at https://door43.org/; unfoldingWord chunk divisions, CC BY-SA 4.0. Original work available at https://door43.org/",
+  "source": {
+    "url": "https://github.com/unfoldingWord/bible-passages",
+    "revision": "v0.1.0"
+  },
+  "chapters": [
+    {
+      "key": "PRO.1",
+      "number": 1,
+      "segments": [
+        {
+          "key": "PRO.1.1-3",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 1,
+            "startVerse": 1,
+            "endChapter": 1,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.1.4-6",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 1,
+            "startVerse": 4,
+            "endChapter": 1,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.1.7-7",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 1,
+            "startVerse": 7,
+            "endChapter": 1,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.1.8-9",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 1,
+            "startVerse": 8,
+            "endChapter": 1,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.1.10-11",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 1,
+            "startVerse": 10,
+            "endChapter": 1,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.1.12-14",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 1,
+            "startVerse": 12,
+            "endChapter": 1,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.1.15-17",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 1,
+            "startVerse": 15,
+            "endChapter": 1,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.1.18-19",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 1,
+            "startVerse": 18,
+            "endChapter": 1,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.1.20-22",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 1,
+            "startVerse": 20,
+            "endChapter": 1,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.1.23-25",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 1,
+            "startVerse": 23,
+            "endChapter": 1,
+            "endVerse": 25
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.1.26-27",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 1,
+            "startVerse": 26,
+            "endChapter": 1,
+            "endVerse": 27
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.1.28-30",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 1,
+            "startVerse": 28,
+            "endChapter": 1,
+            "endVerse": 30
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.1.31-33",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 1,
+            "startVerse": 31,
+            "endChapter": 1,
+            "endVerse": 33
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "PRO.2",
+      "number": 2,
+      "segments": [
+        {
+          "key": "PRO.2.1-2",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 2,
+            "startVerse": 1,
+            "endChapter": 2,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.2.3-5",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 2,
+            "startVerse": 3,
+            "endChapter": 2,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.2.6-8",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 2,
+            "startVerse": 6,
+            "endChapter": 2,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.2.9-10",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 2,
+            "startVerse": 9,
+            "endChapter": 2,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.2.11-13",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 2,
+            "startVerse": 11,
+            "endChapter": 2,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.2.14-15",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 2,
+            "startVerse": 14,
+            "endChapter": 2,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.2.16-17",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 2,
+            "startVerse": 16,
+            "endChapter": 2,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.2.18-19",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 2,
+            "startVerse": 18,
+            "endChapter": 2,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.2.20-22",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 2,
+            "startVerse": 20,
+            "endChapter": 2,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "PRO.3",
+      "number": 3,
+      "segments": [
+        {
+          "key": "PRO.3.1-2",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 3,
+            "startVerse": 1,
+            "endChapter": 3,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.3.3-4",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 3,
+            "startVerse": 3,
+            "endChapter": 3,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.3.5-6",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 3,
+            "startVerse": 5,
+            "endChapter": 3,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.3.7-8",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 3,
+            "startVerse": 7,
+            "endChapter": 3,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.3.9-10",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 3,
+            "startVerse": 9,
+            "endChapter": 3,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.3.11-12",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 3,
+            "startVerse": 11,
+            "endChapter": 3,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.3.13-14",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 3,
+            "startVerse": 13,
+            "endChapter": 3,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.3.15-16",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 3,
+            "startVerse": 15,
+            "endChapter": 3,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.3.17-18",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 3,
+            "startVerse": 17,
+            "endChapter": 3,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.3.19-20",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 3,
+            "startVerse": 19,
+            "endChapter": 3,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.3.21-22",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 3,
+            "startVerse": 21,
+            "endChapter": 3,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.3.23-24",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 3,
+            "startVerse": 23,
+            "endChapter": 3,
+            "endVerse": 24
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.3.25-26",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 3,
+            "startVerse": 25,
+            "endChapter": 3,
+            "endVerse": 26
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.3.27-28",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 3,
+            "startVerse": 27,
+            "endChapter": 3,
+            "endVerse": 28
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.3.29-30",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 3,
+            "startVerse": 29,
+            "endChapter": 3,
+            "endVerse": 30
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.3.31-32",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 3,
+            "startVerse": 31,
+            "endChapter": 3,
+            "endVerse": 32
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.3.33-34",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 3,
+            "startVerse": 33,
+            "endChapter": 3,
+            "endVerse": 34
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.3.35-35",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 3,
+            "startVerse": 35,
+            "endChapter": 3,
+            "endVerse": 35
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "PRO.4",
+      "number": 4,
+      "segments": [
+        {
+          "key": "PRO.4.1-2",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 4,
+            "startVerse": 1,
+            "endChapter": 4,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.4.3-4",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 4,
+            "startVerse": 3,
+            "endChapter": 4,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.4.5-6",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 4,
+            "startVerse": 5,
+            "endChapter": 4,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.4.7-9",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 4,
+            "startVerse": 7,
+            "endChapter": 4,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.4.10-12",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 4,
+            "startVerse": 10,
+            "endChapter": 4,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.4.13-15",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 4,
+            "startVerse": 13,
+            "endChapter": 4,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.4.16-17",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 4,
+            "startVerse": 16,
+            "endChapter": 4,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.4.18-19",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 4,
+            "startVerse": 18,
+            "endChapter": 4,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.4.20-21",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 4,
+            "startVerse": 20,
+            "endChapter": 4,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.4.22-23",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 4,
+            "startVerse": 22,
+            "endChapter": 4,
+            "endVerse": 23
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.4.24-25",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 4,
+            "startVerse": 24,
+            "endChapter": 4,
+            "endVerse": 25
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.4.26-27",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 4,
+            "startVerse": 26,
+            "endChapter": 4,
+            "endVerse": 27
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "PRO.5",
+      "number": 5,
+      "segments": [
+        {
+          "key": "PRO.5.1-2",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 5,
+            "startVerse": 1,
+            "endChapter": 5,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.5.3-4",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 5,
+            "startVerse": 3,
+            "endChapter": 5,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.5.5-6",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 5,
+            "startVerse": 5,
+            "endChapter": 5,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.5.7-8",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 5,
+            "startVerse": 7,
+            "endChapter": 5,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.5.9-10",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 5,
+            "startVerse": 9,
+            "endChapter": 5,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.5.11-12",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 5,
+            "startVerse": 11,
+            "endChapter": 5,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.5.13-14",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 5,
+            "startVerse": 13,
+            "endChapter": 5,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.5.15-17",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 5,
+            "startVerse": 15,
+            "endChapter": 5,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.5.18-19",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 5,
+            "startVerse": 18,
+            "endChapter": 5,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.5.20-21",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 5,
+            "startVerse": 20,
+            "endChapter": 5,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.5.22-23",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 5,
+            "startVerse": 22,
+            "endChapter": 5,
+            "endVerse": 23
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "PRO.6",
+      "number": 6,
+      "segments": [
+        {
+          "key": "PRO.6.1-2",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 6,
+            "startVerse": 1,
+            "endChapter": 6,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.6.3-3",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 6,
+            "startVerse": 3,
+            "endChapter": 6,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.6.4-5",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 6,
+            "startVerse": 4,
+            "endChapter": 6,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.6.6-8",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 6,
+            "startVerse": 6,
+            "endChapter": 6,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.6.9-11",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 6,
+            "startVerse": 9,
+            "endChapter": 6,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.6.12-13",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 6,
+            "startVerse": 12,
+            "endChapter": 6,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.6.14-15",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 6,
+            "startVerse": 14,
+            "endChapter": 6,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.6.16-16",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 6,
+            "startVerse": 16,
+            "endChapter": 6,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.6.17-19",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 6,
+            "startVerse": 17,
+            "endChapter": 6,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.6.20-21",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 6,
+            "startVerse": 20,
+            "endChapter": 6,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.6.22-23",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 6,
+            "startVerse": 22,
+            "endChapter": 6,
+            "endVerse": 23
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.6.24-25",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 6,
+            "startVerse": 24,
+            "endChapter": 6,
+            "endVerse": 25
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.6.26-27",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 6,
+            "startVerse": 26,
+            "endChapter": 6,
+            "endVerse": 27
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.6.28-29",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 6,
+            "startVerse": 28,
+            "endChapter": 6,
+            "endVerse": 29
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.6.30-31",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 6,
+            "startVerse": 30,
+            "endChapter": 6,
+            "endVerse": 31
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.6.32-33",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 6,
+            "startVerse": 32,
+            "endChapter": 6,
+            "endVerse": 33
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.6.34-35",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 6,
+            "startVerse": 34,
+            "endChapter": 6,
+            "endVerse": 35
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "PRO.7",
+      "number": 7,
+      "segments": [
+        {
+          "key": "PRO.7.1-3",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 7,
+            "startVerse": 1,
+            "endChapter": 7,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.7.4-5",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 7,
+            "startVerse": 4,
+            "endChapter": 7,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.7.6-7",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 7,
+            "startVerse": 6,
+            "endChapter": 7,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.7.8-9",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 7,
+            "startVerse": 8,
+            "endChapter": 7,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.7.10-12",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 7,
+            "startVerse": 10,
+            "endChapter": 7,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.7.13-15",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 7,
+            "startVerse": 13,
+            "endChapter": 7,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.7.16-18",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 7,
+            "startVerse": 16,
+            "endChapter": 7,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.7.19-21",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 7,
+            "startVerse": 19,
+            "endChapter": 7,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.7.22-23",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 7,
+            "startVerse": 22,
+            "endChapter": 7,
+            "endVerse": 23
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.7.24-25",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 7,
+            "startVerse": 24,
+            "endChapter": 7,
+            "endVerse": 25
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.7.26-27",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 7,
+            "startVerse": 26,
+            "endChapter": 7,
+            "endVerse": 27
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "PRO.8",
+      "number": 8,
+      "segments": [
+        {
+          "key": "PRO.8.1-3",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 8,
+            "startVerse": 1,
+            "endChapter": 8,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.8.4-5",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 8,
+            "startVerse": 4,
+            "endChapter": 8,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.8.6-7",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 8,
+            "startVerse": 6,
+            "endChapter": 8,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.8.8-9",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 8,
+            "startVerse": 8,
+            "endChapter": 8,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.8.10-11",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 8,
+            "startVerse": 10,
+            "endChapter": 8,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.8.12-13",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 8,
+            "startVerse": 12,
+            "endChapter": 8,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.8.14-16",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 8,
+            "startVerse": 14,
+            "endChapter": 8,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.8.17-18",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 8,
+            "startVerse": 17,
+            "endChapter": 8,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.8.19-21",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 8,
+            "startVerse": 19,
+            "endChapter": 8,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.8.22-23",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 8,
+            "startVerse": 22,
+            "endChapter": 8,
+            "endVerse": 23
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.8.24-25",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 8,
+            "startVerse": 24,
+            "endChapter": 8,
+            "endVerse": 25
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.8.26-27",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 8,
+            "startVerse": 26,
+            "endChapter": 8,
+            "endVerse": 27
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.8.28-29",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 8,
+            "startVerse": 28,
+            "endChapter": 8,
+            "endVerse": 29
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.8.30-31",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 8,
+            "startVerse": 30,
+            "endChapter": 8,
+            "endVerse": 31
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.8.32-34",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 8,
+            "startVerse": 32,
+            "endChapter": 8,
+            "endVerse": 34
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.8.35-36",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 8,
+            "startVerse": 35,
+            "endChapter": 8,
+            "endVerse": 36
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "PRO.9",
+      "number": 9,
+      "segments": [
+        {
+          "key": "PRO.9.1-2",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 9,
+            "startVerse": 1,
+            "endChapter": 9,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.9.3-4",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 9,
+            "startVerse": 3,
+            "endChapter": 9,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.9.5-6",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 9,
+            "startVerse": 5,
+            "endChapter": 9,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.9.7-9",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 9,
+            "startVerse": 7,
+            "endChapter": 9,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.9.10-12",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 9,
+            "startVerse": 10,
+            "endChapter": 9,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.9.13-15",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 9,
+            "startVerse": 13,
+            "endChapter": 9,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.9.16-18",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 9,
+            "startVerse": 16,
+            "endChapter": 9,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "PRO.10",
+      "number": 10,
+      "segments": [
+        {
+          "key": "PRO.10.1-3",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 10,
+            "startVerse": 1,
+            "endChapter": 10,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.10.4-5",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 10,
+            "startVerse": 4,
+            "endChapter": 10,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.10.6-7",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 10,
+            "startVerse": 6,
+            "endChapter": 10,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.10.8-9",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 10,
+            "startVerse": 8,
+            "endChapter": 10,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.10.10-11",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 10,
+            "startVerse": 10,
+            "endChapter": 10,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.10.12-13",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 10,
+            "startVerse": 12,
+            "endChapter": 10,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.10.14-15",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 10,
+            "startVerse": 14,
+            "endChapter": 10,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.10.16-17",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 10,
+            "startVerse": 16,
+            "endChapter": 10,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.10.18-19",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 10,
+            "startVerse": 18,
+            "endChapter": 10,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.10.20-21",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 10,
+            "startVerse": 20,
+            "endChapter": 10,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.10.22-23",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 10,
+            "startVerse": 22,
+            "endChapter": 10,
+            "endVerse": 23
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.10.24-25",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 10,
+            "startVerse": 24,
+            "endChapter": 10,
+            "endVerse": 25
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.10.26-27",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 10,
+            "startVerse": 26,
+            "endChapter": 10,
+            "endVerse": 27
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.10.28-30",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 10,
+            "startVerse": 28,
+            "endChapter": 10,
+            "endVerse": 30
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.10.31-32",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 10,
+            "startVerse": 31,
+            "endChapter": 10,
+            "endVerse": 32
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "PRO.11",
+      "number": 11,
+      "segments": [
+        {
+          "key": "PRO.11.1-2",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 11,
+            "startVerse": 1,
+            "endChapter": 11,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.11.3-4",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 11,
+            "startVerse": 3,
+            "endChapter": 11,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.11.5-6",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 11,
+            "startVerse": 5,
+            "endChapter": 11,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.11.7-8",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 11,
+            "startVerse": 7,
+            "endChapter": 11,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.11.9-11",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 11,
+            "startVerse": 9,
+            "endChapter": 11,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.11.12-13",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 11,
+            "startVerse": 12,
+            "endChapter": 11,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.11.14-14",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 11,
+            "startVerse": 14,
+            "endChapter": 11,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.11.15-16",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 11,
+            "startVerse": 15,
+            "endChapter": 11,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.11.17-18",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 11,
+            "startVerse": 17,
+            "endChapter": 11,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.11.19-20",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 11,
+            "startVerse": 19,
+            "endChapter": 11,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.11.21-22",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 11,
+            "startVerse": 21,
+            "endChapter": 11,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.11.23-24",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 11,
+            "startVerse": 23,
+            "endChapter": 11,
+            "endVerse": 24
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.11.25-26",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 11,
+            "startVerse": 25,
+            "endChapter": 11,
+            "endVerse": 26
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.11.27-28",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 11,
+            "startVerse": 27,
+            "endChapter": 11,
+            "endVerse": 28
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.11.29-29",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 11,
+            "startVerse": 29,
+            "endChapter": 11,
+            "endVerse": 29
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.11.30-31",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 11,
+            "startVerse": 30,
+            "endChapter": 11,
+            "endVerse": 31
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "PRO.12",
+      "number": 12,
+      "segments": [
+        {
+          "key": "PRO.12.1-2",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 12,
+            "startVerse": 1,
+            "endChapter": 12,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.12.3-4",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 12,
+            "startVerse": 3,
+            "endChapter": 12,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.12.5-6",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 12,
+            "startVerse": 5,
+            "endChapter": 12,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.12.7-8",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 12,
+            "startVerse": 7,
+            "endChapter": 12,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.12.9-10",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 12,
+            "startVerse": 9,
+            "endChapter": 12,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.12.11-12",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 12,
+            "startVerse": 11,
+            "endChapter": 12,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.12.13-14",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 12,
+            "startVerse": 13,
+            "endChapter": 12,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.12.15-16",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 12,
+            "startVerse": 15,
+            "endChapter": 12,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.12.17-18",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 12,
+            "startVerse": 17,
+            "endChapter": 12,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.12.19-20",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 12,
+            "startVerse": 19,
+            "endChapter": 12,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.12.21-22",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 12,
+            "startVerse": 21,
+            "endChapter": 12,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.12.23-24",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 12,
+            "startVerse": 23,
+            "endChapter": 12,
+            "endVerse": 24
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.12.25-26",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 12,
+            "startVerse": 25,
+            "endChapter": 12,
+            "endVerse": 26
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.12.27-28",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 12,
+            "startVerse": 27,
+            "endChapter": 12,
+            "endVerse": 28
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "PRO.13",
+      "number": 13,
+      "segments": [
+        {
+          "key": "PRO.13.1-2",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 13,
+            "startVerse": 1,
+            "endChapter": 13,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.13.3-4",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 13,
+            "startVerse": 3,
+            "endChapter": 13,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.13.5-6",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 13,
+            "startVerse": 5,
+            "endChapter": 13,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.13.7-8",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 13,
+            "startVerse": 7,
+            "endChapter": 13,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.13.9-10",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 13,
+            "startVerse": 9,
+            "endChapter": 13,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.13.11-12",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 13,
+            "startVerse": 11,
+            "endChapter": 13,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.13.13-14",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 13,
+            "startVerse": 13,
+            "endChapter": 13,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.13.15-16",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 13,
+            "startVerse": 15,
+            "endChapter": 13,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.13.17-18",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 13,
+            "startVerse": 17,
+            "endChapter": 13,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.13.19-20",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 13,
+            "startVerse": 19,
+            "endChapter": 13,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.13.21-22",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 13,
+            "startVerse": 21,
+            "endChapter": 13,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.13.23-24",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 13,
+            "startVerse": 23,
+            "endChapter": 13,
+            "endVerse": 24
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.13.25-25",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 13,
+            "startVerse": 25,
+            "endChapter": 13,
+            "endVerse": 25
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "PRO.14",
+      "number": 14,
+      "segments": [
+        {
+          "key": "PRO.14.1-2",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 14,
+            "startVerse": 1,
+            "endChapter": 14,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.14.3-4",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 14,
+            "startVerse": 3,
+            "endChapter": 14,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.14.5-6",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 14,
+            "startVerse": 5,
+            "endChapter": 14,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.14.7-8",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 14,
+            "startVerse": 7,
+            "endChapter": 14,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.14.9-10",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 14,
+            "startVerse": 9,
+            "endChapter": 14,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.14.11-12",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 14,
+            "startVerse": 11,
+            "endChapter": 14,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.14.13-14",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 14,
+            "startVerse": 13,
+            "endChapter": 14,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.14.15-16",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 14,
+            "startVerse": 15,
+            "endChapter": 14,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.14.17-18",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 14,
+            "startVerse": 17,
+            "endChapter": 14,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.14.19-20",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 14,
+            "startVerse": 19,
+            "endChapter": 14,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.14.21-22",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 14,
+            "startVerse": 21,
+            "endChapter": 14,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.14.23-24",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 14,
+            "startVerse": 23,
+            "endChapter": 14,
+            "endVerse": 24
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.14.25-25",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 14,
+            "startVerse": 25,
+            "endChapter": 14,
+            "endVerse": 25
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.14.26-27",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 14,
+            "startVerse": 26,
+            "endChapter": 14,
+            "endVerse": 27
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.14.28-29",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 14,
+            "startVerse": 28,
+            "endChapter": 14,
+            "endVerse": 29
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.14.30-31",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 14,
+            "startVerse": 30,
+            "endChapter": 14,
+            "endVerse": 31
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.14.32-33",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 14,
+            "startVerse": 32,
+            "endChapter": 14,
+            "endVerse": 33
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.14.34-35",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 14,
+            "startVerse": 34,
+            "endChapter": 14,
+            "endVerse": 35
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "PRO.15",
+      "number": 15,
+      "segments": [
+        {
+          "key": "PRO.15.1-2",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 15,
+            "startVerse": 1,
+            "endChapter": 15,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.15.3-4",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 15,
+            "startVerse": 3,
+            "endChapter": 15,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.15.5-6",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 15,
+            "startVerse": 5,
+            "endChapter": 15,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.15.7-8",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 15,
+            "startVerse": 7,
+            "endChapter": 15,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.15.9-10",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 15,
+            "startVerse": 9,
+            "endChapter": 15,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.15.11-12",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 15,
+            "startVerse": 11,
+            "endChapter": 15,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.15.13-14",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 15,
+            "startVerse": 13,
+            "endChapter": 15,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.15.15-16",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 15,
+            "startVerse": 15,
+            "endChapter": 15,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.15.17-18",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 15,
+            "startVerse": 17,
+            "endChapter": 15,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.15.19-20",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 15,
+            "startVerse": 19,
+            "endChapter": 15,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.15.21-22",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 15,
+            "startVerse": 21,
+            "endChapter": 15,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.15.23-24",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 15,
+            "startVerse": 23,
+            "endChapter": 15,
+            "endVerse": 24
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.15.25-26",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 15,
+            "startVerse": 25,
+            "endChapter": 15,
+            "endVerse": 26
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.15.27-28",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 15,
+            "startVerse": 27,
+            "endChapter": 15,
+            "endVerse": 28
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.15.29-30",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 15,
+            "startVerse": 29,
+            "endChapter": 15,
+            "endVerse": 30
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.15.31-32",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 15,
+            "startVerse": 31,
+            "endChapter": 15,
+            "endVerse": 32
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.15.33-33",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 15,
+            "startVerse": 33,
+            "endChapter": 15,
+            "endVerse": 33
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "PRO.16",
+      "number": 16,
+      "segments": [
+        {
+          "key": "PRO.16.1-2",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 16,
+            "startVerse": 1,
+            "endChapter": 16,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.16.3-4",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 16,
+            "startVerse": 3,
+            "endChapter": 16,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.16.5-6",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 16,
+            "startVerse": 5,
+            "endChapter": 16,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.16.7-8",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 16,
+            "startVerse": 7,
+            "endChapter": 16,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.16.9-10",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 16,
+            "startVerse": 9,
+            "endChapter": 16,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.16.11-12",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 16,
+            "startVerse": 11,
+            "endChapter": 16,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.16.13-14",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 16,
+            "startVerse": 13,
+            "endChapter": 16,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.16.15-16",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 16,
+            "startVerse": 15,
+            "endChapter": 16,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.16.17-18",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 16,
+            "startVerse": 17,
+            "endChapter": 16,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.16.19-20",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 16,
+            "startVerse": 19,
+            "endChapter": 16,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.16.21-22",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 16,
+            "startVerse": 21,
+            "endChapter": 16,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.16.23-24",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 16,
+            "startVerse": 23,
+            "endChapter": 16,
+            "endVerse": 24
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.16.25-26",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 16,
+            "startVerse": 25,
+            "endChapter": 16,
+            "endVerse": 26
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.16.27-28",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 16,
+            "startVerse": 27,
+            "endChapter": 16,
+            "endVerse": 28
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.16.29-30",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 16,
+            "startVerse": 29,
+            "endChapter": 16,
+            "endVerse": 30
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.16.31-32",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 16,
+            "startVerse": 31,
+            "endChapter": 16,
+            "endVerse": 32
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.16.33-33",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 16,
+            "startVerse": 33,
+            "endChapter": 16,
+            "endVerse": 33
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "PRO.17",
+      "number": 17,
+      "segments": [
+        {
+          "key": "PRO.17.1-2",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 17,
+            "startVerse": 1,
+            "endChapter": 17,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.17.3-4",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 17,
+            "startVerse": 3,
+            "endChapter": 17,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.17.5-6",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 17,
+            "startVerse": 5,
+            "endChapter": 17,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.17.7-8",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 17,
+            "startVerse": 7,
+            "endChapter": 17,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.17.9-10",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 17,
+            "startVerse": 9,
+            "endChapter": 17,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.17.11-12",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 17,
+            "startVerse": 11,
+            "endChapter": 17,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.17.13-14",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 17,
+            "startVerse": 13,
+            "endChapter": 17,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.17.15-16",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 17,
+            "startVerse": 15,
+            "endChapter": 17,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.17.17-18",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 17,
+            "startVerse": 17,
+            "endChapter": 17,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.17.19-20",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 17,
+            "startVerse": 19,
+            "endChapter": 17,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.17.21-22",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 17,
+            "startVerse": 21,
+            "endChapter": 17,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.17.23-24",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 17,
+            "startVerse": 23,
+            "endChapter": 17,
+            "endVerse": 24
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.17.25-26",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 17,
+            "startVerse": 25,
+            "endChapter": 17,
+            "endVerse": 26
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.17.27-28",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 17,
+            "startVerse": 27,
+            "endChapter": 17,
+            "endVerse": 28
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "PRO.18",
+      "number": 18,
+      "segments": [
+        {
+          "key": "PRO.18.1-2",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 18,
+            "startVerse": 1,
+            "endChapter": 18,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.18.3-4",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 18,
+            "startVerse": 3,
+            "endChapter": 18,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.18.5-6",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 18,
+            "startVerse": 5,
+            "endChapter": 18,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.18.7-8",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 18,
+            "startVerse": 7,
+            "endChapter": 18,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.18.9-10",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 18,
+            "startVerse": 9,
+            "endChapter": 18,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.18.11-12",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 18,
+            "startVerse": 11,
+            "endChapter": 18,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.18.13-14",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 18,
+            "startVerse": 13,
+            "endChapter": 18,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.18.15-16",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 18,
+            "startVerse": 15,
+            "endChapter": 18,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.18.17-18",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 18,
+            "startVerse": 17,
+            "endChapter": 18,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.18.19-20",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 18,
+            "startVerse": 19,
+            "endChapter": 18,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.18.21-22",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 18,
+            "startVerse": 21,
+            "endChapter": 18,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.18.23-24",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 18,
+            "startVerse": 23,
+            "endChapter": 18,
+            "endVerse": 24
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "PRO.19",
+      "number": 19,
+      "segments": [
+        {
+          "key": "PRO.19.1-2",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 19,
+            "startVerse": 1,
+            "endChapter": 19,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.19.3-4",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 19,
+            "startVerse": 3,
+            "endChapter": 19,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.19.5-6",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 19,
+            "startVerse": 5,
+            "endChapter": 19,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.19.7-8",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 19,
+            "startVerse": 7,
+            "endChapter": 19,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.19.9-10",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 19,
+            "startVerse": 9,
+            "endChapter": 19,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.19.11-12",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 19,
+            "startVerse": 11,
+            "endChapter": 19,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.19.13-14",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 19,
+            "startVerse": 13,
+            "endChapter": 19,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.19.15-16",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 19,
+            "startVerse": 15,
+            "endChapter": 19,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.19.17-18",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 19,
+            "startVerse": 17,
+            "endChapter": 19,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.19.19-20",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 19,
+            "startVerse": 19,
+            "endChapter": 19,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.19.21-22",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 19,
+            "startVerse": 21,
+            "endChapter": 19,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.19.23-24",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 19,
+            "startVerse": 23,
+            "endChapter": 19,
+            "endVerse": 24
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.19.25-25",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 19,
+            "startVerse": 25,
+            "endChapter": 19,
+            "endVerse": 25
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.19.26-27",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 19,
+            "startVerse": 26,
+            "endChapter": 19,
+            "endVerse": 27
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.19.28-29",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 19,
+            "startVerse": 28,
+            "endChapter": 19,
+            "endVerse": 29
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "PRO.20",
+      "number": 20,
+      "segments": [
+        {
+          "key": "PRO.20.1-2",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 20,
+            "startVerse": 1,
+            "endChapter": 20,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.20.3-4",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 20,
+            "startVerse": 3,
+            "endChapter": 20,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.20.5-6",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 20,
+            "startVerse": 5,
+            "endChapter": 20,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.20.7-8",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 20,
+            "startVerse": 7,
+            "endChapter": 20,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.20.9-10",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 20,
+            "startVerse": 9,
+            "endChapter": 20,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.20.11-12",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 20,
+            "startVerse": 11,
+            "endChapter": 20,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.20.13-14",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 20,
+            "startVerse": 13,
+            "endChapter": 20,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.20.15-16",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 20,
+            "startVerse": 15,
+            "endChapter": 20,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.20.17-18",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 20,
+            "startVerse": 17,
+            "endChapter": 20,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.20.19-20",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 20,
+            "startVerse": 19,
+            "endChapter": 20,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.20.21-22",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 20,
+            "startVerse": 21,
+            "endChapter": 20,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.20.23-24",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 20,
+            "startVerse": 23,
+            "endChapter": 20,
+            "endVerse": 24
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.20.25-26",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 20,
+            "startVerse": 25,
+            "endChapter": 20,
+            "endVerse": 26
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.20.27-28",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 20,
+            "startVerse": 27,
+            "endChapter": 20,
+            "endVerse": 28
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.20.29-30",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 20,
+            "startVerse": 29,
+            "endChapter": 20,
+            "endVerse": 30
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "PRO.21",
+      "number": 21,
+      "segments": [
+        {
+          "key": "PRO.21.1-2",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 21,
+            "startVerse": 1,
+            "endChapter": 21,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.21.3-4",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 21,
+            "startVerse": 3,
+            "endChapter": 21,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.21.5-6",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 21,
+            "startVerse": 5,
+            "endChapter": 21,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.21.7-8",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 21,
+            "startVerse": 7,
+            "endChapter": 21,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.21.9-10",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 21,
+            "startVerse": 9,
+            "endChapter": 21,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.21.11-12",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 21,
+            "startVerse": 11,
+            "endChapter": 21,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.21.13-14",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 21,
+            "startVerse": 13,
+            "endChapter": 21,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.21.15-16",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 21,
+            "startVerse": 15,
+            "endChapter": 21,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.21.17-18",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 21,
+            "startVerse": 17,
+            "endChapter": 21,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.21.19-20",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 21,
+            "startVerse": 19,
+            "endChapter": 21,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.21.21-22",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 21,
+            "startVerse": 21,
+            "endChapter": 21,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.21.23-24",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 21,
+            "startVerse": 23,
+            "endChapter": 21,
+            "endVerse": 24
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.21.25-26",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 21,
+            "startVerse": 25,
+            "endChapter": 21,
+            "endVerse": 26
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.21.27-28",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 21,
+            "startVerse": 27,
+            "endChapter": 21,
+            "endVerse": 28
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.21.29-29",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 21,
+            "startVerse": 29,
+            "endChapter": 21,
+            "endVerse": 29
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.21.30-31",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 21,
+            "startVerse": 30,
+            "endChapter": 21,
+            "endVerse": 31
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "PRO.22",
+      "number": 22,
+      "segments": [
+        {
+          "key": "PRO.22.1-2",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 22,
+            "startVerse": 1,
+            "endChapter": 22,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.22.3-4",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 22,
+            "startVerse": 3,
+            "endChapter": 22,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.22.5-6",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 22,
+            "startVerse": 5,
+            "endChapter": 22,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.22.7-8",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 22,
+            "startVerse": 7,
+            "endChapter": 22,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.22.9-10",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 22,
+            "startVerse": 9,
+            "endChapter": 22,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.22.11-12",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 22,
+            "startVerse": 11,
+            "endChapter": 22,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.22.13-14",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 22,
+            "startVerse": 13,
+            "endChapter": 22,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.22.15-16",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 22,
+            "startVerse": 15,
+            "endChapter": 22,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.22.17-19",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 22,
+            "startVerse": 17,
+            "endChapter": 22,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.22.20-21",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 22,
+            "startVerse": 20,
+            "endChapter": 22,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.22.22-23",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 22,
+            "startVerse": 22,
+            "endChapter": 22,
+            "endVerse": 23
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.22.24-25",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 22,
+            "startVerse": 24,
+            "endChapter": 22,
+            "endVerse": 25
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.22.26-27",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 22,
+            "startVerse": 26,
+            "endChapter": 22,
+            "endVerse": 27
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.22.28-29",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 22,
+            "startVerse": 28,
+            "endChapter": 22,
+            "endVerse": 29
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "PRO.23",
+      "number": 23,
+      "segments": [
+        {
+          "key": "PRO.23.1-3",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 23,
+            "startVerse": 1,
+            "endChapter": 23,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.23.4-5",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 23,
+            "startVerse": 4,
+            "endChapter": 23,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.23.6-8",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 23,
+            "startVerse": 6,
+            "endChapter": 23,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.23.9-11",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 23,
+            "startVerse": 9,
+            "endChapter": 23,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.23.12-12",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 23,
+            "startVerse": 12,
+            "endChapter": 23,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.23.13-14",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 23,
+            "startVerse": 13,
+            "endChapter": 23,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.23.15-16",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 23,
+            "startVerse": 15,
+            "endChapter": 23,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.23.17-18",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 23,
+            "startVerse": 17,
+            "endChapter": 23,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.23.19-21",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 23,
+            "startVerse": 19,
+            "endChapter": 23,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.23.22-23",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 23,
+            "startVerse": 22,
+            "endChapter": 23,
+            "endVerse": 23
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.23.24-25",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 23,
+            "startVerse": 24,
+            "endChapter": 23,
+            "endVerse": 25
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.23.26-28",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 23,
+            "startVerse": 26,
+            "endChapter": 23,
+            "endVerse": 28
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.23.29-30",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 23,
+            "startVerse": 29,
+            "endChapter": 23,
+            "endVerse": 30
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.23.31-33",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 23,
+            "startVerse": 31,
+            "endChapter": 23,
+            "endVerse": 33
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.23.34-35",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 23,
+            "startVerse": 34,
+            "endChapter": 23,
+            "endVerse": 35
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "PRO.24",
+      "number": 24,
+      "segments": [
+        {
+          "key": "PRO.24.1-2",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 24,
+            "startVerse": 1,
+            "endChapter": 24,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.24.3-4",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 24,
+            "startVerse": 3,
+            "endChapter": 24,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.24.5-6",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 24,
+            "startVerse": 5,
+            "endChapter": 24,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.24.7-7",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 24,
+            "startVerse": 7,
+            "endChapter": 24,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.24.8-9",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 24,
+            "startVerse": 8,
+            "endChapter": 24,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.24.10-10",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 24,
+            "startVerse": 10,
+            "endChapter": 24,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.24.11-12",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 24,
+            "startVerse": 11,
+            "endChapter": 24,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.24.13-14",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 24,
+            "startVerse": 13,
+            "endChapter": 24,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.24.15-16",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 24,
+            "startVerse": 15,
+            "endChapter": 24,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.24.17-18",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 24,
+            "startVerse": 17,
+            "endChapter": 24,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.24.19-20",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 24,
+            "startVerse": 19,
+            "endChapter": 24,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.24.21-22",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 24,
+            "startVerse": 21,
+            "endChapter": 24,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.24.23-23",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 24,
+            "startVerse": 23,
+            "endChapter": 24,
+            "endVerse": 23
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.24.24-25",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 24,
+            "startVerse": 24,
+            "endChapter": 24,
+            "endVerse": 25
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.24.26-27",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 24,
+            "startVerse": 26,
+            "endChapter": 24,
+            "endVerse": 27
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.24.28-29",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 24,
+            "startVerse": 28,
+            "endChapter": 24,
+            "endVerse": 29
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.24.30-31",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 24,
+            "startVerse": 30,
+            "endChapter": 24,
+            "endVerse": 31
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.24.32-34",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 24,
+            "startVerse": 32,
+            "endChapter": 24,
+            "endVerse": 34
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "PRO.25",
+      "number": 25,
+      "segments": [
+        {
+          "key": "PRO.25.1-3",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 25,
+            "startVerse": 1,
+            "endChapter": 25,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.25.4-5",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 25,
+            "startVerse": 4,
+            "endChapter": 25,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.25.6-6",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 25,
+            "startVerse": 6,
+            "endChapter": 25,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.25.7-8",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 25,
+            "startVerse": 7,
+            "endChapter": 25,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.25.9-10",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 25,
+            "startVerse": 9,
+            "endChapter": 25,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.25.11-12",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 25,
+            "startVerse": 11,
+            "endChapter": 25,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.25.13-14",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 25,
+            "startVerse": 13,
+            "endChapter": 25,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.25.15-15",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 25,
+            "startVerse": 15,
+            "endChapter": 25,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.25.16-17",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 25,
+            "startVerse": 16,
+            "endChapter": 25,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.25.18-19",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 25,
+            "startVerse": 18,
+            "endChapter": 25,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.25.20-20",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 25,
+            "startVerse": 20,
+            "endChapter": 25,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.25.21-22",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 25,
+            "startVerse": 21,
+            "endChapter": 25,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.25.23-24",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 25,
+            "startVerse": 23,
+            "endChapter": 25,
+            "endVerse": 24
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.25.25-26",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 25,
+            "startVerse": 25,
+            "endChapter": 25,
+            "endVerse": 26
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.25.27-28",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 25,
+            "startVerse": 27,
+            "endChapter": 25,
+            "endVerse": 28
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "PRO.26",
+      "number": 26,
+      "segments": [
+        {
+          "key": "PRO.26.1-2",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 26,
+            "startVerse": 1,
+            "endChapter": 26,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.26.3-4",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 26,
+            "startVerse": 3,
+            "endChapter": 26,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.26.5-6",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 26,
+            "startVerse": 5,
+            "endChapter": 26,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.26.7-8",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 26,
+            "startVerse": 7,
+            "endChapter": 26,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.26.9-10",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 26,
+            "startVerse": 9,
+            "endChapter": 26,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.26.11-12",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 26,
+            "startVerse": 11,
+            "endChapter": 26,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.26.13-14",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 26,
+            "startVerse": 13,
+            "endChapter": 26,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.26.15-16",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 26,
+            "startVerse": 15,
+            "endChapter": 26,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.26.17-17",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 26,
+            "startVerse": 17,
+            "endChapter": 26,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.26.18-19",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 26,
+            "startVerse": 18,
+            "endChapter": 26,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.26.20-21",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 26,
+            "startVerse": 20,
+            "endChapter": 26,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.26.22-23",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 26,
+            "startVerse": 22,
+            "endChapter": 26,
+            "endVerse": 23
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.26.24-26",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 26,
+            "startVerse": 24,
+            "endChapter": 26,
+            "endVerse": 26
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.26.27-28",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 26,
+            "startVerse": 27,
+            "endChapter": 26,
+            "endVerse": 28
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "PRO.27",
+      "number": 27,
+      "segments": [
+        {
+          "key": "PRO.27.1-2",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 27,
+            "startVerse": 1,
+            "endChapter": 27,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.27.3-4",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 27,
+            "startVerse": 3,
+            "endChapter": 27,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.27.5-6",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 27,
+            "startVerse": 5,
+            "endChapter": 27,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.27.7-8",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 27,
+            "startVerse": 7,
+            "endChapter": 27,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.27.9-10",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 27,
+            "startVerse": 9,
+            "endChapter": 27,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.27.11-12",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 27,
+            "startVerse": 11,
+            "endChapter": 27,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.27.13-14",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 27,
+            "startVerse": 13,
+            "endChapter": 27,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.27.15-16",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 27,
+            "startVerse": 15,
+            "endChapter": 27,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.27.17-18",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 27,
+            "startVerse": 17,
+            "endChapter": 27,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.27.19-20",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 27,
+            "startVerse": 19,
+            "endChapter": 27,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.27.21-22",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 27,
+            "startVerse": 21,
+            "endChapter": 27,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.27.23-25",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 27,
+            "startVerse": 23,
+            "endChapter": 27,
+            "endVerse": 25
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.27.26-27",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 27,
+            "startVerse": 26,
+            "endChapter": 27,
+            "endVerse": 27
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "PRO.28",
+      "number": 28,
+      "segments": [
+        {
+          "key": "PRO.28.1-2",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 28,
+            "startVerse": 1,
+            "endChapter": 28,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.28.3-4",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 28,
+            "startVerse": 3,
+            "endChapter": 28,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.28.5-6",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 28,
+            "startVerse": 5,
+            "endChapter": 28,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.28.7-8",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 28,
+            "startVerse": 7,
+            "endChapter": 28,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.28.9-10",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 28,
+            "startVerse": 9,
+            "endChapter": 28,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.28.11-12",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 28,
+            "startVerse": 11,
+            "endChapter": 28,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.28.13-14",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 28,
+            "startVerse": 13,
+            "endChapter": 28,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.28.15-16",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 28,
+            "startVerse": 15,
+            "endChapter": 28,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.28.17-18",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 28,
+            "startVerse": 17,
+            "endChapter": 28,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.28.19-20",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 28,
+            "startVerse": 19,
+            "endChapter": 28,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.28.21-22",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 28,
+            "startVerse": 21,
+            "endChapter": 28,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.28.23-24",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 28,
+            "startVerse": 23,
+            "endChapter": 28,
+            "endVerse": 24
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.28.25-26",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 28,
+            "startVerse": 25,
+            "endChapter": 28,
+            "endVerse": 26
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.28.27-28",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 28,
+            "startVerse": 27,
+            "endChapter": 28,
+            "endVerse": 28
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "PRO.29",
+      "number": 29,
+      "segments": [
+        {
+          "key": "PRO.29.1-2",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 29,
+            "startVerse": 1,
+            "endChapter": 29,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.29.3-4",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 29,
+            "startVerse": 3,
+            "endChapter": 29,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.29.5-6",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 29,
+            "startVerse": 5,
+            "endChapter": 29,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.29.7-8",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 29,
+            "startVerse": 7,
+            "endChapter": 29,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.29.9-10",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 29,
+            "startVerse": 9,
+            "endChapter": 29,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.29.11-12",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 29,
+            "startVerse": 11,
+            "endChapter": 29,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.29.13-14",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 29,
+            "startVerse": 13,
+            "endChapter": 29,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.29.15-16",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 29,
+            "startVerse": 15,
+            "endChapter": 29,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.29.17-18",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 29,
+            "startVerse": 17,
+            "endChapter": 29,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.29.19-20",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 29,
+            "startVerse": 19,
+            "endChapter": 29,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.29.21-22",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 29,
+            "startVerse": 21,
+            "endChapter": 29,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.29.23-24",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 29,
+            "startVerse": 23,
+            "endChapter": 29,
+            "endVerse": 24
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.29.25-26",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 29,
+            "startVerse": 25,
+            "endChapter": 29,
+            "endVerse": 26
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.29.27-27",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 29,
+            "startVerse": 27,
+            "endChapter": 29,
+            "endVerse": 27
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "PRO.30",
+      "number": 30,
+      "segments": [
+        {
+          "key": "PRO.30.1-3",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 30,
+            "startVerse": 1,
+            "endChapter": 30,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.30.4-4",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 30,
+            "startVerse": 4,
+            "endChapter": 30,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.30.5-6",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 30,
+            "startVerse": 5,
+            "endChapter": 30,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.30.7-9",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 30,
+            "startVerse": 7,
+            "endChapter": 30,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.30.10-10",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 30,
+            "startVerse": 10,
+            "endChapter": 30,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.30.11-12",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 30,
+            "startVerse": 11,
+            "endChapter": 30,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.30.13-14",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 30,
+            "startVerse": 13,
+            "endChapter": 30,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.30.15-17",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 30,
+            "startVerse": 15,
+            "endChapter": 30,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.30.18-19",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 30,
+            "startVerse": 18,
+            "endChapter": 30,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.30.20-20",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 30,
+            "startVerse": 20,
+            "endChapter": 30,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.30.21-23",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 30,
+            "startVerse": 21,
+            "endChapter": 30,
+            "endVerse": 23
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.30.24-26",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 30,
+            "startVerse": 24,
+            "endChapter": 30,
+            "endVerse": 26
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.30.27-28",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 30,
+            "startVerse": 27,
+            "endChapter": 30,
+            "endVerse": 28
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.30.29-31",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 30,
+            "startVerse": 29,
+            "endChapter": 30,
+            "endVerse": 31
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.30.32-33",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 30,
+            "startVerse": 32,
+            "endChapter": 30,
+            "endVerse": 33
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "PRO.31",
+      "number": 31,
+      "segments": [
+        {
+          "key": "PRO.31.1-3",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 31,
+            "startVerse": 1,
+            "endChapter": 31,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.31.4-5",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 31,
+            "startVerse": 4,
+            "endChapter": 31,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.31.6-7",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 31,
+            "startVerse": 6,
+            "endChapter": 31,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.31.8-9",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 31,
+            "startVerse": 8,
+            "endChapter": 31,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.31.10-12",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 31,
+            "startVerse": 10,
+            "endChapter": 31,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.31.13-15",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 31,
+            "startVerse": 13,
+            "endChapter": 31,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.31.16-17",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 31,
+            "startVerse": 16,
+            "endChapter": 31,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.31.18-19",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 31,
+            "startVerse": 18,
+            "endChapter": 31,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.31.20-21",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 31,
+            "startVerse": 20,
+            "endChapter": 31,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.31.22-23",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 31,
+            "startVerse": 22,
+            "endChapter": 31,
+            "endVerse": 23
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.31.24-25",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 31,
+            "startVerse": 24,
+            "endChapter": 31,
+            "endVerse": 25
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.31.26-27",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 31,
+            "startVerse": 26,
+            "endChapter": 31,
+            "endVerse": 27
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.31.28-29",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 31,
+            "startVerse": 28,
+            "endChapter": 31,
+            "endVerse": 29
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "PRO.31.30-31",
+          "reference": {
+            "book": "PRO",
+            "startChapter": 31,
+            "startVerse": 30,
+            "endChapter": 31,
+            "endVerse": 31
+          },
+          "thumbnail": null
+        }
+      ]
+    }
+  ]
+}

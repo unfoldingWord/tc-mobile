@@ -10,9 +10,10 @@ import { expect, test, type Page } from "./support/test";
  * existing name notice and writes nothing.
  *
  * Nothing is seeded: the app's own IndexedDB is read through the app, after a
- * reload. The default build bakes no provisional template package, so the
- * list holds Open Bible Stories alone; `template-bible-book.spec.ts` drives
- * the opted-in build that carries Titus. Not covered: any phone, the soft
+ * reload. The default build bakes the 66 Bible books released in the Bible
+ * Passages dataset's v0.1.0 (#1797), so the list holds Open Bible Stories and
+ * then the books in canonical order; `template-bible-book.spec.ts` creates
+ * one of them. Not covered: any phone, the soft
  * keyboard and a screen reader.
  */
 test.use({ viewport: { width: 360, height: 740 } });
@@ -45,7 +46,7 @@ async function pickObs(page: Page, name: string): Promise<void> {
   await page.getByRole("button", { name: "Create book", exact: true }).click();
 }
 
-test("the default build lists Open Bible Stories alone: no provisional package such as Titus (#1450)", async ({
+test("the default build lists Open Bible Stories, then the 66 Bible books in order (#1450, #1797)", async ({
   page,
 }) => {
   await openLibrary(page);
@@ -54,10 +55,12 @@ test("the default build lists Open Bible Stories alone: no provisional package s
     "aria-busy",
     "false"
   );
-  await expect(
-    panel(page).locator("button.template-row .template-row-title")
-  ).toHaveText(["Open Bible Stories"]);
-  await expect(panel(page).getByText("Titus")).toHaveCount(0);
+  const titles = panel(page).locator("button.template-row .template-row-title");
+  await expect(titles).toHaveCount(67);
+  await expect(titles.nth(0)).toHaveText("Open Bible Stories");
+  await expect(titles.nth(1)).toHaveText("Genesis");
+  await expect(titles.nth(56)).toHaveText("Titus");
+  await expect(titles.nth(66)).toHaveText("Revelation");
 });
 
 test("create from Open Bible Stories persists across a reload, and a duplicate name is refused (#1450)", async ({

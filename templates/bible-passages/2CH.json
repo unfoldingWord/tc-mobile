@@ -1,0 +1,4261 @@
+{
+  "format": "tc-mobile-template",
+  "formatVersion": 0,
+  "id": "bible-passages:2CH",
+  "version": "0.1.0",
+  "kind": "bible-book",
+  "bookCode": "2CH",
+  "title": { "en": "2 Chronicles" },
+  "titleLanguages": ["en"],
+  "dataLicence": "CC-BY-SA-4.0",
+  "recordingLicence": "CC-BY-SA-4.0",
+  "attribution": "Berean Standard Bible (BSB), section headings, public domain; unfoldingWord versification, CC BY-SA 4.0. Original work available at https://door43.org/; unfoldingWord chunk divisions, CC BY-SA 4.0. Original work available at https://door43.org/",
+  "source": {
+    "url": "https://github.com/unfoldingWord/bible-passages",
+    "revision": "v0.1.0"
+  },
+  "chapters": [
+    {
+      "key": "2CH.1",
+      "number": 1,
+      "segments": [
+        {
+          "key": "2CH.1.1-1",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 1,
+            "startVerse": 1,
+            "endChapter": 1,
+            "endVerse": 1
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.1.2-5",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 1,
+            "startVerse": 2,
+            "endChapter": 1,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.1.6-7",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 1,
+            "startVerse": 6,
+            "endChapter": 1,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.1.8-11",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 1,
+            "startVerse": 8,
+            "endChapter": 1,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.1.12-13",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 1,
+            "startVerse": 12,
+            "endChapter": 1,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.1.14-17",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 1,
+            "startVerse": 14,
+            "endChapter": 1,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "2CH.2",
+      "number": 2,
+      "segments": [
+        {
+          "key": "2CH.2.1-3",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 2,
+            "startVerse": 1,
+            "endChapter": 2,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.2.4-5",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 2,
+            "startVerse": 4,
+            "endChapter": 2,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.2.6-7",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 2,
+            "startVerse": 6,
+            "endChapter": 2,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.2.8-10",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 2,
+            "startVerse": 8,
+            "endChapter": 2,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.2.11-12",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 2,
+            "startVerse": 11,
+            "endChapter": 2,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.2.13-14",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 2,
+            "startVerse": 13,
+            "endChapter": 2,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.2.15-18",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 2,
+            "startVerse": 15,
+            "endChapter": 2,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "2CH.3",
+      "number": 3,
+      "segments": [
+        {
+          "key": "2CH.3.1-3",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 3,
+            "startVerse": 1,
+            "endChapter": 3,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.3.4-4",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 3,
+            "startVerse": 4,
+            "endChapter": 3,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.3.5-5",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 3,
+            "startVerse": 5,
+            "endChapter": 3,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.3.6-7",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 3,
+            "startVerse": 6,
+            "endChapter": 3,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.3.8-9",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 3,
+            "startVerse": 8,
+            "endChapter": 3,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.3.10-12",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 3,
+            "startVerse": 10,
+            "endChapter": 3,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.3.13-13",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 3,
+            "startVerse": 13,
+            "endChapter": 3,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.3.14-17",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 3,
+            "startVerse": 14,
+            "endChapter": 3,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "2CH.4",
+      "number": 4,
+      "segments": [
+        {
+          "key": "2CH.4.1-3",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 4,
+            "startVerse": 1,
+            "endChapter": 4,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.4.4-5",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 4,
+            "startVerse": 4,
+            "endChapter": 4,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.4.6-6",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 4,
+            "startVerse": 6,
+            "endChapter": 4,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.4.7-8",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 4,
+            "startVerse": 7,
+            "endChapter": 4,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.4.9-10",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 4,
+            "startVerse": 9,
+            "endChapter": 4,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.4.11-13",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 4,
+            "startVerse": 11,
+            "endChapter": 4,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.4.14-16",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 4,
+            "startVerse": 14,
+            "endChapter": 4,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.4.17-18",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 4,
+            "startVerse": 17,
+            "endChapter": 4,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.4.19-22",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 4,
+            "startVerse": 19,
+            "endChapter": 4,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "2CH.5",
+      "number": 5,
+      "segments": [
+        {
+          "key": "2CH.5.1-1",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 5,
+            "startVerse": 1,
+            "endChapter": 5,
+            "endVerse": 1
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.5.2-3",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 5,
+            "startVerse": 2,
+            "endChapter": 5,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.5.4-6",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 5,
+            "startVerse": 4,
+            "endChapter": 5,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.5.7-8",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 5,
+            "startVerse": 7,
+            "endChapter": 5,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.5.9-10",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 5,
+            "startVerse": 9,
+            "endChapter": 5,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.5.11-14",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 5,
+            "startVerse": 11,
+            "endChapter": 5,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "2CH.6",
+      "number": 6,
+      "segments": [
+        {
+          "key": "2CH.6.1-3",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 6,
+            "startVerse": 1,
+            "endChapter": 6,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.6.4-6",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 6,
+            "startVerse": 4,
+            "endChapter": 6,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.6.7-9",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 6,
+            "startVerse": 7,
+            "endChapter": 6,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.6.10-11",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 6,
+            "startVerse": 10,
+            "endChapter": 6,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.6.12-13",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 6,
+            "startVerse": 12,
+            "endChapter": 6,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.6.14-15",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 6,
+            "startVerse": 14,
+            "endChapter": 6,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.6.16-17",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 6,
+            "startVerse": 16,
+            "endChapter": 6,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.6.18-20",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 6,
+            "startVerse": 18,
+            "endChapter": 6,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.6.21-21",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 6,
+            "startVerse": 21,
+            "endChapter": 6,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.6.22-23",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 6,
+            "startVerse": 22,
+            "endChapter": 6,
+            "endVerse": 23
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.6.24-25",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 6,
+            "startVerse": 24,
+            "endChapter": 6,
+            "endVerse": 25
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.6.26-27",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 6,
+            "startVerse": 26,
+            "endChapter": 6,
+            "endVerse": 27
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.6.28-31",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 6,
+            "startVerse": 28,
+            "endChapter": 6,
+            "endVerse": 31
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.6.32-33",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 6,
+            "startVerse": 32,
+            "endChapter": 6,
+            "endVerse": 33
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.6.34-35",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 6,
+            "startVerse": 34,
+            "endChapter": 6,
+            "endVerse": 35
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.6.36-42",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 6,
+            "startVerse": 36,
+            "endChapter": 6,
+            "endVerse": 42
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "2CH.7",
+      "number": 7,
+      "segments": [
+        {
+          "key": "2CH.7.1-3",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 7,
+            "startVerse": 1,
+            "endChapter": 7,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.7.4-6",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 7,
+            "startVerse": 4,
+            "endChapter": 7,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.7.7-7",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 7,
+            "startVerse": 7,
+            "endChapter": 7,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.7.8-10",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 7,
+            "startVerse": 8,
+            "endChapter": 7,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.7.11-12",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 7,
+            "startVerse": 11,
+            "endChapter": 7,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.7.13-15",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 7,
+            "startVerse": 13,
+            "endChapter": 7,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.7.16-18",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 7,
+            "startVerse": 16,
+            "endChapter": 7,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.7.19-22",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 7,
+            "startVerse": 19,
+            "endChapter": 7,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "2CH.8",
+      "number": 8,
+      "segments": [
+        {
+          "key": "2CH.8.1-2",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 8,
+            "startVerse": 1,
+            "endChapter": 8,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.8.3-4",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 8,
+            "startVerse": 3,
+            "endChapter": 8,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.8.5-6",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 8,
+            "startVerse": 5,
+            "endChapter": 8,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.8.7-8",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 8,
+            "startVerse": 7,
+            "endChapter": 8,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.8.9-10",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 8,
+            "startVerse": 9,
+            "endChapter": 8,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.8.11-11",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 8,
+            "startVerse": 11,
+            "endChapter": 8,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.8.12-13",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 8,
+            "startVerse": 12,
+            "endChapter": 8,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.8.14-15",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 8,
+            "startVerse": 14,
+            "endChapter": 8,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.8.16-18",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 8,
+            "startVerse": 16,
+            "endChapter": 8,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "2CH.9",
+      "number": 9,
+      "segments": [
+        {
+          "key": "2CH.9.1-2",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 9,
+            "startVerse": 1,
+            "endChapter": 9,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.9.3-4",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 9,
+            "startVerse": 3,
+            "endChapter": 9,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.9.5-6",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 9,
+            "startVerse": 5,
+            "endChapter": 9,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.9.7-8",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 9,
+            "startVerse": 7,
+            "endChapter": 9,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.9.9-9",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 9,
+            "startVerse": 9,
+            "endChapter": 9,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.9.10-12",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 9,
+            "startVerse": 10,
+            "endChapter": 9,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.9.13-14",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 9,
+            "startVerse": 13,
+            "endChapter": 9,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.9.15-16",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 9,
+            "startVerse": 15,
+            "endChapter": 9,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.9.17-18",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 9,
+            "startVerse": 17,
+            "endChapter": 9,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.9.19-21",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 9,
+            "startVerse": 19,
+            "endChapter": 9,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.9.22-24",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 9,
+            "startVerse": 22,
+            "endChapter": 9,
+            "endVerse": 24
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.9.25-26",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 9,
+            "startVerse": 25,
+            "endChapter": 9,
+            "endVerse": 26
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.9.27-28",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 9,
+            "startVerse": 27,
+            "endChapter": 9,
+            "endVerse": 28
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.9.29-31",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 9,
+            "startVerse": 29,
+            "endChapter": 9,
+            "endVerse": 31
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "2CH.10",
+      "number": 10,
+      "segments": [
+        {
+          "key": "2CH.10.1-2",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 10,
+            "startVerse": 1,
+            "endChapter": 10,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.10.3-5",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 10,
+            "startVerse": 3,
+            "endChapter": 10,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.10.6-7",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 10,
+            "startVerse": 6,
+            "endChapter": 10,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.10.8-9",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 10,
+            "startVerse": 8,
+            "endChapter": 10,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.10.10-11",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 10,
+            "startVerse": 10,
+            "endChapter": 10,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.10.12-14",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 10,
+            "startVerse": 12,
+            "endChapter": 10,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.10.15-15",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 10,
+            "startVerse": 15,
+            "endChapter": 10,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.10.16-19",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 10,
+            "startVerse": 16,
+            "endChapter": 10,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "2CH.11",
+      "number": 11,
+      "segments": [
+        {
+          "key": "2CH.11.1-1",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 11,
+            "startVerse": 1,
+            "endChapter": 11,
+            "endVerse": 1
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.11.2-4",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 11,
+            "startVerse": 2,
+            "endChapter": 11,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.11.5-10",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 11,
+            "startVerse": 5,
+            "endChapter": 11,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.11.11-12",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 11,
+            "startVerse": 11,
+            "endChapter": 11,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.11.13-15",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 11,
+            "startVerse": 13,
+            "endChapter": 11,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.11.16-17",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 11,
+            "startVerse": 16,
+            "endChapter": 11,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.11.18-19",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 11,
+            "startVerse": 18,
+            "endChapter": 11,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.11.20-21",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 11,
+            "startVerse": 20,
+            "endChapter": 11,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.11.22-23",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 11,
+            "startVerse": 22,
+            "endChapter": 11,
+            "endVerse": 23
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "2CH.12",
+      "number": 12,
+      "segments": [
+        {
+          "key": "2CH.12.1-1",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 12,
+            "startVerse": 1,
+            "endChapter": 12,
+            "endVerse": 1
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.12.2-4",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 12,
+            "startVerse": 2,
+            "endChapter": 12,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.12.5-6",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 12,
+            "startVerse": 5,
+            "endChapter": 12,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.12.7-8",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 12,
+            "startVerse": 7,
+            "endChapter": 12,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.12.9-10",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 12,
+            "startVerse": 9,
+            "endChapter": 12,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.12.11-12",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 12,
+            "startVerse": 11,
+            "endChapter": 12,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.12.13-16",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 12,
+            "startVerse": 13,
+            "endChapter": 12,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "2CH.13",
+      "number": 13,
+      "segments": [
+        {
+          "key": "2CH.13.1-3",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 13,
+            "startVerse": 1,
+            "endChapter": 13,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.13.4-5",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 13,
+            "startVerse": 4,
+            "endChapter": 13,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.13.6-7",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 13,
+            "startVerse": 6,
+            "endChapter": 13,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.13.8-9",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 13,
+            "startVerse": 8,
+            "endChapter": 13,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.13.10-11",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 13,
+            "startVerse": 10,
+            "endChapter": 13,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.13.12-12",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 13,
+            "startVerse": 12,
+            "endChapter": 13,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.13.13-15",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 13,
+            "startVerse": 13,
+            "endChapter": 13,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.13.16-22",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 13,
+            "startVerse": 16,
+            "endChapter": 13,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "2CH.14",
+      "number": 14,
+      "segments": [
+        {
+          "key": "2CH.14.1-4",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 14,
+            "startVerse": 1,
+            "endChapter": 14,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.14.5-6",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 14,
+            "startVerse": 5,
+            "endChapter": 14,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.14.7-8",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 14,
+            "startVerse": 7,
+            "endChapter": 14,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.14.9-11",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 14,
+            "startVerse": 9,
+            "endChapter": 14,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.14.12-15",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 14,
+            "startVerse": 12,
+            "endChapter": 14,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "2CH.15",
+      "number": 15,
+      "segments": [
+        {
+          "key": "2CH.15.1-2",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 15,
+            "startVerse": 1,
+            "endChapter": 15,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.15.3-5",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 15,
+            "startVerse": 3,
+            "endChapter": 15,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.15.6-7",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 15,
+            "startVerse": 6,
+            "endChapter": 15,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.15.8-9",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 15,
+            "startVerse": 8,
+            "endChapter": 15,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.15.10-11",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 15,
+            "startVerse": 10,
+            "endChapter": 15,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.15.12-13",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 15,
+            "startVerse": 12,
+            "endChapter": 15,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.15.14-15",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 15,
+            "startVerse": 14,
+            "endChapter": 15,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.15.16-19",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 15,
+            "startVerse": 16,
+            "endChapter": 15,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "2CH.16",
+      "number": 16,
+      "segments": [
+        {
+          "key": "2CH.16.1-1",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 16,
+            "startVerse": 1,
+            "endChapter": 16,
+            "endVerse": 1
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.16.2-3",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 16,
+            "startVerse": 2,
+            "endChapter": 16,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.16.4-6",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 16,
+            "startVerse": 4,
+            "endChapter": 16,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.16.7-8",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 16,
+            "startVerse": 7,
+            "endChapter": 16,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.16.9-10",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 16,
+            "startVerse": 9,
+            "endChapter": 16,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.16.11-12",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 16,
+            "startVerse": 11,
+            "endChapter": 16,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.16.13-14",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 16,
+            "startVerse": 13,
+            "endChapter": 16,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "2CH.17",
+      "number": 17,
+      "segments": [
+        {
+          "key": "2CH.17.1-2",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 17,
+            "startVerse": 1,
+            "endChapter": 17,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.17.3-4",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 17,
+            "startVerse": 3,
+            "endChapter": 17,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.17.5-6",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 17,
+            "startVerse": 5,
+            "endChapter": 17,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.17.7-9",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 17,
+            "startVerse": 7,
+            "endChapter": 17,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.17.10-11",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 17,
+            "startVerse": 10,
+            "endChapter": 17,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.17.12-13",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 17,
+            "startVerse": 12,
+            "endChapter": 17,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.17.14-19",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 17,
+            "startVerse": 14,
+            "endChapter": 17,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "2CH.18",
+      "number": 18,
+      "segments": [
+        {
+          "key": "2CH.18.1-3",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 18,
+            "startVerse": 1,
+            "endChapter": 18,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.18.4-5",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 18,
+            "startVerse": 4,
+            "endChapter": 18,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.18.6-8",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 18,
+            "startVerse": 6,
+            "endChapter": 18,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.18.9-11",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 18,
+            "startVerse": 9,
+            "endChapter": 18,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.18.12-14",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 18,
+            "startVerse": 12,
+            "endChapter": 18,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.18.15-16",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 18,
+            "startVerse": 15,
+            "endChapter": 18,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.18.17-18",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 18,
+            "startVerse": 17,
+            "endChapter": 18,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.18.19-19",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 18,
+            "startVerse": 19,
+            "endChapter": 18,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.18.20-21",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 18,
+            "startVerse": 20,
+            "endChapter": 18,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.18.22-22",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 18,
+            "startVerse": 22,
+            "endChapter": 18,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.18.23-24",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 18,
+            "startVerse": 23,
+            "endChapter": 18,
+            "endVerse": 24
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.18.25-27",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 18,
+            "startVerse": 25,
+            "endChapter": 18,
+            "endVerse": 27
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.18.28-30",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 18,
+            "startVerse": 28,
+            "endChapter": 18,
+            "endVerse": 30
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.18.31-32",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 18,
+            "startVerse": 31,
+            "endChapter": 18,
+            "endVerse": 32
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.18.33-34",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 18,
+            "startVerse": 33,
+            "endChapter": 18,
+            "endVerse": 34
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "2CH.19",
+      "number": 19,
+      "segments": [
+        {
+          "key": "2CH.19.1-3",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 19,
+            "startVerse": 1,
+            "endChapter": 19,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.19.4-5",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 19,
+            "startVerse": 4,
+            "endChapter": 19,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.19.6-7",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 19,
+            "startVerse": 6,
+            "endChapter": 19,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.19.8-9",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 19,
+            "startVerse": 8,
+            "endChapter": 19,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.19.10-10",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 19,
+            "startVerse": 10,
+            "endChapter": 19,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.19.11-11",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 19,
+            "startVerse": 11,
+            "endChapter": 19,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "2CH.20",
+      "number": 20,
+      "segments": [
+        {
+          "key": "2CH.20.1-2",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 20,
+            "startVerse": 1,
+            "endChapter": 20,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.20.3-4",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 20,
+            "startVerse": 3,
+            "endChapter": 20,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.20.5-7",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 20,
+            "startVerse": 5,
+            "endChapter": 20,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.20.8-9",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 20,
+            "startVerse": 8,
+            "endChapter": 20,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.20.10-11",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 20,
+            "startVerse": 10,
+            "endChapter": 20,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.20.12-13",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 20,
+            "startVerse": 12,
+            "endChapter": 20,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.20.14-15",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 20,
+            "startVerse": 14,
+            "endChapter": 20,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.20.16-17",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 20,
+            "startVerse": 16,
+            "endChapter": 20,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.20.18-19",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 20,
+            "startVerse": 18,
+            "endChapter": 20,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.20.20-21",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 20,
+            "startVerse": 20,
+            "endChapter": 20,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.20.22-23",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 20,
+            "startVerse": 22,
+            "endChapter": 20,
+            "endVerse": 23
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.20.24-24",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 20,
+            "startVerse": 24,
+            "endChapter": 20,
+            "endVerse": 24
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.20.25-25",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 20,
+            "startVerse": 25,
+            "endChapter": 20,
+            "endVerse": 25
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.20.26-26",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 20,
+            "startVerse": 26,
+            "endChapter": 20,
+            "endVerse": 26
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.20.27-28",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 20,
+            "startVerse": 27,
+            "endChapter": 20,
+            "endVerse": 28
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.20.29-30",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 20,
+            "startVerse": 29,
+            "endChapter": 20,
+            "endVerse": 30
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.20.31-33",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 20,
+            "startVerse": 31,
+            "endChapter": 20,
+            "endVerse": 33
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.20.34-34",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 20,
+            "startVerse": 34,
+            "endChapter": 20,
+            "endVerse": 34
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.20.35-37",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 20,
+            "startVerse": 35,
+            "endChapter": 20,
+            "endVerse": 37
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "2CH.21",
+      "number": 21,
+      "segments": [
+        {
+          "key": "2CH.21.1-3",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 21,
+            "startVerse": 1,
+            "endChapter": 21,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.21.4-5",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 21,
+            "startVerse": 4,
+            "endChapter": 21,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.21.6-7",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 21,
+            "startVerse": 6,
+            "endChapter": 21,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.21.8-10",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 21,
+            "startVerse": 8,
+            "endChapter": 21,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.21.11-11",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 21,
+            "startVerse": 11,
+            "endChapter": 21,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.21.12-15",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 21,
+            "startVerse": 12,
+            "endChapter": 21,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.21.16-17",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 21,
+            "startVerse": 16,
+            "endChapter": 21,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.21.18-20",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 21,
+            "startVerse": 18,
+            "endChapter": 21,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "2CH.22",
+      "number": 22,
+      "segments": [
+        {
+          "key": "2CH.22.1-3",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 22,
+            "startVerse": 1,
+            "endChapter": 22,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.22.4-5",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 22,
+            "startVerse": 4,
+            "endChapter": 22,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.22.6-6",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 22,
+            "startVerse": 6,
+            "endChapter": 22,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.22.7-7",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 22,
+            "startVerse": 7,
+            "endChapter": 22,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.22.8-8",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 22,
+            "startVerse": 8,
+            "endChapter": 22,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.22.9-9",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 22,
+            "startVerse": 9,
+            "endChapter": 22,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.22.10-12",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 22,
+            "startVerse": 10,
+            "endChapter": 22,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "2CH.23",
+      "number": 23,
+      "segments": [
+        {
+          "key": "2CH.23.1-3",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 23,
+            "startVerse": 1,
+            "endChapter": 23,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.23.4-5",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 23,
+            "startVerse": 4,
+            "endChapter": 23,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.23.6-7",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 23,
+            "startVerse": 6,
+            "endChapter": 23,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.23.8-9",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 23,
+            "startVerse": 8,
+            "endChapter": 23,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.23.10-11",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 23,
+            "startVerse": 10,
+            "endChapter": 23,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.23.12-13",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 23,
+            "startVerse": 12,
+            "endChapter": 23,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.23.14-15",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 23,
+            "startVerse": 14,
+            "endChapter": 23,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.23.16-17",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 23,
+            "startVerse": 16,
+            "endChapter": 23,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.23.18-19",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 23,
+            "startVerse": 18,
+            "endChapter": 23,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.23.20-21",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 23,
+            "startVerse": 20,
+            "endChapter": 23,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "2CH.24",
+      "number": 24,
+      "segments": [
+        {
+          "key": "2CH.24.1-3",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 24,
+            "startVerse": 1,
+            "endChapter": 24,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.24.4-5",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 24,
+            "startVerse": 4,
+            "endChapter": 24,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.24.6-7",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 24,
+            "startVerse": 6,
+            "endChapter": 24,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.24.8-10",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 24,
+            "startVerse": 8,
+            "endChapter": 24,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.24.11-12",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 24,
+            "startVerse": 11,
+            "endChapter": 24,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.24.13-14",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 24,
+            "startVerse": 13,
+            "endChapter": 24,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.24.15-16",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 24,
+            "startVerse": 15,
+            "endChapter": 24,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.24.17-19",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 24,
+            "startVerse": 17,
+            "endChapter": 24,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.24.20-22",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 24,
+            "startVerse": 20,
+            "endChapter": 24,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.24.23-24",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 24,
+            "startVerse": 23,
+            "endChapter": 24,
+            "endVerse": 24
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.24.25-26",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 24,
+            "startVerse": 25,
+            "endChapter": 24,
+            "endVerse": 26
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.24.27-27",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 24,
+            "startVerse": 27,
+            "endChapter": 24,
+            "endVerse": 27
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "2CH.25",
+      "number": 25,
+      "segments": [
+        {
+          "key": "2CH.25.1-2",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 25,
+            "startVerse": 1,
+            "endChapter": 25,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.25.3-4",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 25,
+            "startVerse": 3,
+            "endChapter": 25,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.25.5-6",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 25,
+            "startVerse": 5,
+            "endChapter": 25,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.25.7-8",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 25,
+            "startVerse": 7,
+            "endChapter": 25,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.25.9-10",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 25,
+            "startVerse": 9,
+            "endChapter": 25,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.25.11-12",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 25,
+            "startVerse": 11,
+            "endChapter": 25,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.25.13-13",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 25,
+            "startVerse": 13,
+            "endChapter": 25,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.25.14-15",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 25,
+            "startVerse": 14,
+            "endChapter": 25,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.25.16-16",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 25,
+            "startVerse": 16,
+            "endChapter": 25,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.25.17-17",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 25,
+            "startVerse": 17,
+            "endChapter": 25,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.25.18-19",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 25,
+            "startVerse": 18,
+            "endChapter": 25,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.25.20-22",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 25,
+            "startVerse": 20,
+            "endChapter": 25,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.25.23-24",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 25,
+            "startVerse": 23,
+            "endChapter": 25,
+            "endVerse": 24
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.25.25-26",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 25,
+            "startVerse": 25,
+            "endChapter": 25,
+            "endVerse": 26
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.25.27-28",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 25,
+            "startVerse": 27,
+            "endChapter": 25,
+            "endVerse": 28
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "2CH.26",
+      "number": 26,
+      "segments": [
+        {
+          "key": "2CH.26.1-3",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 26,
+            "startVerse": 1,
+            "endChapter": 26,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.26.4-5",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 26,
+            "startVerse": 4,
+            "endChapter": 26,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.26.6-8",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 26,
+            "startVerse": 6,
+            "endChapter": 26,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.26.9-10",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 26,
+            "startVerse": 9,
+            "endChapter": 26,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.26.11-13",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 26,
+            "startVerse": 11,
+            "endChapter": 26,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.26.14-15",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 26,
+            "startVerse": 14,
+            "endChapter": 26,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.26.16-18",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 26,
+            "startVerse": 16,
+            "endChapter": 26,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.26.19-20",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 26,
+            "startVerse": 19,
+            "endChapter": 26,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.26.21-21",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 26,
+            "startVerse": 21,
+            "endChapter": 26,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.26.22-23",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 26,
+            "startVerse": 22,
+            "endChapter": 26,
+            "endVerse": 23
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "2CH.27",
+      "number": 27,
+      "segments": [
+        {
+          "key": "2CH.27.1-2",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 27,
+            "startVerse": 1,
+            "endChapter": 27,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.27.3-4",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 27,
+            "startVerse": 3,
+            "endChapter": 27,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.27.5-5",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 27,
+            "startVerse": 5,
+            "endChapter": 27,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.27.6-7",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 27,
+            "startVerse": 6,
+            "endChapter": 27,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.27.8-9",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 27,
+            "startVerse": 8,
+            "endChapter": 27,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "2CH.28",
+      "number": 28,
+      "segments": [
+        {
+          "key": "2CH.28.1-2",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 28,
+            "startVerse": 1,
+            "endChapter": 28,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.28.3-4",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 28,
+            "startVerse": 3,
+            "endChapter": 28,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.28.5-6",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 28,
+            "startVerse": 5,
+            "endChapter": 28,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.28.7-8",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 28,
+            "startVerse": 7,
+            "endChapter": 28,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.28.9-11",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 28,
+            "startVerse": 9,
+            "endChapter": 28,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.28.12-13",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 28,
+            "startVerse": 12,
+            "endChapter": 28,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.28.14-15",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 28,
+            "startVerse": 14,
+            "endChapter": 28,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.28.16-18",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 28,
+            "startVerse": 16,
+            "endChapter": 28,
+            "endVerse": 18
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.28.19-21",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 28,
+            "startVerse": 19,
+            "endChapter": 28,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.28.22-23",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 28,
+            "startVerse": 22,
+            "endChapter": 28,
+            "endVerse": 23
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.28.24-25",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 28,
+            "startVerse": 24,
+            "endChapter": 28,
+            "endVerse": 25
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.28.26-27",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 28,
+            "startVerse": 26,
+            "endChapter": 28,
+            "endVerse": 27
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "2CH.29",
+      "number": 29,
+      "segments": [
+        {
+          "key": "2CH.29.1-2",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 29,
+            "startVerse": 1,
+            "endChapter": 29,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.29.3-5",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 29,
+            "startVerse": 3,
+            "endChapter": 29,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.29.6-7",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 29,
+            "startVerse": 6,
+            "endChapter": 29,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.29.8-9",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 29,
+            "startVerse": 8,
+            "endChapter": 29,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.29.10-11",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 29,
+            "startVerse": 10,
+            "endChapter": 29,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.29.12-14",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 29,
+            "startVerse": 12,
+            "endChapter": 29,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.29.15-17",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 29,
+            "startVerse": 15,
+            "endChapter": 29,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.29.18-19",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 29,
+            "startVerse": 18,
+            "endChapter": 29,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.29.20-21",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 29,
+            "startVerse": 20,
+            "endChapter": 29,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.29.22-24",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 29,
+            "startVerse": 22,
+            "endChapter": 29,
+            "endVerse": 24
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.29.25-26",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 29,
+            "startVerse": 25,
+            "endChapter": 29,
+            "endVerse": 26
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.29.27-28",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 29,
+            "startVerse": 27,
+            "endChapter": 29,
+            "endVerse": 28
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.29.29-30",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 29,
+            "startVerse": 29,
+            "endChapter": 29,
+            "endVerse": 30
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.29.31-31",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 29,
+            "startVerse": 31,
+            "endChapter": 29,
+            "endVerse": 31
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.29.32-33",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 29,
+            "startVerse": 32,
+            "endChapter": 29,
+            "endVerse": 33
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.29.34-34",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 29,
+            "startVerse": 34,
+            "endChapter": 29,
+            "endVerse": 34
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.29.35-36",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 29,
+            "startVerse": 35,
+            "endChapter": 29,
+            "endVerse": 36
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "2CH.30",
+      "number": 30,
+      "segments": [
+        {
+          "key": "2CH.30.1-3",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 30,
+            "startVerse": 1,
+            "endChapter": 30,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.30.4-5",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 30,
+            "startVerse": 4,
+            "endChapter": 30,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.30.6-6",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 30,
+            "startVerse": 6,
+            "endChapter": 30,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.30.7-9",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 30,
+            "startVerse": 7,
+            "endChapter": 30,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.30.10-12",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 30,
+            "startVerse": 10,
+            "endChapter": 30,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.30.13-15",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 30,
+            "startVerse": 13,
+            "endChapter": 30,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.30.16-17",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 30,
+            "startVerse": 16,
+            "endChapter": 30,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.30.18-20",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 30,
+            "startVerse": 18,
+            "endChapter": 30,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.30.21-22",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 30,
+            "startVerse": 21,
+            "endChapter": 30,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.30.23-24",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 30,
+            "startVerse": 23,
+            "endChapter": 30,
+            "endVerse": 24
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.30.25-27",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 30,
+            "startVerse": 25,
+            "endChapter": 30,
+            "endVerse": 27
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "2CH.31",
+      "number": 31,
+      "segments": [
+        {
+          "key": "2CH.31.1-1",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 31,
+            "startVerse": 1,
+            "endChapter": 31,
+            "endVerse": 1
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.31.2-2",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 31,
+            "startVerse": 2,
+            "endChapter": 31,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.31.3-3",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 31,
+            "startVerse": 3,
+            "endChapter": 31,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.31.4-5",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 31,
+            "startVerse": 4,
+            "endChapter": 31,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.31.6-8",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 31,
+            "startVerse": 6,
+            "endChapter": 31,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.31.9-10",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 31,
+            "startVerse": 9,
+            "endChapter": 31,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.31.11-13",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 31,
+            "startVerse": 11,
+            "endChapter": 31,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.31.14-15",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 31,
+            "startVerse": 14,
+            "endChapter": 31,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.31.16-16",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 31,
+            "startVerse": 16,
+            "endChapter": 31,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.31.17-19",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 31,
+            "startVerse": 17,
+            "endChapter": 31,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.31.20-21",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 31,
+            "startVerse": 20,
+            "endChapter": 31,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "2CH.32",
+      "number": 32,
+      "segments": [
+        {
+          "key": "2CH.32.1-1",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 32,
+            "startVerse": 1,
+            "endChapter": 32,
+            "endVerse": 1
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.32.2-4",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 32,
+            "startVerse": 2,
+            "endChapter": 32,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.32.5-5",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 32,
+            "startVerse": 5,
+            "endChapter": 32,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.32.6-8",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 32,
+            "startVerse": 6,
+            "endChapter": 32,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.32.9-10",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 32,
+            "startVerse": 9,
+            "endChapter": 32,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.32.11-12",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 32,
+            "startVerse": 11,
+            "endChapter": 32,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.32.13-15",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 32,
+            "startVerse": 13,
+            "endChapter": 32,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.32.16-17",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 32,
+            "startVerse": 16,
+            "endChapter": 32,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.32.18-19",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 32,
+            "startVerse": 18,
+            "endChapter": 32,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.32.20-21",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 32,
+            "startVerse": 20,
+            "endChapter": 32,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.32.22-23",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 32,
+            "startVerse": 22,
+            "endChapter": 32,
+            "endVerse": 23
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.32.24-26",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 32,
+            "startVerse": 24,
+            "endChapter": 32,
+            "endVerse": 26
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.32.27-29",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 32,
+            "startVerse": 27,
+            "endChapter": 32,
+            "endVerse": 29
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.32.30-31",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 32,
+            "startVerse": 30,
+            "endChapter": 32,
+            "endVerse": 31
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.32.32-33",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 32,
+            "startVerse": 32,
+            "endChapter": 32,
+            "endVerse": 33
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "2CH.33",
+      "number": 33,
+      "segments": [
+        {
+          "key": "2CH.33.1-3",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 33,
+            "startVerse": 1,
+            "endChapter": 33,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.33.4-6",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 33,
+            "startVerse": 4,
+            "endChapter": 33,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.33.7-9",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 33,
+            "startVerse": 7,
+            "endChapter": 33,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.33.10-11",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 33,
+            "startVerse": 10,
+            "endChapter": 33,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.33.12-13",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 33,
+            "startVerse": 12,
+            "endChapter": 33,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.33.14-15",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 33,
+            "startVerse": 14,
+            "endChapter": 33,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.33.16-17",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 33,
+            "startVerse": 16,
+            "endChapter": 33,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.33.18-20",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 33,
+            "startVerse": 18,
+            "endChapter": 33,
+            "endVerse": 20
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.33.21-23",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 33,
+            "startVerse": 21,
+            "endChapter": 33,
+            "endVerse": 23
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.33.24-25",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 33,
+            "startVerse": 24,
+            "endChapter": 33,
+            "endVerse": 25
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "2CH.34",
+      "number": 34,
+      "segments": [
+        {
+          "key": "2CH.34.1-2",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 34,
+            "startVerse": 1,
+            "endChapter": 34,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.34.3-3",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 34,
+            "startVerse": 3,
+            "endChapter": 34,
+            "endVerse": 3
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.34.4-5",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 34,
+            "startVerse": 4,
+            "endChapter": 34,
+            "endVerse": 5
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.34.6-7",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 34,
+            "startVerse": 6,
+            "endChapter": 34,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.34.8-9",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 34,
+            "startVerse": 8,
+            "endChapter": 34,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.34.10-11",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 34,
+            "startVerse": 10,
+            "endChapter": 34,
+            "endVerse": 11
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.34.12-13",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 34,
+            "startVerse": 12,
+            "endChapter": 34,
+            "endVerse": 13
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.34.14-16",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 34,
+            "startVerse": 14,
+            "endChapter": 34,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.34.17-19",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 34,
+            "startVerse": 17,
+            "endChapter": 34,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.34.20-21",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 34,
+            "startVerse": 20,
+            "endChapter": 34,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.34.22-22",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 34,
+            "startVerse": 22,
+            "endChapter": 34,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.34.23-25",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 34,
+            "startVerse": 23,
+            "endChapter": 34,
+            "endVerse": 25
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.34.26-28",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 34,
+            "startVerse": 26,
+            "endChapter": 34,
+            "endVerse": 28
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.34.29-30",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 34,
+            "startVerse": 29,
+            "endChapter": 34,
+            "endVerse": 30
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.34.31-32",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 34,
+            "startVerse": 31,
+            "endChapter": 34,
+            "endVerse": 32
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.34.33-33",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 34,
+            "startVerse": 33,
+            "endChapter": 34,
+            "endVerse": 33
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "2CH.35",
+      "number": 35,
+      "segments": [
+        {
+          "key": "2CH.35.1-2",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 35,
+            "startVerse": 1,
+            "endChapter": 35,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.35.3-4",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 35,
+            "startVerse": 3,
+            "endChapter": 35,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.35.5-6",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 35,
+            "startVerse": 5,
+            "endChapter": 35,
+            "endVerse": 6
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.35.7-9",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 35,
+            "startVerse": 7,
+            "endChapter": 35,
+            "endVerse": 9
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.35.10-12",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 35,
+            "startVerse": 10,
+            "endChapter": 35,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.35.13-14",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 35,
+            "startVerse": 13,
+            "endChapter": 35,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.35.15-15",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 35,
+            "startVerse": 15,
+            "endChapter": 35,
+            "endVerse": 15
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.35.16-17",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 35,
+            "startVerse": 16,
+            "endChapter": 35,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.35.18-19",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 35,
+            "startVerse": 18,
+            "endChapter": 35,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.35.20-21",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 35,
+            "startVerse": 20,
+            "endChapter": 35,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.35.22-22",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 35,
+            "startVerse": 22,
+            "endChapter": 35,
+            "endVerse": 22
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.35.23-24",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 35,
+            "startVerse": 23,
+            "endChapter": 35,
+            "endVerse": 24
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.35.25-27",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 35,
+            "startVerse": 25,
+            "endChapter": 35,
+            "endVerse": 27
+          },
+          "thumbnail": null
+        }
+      ]
+    },
+    {
+      "key": "2CH.36",
+      "number": 36,
+      "segments": [
+        {
+          "key": "2CH.36.1-2",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 36,
+            "startVerse": 1,
+            "endChapter": 36,
+            "endVerse": 2
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.36.3-4",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 36,
+            "startVerse": 3,
+            "endChapter": 36,
+            "endVerse": 4
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.36.5-7",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 36,
+            "startVerse": 5,
+            "endChapter": 36,
+            "endVerse": 7
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.36.8-8",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 36,
+            "startVerse": 8,
+            "endChapter": 36,
+            "endVerse": 8
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.36.9-10",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 36,
+            "startVerse": 9,
+            "endChapter": 36,
+            "endVerse": 10
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.36.11-12",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 36,
+            "startVerse": 11,
+            "endChapter": 36,
+            "endVerse": 12
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.36.13-14",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 36,
+            "startVerse": 13,
+            "endChapter": 36,
+            "endVerse": 14
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.36.15-16",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 36,
+            "startVerse": 15,
+            "endChapter": 36,
+            "endVerse": 16
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.36.17-17",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 36,
+            "startVerse": 17,
+            "endChapter": 36,
+            "endVerse": 17
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.36.18-19",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 36,
+            "startVerse": 18,
+            "endChapter": 36,
+            "endVerse": 19
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.36.20-21",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 36,
+            "startVerse": 20,
+            "endChapter": 36,
+            "endVerse": 21
+          },
+          "thumbnail": null
+        },
+        {
+          "key": "2CH.36.22-23",
+          "reference": {
+            "book": "2CH",
+            "startChapter": 36,
+            "startVerse": 22,
+            "endChapter": 36,
+            "endVerse": 23
+          },
+          "thumbnail": null
+        }
+      ]
+    }
+  ]
+}
