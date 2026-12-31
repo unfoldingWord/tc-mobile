@@ -1,2 +1,2 @@
 /* AI draft; no reader of this language has checked it. English is the Info.plist default. */
-"NSMicrophoneUsageDescription" = "translationCore Mobile 使用麦克风为口头翻译录音。";
+"NSMicrophoneUsageDescription" = "translationCore Mobile 使用麦克风录制口头翻译。";

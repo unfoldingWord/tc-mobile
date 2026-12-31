@@ -117,6 +117,14 @@ describe("iOS microphone prompt, one per complete app language", () => {
     expect(promptOf("fil")).toBe(promptOf("tl"));
   });
 
+  it("zh-Hans records with 录制 and a direct object, as common apps do (#2009)", () => {
+    // The check on #2009 found the same verb-object shape in Signal,
+    // WordPress and Element; the earlier 为…录音 shape was in none of them.
+    expect(promptOf("zh-Hans")).toBe(
+      "translationCore Mobile 使用麦克风录制口头翻译。"
+    );
+  });
+
   it.each(completeLocales)("%s: the prompt is not the English line", (tag) => {
     // A copied English sentence is a defect, not a draft.
     expect(promptOf(tag)).not.toBe(english);

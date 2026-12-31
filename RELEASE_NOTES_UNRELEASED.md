@@ -16,7 +16,8 @@ its body and empties it.
 - The installed app is now named translationCore Mobile under its icon on Android and iPhone, so searching the phone for "translation" finds it (#1998).
 - iPhone: the microphone prompt, shown the first time you record, now names
   translationCore Mobile, the same name as under the icon, in English and in
-  each of the app's languages. Before, it said tC Mobile (#2009).
+  each of the app's languages. Before, it said tC Mobile. The Chinese
+  prompt now uses the wording common iPhone apps use (#2009).
 - New book: the name box starts empty, with the word "Book" in the phone's
   language as a hint, instead of "Book 001". A book left unnamed still shows
   as "Book 001", "Book 002" and so on (#2000).
