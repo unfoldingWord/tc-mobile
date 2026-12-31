@@ -580,6 +580,10 @@ describe("where a file came from: a path at the revision, or a release asset (#1
     ["a space", "TIT .json"],
     ["only whitespace", " "],
     ["a newline", "TIT\n.json"],
+    // JS's `$` (no `m` flag) matches only at the end of the input, so a
+    // trailing newline is refused too.
+    ["a trailing newline", "TIT.json\n"],
+    ["a bare dot", "."],
     ["a bare dot-dot", ".."],
   ])("refuses an asset name with %s", (_what, asset) => {
     const { entry, text } = fromAsset({ asset });

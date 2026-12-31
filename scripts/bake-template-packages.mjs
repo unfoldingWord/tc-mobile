@@ -169,10 +169,10 @@ function readPinned(dir, file, sha256, where) {
   }
 }
 
-/** Exactly one of `path` or `asset`, and an asset only on a release tag. */
 /** A release asset's name: one file name, as #2048 asks. */
 const ASSET_NAME = /^(?!\.{1,2}$)[^\s/\\]+$/;
 
+/** Exactly one of `path` or `asset`, and an asset only on a release tag. */
 function checkOrigin(item, revision, where) {
   const hasPath = typeof item.path === "string" && item.path !== "";
   const hasAsset = typeof item.asset === "string" && item.asset !== "";
