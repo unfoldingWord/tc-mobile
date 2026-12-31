@@ -24,6 +24,10 @@ its body and empties it.
   the phone can't tell whether the last share went through, and that you
   can tap to share again if it didn't. Before, they said the last attempt
   "wasn't confirmed", which sounded like it had failed (#2026, #1975).
+- The startup screen on Android and iPhone is now always light, with the
+  app's logo in the middle, even when the phone is in dark mode. Before, it
+  could be dark in front of a light app, and older Android phones and the
+  iPhone showed a placeholder picture instead of the logo (#1975).
 
 ## Fixed
 
