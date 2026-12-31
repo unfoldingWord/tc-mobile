@@ -1,4 +1,4 @@
 npm run check:prepush
-npm run test
+npm run test:prepush
 npm run build
 npm run test:dist
