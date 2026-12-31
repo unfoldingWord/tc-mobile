@@ -27,7 +27,11 @@
     </style>
 
 
+    <!-- The launch screen is always light (#1975): Android 12+ draws its own
+         splash from windowSplashScreenBackground and the launcher icon, and
+         older versions show @drawable/splash, the logo on the same colour. -->
     <style name="AppTheme.NoActionBarLaunch" parent="Theme.SplashScreen">
         <item name="android:background">@drawable/splash</item>
+        <item name="windowSplashScreenBackground">@color/tc_floor_light</item>
     </style>
 </resources>
